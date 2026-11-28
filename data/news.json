@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T07:01:00Z",
+  "generated_at": "2026-11-28T19:46:24Z",
   "sources": [
     {
       "name": "PC Gamer",
@@ -21,6 +21,195 @@
     }
   ],
   "items": [
+    {
+      "title": "\"EA's always wanted everything to be a live service\": BioWare vet Mark Darrah on EA treating the Mass Effect dev as \"just an afterthought\"",
+      "url": "https://www.rockpapershotgun.com/eas-always-wanted-everything-to-be-a-live-service-bioware-vet-mark-darrah-on-ea-treating-the-mass-effect-dev-as-just-an-afterthought",
+      "source": "Rock Paper Shotgun",
+      "published_at": "2026-11-28T18:53:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "GTA 6 money glitch earns you $1M in 5 minutes, but it's so easy it'll probably be fixed soon",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/new-gta-6-money-glitch-stash-bag-dupe/",
+      "source": "PC Gamer",
+      "published_at": "2026-11-28T18:29:10Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "No Man's Sky's QSSR upgrade on PS5 is \"night and day\", says Hello Games developer",
+      "url": "https://www.eurogamer.net/no-mans-sky-qssr-ps5-upscaling-hello-games",
+      "source": "Eurogamer",
+      "published_at": "2026-11-28T18:02:30Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Every GTA game that never came to PC, ranked",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/every-gta-game-that-never-came-to-pc-ranked/",
+      "source": "PC Gamer",
+      "published_at": "2026-11-28T18:00:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Warframe is ready to welcome you to its second solar system, as its big free Tau update gets an early December release date",
+      "url": "https://www.rockpapershotgun.com/warframe-is-ready-to-welcome-you-to-its-second-solar-system-as-its-big-free-tau-update-gets-an-early-december-release-date",
+      "source": "Rock Paper Shotgun",
+      "published_at": "2026-11-28T17:47:50Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "This RTX 5070 gaming laptop just dropped in price again for Cyber Monday \u2013 Ryzen 7, 1 TB SSD, and 16 GB of DDR5",
+      "url": "https://www.pcgamer.com/hardware/gaming-laptops/forget-the-turkey-the-best-thing-on-your-plate-this-thanksgiving-is-this-rtx-5070-laptop-for-just-usd1-299/",
+      "source": "PC Gamer",
+      "published_at": "2026-11-28T17:37:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Do you think 3-4 hour long MMO dungeons should make a comeback?",
+      "url": "https://www.pcgamer.com/games/mmo/do-you-think-3-4-hour-long-mmo-dungeons-should-make-a-comeback/",
+      "source": "PC Gamer",
+      "published_at": "2026-11-28T17:00:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "The Botanist and the Translator is a planet-wide plant mystery puzzle game published by Team Cherry and made by Hollow Knight: Silksong's own Hornet",
+      "url": "https://www.rockpapershotgun.com/the-botanist-and-the-translator-is-a-planet-wide-plant-mystery-puzzle-game-published-by-team-cherry-and-made-by-hollow-knight-silksongs-own-hornet",
+      "source": "Rock Paper Shotgun",
+      "published_at": "2026-11-28T16:52:10Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Call of Duty movie will \"probably\" feature Captain Price",
+      "url": "https://www.eurogamer.net/call-of-duty-movie-captain-price-peter-berg",
+      "source": "Eurogamer",
+      "published_at": "2026-11-28T16:33:40Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "GTA 6 has successfully done what only one other game has ever managed: a good nightclub",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-has-successfully-done-what-only-one-other-game-has-ever-managed-a-good-nightclub/",
+      "source": "PC Gamer",
+      "published_at": "2026-11-28T16:00:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Queen's Domain review: The finest metroidvania ever made",
+      "url": "https://www.pcgamer.com/games/rpg/queens-domain-review/",
+      "source": "PC Gamer",
+      "published_at": "2026-11-28T15:00:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "The Imagine Dragons capture-the-flag game, Last Flag, is one of the most innovative shooters of 2026 and deserved better",
+      "url": "https://www.pcgamer.com/games/third-person-shooter/the-imagine-dragons-capture-the-flag-game-last-flag-is-one-of-the-most-innovative-shooters-of-2026-and-deserved-better/",
+      "source": "PC Gamer",
+      "published_at": "2026-11-28T15:00:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Team Ninja producer says the Nioh studio uses AI 'to streamline certain workflows', but insists 'deciding how to craft the game and what makes it enjoyable must be done by humans'",
+      "url": "https://www.pcgamer.com/gaming-industry/game-development/team-ninja-producer-says-the-nioh-studio-uses-ai-to-streamline-certain-workflows-but-insists-deciding-how-to-craft-the-game-and-what-makes-it-enjoyable-must-be-done-by-humans/",
+      "source": "PC Gamer",
+      "published_at": "2026-11-28T14:07:37Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "An easy-to-miss GTA 6 scene sheds new light on Mandy and Jason",
+      "url": "https://www.eurogamer.net/gta-6-jason-mandy-history-lucia-meditation-dialogue",
+      "source": "Eurogamer",
+      "published_at": "2026-11-28T13:05:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "A purported remake of The Simpsons: Hit & Run may have been scrapped, after a developer says their project was part of 'a gaggle of cancellations'",
+      "url": "https://www.pcgamer.com/gaming-industry/a-purported-remake-of-the-simpsons-hit-and-run-may-have-been-scrapped-after-a-developer-says-their-project-was-part-of-a-gaggle-of-cancellations/",
+      "source": "PC Gamer",
+      "published_at": "2026-11-28T12:24:39Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "The cancelled Doom 4 was 'actually a fun game', according to a former id Software developer, but it had one big problem",
+      "url": "https://www.pcgamer.com/games/fps/the-cancelled-doom-4-was-actually-a-fun-game-according-to-a-former-id-software-developer-but-it-had-one-big-problem/",
+      "source": "PC Gamer",
+      "published_at": "2026-11-28T10:52:25Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "ArcheAge Chronicles developer XL Games faces major layoffs and possible closure after disappointing sales",
+      "url": "https://www.eurogamer.net/archeage-chronicles-xl-games-restructuring-layoffs-closure",
+      "source": "Eurogamer",
+      "published_at": "2026-11-28T10:44:50Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Cyber Monday gaming mouse deals 2026",
+      "url": "https://www.pcgamer.com/hardware/gaming-mice/cyber-monday-gaming-mouse-deals/",
+      "source": "PC Gamer",
+      "published_at": "2026-11-28T10:10:17Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "What are we all playing this weekend?",
+      "url": "https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-410",
+      "source": "Rock Paper Shotgun",
+      "published_at": "2026-11-28T10:00:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "A game of cards that could change the world - All Will Rise appeals because it's unafraid to have a perspective",
+      "url": "https://www.eurogamer.net/all-will-rise-speculative-agency-preview",
+      "source": "Eurogamer",
+      "published_at": "2026-11-28T10:00:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "What we've been playing - \"It is 2014 and a woman on a bus calls me disgusting and a charlatan\"",
+      "url": "https://www.eurogamer.net/what-weve-been-playing-woman-on-a-bus",
+      "source": "Eurogamer",
+      "published_at": "2026-11-28T08:00:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
     {
       "title": "The better version of the wireless headset I love is $40 off right now",
       "url": "https://www.pcgamer.com/hardware/the-better-version-of-the-wireless-headset-i-love-is-usd40-off-right-now/",
@@ -91,15 +280,6 @@
       "url": "https://www.eurogamer.net/warframe-tau-dev-stream-december-9th",
       "source": "Eurogamer",
       "published_at": "2026-11-27T20:00:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "After falling in love with PS5 haptic feedback in GTA 6, I'm eyeing these Black Friday deals on DualSense controllers",
-      "url": "https://www.pcgamer.com/hardware/controllers/after-falling-in-love-with-ps5-haptic-feedback-in-gta-6-im-eyeing-these-black-friday-deals-on-dualsense-controllers/",
-      "source": "PC Gamer",
-      "published_at": "2026-11-27T19:40:21Z",
       "games": [],
       "kind": "news",
       "highlight": false
@@ -383,190 +563,6 @@
       "url": "https://www.pcgamer.com/games/microsofts-github-posts-message-celebrating-efforts-to-port-playstation-5-version-of-grand-theft-auto-6-to-pc-then-quickly-deletes-it/",
       "source": "PC Gamer",
       "published_at": "2026-11-26T22:29:06Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "WoW: Forever min-maxers are upset that its 40-player PvP mode now actually requires PvP to win",
-      "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-min-maxers-are-upset-that-its-40-player-pvp-mode-now-actually-requires-pvp-to-win/",
-      "source": "PC Gamer",
-      "published_at": "2026-11-26T22:05:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Your mothership is a giant pinball machine and your ball is its defence system in Appulse, a top-down roguelite shooter that's out now",
-      "url": "https://www.rockpapershotgun.com/your-mothership-is-a-giant-pinball-machine-and-your-ball-is-its-defence-system-in-appulse-a-top-down-roguelite-shooter-thats-out-now",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-11-26T21:31:10Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "EA removes some live service fluff from Skate and ends seasonal structure \"in favour of regular, agile content updates\"",
-      "url": "https://www.eurogamer.net/ea-removes-live-service-skate-seasons",
-      "source": "Eurogamer",
-      "published_at": "2026-11-26T20:35:20Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Steam isn't doing 'an official Black Friday fest,' but it does have a page with hundreds of discounts and 'Black Friday' splashed across the top so you might want to check it out anyway",
-      "url": "https://www.pcgamer.com/games/steam-isnt-doing-an-official-black-friday-fest-but-it-does-have-a-page-with-hundreds-of-discounts-and-black-friday-splashed-across-the-top-so-you-might-want-to-check-it-out-anyway/",
-      "source": "PC Gamer",
-      "published_at": "2026-11-26T20:20:02Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "The Witcher 3's new patch adds 40 cross-platform mods, fixes plenty of game-breaking bugs and \"various lighting issues\"",
-      "url": "https://www.eurogamer.net/the-witcher-3-patch-40-mods-bugs",
-      "source": "Eurogamer",
-      "published_at": "2026-11-26T19:20:50Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "HARK THE GHOUL is a Victorian gothic dungeon crawler RPG that features a trench-coat-wearing rat man who wants to sell you rats a la counterfeit watches",
-      "url": "https://www.rockpapershotgun.com/hark-the-ghoul-is-a-victorian-gothic-dungeon-crawler-rpg-that-features-a-trench-coat-wearing-rat-man-who-wants-to-sell-you-rats-a-la-counterfeit-watches",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-11-26T18:53:30Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Terraria State of the Game - November 2026",
-      "url": "https://store.steampowered.com/news/app/105600/view/1850460852986815",
-      "source": "Steam \u00b7 Terraria",
-      "published_at": "2026-11-26T18:47:13Z",
-      "games": [
-        "terraria"
-      ],
-      "kind": "announcement",
-      "highlight": false
-    },
-    {
-      "title": "Dev team who delayed their game a year to avoid Silksong says they won't do it again for whatever Team Cherry announces tomorrow: 'This time we're staying put'",
-      "url": "https://www.pcgamer.com/games/action/dev-team-who-delayed-their-game-a-year-to-avoid-silksong-says-they-wont-do-it-again-for-whatever-team-cherry-announces-tomorrow-this-time-were-staying-put/",
-      "source": "PC Gamer",
-      "published_at": "2026-11-26T18:31:22Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Nioh and Ninja Gaiden studio is using AI for QA, but argues \"that a game becomes fun when crafted by human hands\"",
-      "url": "https://www.eurogamer.net/nioh-ai-qa-game-human-hands",
-      "source": "Eurogamer",
-      "published_at": "2026-11-26T18:14:30Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Palworld \u00d7 Dune: Awakening Steam Bundle Is Out Now!",
-      "url": "https://store.steampowered.com/news/app/1623730/view/1850460852986596",
-      "source": "Steam \u00b7 Palworld",
-      "published_at": "2026-11-26T18:00:37Z",
-      "games": [
-        "palworld"
-      ],
-      "kind": "announcement",
-      "highlight": false
-    },
-    {
-      "title": "Warhammer 40,000: Space Marine 2's latest updates introduces a Weekly Clash mode that shakes up PvP with some constricting modifiers",
-      "url": "https://www.rockpapershotgun.com/warhammer-40000-space-marine-2s-latest-updates-introduces-a-weekly-clash-mode-that-shakes-up-pvp-with-some-constricting-modifiers",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-11-26T17:58:30Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Black Friday SSD deals 2026",
-      "url": "https://www.pcgamer.com/black-friday-ssd-deals/",
-      "source": "PC Gamer",
-      "published_at": "2026-11-26T17:33:16Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "GTA 6 causes surge in UK physical game sales, despite there being no disc in the box",
-      "url": "https://www.eurogamer.net/gta-6-boxed-physical-sales-uk",
-      "source": "Eurogamer",
-      "published_at": "2026-11-26T17:30:30Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "\"Where's the ding?!!\" - I asked the PowerWash Simulator 2 team what they thought of Jason's nozzle work in GTA 6",
-      "url": "https://www.eurogamer.net/gta-6-powerwashing-powerwash-simultor-futurlab",
-      "source": "Eurogamer",
-      "published_at": "2026-11-26T17:07:50Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "The Witcher 3 Remastered's latest patch takes aim at mods nicking all of Geralt's possessions, disappearing buildings and an outbreak of \"overly bright red\" NPC leg areas",
-      "url": "https://www.rockpapershotgun.com/the-witcher-3-remastereds-latest-patch-takes-aim-at-mods-nicking-all-of-geralts-possessions-disappearing-buildings-and-an-outbreak-of-overly-bright-red-npc-leg-areas",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-11-26T17:00:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "I would die for this Razer Hello Kitty & Friends wired gaming keyboard, but now I don't have to thanks to this Black Friday deal",
-      "url": "https://www.pcgamer.com/hardware/gaming-keyboards/i-would-die-for-this-razer-hello-kitty-and-friends-wired-gaming-keyboard-but-now-i-dont-have-to-thanks-to-this-black-friday-deal/",
-      "source": "PC Gamer",
-      "published_at": "2026-11-26T16:58:45Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "\"This isn't a sign to retreat\": Rockstar's historic union vote has failed, with 75% voting against, but the organisers are going to \"keep fighting\"",
-      "url": "https://www.rockpapershotgun.com/this-isnt-a-sign-to-retreat-rockstars-historic-union-vote-has-failed-with-75-voting-against-but-the-organisers-are-going-to-keep-fighting",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-11-26T16:39:40Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "An apology from RPS",
-      "url": "https://www.rockpapershotgun.com/an-apology-from-rps",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-11-26T16:38:10Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Aspects of GTA 6 are inspired by Red Dead Redemption 2's honor system because its player agency 'was a hard thing to ignore and walk away from'",
-      "url": "https://www.pcgamer.com/games/grand-theft-auto/aspects-of-gta-6-are-inspired-by-red-dead-redemption-2s-honor-system-because-its-player-agency-was-a-hard-thing-to-ignore-and-walk-away-from/",
-      "source": "PC Gamer",
-      "published_at": "2026-11-26T16:28:37Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Where to find GTA 6's UFO and alien",
-      "url": "https://www.pcgamer.com/games/grand-theft-auto-6/gta-6-alien-ufo-location/",
-      "source": "PC Gamer",
-      "published_at": "2026-11-26T16:28:36Z",
       "games": [],
       "kind": "news",
       "highlight": false

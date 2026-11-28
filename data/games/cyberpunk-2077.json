@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T06:58:17Z",
+  "generated_at": "2026-11-28T19:43:43Z",
   "game": {
     "slug": "cyberpunk-2077",
     "name": "Cyberpunk 2077",
@@ -149,10 +149,10 @@
       "reason": "Latest release is on/after patch Patch 2.5; an earlier post-patch release (v1.21.0) explicitly mentioned that version.",
       "breakage_reports": [],
       "official": null,
-      "release_tag": "v1.21.5",
-      "release_name": "Codeware 1.21.5",
-      "release_published_at": "2026-11-26T20:19:53Z",
-      "release_url": "https://github.com/psiberx/cp2077-codeware/releases/tag/v1.21.5",
+      "release_tag": "v1.21.6",
+      "release_name": "Codeware 1.21.6",
+      "release_published_at": "2026-11-27T15:35:49Z",
+      "release_url": "https://github.com/psiberx/cp2077-codeware/releases/tag/v1.21.6",
       "mentions_patch": true,
       "newer_than_patch": true,
       "mention_releases": [
