@@ -1026,7 +1026,7 @@ def build_game_page(game: dict, data: dict) -> str:
 </section>
 {related_links(game, data, "status", wiki=True)}
 """
-    pshort, pfull = patch_names(data)
+    pshort, pfull = patch_names(data, game)
     return page_shell(
         seo_text(game, "status_title", f"Is it safe to update {game['name']}? Mod status for {p['label']} — ModSafe", patch=pshort),
         (_clip if game.get("seo") else str)(seo_text(
@@ -1152,11 +1152,19 @@ def has_history(data: dict) -> bool:
     return len(data.get("history") or []) >= MIN_HISTORY
 
 
-def patch_names(data: dict) -> tuple[str, str]:
+def patch_names(data: dict, game: dict | None = None) -> tuple[str, str]:
     """(short, full) name of the current patch for titles: "Title Update 1.73" / "Title Update 1.73 (build 1.0.3889.0)"
-    when the patch is a numbered GTA V title update, else "build 1.0.1158.16" (e.g. an Enhanced-only hotfix after it)."""
+    when the patch is a numbered GTA V title update, else "build 1.0.1158.16" (e.g. an Enhanced-only hotfix after it).
+    A game can name its patches its own way with seo "patch_short"/"patch_full" templates ({version}, {label}),
+    e.g. Cyberpunk "Patch 2.5"; they fall back to the label when the patch has no version."""
     p = data["game"]["latest_patch"]
     title, ver = p.get("title") or "", p.get("version")
+    seo = (game or {}).get("seo") or {}
+    if seo.get("patch_short"):
+        if not ver:
+            return p["label"], p["label"]
+        return (seo["patch_short"].format(version=ver, label=p["label"]),
+                seo.get("patch_full", seo["patch_short"]).format(version=ver, label=p["label"]))
     m = re.search(r"Title Update (\d+(?:\.\d+)+)", title)
     if m and "only update" not in title.lower():
         short = f"Title Update {m.group(1)}"
@@ -1395,7 +1403,7 @@ def build_install_page(game: dict, data: dict, md: str) -> str:
              "step": [{"@type": "HowToStep", "position": i, "name": s["name"], "text": s["text"],
                        "url": f"{SITE_URL}/{slug}/install/#steps"} for i, s in enumerate(g["steps"], 1)]}
     fw = fws[0]["short"] if fws else "the core frameworks"
-    pshort, _ = patch_names(data)
+    pshort, _ = patch_names(data, game)
     desc = seo_text(game, "guide_desc",
                     f"Mod {game['name']} with {fw}: {len(g['steps'])} steps, install order, {len(errors)} common errors with sourced fixes, and how to roll back.",
                     fw=fw, steps=len(g["steps"]), errors=len(errors))
@@ -1461,7 +1469,7 @@ def build_mods_page(game: dict, data: dict, mods: dict) -> str:
                 "itemListElement": [{"@type": "ListItem", "position": i, "name": m["name"], "url": m["url"]}
                                     for i, m in enumerate(mods["mods"], 1)]}
     top = ", ".join(m["name"] for m in mods["mods"][:3])
-    pshort, pfull = patch_names(data)
+    pshort, pfull = patch_names(data, game)
     n = len(mods["mods"])
     desc = seo_text(game, "mods_desc",
                     f"{n} essential {game['name']} {noun}, what each needs, and live {data['game']['latest_patch']['label']} status. Install order: {top}…",

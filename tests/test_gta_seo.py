@@ -31,8 +31,23 @@ class TestPatchNames(unittest.TestCase):
 
 
 class TestSeoText(unittest.TestCase):
-    def test_only_gta_editions_have_overrides(self):
-        self.assertEqual(sorted(g["slug"] for g in GAMES if g.get("seo")), ["gta-v-enhanced", "gta-v-legacy"])
+    def test_games_with_overrides(self):
+        self.assertEqual(sorted(g["slug"] for g in GAMES if g.get("seo")),
+                         ["cyberpunk-2077", "gta-v-enhanced", "gta-v-legacy", "skyrim-se"])
+
+    def test_game_specific_patch_names(self):
+        cp, sk = GAMES_BY_SLUG["cyberpunk-2077"], GAMES_BY_SLUG["skyrim-se"]
+        self.assertEqual(build.patch_names(data("Cyberpunk 2077's Edgerunners 2 Update (2.5) is out now!", "2.5", "Patch 2.5"), cp),
+                         ("Patch 2.5", "Patch 2.5"))  # never "build 2.5"
+        self.assertEqual(build.patch_names(data("1.7.104 hotfix", "1.7.104", "1.7.104"), sk), ("1.7.104", "version 1.7.104"))
+        self.assertEqual(build.patch_names(data("x", None, "Update 2026-12-01"), cp), ("Update 2026-12-01", "Update 2026-12-01"))
+        for g in (cp, sk):
+            for key in ("status_desc", "mods_desc", "guide_desc"):
+                out = build.seo_text(g, key, "x", patch_full="version 1.7.104", verdict="Not ported yet", n=13,
+                                     top="Skyrim Script Extender (SKSE64), Address Library", fw="SKSE64", steps=8, errors=5)
+                self.assertNotIn("{", out)
+                if key != "mods_desc":  # the mods description ends in a clipped install list by design
+                    self.assertLessEqual(len(out), 158, (g["slug"], key, out))
 
     def test_templates_fill(self):
         g = GAMES_BY_SLUG["gta-v-legacy"]
@@ -44,7 +59,7 @@ class TestSeoText(unittest.TestCase):
             self.assertNotIn("{", out, key)
 
     def test_other_games_keep_defaults(self):
-        self.assertEqual(build.seo_text(GAMES_BY_SLUG["skyrim-se"], "status_title", "default"), "default")
+        self.assertEqual(build.seo_text(GAMES_BY_SLUG["fallout-4"], "status_title", "default"), "default")
 
 
 if __name__ == "__main__":

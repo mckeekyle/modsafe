@@ -49,9 +49,44 @@ def gta_seo(ed: str) -> dict:
     }
 
 
+# Search-phrased wording for the next most-searched status pages (owner OK'd 2026-11-29, after the GTA V retitle took
+# /gta-v-enhanced/mods/ from 0 to 61 search visits a week). Same placeholders as gta_seo; patch_short/patch_full name
+# the patch the way players search for it. Baseline: modsafe_ops/traffic/cyberpunk-skyrim-seo-baseline-2026-11-29.json.
+CYBERPUNK_SEO = {
+    "patch_short": "Patch {version}",
+    "status_title": "Is it safe to update Cyberpunk 2077? Mod status after {patch}",
+    "status_h1": "Is it safe to update Cyberpunk 2077? Mod status after the latest patch",
+    "status_desc": "Cyberpunk 2077 {patch_full}: {verdict}. Do CET, RED4ext, ArchiveXL and TweakXL work after the latest update? "
+                   "Live mod status, updated automatically.",
+    "mods_title": "Cyberpunk 2077 mods that work after {patch}: {n} essentials",
+    "mods_h1": "Cyberpunk 2077 mods: what works after the latest update",
+    "mods_desc": "{n} essential Cyberpunk 2077 mods, what each needs, and whether they work after {patch_full}. Install order: {top}…",
+    "guide_title": "How to install Cyberpunk 2077 mods after {patch}",
+    "guide_h1": "How to install Cyberpunk 2077 mods after the latest update",
+    "guide_desc": "How to mod Cyberpunk 2077 with {fw}: {steps} steps, install order, {errors} common errors with sourced fixes, "
+                  "and what to do when an update breaks your mods.",
+}
+SKYRIM_SEO = {
+    "patch_short": "{version}",
+    "patch_full": "version {version}",
+    "status_title": "Is it safe to update Skyrim SE/AE? SKSE & mod status after {patch}",
+    "status_h1": "Is it safe to update Skyrim? Mod status after the latest patch",
+    "status_desc": "Skyrim SE/AE {patch_full}: {verdict}. Do SKSE, Engine Fixes and Address Library work after the latest "
+                   "update? Live mod status, updated automatically.",
+    "mods_title": "Skyrim SE/AE mods that work after {patch}: {n} essentials",
+    "mods_h1": "Skyrim mods: what works after the latest update",
+    "mods_desc": "{n} essential Skyrim SE/AE mods, what each needs, and whether they work after {patch_full}. Install order: {top}…",
+    "guide_title": "How to install Skyrim SE/AE mods after {patch}",
+    "guide_h1": "How to install Skyrim mods after the latest update",
+    "guide_desc": "How to mod Skyrim SE/AE with {fw}: {steps} steps, install order, {errors} common errors with sourced fixes, "
+                  "and what to do when an update breaks your mods.",
+}
+
+
 GAMES = [
     {
         "slug": "cyberpunk-2077",
+        "seo": CYBERPUNK_SEO,
         "genre": "RPG",
         "name": "Cyberpunk 2077",
         "short": "Cyberpunk",
@@ -70,6 +105,7 @@ GAMES = [
     },
     {
         "slug": "skyrim-se",
+        "seo": SKYRIM_SEO,
         "genre": "RPG",
         "name": "Skyrim Special Edition",
         "short": "Skyrim SE/AE",
