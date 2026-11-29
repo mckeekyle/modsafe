@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T06:27:25Z",
+  "generated_at": "2026-11-29T20:09:51Z",
   "game": {
     "slug": "bannerlord",
     "name": "Mount & Blade II: Bannerlord",
@@ -523,6 +523,12 @@
   ],
   "news": [
     {
+      "title": "WS Modding Competition - Vote Now!",
+      "url": "https://store.steampowered.com/news/app/261550/view/1850460852995799",
+      "published_at": "2026-11-29T14:51:54Z",
+      "is_patch": false
+    },
+    {
       "title": "Patch Notes - WS v1.3.7 / BL v1.5.7",
       "url": "https://store.steampowered.com/news/app/261550/view/1849192144179132",
       "published_at": "2026-11-11T15:33:14Z",
@@ -575,12 +581,6 @@
       "url": "https://store.steampowered.com/news/app/261550/view/1833334318569123",
       "published_at": "2026-05-21T14:27:02Z",
       "is_patch": true
-    },
-    {
-      "title": "Beta WS v1.2.1 / BL v1.4.1 - Seaborne Village Raids",
-      "url": "https://store.steampowered.com/news/app/261550/view/1830797770230332",
-      "published_at": "2026-04-22T10:50:57Z",
-      "is_patch": false
     }
   ],
   "channels": [],

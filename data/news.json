@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T06:28:42Z",
+  "generated_at": "2026-11-29T20:11:08Z",
   "sources": [
     {
       "name": "PC Gamer",
@@ -22,6 +22,143 @@
   ],
   "items": [
     {
+      "title": "GTA 6 FOMO has given Red Dead Redemption 2 its highest Steam concurrent player count ever",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-fomo-has-given-red-dead-redemption-2-its-highest-steam-concurrent-player-count-ever/",
+      "source": "PC Gamer",
+      "published_at": "2026-11-29T19:46:57Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Queen's Domain's one-of-a-kind soundtrack came from a first-time composer",
+      "url": "https://www.pcgamer.com/games/rpg/queens-domains-one-of-a-kind-soundtrack-came-from-a-first-time-composer/",
+      "source": "PC Gamer",
+      "published_at": "2026-11-29T17:54:50Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Prokop Jirsa, lead designer on Kingdom Come: Deliverance 2, talks us through the games on his PC and reveals the MMO that had a surprising influence on Warhorse's RPG: 'I really hate filler content with a passion'.",
+      "url": "https://www.pcgamer.com/gaming-industry/prokop-jirsa-lead-designer-on-kingdom-come-deliverance-2-talks-us-through-the-games-on-his-pc-and-reveals-the-mmo-that-had-a-surprising-influence-on-warhorses-rpg-i-really-hate-filler-content-with-a-passion/",
+      "source": "PC Gamer",
+      "published_at": "2026-11-29T17:00:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Supermassive hasn't given up on horror, as job listing reveals unannounced \"psychological horror adventure\"",
+      "url": "https://www.eurogamer.net/supermassive-games-unannounced-psychological-horror-job-listing",
+      "source": "Eurogamer",
+      "published_at": "2026-11-29T16:44:40Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "RuneScape developer Jagex confirms data breach, urges players to change their passwords ASAP",
+      "url": "https://www.eurogamer.net/runescape-developer-jagex-confirms-data-breach-urges-players-to-change-their-passwords-asap",
+      "source": "Eurogamer",
+      "published_at": "2026-11-29T16:17:10Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "WoW: Forever's 1-60 journey is wonderful, but it'll need to get its endgame itemisation right to be completely whole",
+      "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forevers-1-60-journey-is-wonderful-but-itll-need-to-get-its-endgame-itemisation-right-to-be-completely-whole/",
+      "source": "PC Gamer",
+      "published_at": "2026-11-29T16:00:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Ubisoft has buried $500,000 of treasure in the Caribbean for a real-life Assassin's Creed Black Flag Resynced hunt",
+      "url": "https://www.eurogamer.net/assassins-creed-black-flag-resynced-treasure-hunt-500000",
+      "source": "Eurogamer",
+      "published_at": "2026-11-29T15:51:50Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Leaked footage reportedly shows Orca, EA's cancelled open-world Star Wars game",
+      "url": "https://www.eurogamer.net/star-wars-orca-leaked-footage-ea-cancelled-ragtag",
+      "source": "Eurogamer",
+      "published_at": "2026-11-29T15:32:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "WS Modding Competition - Vote Now!",
+      "url": "https://store.steampowered.com/news/app/261550/view/1850460852995799",
+      "source": "Steam \u00b7 Bannerlord",
+      "published_at": "2026-11-29T14:51:54Z",
+      "games": [
+        "bannerlord"
+      ],
+      "kind": "announcement",
+      "highlight": false
+    },
+    {
+      "title": "John Romero is thrilled by what id Software is currently doing with Doom, but he'd like to see Quake get some love too: 'That's a really good IP. You don't want to throw it away.'",
+      "url": "https://www.pcgamer.com/games/fps/john-romero-is-thrilled-by-what-id-software-is-currently-doing-with-doom-but-hed-like-to-see-quake-get-some-love-too-thats-a-really-good-ip-you-dont-want-to-throw-it-away/",
+      "source": "PC Gamer",
+      "published_at": "2026-11-29T13:43:47Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Grand Theft Auto 6 is what happens when fidelity becomes game design",
+      "url": "https://www.eurogamer.net/gta-6-fidelity-design-beauty",
+      "source": "Eurogamer",
+      "published_at": "2026-11-29T13:05:50Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Subnautica 2's first major update surfaces next week, bringing a hulking mech suit and a new region that's home to the survival sim's scariest creature",
+      "url": "https://www.pcgamer.com/games/survival-crafting/subnautica-2s-first-major-update-surfaces-next-week-bringing-a-hulking-mech-suit-and-a-new-region-thats-home-to-the-survival-sims-scariest-creature/",
+      "source": "PC Gamer",
+      "published_at": "2026-11-29T12:40:06Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "YouTuber sued by MindsEye developer Build a Rocket Boy says he'll likely lose his home even if he wins",
+      "url": "https://www.eurogamer.net/cyberboi-build-a-rocket-boy-mindseye-lawsuit-home",
+      "source": "Eurogamer",
+      "published_at": "2026-11-29T11:43:10Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "The Sunday Papers",
+      "url": "https://www.rockpapershotgun.com/the-sunday-papers-838",
+      "source": "Rock Paper Shotgun",
+      "published_at": "2026-11-29T11:00:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Grand Theft Auto 6 took so long to make partly because of all the different ways Jason and Lucia can hold stuff: 'It was a massive pain'",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-6-took-so-long-to-make-partly-because-of-all-the-different-ways-jason-and-lucia-can-hold-stuff-it-was-a-massive-pain/",
+      "source": "PC Gamer",
+      "published_at": "2026-11-29T10:49:23Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
       "title": "Leaked footage shows an early look at EA's canceled Star Wars game codenamed Orca, which would have reused assets from the previous Star Wars game EA canceled, but was canned in favor of a different Star Wars game, which was then also canceled",
       "url": "https://www.pcgamer.com/games/action/leaked-footage-shows-an-early-look-at-eas-canceled-star-wars-game-codenamed-orca-which-would-have-reused-assets-from-the-previous-star-wars-game-ea-canceled-but-was-canned-in-favor-of-a-different-star-wars-game-which-was-then-also-canceled/",
       "source": "PC Gamer",
@@ -40,7 +177,7 @@
       "highlight": false
     },
     {
-      "title": "Subnautica 2 will be getting its first big update next week, introducing a leviathan that's too big for comfort, an amphibious mech suit and more",
+      "title": "Subnautica 2 will be getting its first big update next week, with a Leviathan overhaul, an amphibious mech suit and more",
       "url": "https://www.rockpapershotgun.com/subnautica-2-will-be-getting-its-first-big-update-next-week-introducing-a-leviathan-thats-too-big-for-comfort-an-amphibious-mech-suit-and-more",
       "source": "Rock Paper Shotgun",
       "published_at": "2026-11-28T22:52:00Z",
@@ -424,145 +561,6 @@
       "url": "https://www.eurogamer.net/hollow-knight-silksongs-first-big-expansion-sea-of-sorrows-comes-out-in-two-weeks-and-seems-to-include-a-fishing-minigame",
       "source": "Eurogamer",
       "published_at": "2026-11-27T15:16:10Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "If you're not using Auto Drive and Cinematic Camera in GTA 6, you're missing out on some of the best experiences in the game",
-      "url": "https://www.eurogamer.net/gta-6-cinematic-camera-hidden-gem",
-      "source": "Eurogamer",
-      "published_at": "2026-11-27T14:43:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Make the PC gamer in your life very happy with the best Black Friday gift ideas under $50",
-      "url": "https://www.pcgamer.com/hardware/make-the-pc-gamer-in-your-life-very-happy-with-the-best-black-friday-gift-ideas-under-usd50/",
-      "source": "PC Gamer",
-      "published_at": "2026-11-27T14:21:18Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "It\u2019s All About You! \u2014 Cyberpunk: Edgerunners 2: The Next Edgerunners Legend",
-      "url": "https://store.steampowered.com/news/app/1091500/view/1850460852989830",
-      "source": "Steam \u00b7 Cyberpunk",
-      "published_at": "2026-11-27T14:20:26Z",
-      "games": [
-        "cyberpunk-2077"
-      ],
-      "kind": "announcement",
-      "highlight": false
-    },
-    {
-      "title": "Physical media is cool again, baby, so drop the needle on some videogame vinyls this Black Friday",
-      "url": "https://www.pcgamer.com/hardware/physical-media-is-cool-again-baby-so-drop-the-needle-on-some-videogame-vinyls-this-black-friday/",
-      "source": "PC Gamer",
-      "published_at": "2026-11-27T12:56:27Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "\"A new era\" for Vermintide 2 modding dawneth, as Fatshark release powerful new tools for custom levels, models and animations",
-      "url": "https://www.rockpapershotgun.com/a-new-era-for-vermintide-2-modding-dawneth-as-fatshark-release-powerful-new-tools-for-custom-levels-models-and-animations",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-11-27T12:52:30Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "DEVLOG TIME!",
-      "url": "https://store.steampowered.com/news/app/3241660/view/1850460852989500",
-      "source": "Steam \u00b7 R.E.P.O.",
-      "published_at": "2026-11-27T12:50:18Z",
-      "games": [
-        "repo"
-      ],
-      "kind": "announcement",
-      "highlight": false
-    },
-    {
-      "title": "At last, I've finally played Faraway, an enigma I've been waiting 16 years to see",
-      "url": "https://www.eurogamer.net/faraway-eliss-annapurna-interactive-16-years-finally-here",
-      "source": "Eurogamer",
-      "published_at": "2026-11-27T12:33:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Are you a warlock tired of being summon-kicked in World of Warcraft: Forever? There's now a mod to fight back with",
-      "url": "https://www.eurogamer.net/world-of-warcraft-forever-summon-kicking-warlock-addon",
-      "source": "Eurogamer",
-      "published_at": "2026-11-27T12:09:10Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Drone Pilots have come to Cyber Knights: Flashpoint, the stealth tactics game's \"most complex\" class yet, alongside a pet system and the promise of \"assassin cats\"",
-      "url": "https://www.rockpapershotgun.com/drone-pilots-have-come-to-cyber-knights-flashpoint-the-stealth-tactics-games-most-complex-class-yet-alongside-a-pet-system-and-the-promise-of-assassin-cats",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-11-27T12:00:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Rockstar boss \"so grateful\" to have kept GTA 6's big prologue twist a secret - and reveals Tom\u00e1s' story could have been very different",
-      "url": "https://www.eurogamer.net/gta-6-rockstar-debated-changing-jason-lucias-big-secret",
-      "source": "Eurogamer",
-      "published_at": "2026-11-27T11:31:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "\"Does changing where games run cross a legal line?\" Microsoft-owned Github ask in now-deleted post celebrating GTA 6's effect on PC port-focused PS5 emulator",
-      "url": "https://www.rockpapershotgun.com/does-changing-where-games-run-cross-a-legal-line-microsoft-owned-github-ask-in-now-deleted-post-celebrating-gta-6s-effect-on-pc-port-focused-ps5-emulator",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-11-27T11:27:40Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Marvelous, developer of the Story of Seasons series, opens up voluntary redundancy scheme as it seeks to reduce headcount by 65 employees",
-      "url": "https://www.eurogamer.net/marvelous-developer-volentary-redundancy-amidst-console-business-restructuring",
-      "source": "Eurogamer",
-      "published_at": "2026-11-27T09:52:10Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Witcher 3 Remastered patch has lighting fixes, sign nerfs, and gets rid of a nasty werewolf bug",
-      "url": "https://www.pcgamer.com/games/the-witcher/witcher-3-remastered-patch-has-lighting-fixes-sign-nerfs-and-gets-rid-of-a-nasty-werewolf-bug/",
-      "source": "PC Gamer",
-      "published_at": "2026-11-27T04:27:55Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Microsoft announces it's deprecating the Telnet client in Windows, giving me a sudden flashback to when I used to use Telnet",
-      "url": "https://www.pcgamer.com/software/windows/microsoft-announces-its-deprecating-the-telnet-client-in-windows-giving-me-a-sudden-flashback-to-when-i-used-to-use-telnet/",
-      "source": "PC Gamer",
-      "published_at": "2026-11-27T01:39:07Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Vermintide 2 mod tools get a public release, and the game's 90% off on Steam too",
-      "url": "https://www.pcgamer.com/games/fps/vermintide-2-mod-tools-get-a-public-release-and-the-games-90-percent-off-on-steam-too/",
-      "source": "PC Gamer",
-      "published_at": "2026-11-27T01:28:24Z",
       "games": [],
       "kind": "news",
       "highlight": false
