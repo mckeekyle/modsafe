@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T20:10:55Z",
+  "generated_at": "2026-11-29T20:13:08Z",
   "game": {
     "slug": "total-war-warhammer-3",
     "name": "Total War: WARHAMMER III",
@@ -29,7 +29,7 @@
       "rollback_branch_series": null
     }
   },
-  "verdict": "Breakage reported",
+  "verdict": "Likely safe",
   "disclaimer": "Statuses are inferred from public release data (Steam news, GitHub, Thunderstore, Mojang/Fabric/Forge/NeoForge/Modrinth APIs). They are not guarantees \u2014 verify on each project's page before updating.",
   "frameworks": [
     {
@@ -41,9 +41,9 @@
       "workshop_id": "2927955021",
       "tracked": true,
       "sensitive": true,
-      "status": "Breakage reported",
+      "status": "Likely safe",
       "base_status": "Likely safe",
-      "reason": "Last Workshop update 2026-07-19, before 9.0.5 went live on 2026-11-03. It doesn't use Workshop version tags. 9.0.5 has been out 26 days with no update needed so far; no breakage signal available. Note: Steam's public build changed on 2026-11-20 (build 26810549) without an announcement; this status reflects the last announced patch, so recheck if you hit problems. Hand-checked 2026-11-22: Since Patch 9.0.5 (Nov 3), at least seven players have reported in Workshop comments (Nov 7-19, in English, Chinese and Russian) that Mod Configuration Tool resets every mod's settings to defaults after a manual battle or loading a save. MCT hasn't updated since Jul 19. Mods configured through MCT may quietly run on default settings until it updates.",
+      "reason": "Last Workshop update 2026-07-19, before 9.0.5 went live on 2026-11-03. It doesn't use Workshop version tags. 9.0.5 has been out 26 days with no update needed so far; no breakage signal available. Note: Steam's public build changed on 2026-11-20 (build 26810549) without an announcement; this status reflects the last announced patch, so recheck if you hit problems.",
       "breakage_reports": [],
       "release_tag": null,
       "release_name": "Mod Configuration Tool - v0.9 Beta",
@@ -56,18 +56,9 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 812777,
+      "subscriptions": 812779,
       "mentions_patch": false,
-      "newer_than_patch": false,
-      "hand_check": {
-        "status": "Breakage reported",
-        "checked": "2026-11-22",
-        "text": "Since Patch 9.0.5 (Nov 3), at least seven players have reported in Workshop comments (Nov 7-19, in English, Chinese and Russian) that Mod Configuration Tool resets every mod's settings to defaults after a manual battle or loading a save. MCT hasn't updated since Jul 19. Mods configured through MCT may quietly run on default settings until it updates.",
-        "sources": [
-          "https://steamcommunity.com/sharedfiles/filedetails/comments/2927955021",
-          "https://steamcommunity.com/sharedfiles/filedetails/changelog/2927955021"
-        ]
-      }
+      "newer_than_patch": false
     },
     {
       "id": "mixer",
@@ -93,7 +84,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 799642,
+      "subscriptions": 799641,
       "mentions_patch": false,
       "newer_than_patch": true
     },
@@ -121,7 +112,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 336292,
+      "subscriptions": 336291,
       "mentions_patch": false,
       "newer_than_patch": true
     },
@@ -205,7 +196,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 256799,
+      "subscriptions": 256801,
       "mentions_patch": false,
       "newer_than_patch": true
     },
@@ -2104,6 +2095,56 @@
         {
           "short": "MCT",
           "status": "Breakage reported",
+          "release_tag": null
+        },
+        {
+          "short": "MIXER",
+          "status": "Likely safe",
+          "release_tag": null
+        },
+        {
+          "short": "SFO",
+          "status": "Likely safe",
+          "release_tag": null
+        },
+        {
+          "short": "Radious",
+          "status": "Likely safe",
+          "release_tag": null
+        },
+        {
+          "short": "IEE",
+          "status": "Likely safe",
+          "release_tag": null
+        },
+        {
+          "short": "Mixu's LL",
+          "status": "Likely safe",
+          "release_tag": null
+        },
+        {
+          "short": "Recruit Defeated LL",
+          "status": "Likely safe",
+          "release_tag": null
+        },
+        {
+          "short": "Better Camera",
+          "status": "Likely safe",
+          "release_tag": null
+        }
+      ]
+    },
+    {
+      "at": "2026-11-29T20:13:08Z",
+      "patch": "Patch 9.0.5",
+      "patch_key": "9.0.5",
+      "patch_published_at": "2026-11-03T10:58:35Z",
+      "patch_url": "https://store.steampowered.com/news/app/1142710/view/1847920302251502",
+      "verdict": "Likely safe",
+      "frameworks": [
+        {
+          "short": "MCT",
+          "status": "Likely safe",
           "release_tag": null
         },
         {

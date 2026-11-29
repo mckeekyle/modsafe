@@ -355,7 +355,7 @@ GAMES = [
         "genre": "Sandbox",
         "steam_appid": 105600,
         "patch_rule": {
-            "include": r"\bterraria\s+\d+\.\d+\.\d+.*(?:out now|available)",
+            "include": r"\bterraria\s+\d+\.\d+\.\d+.*(?:out now|available|launch(?:es|ed)?\b)",
             "exclude": r"console only|mobile only",
             "version": r"(\d+\.\d+\.\d+(?:\.\d+)?)",
             "require_version": True,
@@ -781,7 +781,7 @@ GAMES = [
              "workshop_id": "2789858755", "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2789858755"},
         ],
         "extra_links": [("Total War: WARHAMMER III Steam Workshop", "https://steamcommunity.com/app/1142710/workshop/")],
-        "wiki": "https://tw-modding.com/",
+        "wiki": "https://github.com/chadvandy/tw_modding_backup",
         "note": ("Tracks the Steam PC version's public branch. Steam keeps rollback branches (last_release, last_update, "
                  "last_patch) under Properties › Betas for when a patch breaks your mods."),
         "blurb": ("Creative Assembly patches WARHAMMER III often (9.0 to 9.0.5 in six weeks), and even hotfixes can break "

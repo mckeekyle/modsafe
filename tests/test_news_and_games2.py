@@ -60,6 +60,7 @@ class TestNewGameRules(unittest.TestCase):
         self.check("valheim", "Patch 0.221.13 (Public Test)", None)
         self.check("terraria", "Terraria 1.4.5.7 - Out Now for PC! (Console/Mobile Soon)", "1.4.5.7")
         self.check("terraria", "Terraria State of the Game - September 2026", None)
+        self.check("terraria", "Terraria 1.4.6: Crossplay Phase One Launches Today!", "1.4.6")
         self.check("rimworld", "Update 1.6.4850 released", "1.6.4850")
         self.check("rimworld", "Announcing the Waylith Engine and Update 1.7", None)
         self.check("bannerlord", "War Sails Modding Kit Release & Patch WS v1.2.8 / BL v1.4.8", "1.4.8")
