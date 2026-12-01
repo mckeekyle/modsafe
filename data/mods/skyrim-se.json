@@ -116,7 +116,7 @@
       "requires": [
         "skse64"
       ],
-      "last_updated": "2026-11-29"
+      "last_updated": "2026-11-30"
     },
     {
       "id": "mcm-helper",
@@ -170,7 +170,7 @@
       "requires": [
         "skse64"
       ],
-      "last_updated": "2026-04-20"
+      "last_updated": "2026-11-30"
     },
     {
       "id": "aqwm",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T11:51:16Z",
+  "generated_at": "2026-12-01T01:29:14Z",
   "game": {
     "slug": "terraria",
     "name": "Terraria",
@@ -14,7 +14,7 @@
       "steam_build": "26902183"
     }
   },
-  "verdict": "Just patched, wait",
+  "verdict": "Likely safe",
   "disclaimer": "Statuses are inferred from public release data (Steam news, GitHub, Thunderstore, Mojang/Fabric/Forge/NeoForge/Modrinth APIs). They are not guarantees \u2014 verify on each project's page before updating.",
   "frameworks": [
     {
@@ -26,17 +26,17 @@
       "repo": "tModLoader/tModLoader",
       "tracked": true,
       "sensitive": true,
-      "status": "Just patched, wait",
-      "base_status": "Unknown / check",
-      "reason": "Latest release predates patch 1.4.6; compatibility is unverified \u2014 check the project page.",
+      "status": "Likely safe",
+      "base_status": "Likely OK",
+      "reason": "Latest release is newer than patch 1.4.6, but notes do not explicitly mention that version.",
       "breakage_reports": [],
       "official": null,
-      "release_tag": "v2026.09.3.1",
-      "release_name": "1.4.4-refs/heads/stable Version Update: v2026.09.3.1",
-      "release_published_at": "2026-11-03T01:13:25Z",
-      "release_url": "https://github.com/tModLoader/tModLoader/releases/tag/v2026.09.3.1",
+      "release_tag": "v2026.10.3.0",
+      "release_name": "1.4.4-refs/heads/stable Version Update: v2026.10.3.0",
+      "release_published_at": "2026-12-01T00:10:13Z",
+      "release_url": "https://github.com/tModLoader/tModLoader/releases/tag/v2026.10.3.0",
       "mentions_patch": false,
-      "newer_than_patch": false,
+      "newer_than_patch": true,
       "mention_releases": []
     }
   ],
@@ -54,13 +54,13 @@
           "id": "tmodloader",
           "short": "tModLoader",
           "name": "tModLoader",
-          "status": "No post-patch release",
-          "release_tag": null,
-          "release_published_at": null,
+          "status": "Likely safe",
+          "release_tag": "v2026.10.3.0",
+          "release_published_at": "2026-12-01T00:10:13Z",
           "mentions_patch": false,
-          "first_release_tag": null,
-          "first_release_at": null,
-          "data_from": "2026-05-24T19:23:25Z",
+          "first_release_tag": "v2026.10.3.0",
+          "first_release_at": "2026-12-01T00:10:13Z",
+          "data_from": "2026-06-01T00:27:09Z",
           "first_mention_tag": null,
           "first_mention_at": null
         }
@@ -90,7 +90,7 @@
           "mentions_patch": false,
           "first_release_tag": "v2026.07.3.0",
           "first_release_at": "2026-09-01T00:11:46Z",
-          "data_from": "2026-05-24T19:23:25Z",
+          "data_from": "2026-06-01T00:27:09Z",
           "first_mention_tag": null,
           "first_mention_at": null
         }
@@ -114,7 +114,7 @@
           "mentions_patch": false,
           "first_release_tag": "v2026.07.3.0",
           "first_release_at": "2026-09-01T00:11:46Z",
-          "data_from": "2026-05-24T19:23:25Z",
+          "data_from": "2026-06-01T00:27:09Z",
           "first_mention_tag": null,
           "first_mention_at": null
         }
@@ -133,12 +133,12 @@
           "short": "tModLoader",
           "name": "tModLoader",
           "status": "Likely safe",
-          "release_tag": "v2026.04.3.0",
-          "release_published_at": "2026-06-01T00:27:54Z",
+          "release_tag": "v2026.05.3.0",
+          "release_published_at": "2026-07-02T18:46:45Z",
           "mentions_patch": false,
-          "first_release_tag": "v2026.04.3.0",
-          "first_release_at": "2026-06-01T00:27:54Z",
-          "data_from": "2026-05-24T19:23:25Z",
+          "first_release_tag": "v2026.05.3.0",
+          "first_release_at": "2026-07-02T18:46:45Z",
+          "data_from": "2026-06-01T00:27:09Z",
           "first_mention_tag": null,
           "first_mention_at": null
         }
@@ -254,6 +254,21 @@
           "short": "tModLoader",
           "status": "Just patched, wait",
           "release_tag": "v2026.09.3.1"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-01T01:29:14Z",
+      "patch": "1.4.6",
+      "patch_key": "1.4.6",
+      "patch_published_at": "2026-11-24T15:14:44Z",
+      "patch_url": "https://store.steampowered.com/news/app/105600/view/1849827110446549",
+      "verdict": "Likely safe",
+      "frameworks": [
+        {
+          "short": "tModLoader",
+          "status": "Likely safe",
+          "release_tag": "v2026.10.3.0"
         }
       ]
     }

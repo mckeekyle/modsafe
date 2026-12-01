@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-11-30T11:51:10Z",
+  "generated_at": "2026-12-01T01:29:08Z",
   "game": {
     "slug": "valheim",
     "name": "Valheim",
     "steam_appid": 892970,
     "latest_patch": {
-      "version": "1.0.31",
-      "label": "1.0.31",
-      "title": "Hotfix 1.0.31",
-      "published_at": "2026-11-26T14:06:26Z",
-      "published_unix": 1795701986,
-      "url": "https://store.steampowered.com/news/app/892970/view/1850460852985647",
-      "steam_build": "26948984"
+      "version": "1.0.32",
+      "label": "1.0.32",
+      "title": "Hotfix 1.0.32",
+      "published_at": "2026-11-30T14:52:30Z",
+      "published_unix": 1796050350,
+      "url": "https://store.steampowered.com/news/app/892970/view/1850460852999237",
+      "steam_build": "27032906"
     }
   },
   "verdict": "Just patched, wait",
@@ -28,7 +28,7 @@
       "sensitive": true,
       "status": "Just patched, wait",
       "base_status": "Unknown / check",
-      "reason": "Latest release predates patch 1.0.31; compatibility is unverified \u2014 check the project page.",
+      "reason": "Latest release predates patch 1.0.32; compatibility is unverified \u2014 check the project page.",
       "breakage_reports": [],
       "official": null,
       "release_tag": "5.4.2360",
@@ -48,9 +48,9 @@
       "repo": "Valheim-Modding/Jotunn",
       "tracked": true,
       "sensitive": true,
-      "status": "Likely safe",
-      "base_status": "Likely OK",
-      "reason": "Latest release is newer than patch 1.0.31, but notes do not explicitly mention that version.",
+      "status": "Just patched, wait",
+      "base_status": "Unknown / check",
+      "reason": "Latest release predates patch 1.0.32; compatibility is unverified \u2014 check the project page.",
       "breakage_reports": [],
       "official": null,
       "release_tag": "v2.30.3",
@@ -58,11 +58,50 @@
       "release_published_at": "2026-11-26T20:51:58Z",
       "release_url": "https://github.com/Valheim-Modding/Jotunn/releases/tag/v2.30.3",
       "mentions_patch": false,
-      "newer_than_patch": true,
+      "newer_than_patch": false,
       "mention_releases": []
     }
   ],
   "history": [
+    {
+      "version": "1.0.32",
+      "label": "1.0.32",
+      "title": "Hotfix 1.0.32",
+      "published_at": "2026-11-30T14:52:30Z",
+      "published_unix": 1796050350,
+      "url": "https://store.steampowered.com/news/app/892970/view/1850460852999237",
+      "steam_build": "27032906",
+      "frameworks": [
+        {
+          "id": "bepinexpack-valheim",
+          "short": "BepInEx",
+          "name": "BepInExPack Valheim",
+          "status": "No post-patch release",
+          "release_tag": null,
+          "release_published_at": null,
+          "mentions_patch": false,
+          "first_release_tag": null,
+          "first_release_at": null,
+          "data_from": "2026-10-28T15:59:55Z",
+          "first_mention_tag": null,
+          "first_mention_at": null
+        },
+        {
+          "id": "jotunn",
+          "short": "J\u00f6tunn",
+          "name": "J\u00f6tunn (mod library)",
+          "status": "No post-patch release",
+          "release_tag": null,
+          "release_published_at": null,
+          "mentions_patch": false,
+          "first_release_tag": null,
+          "first_release_at": null,
+          "data_from": "2024-05-05T15:21:46Z",
+          "first_mention_tag": null,
+          "first_mention_at": null
+        }
+      ]
+    },
     {
       "version": "1.0.31",
       "label": "1.0.31",
@@ -70,7 +109,6 @@
       "published_at": "2026-11-26T14:06:26Z",
       "published_unix": 1795701986,
       "url": "https://store.steampowered.com/news/app/892970/view/1850460852985647",
-      "steam_build": "26948984",
       "frameworks": [
         {
           "id": "bepinexpack-valheim",
@@ -481,47 +519,15 @@
           "first_mention_at": null
         }
       ]
-    },
-    {
-      "version": "0.221.4",
-      "label": "0.221.4",
-      "title": "Patch 0.221.4 \u2013 Call To Arms",
-      "published_at": "2025-09-09T11:02:14Z",
-      "published_unix": 1757415734,
-      "url": "https://store.steampowered.com/news/app/892970/view/1809869180193981",
-      "frameworks": [
-        {
-          "id": "bepinexpack-valheim",
-          "short": "BepInEx",
-          "name": "BepInExPack Valheim",
-          "status": "Likely safe",
-          "release_tag": "5.4.2360",
-          "release_published_at": "2026-10-28T15:59:55Z",
-          "mentions_patch": false,
-          "first_release_tag": "5.4.2360",
-          "first_release_at": "2026-10-28T15:59:55Z",
-          "data_from": "2026-10-28T15:59:55Z",
-          "first_mention_tag": null,
-          "first_mention_at": null
-        },
-        {
-          "id": "jotunn",
-          "short": "J\u00f6tunn",
-          "name": "J\u00f6tunn (mod library)",
-          "status": "Likely safe",
-          "release_tag": "v2.27.0",
-          "release_published_at": "2025-10-07T19:35:26Z",
-          "mentions_patch": false,
-          "first_release_tag": "v2.27.0",
-          "first_release_at": "2025-10-07T19:35:26Z",
-          "data_from": "2024-05-05T15:21:46Z",
-          "first_mention_tag": null,
-          "first_mention_at": null
-        }
-      ]
     }
   ],
   "news": [
+    {
+      "title": "Hotfix 1.0.32",
+      "url": "https://store.steampowered.com/news/app/892970/view/1850460852999237",
+      "published_at": "2026-11-30T14:52:30Z",
+      "is_patch": true
+    },
     {
       "title": "Hotfix 1.0.31",
       "url": "https://store.steampowered.com/news/app/892970/view/1850460852985647",
@@ -574,12 +580,6 @@
       "title": "Patch 1.0.15",
       "url": "https://store.steampowered.com/news/app/892970/view/1844115010494664",
       "published_at": "2026-09-18T12:43:25Z",
-      "is_patch": true
-    },
-    {
-      "title": "Patch 1.0.14",
-      "url": "https://store.steampowered.com/news/app/892970/view/1844115010491701",
-      "published_at": "2026-09-17T11:12:10Z",
       "is_patch": true
     }
   ],
@@ -724,6 +724,26 @@
         {
           "short": "J\u00f6tunn",
           "status": "Likely safe",
+          "release_tag": "v2.30.3"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-01T01:29:08Z",
+      "patch": "1.0.32",
+      "patch_key": "1.0.32",
+      "patch_published_at": "2026-11-30T14:52:30Z",
+      "patch_url": "https://store.steampowered.com/news/app/892970/view/1850460852999237",
+      "verdict": "Just patched, wait",
+      "frameworks": [
+        {
+          "short": "BepInEx",
+          "status": "Just patched, wait",
+          "release_tag": "5.4.2360"
+        },
+        {
+          "short": "J\u00f6tunn",
+          "status": "Just patched, wait",
           "release_tag": "v2.30.3"
         }
       ]
