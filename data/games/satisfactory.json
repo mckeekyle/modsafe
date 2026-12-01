@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T01:29:57Z",
+  "generated_at": "2026-12-01T19:21:45Z",
   "game": {
     "slug": "satisfactory",
     "name": "Satisfactory",
@@ -11,10 +11,17 @@
       "published_at": "2026-11-18T16:26:17Z",
       "published_unix": 1795019177,
       "url": "https://store.steampowered.com/news/app/526870/view/1849827110424942",
-      "steam_build": "26728002"
+      "steam_build": "27064678",
+      "unannounced_update": {
+        "version": null,
+        "label": "Unannounced update 2026-12-01",
+        "published_at": "2026-12-01T18:19:46Z",
+        "buildid": "27064678",
+        "source": "Steam public branch (api.steamcmd.net / PICS)"
+      }
     }
   },
-  "verdict": "Safe",
+  "verdict": "Just patched, wait",
   "disclaimer": "Statuses are inferred from public release data (Steam news, GitHub, Thunderstore, Mojang/Fabric/Forge/NeoForge/Modrinth APIs). They are not guarantees \u2014 verify on each project's page before updating.",
   "frameworks": [
     {
@@ -26,9 +33,9 @@
       "repo": null,
       "tracked": true,
       "sensitive": true,
-      "status": "Safe",
+      "status": "Just patched, wait",
       "base_status": "Updated for latest patch",
-      "reason": "Latest release notes mention patch 1.2.5.1 and the release is on/after the patch date. ficsit.app lists SML as Works on the stable branch. SML requires game build CL 520140 or newer (a minimum, not a match: Steam doesn't publish the game's CL, so ModSafe can't compare builds directly).",
+      "reason": "Latest release notes mention patch 1.2.5.1 and the release is on/after the patch date. ficsit.app lists SML as Works on the stable branch. SML requires game build CL 520140 or newer (a minimum, not a match: Steam doesn't publish the game's CL, so ModSafe can't compare builds directly). Steam's public build changed on 2026-12-01 (build 27064678) with no announcement, and this tool hasn't released since; wait for confirmation.",
       "breakage_reports": [],
       "official": null,
       "release_tag": "v3.12.1",
@@ -72,7 +79,14 @@
       "published_at": "2026-11-18T16:26:17Z",
       "published_unix": 1795019177,
       "url": "https://store.steampowered.com/news/app/526870/view/1849827110424942",
-      "steam_build": "26728002",
+      "steam_build": "27064678",
+      "unannounced_update": {
+        "version": null,
+        "label": "Unannounced update 2026-12-01",
+        "published_at": "2026-12-01T18:19:46Z",
+        "buildid": "27064678",
+        "source": "Steam public branch (api.steamcmd.net / PICS)"
+      },
       "frameworks": [
         {
           "id": "sml",
@@ -525,6 +539,12 @@
   ],
   "news": [
     {
+      "title": "FICS*MAS 2026 available now!",
+      "url": "https://store.steampowered.com/news/app/526870/view/1850460853004625",
+      "published_at": "2026-12-01T18:21:38Z",
+      "is_patch": false
+    },
+    {
       "title": "Satisfactory Update v1.2.5.1",
       "url": "https://store.steampowered.com/news/app/526870/view/1849827110424942",
       "published_at": "2026-11-18T16:26:17Z",
@@ -576,12 +596,6 @@
       "title": "1.2 Update Fixes v1.2.4.0",
       "url": "https://store.steampowered.com/news/app/526870/view/1840310314354359",
       "published_at": "2026-08-11T15:01:13Z",
-      "is_patch": true
-    },
-    {
-      "title": "1.2 Update Fixes v1.2.3.1",
-      "url": "https://store.steampowered.com/news/app/526870/view/1836506165546716",
-      "published_at": "2026-06-24T17:25:46Z",
       "is_patch": true
     }
   ],
@@ -691,6 +705,21 @@
         {
           "short": "SML",
           "status": "Safe",
+          "release_tag": "v3.12.1"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-01T19:21:45Z",
+      "patch": "1.2.5.1",
+      "patch_key": "1.2.5.1",
+      "patch_published_at": "2026-11-18T16:26:17Z",
+      "patch_url": "https://store.steampowered.com/news/app/526870/view/1849827110424942",
+      "verdict": "Just patched, wait",
+      "frameworks": [
+        {
+          "short": "SML",
+          "status": "Just patched, wait",
           "release_tag": "v3.12.1"
         }
       ]
