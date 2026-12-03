@@ -1,24 +1,17 @@
 {
-  "generated_at": "2026-12-03T07:51:25Z",
+  "generated_at": "2026-12-03T10:20:49Z",
   "game": {
     "slug": "monster-hunter-wilds",
     "name": "Monster Hunter Wilds",
     "steam_appid": 2246340,
     "latest_patch": {
-      "version": "1.042.00.03",
-      "label": "Ver.1.042.00.03",
-      "title": "Update Summary (Ver.1.042.00.03)",
-      "published_at": "2026-10-28T10:54:39Z",
-      "published_unix": 1793184879,
-      "url": "https://store.steampowered.com/news/app/2246340/view/1847920302230509",
-      "steam_build": "26623353",
-      "unannounced_update": {
-        "version": null,
-        "label": "Unannounced update 2026-12-03",
-        "published_at": "2026-12-03T04:01:01Z",
-        "buildid": "26623353",
-        "source": "Steam public branch (api.steamcmd.net / PICS)"
-      }
+      "version": "1.043.00.00",
+      "label": "Ver.1.043.00.00",
+      "title": "Update Summary (Ver.1.043.00.00)",
+      "published_at": "2026-12-03T10:00:08Z",
+      "published_unix": 1796292008,
+      "url": "https://store.steampowered.com/news/app/2246340/view/1851095567572276",
+      "steam_build": "26623353"
     }
   },
   "verdict": "Just patched, wait",
@@ -34,8 +27,8 @@
       "tracked": true,
       "sensitive": true,
       "status": "Just patched, wait",
-      "base_status": "Likely OK",
-      "reason": "Latest release is newer than patch Ver.1.042.00.03, but notes do not explicitly mention that version. Each nightly is one build for every RE Engine game, so a newer nightly doesn't prove a Wilds fix. No open crash reports since the patch. (Searched praydog/REFramework issues that mention Wilds; the nightly repo has no tracker of its own.) Steam's public build changed on 2026-12-03 (build 26623353) with no announcement, and this tool hasn't released since; wait for confirmation.",
+      "base_status": "Unknown / check",
+      "reason": "Latest release predates patch Ver.1.043.00.00; compatibility is unverified \u2014 check the project page.",
       "breakage_reports": [],
       "official": null,
       "release_tag": "nightly-01466-898a2848404dd38e103099e07f9bd23300672d5d",
@@ -43,7 +36,7 @@
       "release_published_at": "2026-12-03T01:40:47Z",
       "release_url": "https://github.com/praydog/REFramework-nightly/releases/tag/nightly-01466-898a2848404dd38e103099e07f9bd23300672d5d",
       "mentions_patch": false,
-      "newer_than_patch": true,
+      "newer_than_patch": false,
       "mention_releases": []
     },
     {
@@ -63,20 +56,37 @@
   ],
   "history": [
     {
+      "version": "1.043.00.00",
+      "label": "Ver.1.043.00.00",
+      "title": "Update Summary (Ver.1.043.00.00)",
+      "published_at": "2026-12-03T10:00:08Z",
+      "published_unix": 1796292008,
+      "url": "https://store.steampowered.com/news/app/2246340/view/1851095567572276",
+      "steam_build": "26623353",
+      "frameworks": [
+        {
+          "id": "reframework",
+          "short": "REFramework",
+          "name": "REFramework (nightly)",
+          "status": "No post-patch release",
+          "release_tag": null,
+          "release_published_at": null,
+          "mentions_patch": false,
+          "first_release_tag": null,
+          "first_release_at": null,
+          "data_from": "2026-09-02T10:22:19Z",
+          "first_mention_tag": null,
+          "first_mention_at": null
+        }
+      ]
+    },
+    {
       "version": "1.042.00.03",
       "label": "Ver.1.042.00.03",
       "title": "Update Summary (Ver.1.042.00.03)",
       "published_at": "2026-10-28T10:54:39Z",
       "published_unix": 1793184879,
       "url": "https://store.steampowered.com/news/app/2246340/view/1847920302230509",
-      "steam_build": "26623353",
-      "unannounced_update": {
-        "version": null,
-        "label": "Unannounced update 2026-12-03",
-        "published_at": "2026-12-03T04:01:01Z",
-        "buildid": "26623353",
-        "source": "Steam public branch (api.steamcmd.net / PICS)"
-      },
       "frameworks": [
         {
           "id": "reframework",
@@ -333,33 +343,15 @@
           "first_mention_at": null
         }
       ]
-    },
-    {
-      "version": "1.040.01.00",
-      "label": "Ver.1.040.01.00",
-      "title": "Update Summary (Ver.1.040.01.00)",
-      "published_at": "2025-12-17T11:36:01Z",
-      "published_unix": 1765971361,
-      "url": "https://store.steampowered.com/news/app/2246340/view/1819386365086422",
-      "frameworks": [
-        {
-          "id": "reframework",
-          "short": "REFramework",
-          "name": "REFramework (nightly)",
-          "status": "Likely safe",
-          "release_tag": "nightly-01410-e6c8c59264ec5053a09e1a8530262fd4f36804d1",
-          "release_published_at": "2026-09-02T10:22:19Z",
-          "mentions_patch": false,
-          "first_release_tag": "nightly-01410-e6c8c59264ec5053a09e1a8530262fd4f36804d1",
-          "first_release_at": "2026-09-02T10:22:19Z",
-          "data_from": "2026-09-02T10:22:19Z",
-          "first_mention_tag": null,
-          "first_mention_at": null
-        }
-      ]
     }
   ],
   "news": [
+    {
+      "title": "Update Summary (Ver.1.043.00.00)",
+      "url": "https://store.steampowered.com/news/app/2246340/view/1851095567572276",
+      "published_at": "2026-12-03T10:00:08Z",
+      "is_patch": true
+    },
     {
       "title": "Update Ver. 1.043 \u2014 Maintenance Notice",
       "url": "https://store.steampowered.com/news/app/2246340/view/1851095567570742",
@@ -412,12 +404,6 @@
       "title": "Monster Hunter Wilds: Ascendance \u2014 Trailer #1 is out!",
       "url": "https://store.steampowered.com/news/app/2246340/view/1842846814445479",
       "published_at": "2026-09-04T06:20:25Z",
-      "is_patch": false
-    },
-    {
-      "title": "Get a glimpse of the action of Monster Hunter Wilds: Ascendance!",
-      "url": "https://store.steampowered.com/news/app/2246340/view/1842846814439778",
-      "published_at": "2026-09-02T09:40:28Z",
       "is_patch": false
     }
   ],
@@ -492,6 +478,21 @@
       "patch_key": "1.042.00.03",
       "patch_published_at": "2026-10-28T10:54:39Z",
       "patch_url": "https://store.steampowered.com/news/app/2246340/view/1847920302230509",
+      "verdict": "Just patched, wait",
+      "frameworks": [
+        {
+          "short": "REFramework",
+          "status": "Just patched, wait",
+          "release_tag": "nightly-01466-898a2848404dd38e103099e07f9bd23300672d5d"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-03T10:20:49Z",
+      "patch": "Ver.1.043.00.00",
+      "patch_key": "1.043.00.00",
+      "patch_published_at": "2026-12-03T10:00:08Z",
+      "patch_url": "https://store.steampowered.com/news/app/2246340/view/1851095567572276",
       "verdict": "Just patched, wait",
       "frameworks": [
         {
