@@ -1,30 +1,17 @@
 {
-  "generated_at": "2026-12-03T21:20:45Z",
+  "generated_at": "2026-12-03T21:50:52Z",
   "game": {
     "slug": "rimworld",
     "name": "RimWorld",
     "steam_appid": 294100,
     "latest_patch": {
-      "version": "1.6.4871",
-      "label": "1.6.4871",
-      "title": "RimWorld 1.6.4871 (posted on Ludeon's Discord build channel, no Steam announcement)",
-      "published_at": "2026-06-30T17:12:35Z",
-      "published_unix": 1782839555,
-      "url": "https://steamcommunity.com/app/294100/discussions/0/572668324079519232/",
-      "silent": true,
-      "sources": [
-        "https://steamcommunity.com/app/294100/discussions/0/572668324079519232/ (moderator-marked answer quoting the developer Discord: 'Version 1.6.4871 is up now on the unstable branch\u2026 Updated translations. Updated creative content rewards.')",
-        "https://steamcommunity.com/app/294100/discussions/0/572668858640587805/ ('1.6.4850 patch but my game is 1.6.4871')",
-        "https://api.steamcmd.net/v1/info/294100 (public build 23969874, updated 2026-06-30T17:12:35Z)"
-      ],
-      "steam_build": "27117547",
-      "unannounced_update": {
-        "version": null,
-        "label": "Unannounced update 2026-12-03",
-        "published_at": "2026-12-03T21:19:59Z",
-        "buildid": "27117547",
-        "source": "Steam public branch (api.steamcmd.net / PICS)"
-      }
+      "version": "1.7",
+      "label": "1.7",
+      "title": "Update 1.7 is out now",
+      "published_at": "2026-12-03T21:20:32Z",
+      "published_unix": 1796332832,
+      "url": "https://store.steampowered.com/news/app/294100/view/1851095567575126",
+      "steam_build": "27117547"
     }
   },
   "verdict": "Just patched, wait",
@@ -40,7 +27,7 @@
       "tracked": true,
       "sensitive": false,
       "status": "Not affected by patches",
-      "base_status": "Likely OK",
+      "base_status": "Unknown / check",
       "reason": "Generic .NET runtime patching library, not tied to a RimWorld build. Latest release: v2.4.3 (2026-10-11).",
       "breakage_reports": [],
       "official": null,
@@ -49,7 +36,7 @@
       "release_published_at": "2026-10-11T15:38:46Z",
       "release_url": "https://github.com/pardeike/Harmony/releases/tag/v2.4.3",
       "mentions_patch": false,
-      "newer_than_patch": true,
+      "newer_than_patch": false,
       "mention_releases": []
     },
     {
@@ -62,20 +49,59 @@
       "tracked": true,
       "sensitive": true,
       "status": "Just patched, wait",
-      "base_status": "Updated for latest patch",
-      "reason": "Release notes declare support for a version series/range that includes 1.6.4871, even though the release predates this build. Steam's public build changed on 2026-12-03 (build 27117547) with no announcement, and this tool hasn't released since; wait for confirmation.",
+      "base_status": "Unknown / check",
+      "reason": "Latest release predates patch 1.7; compatibility is unverified \u2014 check the project page.",
       "breakage_reports": [],
       "official": null,
       "release_tag": "v12.0.0",
       "release_name": "12.0.0: Update to Rimworld 1.6",
       "release_published_at": "2025-07-13T19:17:00Z",
       "release_url": "https://github.com/UnlimitedHugs/RimworldHugsLib/releases/tag/v12.0.0",
-      "mentions_patch": true,
+      "mentions_patch": false,
       "newer_than_patch": false,
       "mention_releases": []
     }
   ],
   "history": [
+    {
+      "version": "1.7",
+      "label": "1.7",
+      "title": "Update 1.7 is out now",
+      "published_at": "2026-12-03T21:20:32Z",
+      "published_unix": 1796332832,
+      "url": "https://store.steampowered.com/news/app/294100/view/1851095567575126",
+      "steam_build": "27117547",
+      "frameworks": [
+        {
+          "id": "harmony",
+          "short": "Harmony",
+          "name": "Harmony",
+          "status": "Not affected by patches",
+          "release_tag": null,
+          "release_published_at": null,
+          "mentions_patch": false,
+          "first_release_tag": null,
+          "first_release_at": null,
+          "data_from": "2022-07-19T22:17:27Z",
+          "first_mention_tag": null,
+          "first_mention_at": null
+        },
+        {
+          "id": "hugslib",
+          "short": "HugsLib",
+          "name": "HugsLib",
+          "status": "No post-patch release",
+          "release_tag": null,
+          "release_published_at": null,
+          "mentions_patch": false,
+          "first_release_tag": null,
+          "first_release_at": null,
+          "data_from": "2018-10-11T06:11:46Z",
+          "first_mention_tag": null,
+          "first_mention_at": null
+        }
+      ]
+    },
     {
       "version": "1.6.4871",
       "label": "1.6.4871",
@@ -89,14 +115,6 @@
         "https://steamcommunity.com/app/294100/discussions/0/572668858640587805/ ('1.6.4850 patch but my game is 1.6.4871')",
         "https://api.steamcmd.net/v1/info/294100 (public build 23969874, updated 2026-06-30T17:12:35Z)"
       ],
-      "steam_build": "27117547",
-      "unannounced_update": {
-        "version": null,
-        "label": "Unannounced update 2026-12-03",
-        "published_at": "2026-12-03T21:19:59Z",
-        "buildid": "27117547",
-        "source": "Steam public branch (api.steamcmd.net / PICS)"
-      },
       "frameworks": [
         {
           "id": "harmony",
@@ -545,47 +563,15 @@
           "first_mention_at": null
         }
       ]
-    },
-    {
-      "version": "1.4.3563",
-      "label": "1.4.3563",
-      "title": "Update 1.4.3563 improves quest reward variety",
-      "published_at": "2022-11-29T19:36:10Z",
-      "published_unix": 1669750570,
-      "url": "https://store.steampowered.com/news/app/294100/view/4836332027674600365",
-      "frameworks": [
-        {
-          "id": "harmony",
-          "short": "Harmony",
-          "name": "Harmony",
-          "status": "Not affected by patches",
-          "release_tag": "v2.3.0.0",
-          "release_published_at": "2024-02-26T09:36:33Z",
-          "mentions_patch": false,
-          "first_release_tag": "v2.3.0.0",
-          "first_release_at": "2024-02-26T09:36:33Z",
-          "data_from": "2022-07-19T22:17:27Z",
-          "first_mention_tag": null,
-          "first_mention_at": null
-        },
-        {
-          "id": "hugslib",
-          "short": "HugsLib",
-          "name": "HugsLib",
-          "status": "Likely safe",
-          "release_tag": "v12.0.0",
-          "release_published_at": "2025-07-13T19:17:00Z",
-          "mentions_patch": false,
-          "first_release_tag": "v12.0.0",
-          "first_release_at": "2025-07-13T19:17:00Z",
-          "data_from": "2018-10-11T06:11:46Z",
-          "first_mention_tag": null,
-          "first_mention_at": null
-        }
-      ]
     }
   ],
   "news": [
+    {
+      "title": "Update 1.7 is out now",
+      "url": "https://store.steampowered.com/news/app/294100/view/1851095567575126",
+      "published_at": "2026-12-03T21:20:32Z",
+      "is_patch": true
+    },
     {
       "title": "Bundle up with the RimWorld winter collection \u2744\ufe0f",
       "url": "https://store.steampowered.com/news/app/294100/view/1850460852991371",
@@ -639,12 +625,6 @@
       "url": "https://store.steampowered.com/news/app/294100/view/1828441623105411",
       "published_at": "2026-03-27T18:53:51Z",
       "is_patch": false
-    },
-    {
-      "title": "The winter merch collection is here! \u2744\ufe0f",
-      "url": "https://store.steampowered.com/news/app/294100/view/1817483467037824",
-      "published_at": "2025-11-27T21:09:31Z",
-      "is_patch": false
     }
   ],
   "channels": [],
@@ -673,6 +653,21 @@
       "patch_key": "1.6.4871",
       "patch_published_at": "2026-06-30T17:12:35Z",
       "patch_url": "https://steamcommunity.com/app/294100/discussions/0/572668324079519232/",
+      "verdict": "Just patched, wait",
+      "frameworks": [
+        {
+          "short": "HugsLib",
+          "status": "Just patched, wait",
+          "release_tag": "v12.0.0"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-03T21:50:52Z",
+      "patch": "1.7",
+      "patch_key": "1.7",
+      "patch_published_at": "2026-12-03T21:20:32Z",
+      "patch_url": "https://store.steampowered.com/news/app/294100/view/1851095567575126",
       "verdict": "Just patched, wait",
       "frameworks": [
         {
