@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T01:43:53Z",
+  "generated_at": "2026-12-03T01:51:08Z",
   "game": {
     "slug": "monster-hunter-wilds",
     "name": "Monster Hunter Wilds",
@@ -31,10 +31,10 @@
       "reason": "Latest release is newer than patch Ver.1.042.00.03, but notes do not explicitly mention that version. Each nightly is one build for every RE Engine game, so a newer nightly doesn't prove a Wilds fix. No open crash reports since the patch. (Searched praydog/REFramework issues that mention Wilds; the nightly repo has no tracker of its own.)",
       "breakage_reports": [],
       "official": null,
-      "release_tag": "nightly-01465-d62d2468602ba94deb15027d7ffb11900468a45a",
-      "release_name": "REF Nightly 01465 (d62d2468602ba94deb15027d7ffb11900468a45a)",
-      "release_published_at": "2026-12-01T19:50:48Z",
-      "release_url": "https://github.com/praydog/REFramework-nightly/releases/tag/nightly-01465-d62d2468602ba94deb15027d7ffb11900468a45a",
+      "release_tag": "nightly-01466-898a2848404dd38e103099e07f9bd23300672d5d",
+      "release_name": "REF Nightly 01466 (898a2848404dd38e103099e07f9bd23300672d5d)",
+      "release_published_at": "2026-12-03T01:40:47Z",
+      "release_url": "https://github.com/praydog/REFramework-nightly/releases/tag/nightly-01466-898a2848404dd38e103099e07f9bd23300672d5d",
       "mentions_patch": false,
       "newer_than_patch": true,
       "mention_releases": []
@@ -74,7 +74,7 @@
           "mentions_patch": false,
           "first_release_tag": "nightly-01434-a67dfb06f7e051febdd880b5425cedf872303e59",
           "first_release_at": "2026-10-31T23:45:07Z",
-          "data_from": "2026-09-02T09:42:24Z",
+          "data_from": "2026-09-02T10:22:19Z",
           "first_mention_tag": null,
           "first_mention_at": null
         }
@@ -93,12 +93,12 @@
           "short": "REFramework",
           "name": "REFramework (nightly)",
           "status": "Likely safe",
-          "release_tag": "nightly-01409-241025d6b60e90379e2d7f9229ea6746eb9a7e87",
-          "release_published_at": "2026-09-02T09:42:24Z",
+          "release_tag": "nightly-01410-e6c8c59264ec5053a09e1a8530262fd4f36804d1",
+          "release_published_at": "2026-09-02T10:22:19Z",
           "mentions_patch": false,
-          "first_release_tag": "nightly-01409-241025d6b60e90379e2d7f9229ea6746eb9a7e87",
-          "first_release_at": "2026-09-02T09:42:24Z",
-          "data_from": "2026-09-02T09:42:24Z",
+          "first_release_tag": "nightly-01410-e6c8c59264ec5053a09e1a8530262fd4f36804d1",
+          "first_release_at": "2026-09-02T10:22:19Z",
+          "data_from": "2026-09-02T10:22:19Z",
           "first_mention_tag": null,
           "first_mention_at": null
         }
@@ -117,12 +117,12 @@
           "short": "REFramework",
           "name": "REFramework (nightly)",
           "status": "Likely safe",
-          "release_tag": "nightly-01409-241025d6b60e90379e2d7f9229ea6746eb9a7e87",
-          "release_published_at": "2026-09-02T09:42:24Z",
+          "release_tag": "nightly-01410-e6c8c59264ec5053a09e1a8530262fd4f36804d1",
+          "release_published_at": "2026-09-02T10:22:19Z",
           "mentions_patch": false,
-          "first_release_tag": "nightly-01409-241025d6b60e90379e2d7f9229ea6746eb9a7e87",
-          "first_release_at": "2026-09-02T09:42:24Z",
-          "data_from": "2026-09-02T09:42:24Z",
+          "first_release_tag": "nightly-01410-e6c8c59264ec5053a09e1a8530262fd4f36804d1",
+          "first_release_at": "2026-09-02T10:22:19Z",
+          "data_from": "2026-09-02T10:22:19Z",
           "first_mention_tag": null,
           "first_mention_at": null
         }
@@ -141,12 +141,12 @@
           "short": "REFramework",
           "name": "REFramework (nightly)",
           "status": "Likely safe",
-          "release_tag": "nightly-01409-241025d6b60e90379e2d7f9229ea6746eb9a7e87",
-          "release_published_at": "2026-09-02T09:42:24Z",
+          "release_tag": "nightly-01410-e6c8c59264ec5053a09e1a8530262fd4f36804d1",
+          "release_published_at": "2026-09-02T10:22:19Z",
           "mentions_patch": false,
-          "first_release_tag": "nightly-01409-241025d6b60e90379e2d7f9229ea6746eb9a7e87",
-          "first_release_at": "2026-09-02T09:42:24Z",
-          "data_from": "2026-09-02T09:42:24Z",
+          "first_release_tag": "nightly-01410-e6c8c59264ec5053a09e1a8530262fd4f36804d1",
+          "first_release_at": "2026-09-02T10:22:19Z",
+          "data_from": "2026-09-02T10:22:19Z",
           "first_mention_tag": null,
           "first_mention_at": null
         }
@@ -165,12 +165,12 @@
           "short": "REFramework",
           "name": "REFramework (nightly)",
           "status": "Likely safe",
-          "release_tag": "nightly-01409-241025d6b60e90379e2d7f9229ea6746eb9a7e87",
-          "release_published_at": "2026-09-02T09:42:24Z",
+          "release_tag": "nightly-01410-e6c8c59264ec5053a09e1a8530262fd4f36804d1",
+          "release_published_at": "2026-09-02T10:22:19Z",
           "mentions_patch": false,
-          "first_release_tag": "nightly-01409-241025d6b60e90379e2d7f9229ea6746eb9a7e87",
-          "first_release_at": "2026-09-02T09:42:24Z",
-          "data_from": "2026-09-02T09:42:24Z",
+          "first_release_tag": "nightly-01410-e6c8c59264ec5053a09e1a8530262fd4f36804d1",
+          "first_release_at": "2026-09-02T10:22:19Z",
+          "data_from": "2026-09-02T10:22:19Z",
           "first_mention_tag": null,
           "first_mention_at": null
         }
@@ -189,12 +189,12 @@
           "short": "REFramework",
           "name": "REFramework (nightly)",
           "status": "Likely safe",
-          "release_tag": "nightly-01409-241025d6b60e90379e2d7f9229ea6746eb9a7e87",
-          "release_published_at": "2026-09-02T09:42:24Z",
+          "release_tag": "nightly-01410-e6c8c59264ec5053a09e1a8530262fd4f36804d1",
+          "release_published_at": "2026-09-02T10:22:19Z",
           "mentions_patch": false,
-          "first_release_tag": "nightly-01409-241025d6b60e90379e2d7f9229ea6746eb9a7e87",
-          "first_release_at": "2026-09-02T09:42:24Z",
-          "data_from": "2026-09-02T09:42:24Z",
+          "first_release_tag": "nightly-01410-e6c8c59264ec5053a09e1a8530262fd4f36804d1",
+          "first_release_at": "2026-09-02T10:22:19Z",
+          "data_from": "2026-09-02T10:22:19Z",
           "first_mention_tag": null,
           "first_mention_at": null
         }
@@ -213,12 +213,12 @@
           "short": "REFramework",
           "name": "REFramework (nightly)",
           "status": "Likely safe",
-          "release_tag": "nightly-01409-241025d6b60e90379e2d7f9229ea6746eb9a7e87",
-          "release_published_at": "2026-09-02T09:42:24Z",
+          "release_tag": "nightly-01410-e6c8c59264ec5053a09e1a8530262fd4f36804d1",
+          "release_published_at": "2026-09-02T10:22:19Z",
           "mentions_patch": false,
-          "first_release_tag": "nightly-01409-241025d6b60e90379e2d7f9229ea6746eb9a7e87",
-          "first_release_at": "2026-09-02T09:42:24Z",
-          "data_from": "2026-09-02T09:42:24Z",
+          "first_release_tag": "nightly-01410-e6c8c59264ec5053a09e1a8530262fd4f36804d1",
+          "first_release_at": "2026-09-02T10:22:19Z",
+          "data_from": "2026-09-02T10:22:19Z",
           "first_mention_tag": null,
           "first_mention_at": null
         }
@@ -237,12 +237,12 @@
           "short": "REFramework",
           "name": "REFramework (nightly)",
           "status": "Likely safe",
-          "release_tag": "nightly-01409-241025d6b60e90379e2d7f9229ea6746eb9a7e87",
-          "release_published_at": "2026-09-02T09:42:24Z",
+          "release_tag": "nightly-01410-e6c8c59264ec5053a09e1a8530262fd4f36804d1",
+          "release_published_at": "2026-09-02T10:22:19Z",
           "mentions_patch": false,
-          "first_release_tag": "nightly-01409-241025d6b60e90379e2d7f9229ea6746eb9a7e87",
-          "first_release_at": "2026-09-02T09:42:24Z",
-          "data_from": "2026-09-02T09:42:24Z",
+          "first_release_tag": "nightly-01410-e6c8c59264ec5053a09e1a8530262fd4f36804d1",
+          "first_release_at": "2026-09-02T10:22:19Z",
+          "data_from": "2026-09-02T10:22:19Z",
           "first_mention_tag": null,
           "first_mention_at": null
         }
@@ -261,12 +261,12 @@
           "short": "REFramework",
           "name": "REFramework (nightly)",
           "status": "Likely safe",
-          "release_tag": "nightly-01409-241025d6b60e90379e2d7f9229ea6746eb9a7e87",
-          "release_published_at": "2026-09-02T09:42:24Z",
+          "release_tag": "nightly-01410-e6c8c59264ec5053a09e1a8530262fd4f36804d1",
+          "release_published_at": "2026-09-02T10:22:19Z",
           "mentions_patch": false,
-          "first_release_tag": "nightly-01409-241025d6b60e90379e2d7f9229ea6746eb9a7e87",
-          "first_release_at": "2026-09-02T09:42:24Z",
-          "data_from": "2026-09-02T09:42:24Z",
+          "first_release_tag": "nightly-01410-e6c8c59264ec5053a09e1a8530262fd4f36804d1",
+          "first_release_at": "2026-09-02T10:22:19Z",
+          "data_from": "2026-09-02T10:22:19Z",
           "first_mention_tag": null,
           "first_mention_at": null
         }
@@ -285,12 +285,12 @@
           "short": "REFramework",
           "name": "REFramework (nightly)",
           "status": "Likely safe",
-          "release_tag": "nightly-01409-241025d6b60e90379e2d7f9229ea6746eb9a7e87",
-          "release_published_at": "2026-09-02T09:42:24Z",
+          "release_tag": "nightly-01410-e6c8c59264ec5053a09e1a8530262fd4f36804d1",
+          "release_published_at": "2026-09-02T10:22:19Z",
           "mentions_patch": false,
-          "first_release_tag": "nightly-01409-241025d6b60e90379e2d7f9229ea6746eb9a7e87",
-          "first_release_at": "2026-09-02T09:42:24Z",
-          "data_from": "2026-09-02T09:42:24Z",
+          "first_release_tag": "nightly-01410-e6c8c59264ec5053a09e1a8530262fd4f36804d1",
+          "first_release_at": "2026-09-02T10:22:19Z",
+          "data_from": "2026-09-02T10:22:19Z",
           "first_mention_tag": null,
           "first_mention_at": null
         }
@@ -309,12 +309,12 @@
           "short": "REFramework",
           "name": "REFramework (nightly)",
           "status": "Likely safe",
-          "release_tag": "nightly-01409-241025d6b60e90379e2d7f9229ea6746eb9a7e87",
-          "release_published_at": "2026-09-02T09:42:24Z",
+          "release_tag": "nightly-01410-e6c8c59264ec5053a09e1a8530262fd4f36804d1",
+          "release_published_at": "2026-09-02T10:22:19Z",
           "mentions_patch": false,
-          "first_release_tag": "nightly-01409-241025d6b60e90379e2d7f9229ea6746eb9a7e87",
-          "first_release_at": "2026-09-02T09:42:24Z",
-          "data_from": "2026-09-02T09:42:24Z",
+          "first_release_tag": "nightly-01410-e6c8c59264ec5053a09e1a8530262fd4f36804d1",
+          "first_release_at": "2026-09-02T10:22:19Z",
+          "data_from": "2026-09-02T10:22:19Z",
           "first_mention_tag": null,
           "first_mention_at": null
         }
@@ -333,12 +333,12 @@
           "short": "REFramework",
           "name": "REFramework (nightly)",
           "status": "Likely safe",
-          "release_tag": "nightly-01409-241025d6b60e90379e2d7f9229ea6746eb9a7e87",
-          "release_published_at": "2026-09-02T09:42:24Z",
+          "release_tag": "nightly-01410-e6c8c59264ec5053a09e1a8530262fd4f36804d1",
+          "release_published_at": "2026-09-02T10:22:19Z",
           "mentions_patch": false,
-          "first_release_tag": "nightly-01409-241025d6b60e90379e2d7f9229ea6746eb9a7e87",
-          "first_release_at": "2026-09-02T09:42:24Z",
-          "data_from": "2026-09-02T09:42:24Z",
+          "first_release_tag": "nightly-01410-e6c8c59264ec5053a09e1a8530262fd4f36804d1",
+          "first_release_at": "2026-09-02T10:22:19Z",
+          "data_from": "2026-09-02T10:22:19Z",
           "first_mention_tag": null,
           "first_mention_at": null
         }
@@ -346,6 +346,12 @@
     }
   ],
   "news": [
+    {
+      "title": "Update Ver. 1.043 \u2014 Maintenance Notice",
+      "url": "https://store.steampowered.com/news/app/2246340/view/1851095567570742",
+      "published_at": "2026-12-03T00:04:52Z",
+      "is_patch": false
+    },
     {
       "title": "Update Summary (Ver.1.042.00.03)",
       "url": "https://store.steampowered.com/news/app/2246340/view/1847920302230509",
@@ -399,12 +405,6 @@
       "url": "https://store.steampowered.com/news/app/2246340/view/1842846814439778",
       "published_at": "2026-09-02T09:40:28Z",
       "is_patch": false
-    },
-    {
-      "title": "Update Summary (Ver.1.042.00.02)",
-      "url": "https://store.steampowered.com/news/app/2246340/view/1840944183778483",
-      "published_at": "2026-08-14T03:26:59Z",
-      "is_patch": true
     }
   ],
   "channels": [],
