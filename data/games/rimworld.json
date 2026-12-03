@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T06:39:45Z",
+  "generated_at": "2026-12-03T21:20:45Z",
   "game": {
     "slug": "rimworld",
     "name": "RimWorld",
@@ -17,10 +17,17 @@
         "https://steamcommunity.com/app/294100/discussions/0/572668858640587805/ ('1.6.4850 patch but my game is 1.6.4871')",
         "https://api.steamcmd.net/v1/info/294100 (public build 23969874, updated 2026-06-30T17:12:35Z)"
       ],
-      "steam_build": "23969874"
+      "steam_build": "27117547",
+      "unannounced_update": {
+        "version": null,
+        "label": "Unannounced update 2026-12-03",
+        "published_at": "2026-12-03T21:19:59Z",
+        "buildid": "27117547",
+        "source": "Steam public branch (api.steamcmd.net / PICS)"
+      }
     }
   },
-  "verdict": "Safe",
+  "verdict": "Just patched, wait",
   "disclaimer": "Statuses are inferred from public release data (Steam news, GitHub, Thunderstore, Mojang/Fabric/Forge/NeoForge/Modrinth APIs). They are not guarantees \u2014 verify on each project's page before updating.",
   "frameworks": [
     {
@@ -54,9 +61,9 @@
       "repo": "UnlimitedHugs/RimworldHugsLib",
       "tracked": true,
       "sensitive": true,
-      "status": "Safe",
+      "status": "Just patched, wait",
       "base_status": "Updated for latest patch",
-      "reason": "Release notes declare support for a version series/range that includes 1.6.4871, even though the release predates this build.",
+      "reason": "Release notes declare support for a version series/range that includes 1.6.4871, even though the release predates this build. Steam's public build changed on 2026-12-03 (build 27117547) with no announcement, and this tool hasn't released since; wait for confirmation.",
       "breakage_reports": [],
       "official": null,
       "release_tag": "v12.0.0",
@@ -82,7 +89,14 @@
         "https://steamcommunity.com/app/294100/discussions/0/572668858640587805/ ('1.6.4850 patch but my game is 1.6.4871')",
         "https://api.steamcmd.net/v1/info/294100 (public build 23969874, updated 2026-06-30T17:12:35Z)"
       ],
-      "steam_build": "23969874",
+      "steam_build": "27117547",
+      "unannounced_update": {
+        "version": null,
+        "label": "Unannounced update 2026-12-03",
+        "published_at": "2026-12-03T21:19:59Z",
+        "buildid": "27117547",
+        "source": "Steam public branch (api.steamcmd.net / PICS)"
+      },
       "frameworks": [
         {
           "id": "harmony",
@@ -94,7 +108,7 @@
           "mentions_patch": false,
           "first_release_tag": "v2.4.3",
           "first_release_at": "2026-10-11T15:38:46Z",
-          "data_from": "2022-03-12T22:06:28Z",
+          "data_from": "2022-07-19T22:17:27Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -132,7 +146,7 @@
           "mentions_patch": false,
           "first_release_tag": "v2.4.3",
           "first_release_at": "2026-10-11T15:38:46Z",
-          "data_from": "2022-03-12T22:06:28Z",
+          "data_from": "2022-07-19T22:17:27Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -170,7 +184,7 @@
           "mentions_patch": false,
           "first_release_tag": "v2.4.2.0",
           "first_release_at": "2025-11-13T00:28:38Z",
-          "data_from": "2022-03-12T22:06:28Z",
+          "data_from": "2022-07-19T22:17:27Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -208,7 +222,7 @@
           "mentions_patch": false,
           "first_release_tag": "v2.4.2.0",
           "first_release_at": "2025-11-13T00:28:38Z",
-          "data_from": "2022-03-12T22:06:28Z",
+          "data_from": "2022-07-19T22:17:27Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -246,7 +260,7 @@
           "mentions_patch": false,
           "first_release_tag": "v2.4.0.0",
           "first_release_at": "2025-08-17T20:53:16Z",
-          "data_from": "2022-03-12T22:06:28Z",
+          "data_from": "2022-07-19T22:17:27Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -284,7 +298,7 @@
           "mentions_patch": false,
           "first_release_tag": "v2.4.0.0",
           "first_release_at": "2025-08-17T20:53:16Z",
-          "data_from": "2022-03-12T22:06:28Z",
+          "data_from": "2022-07-19T22:17:27Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -322,7 +336,7 @@
           "mentions_patch": false,
           "first_release_tag": "v2.4.0.0",
           "first_release_at": "2025-08-17T20:53:16Z",
-          "data_from": "2022-03-12T22:06:28Z",
+          "data_from": "2022-07-19T22:17:27Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -360,7 +374,7 @@
           "mentions_patch": false,
           "first_release_tag": "v2.3.4.0",
           "first_release_at": "2025-02-05T22:37:42Z",
-          "data_from": "2022-03-12T22:06:28Z",
+          "data_from": "2022-07-19T22:17:27Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -398,7 +412,7 @@
           "mentions_patch": false,
           "first_release_tag": "v2.3.0.0",
           "first_release_at": "2024-02-26T09:36:33Z",
-          "data_from": "2022-03-12T22:06:28Z",
+          "data_from": "2022-07-19T22:17:27Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -436,7 +450,7 @@
           "mentions_patch": false,
           "first_release_tag": "v2.3.0.0",
           "first_release_at": "2024-02-26T09:36:33Z",
-          "data_from": "2022-03-12T22:06:28Z",
+          "data_from": "2022-07-19T22:17:27Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -474,7 +488,7 @@
           "mentions_patch": false,
           "first_release_tag": "v2.3.0.0",
           "first_release_at": "2024-02-26T09:36:33Z",
-          "data_from": "2022-03-12T22:06:28Z",
+          "data_from": "2022-07-19T22:17:27Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -512,7 +526,7 @@
           "mentions_patch": false,
           "first_release_tag": "v2.3.0.0",
           "first_release_at": "2024-02-26T09:36:33Z",
-          "data_from": "2022-03-12T22:06:28Z",
+          "data_from": "2022-07-19T22:17:27Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -550,7 +564,7 @@
           "mentions_patch": false,
           "first_release_tag": "v2.3.0.0",
           "first_release_at": "2024-02-26T09:36:33Z",
-          "data_from": "2022-03-12T22:06:28Z",
+          "data_from": "2022-07-19T22:17:27Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -649,6 +663,21 @@
         {
           "short": "HugsLib",
           "status": "Safe",
+          "release_tag": "v12.0.0"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-03T21:20:45Z",
+      "patch": "1.6.4871",
+      "patch_key": "1.6.4871",
+      "patch_published_at": "2026-06-30T17:12:35Z",
+      "patch_url": "https://steamcommunity.com/app/294100/discussions/0/572668324079519232/",
+      "verdict": "Just patched, wait",
+      "frameworks": [
+        {
+          "short": "HugsLib",
+          "status": "Just patched, wait",
           "release_tag": "v12.0.0"
         }
       ]
