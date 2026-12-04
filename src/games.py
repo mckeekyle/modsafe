@@ -429,7 +429,7 @@ GAMES = [
              "repo": "UnlimitedHugs/RimworldHugsLib", "url": "https://github.com/UnlimitedHugs/RimworldHugsLib"},
         ],
         "wiki": "https://rimworldwiki.com/wiki/Modding",
-        "blurb": "Major RimWorld versions (1.5, 1.6…) break most mods until authors update; minor builds rarely do.",
+        "blurb": "Major RimWorld versions (1.5, 1.6) broke most mods until authors updated; Ludeon says most mods work unchanged on 1.7 (new Waylith engine).",
     },
     {
         "slug": "bannerlord",

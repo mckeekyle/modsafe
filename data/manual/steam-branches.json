@@ -33,7 +33,7 @@
       {"branch": "version-1.6.4633", "label": "Previous 1.6 build"},
       {"branch": "version-1.5", "label": "1.5"},
       {"branch": "version-1.4.3901", "label": "1.4"}],
-      "note": "Older 1.0-1.3 and alpha builds are listed too. Update 1.7 (Waylith engine) is on the unstable branch; Steam describes version-1.6 as the latest 1.6 version."},
+      "note": "Older 1.0-1.3 and alpha builds are listed too. Update 1.7 (Waylith engine) went live on Dec 3, 2026; Ludeon says most mods work unchanged, and version-1.6 is the way back if one doesn't. 1.7 also needs a Vulkan-capable GPU."},
     "bannerlord": {"rollback": [
       {"branch": "v1.4.8", "label": "v1.4.8 (last 1.4)"},
       {"branch": "v1.3.15", "label": "v1.3.15"},

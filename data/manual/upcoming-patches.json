@@ -1,4 +1,19 @@
 {
   "_comment": "Hand-maintained, officially announced upcoming patches. Each entry needs an official source (developer site, official social account or a Steam news post). The notice disappears automatically once the patch is detected (version match or a tracked patch dated on/after `date`) or `expire_days` after `date`.",
-  "patches": {}
+  "patches": {
+    "palworld": [
+      {
+        "version": "1.1",
+        "label": "v1.1",
+        "name": "Side by Side (v1.1)",
+        "date": "2026-12-15",
+        "expire_days": 3,
+        "frameworks": ["UE4SS", "PalSchema"],
+        "stores": "Steam",
+        "source": "https://store.steampowered.com/news/app/1623730/view/1851095567575831",
+        "source_title": "Palworld: Side by Side Arrives December 15! (Pocketpair, Steam)",
+        "verified": "2026-12-04"
+      }
+    ]
+  }
 }
