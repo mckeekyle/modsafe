@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T18:13:02Z",
+  "generated_at": "2026-12-04T07:39:39Z",
   "game": {
     "slug": "msfs-2020",
     "name": "Microsoft Flight Simulator (2020)",
@@ -81,8 +81,8 @@
       "breakage_reports": [],
       "official": null,
       "release_tag": "11.4.2",
-      "release_name": "11.4.2",
-      "release_published_at": "2026-12-03T18:08:41Z",
+      "release_name": "11.4.2 (Hotfix)",
+      "release_published_at": "2026-12-03T20:39:46Z",
       "release_url": "https://github.com/MobiFlight/MobiFlight-Connector/releases/tag/11.4.2",
       "mentions_patch": false,
       "newer_than_patch": true,

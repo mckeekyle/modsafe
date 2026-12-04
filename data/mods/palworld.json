@@ -32,7 +32,7 @@
       ],
       "framework_id": "palschema",
       "note": "Each PalSchema release must be used with the UE4SS build its release notes name.",
-      "last_updated": "2026-09-09"
+      "last_updated": "2026-12-03"
     },
     {
       "id": "pal-analyzer",
