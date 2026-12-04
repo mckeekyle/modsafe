@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T07:38:36Z",
+  "generated_at": "2026-12-04T18:04:51Z",
   "game": {
     "slug": "gta-v-legacy",
     "name": "Grand Theft Auto V Legacy",
@@ -38,7 +38,7 @@
       "sensitive": true,
       "release_url": "http://www.dev-c.com/gtav/scripthookv/",
       "status": "Safe",
-      "reason": "Supports the current game build(s): Legacy 1.0.3889.0. (Manually verified 2026-12-03.)",
+      "reason": "Supports the current game build(s): Legacy 1.0.3889.0. (Manually verified 2026-12-04.)",
       "release_tag": "v3889.0",
       "release_published_at": "2026-07-15T00:00:00Z",
       "manual_data": true
@@ -348,6 +348,12 @@
   ],
   "news": [
     {
+      "title": "Enjoy the Holidays in GTA Online with a Free Maibatsu MonstroCiti",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567577386",
+      "is_patch": false,
+      "published_at": "2026-12-04T10:40:48Z"
+    },
+    {
       "title": "Take Down the Kortz Center and More High-Value Targets in The Heist Event",
       "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1848664643345005",
       "is_patch": false,
@@ -400,15 +406,9 @@
       "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1836506165570549",
       "is_patch": false,
       "published_at": "2026-07-03T13:44:14Z"
-    },
-    {
-      "title": "Earn Special Rewards in GTA Online with the Fine Art Collector Program",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1835871199315621",
-      "is_patch": false,
-      "published_at": "2026-06-23T13:57:16Z"
     }
   ],
-  "last_verified": "2026-12-03",
+  "last_verified": "2026-12-04",
   "sources": {
     "manual": "data/manual/gta-v.json",
     "patch_sources": [
