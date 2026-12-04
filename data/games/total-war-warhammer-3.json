@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T07:40:07Z",
+  "generated_at": "2026-12-04T20:32:32Z",
   "game": {
     "slug": "total-war-warhammer-3",
     "name": "Total War: WARHAMMER III",
@@ -43,7 +43,7 @@
       "sensitive": true,
       "status": "Likely safe",
       "base_status": "Likely safe",
-      "reason": "Last Workshop update 2026-07-19, before 9.0.5 went live on 2026-11-03. It doesn't use Workshop version tags. 9.0.5 has been out 30 days with no update needed so far; no breakage signal available. Note: Steam's public build changed on 2026-11-20 (build 26810549) without an announcement; this status reflects the last announced patch, so recheck if you hit problems.",
+      "reason": "Last Workshop update 2026-07-19, before 9.0.5 went live on 2026-11-03. It doesn't use Workshop version tags. 9.0.5 has been out 31 days with no update needed so far; no breakage signal available. Note: Steam's public build changed on 2026-11-20 (build 26810549) without an announcement; this status reflects the last announced patch, so recheck if you hit problems.",
       "breakage_reports": [],
       "release_tag": null,
       "release_name": "Mod Configuration Tool - v0.9 Beta",
@@ -56,7 +56,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 814486,
+      "subscriptions": 814740,
       "mentions_patch": false,
       "newer_than_patch": false
     },
@@ -84,7 +84,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 800998,
+      "subscriptions": 801176,
       "mentions_patch": false,
       "newer_than_patch": true
     },
@@ -112,7 +112,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 336926,
+      "subscriptions": 337036,
       "mentions_patch": false,
       "newer_than_patch": true
     },
@@ -140,7 +140,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 216773,
+      "subscriptions": 216811,
       "mentions_patch": false,
       "newer_than_patch": true
     },
@@ -168,7 +168,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 249015,
+      "subscriptions": 249193,
       "mentions_patch": false,
       "newer_than_patch": true
     },
@@ -196,7 +196,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 257655,
+      "subscriptions": 257775,
       "mentions_patch": false,
       "newer_than_patch": true
     },
@@ -211,7 +211,7 @@
       "sensitive": true,
       "status": "Likely safe",
       "base_status": "Likely safe",
-      "reason": "Last Workshop update 2026-09-24, before 9.0.5 went live on 2026-11-03. It doesn't use Workshop version tags. 9.0.5 has been out 30 days with no update needed so far; no breakage signal available. Note: Steam's public build changed on 2026-11-20 (build 26810549) without an announcement; this status reflects the last announced patch, so recheck if you hit problems.",
+      "reason": "Last Workshop update 2026-09-24, before 9.0.5 went live on 2026-11-03. It doesn't use Workshop version tags. 9.0.5 has been out 31 days with no update needed so far; no breakage signal available. Note: Steam's public build changed on 2026-11-20 (build 26810549) without an announcement; this status reflects the last announced patch, so recheck if you hit problems.",
       "breakage_reports": [],
       "release_tag": null,
       "release_name": "Recruit Defeated Legendary Lords",
@@ -224,7 +224,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 562617,
+      "subscriptions": 562712,
       "mentions_patch": false,
       "newer_than_patch": false
     },
@@ -239,7 +239,7 @@
       "sensitive": true,
       "status": "Likely safe",
       "base_status": "Likely safe",
-      "reason": "Last Workshop update 2026-09-24, before 9.0.5 went live on 2026-11-03. It doesn't use Workshop version tags. 9.0.5 has been out 30 days with no update needed so far; no breakage signal available. Note: Steam's public build changed on 2026-11-20 (build 26810549) without an announcement; this status reflects the last announced patch, so recheck if you hit problems.",
+      "reason": "Last Workshop update 2026-09-24, before 9.0.5 went live on 2026-11-03. It doesn't use Workshop version tags. 9.0.5 has been out 31 days with no update needed so far; no breakage signal available. Note: Steam's public build changed on 2026-11-20 (build 26810549) without an announcement; this status reflects the last announced patch, so recheck if you hit problems.",
       "breakage_reports": [],
       "release_tag": null,
       "release_name": "Better Camera Mod",
@@ -252,7 +252,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 606328,
+      "subscriptions": 606439,
       "mentions_patch": false,
       "newer_than_patch": false
     }

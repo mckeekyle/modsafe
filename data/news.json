@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T07:40:22Z",
+  "generated_at": "2026-12-04T20:32:46Z",
   "sources": [
     {
       "name": "PC Gamer",
@@ -21,6 +21,318 @@
     }
   ],
   "items": [
+    {
+      "title": "Crusader Kings 3 game director admits he used AI to help write new scenes that \"did not meet our quality standards\"",
+      "url": "https://www.eurogamer.net/crusader-kings-3-director-ai-new-scenes",
+      "source": "Eurogamer",
+      "published_at": "2026-12-04T20:08:50Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "GTA 6 players manage to boundary break into the zombie minigame, and some fans reckon it looks a lot like Liberty City",
+      "url": "https://www.eurogamer.net/gta-6-liberty-city-zombie-minigame",
+      "source": "Eurogamer",
+      "published_at": "2026-12-04T19:12:30Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Darktide's design director was 'really scared' about adding a Meltagun, but it's now his 'favorite weapon we've ever made'",
+      "url": "https://www.pcgamer.com/games/fps/darktides-design-director-was-really-scared-about-adding-a-meltagun-but-its-now-his-favorite-weapon-weve-ever-made/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-04T19:00:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Darktide's new Sisters of Battle class can whip teammates to make them fight harder: 'This is lifted straight from the tabletop game'",
+      "url": "https://www.pcgamer.com/games/fps/darktides-new-sisters-of-battle-class-can-whip-teammates-to-make-them-fight-harder-this-is-lifted-straight-from-the-tabletop-game/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-04T19:00:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "North Shore is a 'skating exploration game' that blends the wonder of childhood with the gothic horror of 19th century Canadian winters",
+      "url": "https://www.pcgamer.com/games/action/north-shore-is-a-skating-exploration-game-that-blends-the-wonder-of-childhood-with-the-gothic-horror-of-19th-century-canadian-winters/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-04T18:34:37Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Dawn of War 4 has me hankering for a Warhammer 40K game as lop-sided as terrific boardgame Root",
+      "url": "https://www.rockpapershotgun.com/dawn-of-war-4-has-me-hankering-for-a-warhammer-40k-game-as-lop-sided-as-terrific-boardgame-root",
+      "source": "Rock Paper Shotgun",
+      "published_at": "2026-12-04T18:00:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "A Marvel's Wolverine update expands the game's combat, adds permadeath, introduces a beefy boss rush trial, and much more",
+      "url": "https://www.eurogamer.net/marvels-wolverine-update-combat-permadeath-boss-rush",
+      "source": "Eurogamer",
+      "published_at": "2026-12-04T17:58:20Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "TriggerKey is an odd yet original way to make your mechanical keyboard faster",
+      "url": "https://www.pcgamer.com/hardware/gaming-keyboards/triggerkey-is-an-odd-yet-original-way-to-make-your-mechanical-keyboard-faster/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-04T17:29:48Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "This game about terraforming Mars in Windows 98 pleases my lizard brain like nothing else",
+      "url": "https://www.pcgamer.com/games/sim/this-game-about-terraforming-mars-in-windows-98-pleases-my-lizard-brain-like-nothing-else/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-04T17:22:08Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Invention that makes Lego PlayStation sets play actual PlayStation games reaches goal on Kickstarter",
+      "url": "https://www.eurogamer.net/play-games-on-lego-playstation-brickstation-kickstarter",
+      "source": "Eurogamer",
+      "published_at": "2026-12-04T16:57:40Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Alien Trilogy, the 90s shooter which handed you a gun, pointed at the Xenomorph and said good luck, is getting the Nightdive remaster treatment",
+      "url": "https://www.rockpapershotgun.com/alien-trilogy-the-90s-shooter-which-handed-you-a-gun-pointed-at-the-xenomorph-and-said-good-luck-is-getting-the-nightdive-remaster-treatment",
+      "source": "Rock Paper Shotgun",
+      "published_at": "2026-12-04T16:53:10Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Two years after losing its developer and being indefinitely delayed, Prison Architect 2 resurfaces with a new release window - and yet another developer",
+      "url": "https://www.eurogamer.net/prison-architect-2-indefinite-delay-finally-release-date",
+      "source": "Eurogamer",
+      "published_at": "2026-12-04T16:26:50Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "AMD says neural rendering is in the works to match Nvidia \u2013 and of backporting FSR, 'we did it for love'",
+      "url": "https://www.pcgamer.com/hardware/graphics-cards/amd-says-neural-rendering-is-in-the-works-to-match-nvidia-and-of-backporting-fsr-we-did-it-for-love/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-04T16:10:04Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "PUBG creator Brendan Greene's studio PlayerUnknown Productions has filed for bankruptcy",
+      "url": "https://www.eurogamer.net/brendan-greene-playerunknown-productions-brankruptcy",
+      "source": "Eurogamer",
+      "published_at": "2026-12-04T15:48:30Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "WoW: Forever's sweeping changes to health values are a massive shake-up to the entire game, despite being thrown into a random 'hotfix' on a Tuesday",
+      "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forevers-sweeping-changes-to-health-values-are-a-massive-shake-up-to-the-entire-game-despite-being-thrown-into-a-random-hotfix-on-a-tuesday/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-04T15:21:24Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Dispatch Season 2 is on the way, AdHoc confirm, and you will face the consequences of your actions in Season 1",
+      "url": "https://www.rockpapershotgun.com/dispatch-season-2-is-on-the-way-adhoc-confirm-and-you-will-face-the-consequences-of-your-actions-in-season-1",
+      "source": "Rock Paper Shotgun",
+      "published_at": "2026-12-04T14:55:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "How a \"keen ear\" helped save Thief: The Dark Project Remastered from a potential copyright showdown with Silent Hill",
+      "url": "https://www.rockpapershotgun.com/how-a-keen-ear-helped-save-thief-the-dark-project-remastered-from-a-potential-copyright-showdown-with-silent-hill",
+      "source": "Rock Paper Shotgun",
+      "published_at": "2026-12-04T14:21:40Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Dressmaker review",
+      "url": "https://www.eurogamer.net/dressmaker-review",
+      "source": "Eurogamer",
+      "published_at": "2026-12-04T14:12:10Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Guilty Gear Strive takes a leaf out of Street Fighter 6's book, reintroduces its own version of Capcom's controversial 'Modern Controls'",
+      "url": "https://www.eurogamer.net/guilty-gear-strive-modern-controls-nexus-simplified",
+      "source": "Eurogamer",
+      "published_at": "2026-12-04T13:07:40Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "No Man's Sky boss assures eager fans planet sim Light No Fire is still on the way, but the studio isn't showing \"anything new just yet\"",
+      "url": "https://www.eurogamer.net/no-mans-sky-light-no-fire-hello-games-sean-murray-its-coming",
+      "source": "Eurogamer",
+      "published_at": "2026-12-04T12:58:10Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Microsoft confirms some PCs aren't starting after the latest Windows update and gives a whole string of commands to get them working",
+      "url": "https://www.pcgamer.com/software/windows/microsoft-confirms-some-pcs-arent-starting-after-the-latest-windows-update-and-gives-a-whole-string-of-commands-to-get-them-working/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-04T12:53:18Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "After being handed Halo amid Xbox's mass cuts, Activision acquire a relatively new studio to work on the shooter series' next entry",
+      "url": "https://www.rockpapershotgun.com/after-being-handed-halo-amid-xboxs-mass-cuts-activision-acquire-a-relatively-new-studio-to-work-on-the-shooter-series-next-entry",
+      "source": "Rock Paper Shotgun",
+      "published_at": "2026-12-04T12:42:20Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "One of Thief's most beloved fan-expansions is all spruced up and ready to go for Nightdive's remaster",
+      "url": "https://www.pcgamer.com/games/sim/one-of-thiefs-most-beloved-fan-expansions-is-all-spruced-up-and-ready-to-go-for-nightdives-remaster/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-04T12:19:34Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "All Genshin Impact 7.3 livestream codes",
+      "url": "https://www.pcgamer.com/games/rpg/genshin-impact-codes-7-3-livestream/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-04T12:08:02Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "UK government: games industry \"must strengthen protections around loot boxes\" because it's not been protecting children",
+      "url": "https://www.eurogamer.net/uk-government-loot-boxes-report",
+      "source": "Eurogamer",
+      "published_at": "2026-12-04T12:03:50Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Deltarune: Chapter 5 delivers a final goofy misadventure before its endgame, and it's well worth the jaunt",
+      "url": "https://www.rockpapershotgun.com/deltarune-chapter-5-delivers-a-final-goofy-misadventure-before-its-endgame-and-its-well-worth-the-jaunt",
+      "source": "Rock Paper Shotgun",
+      "published_at": "2026-12-04T12:00:30Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Google, Microsoft, Anthropic and OpenAI join the NSA in push for even more advanced encryption 'as soon as possible'",
+      "url": "https://www.pcgamer.com/software/security/google-microsoft-anthropic-and-openai-join-the-nsa-in-push-for-even-more-advanced-encryption-as-soon-as-possible/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-04T11:26:44Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Resident Evil Requiem producer confirms that 'development is proceeding smoothly' for its upcoming mystery DLC",
+      "url": "https://www.pcgamer.com/games/resident-evil/resident-evil-requiem-producer-confirms-that-development-is-proceeding-smoothly-for-its-upcoming-mystery-dlc/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-04T11:05:20Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Dispatch season 2 is in development, and 'your choices from Season 1' will matter",
+      "url": "https://www.pcgamer.com/games/adventure/dispatch-season-2-is-in-development-and-your-choices-from-season-1-will-matter/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-04T10:58:49Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Enjoy the Holidays in GTA Online with a Free Maibatsu MonstroCiti",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567577386",
+      "source": "Steam \u00b7 GTA V Legacy",
+      "published_at": "2026-12-04T10:40:48Z",
+      "games": [
+        "gta-v-legacy"
+      ],
+      "kind": "announcement",
+      "highlight": false
+    },
+    {
+      "title": "Enjoy the Holidays in GTA Online with a Free Maibatsu MonstroCiti",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567577383",
+      "source": "Steam \u00b7 GTA V Enhanced",
+      "published_at": "2026-12-04T10:40:19Z",
+      "games": [
+        "gta-v-enhanced"
+      ],
+      "kind": "announcement",
+      "highlight": false
+    },
+    {
+      "title": "Gaggles of Geralts can grapple in a PvP arena thanks to The Witcher 3 multiplayer mod's latest update, which also syncs quests for co-op parties",
+      "url": "https://www.rockpapershotgun.com/gaggles-of-geralts-can-grapple-in-a-pvp-arena-thanks-to-the-witcher-3-multiplayer-mods-latest-update-which-also-syncs-quests-for-co-op-parties",
+      "source": "Rock Paper Shotgun",
+      "published_at": "2026-12-04T10:34:20Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Baldur's Gate 3 dev says there are so many choices in its new game, Divinity, it makes the 2023 RPG seem \"linear\" by comparison",
+      "url": "https://www.eurogamer.net/divinity-baldurs-gate-3-choices-linear",
+      "source": "Eurogamer",
+      "published_at": "2026-12-04T10:19:20Z",
+      "games": [
+        "baldurs-gate-3"
+      ],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Dispatch Season 2 officially confirmed, and yes, your choices from the first game will affect what happens in the new story",
+      "url": "https://www.eurogamer.net/dispatch-season-2-announced-aaron-paul-adhoc",
+      "source": "Eurogamer",
+      "published_at": "2026-12-04T10:14:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
     {
       "title": "How to get the Gallivanter Baller ST-D in GTA 6",
       "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-gallivanter-baller-std-location/",
@@ -259,318 +571,6 @@
       "url": "https://www.pcgamer.com/games/rpg/the-creator-of-roadwarden-is-back-with-an-open-world-text-rpg-roadless/",
       "source": "PC Gamer",
       "published_at": "2026-12-03T21:49:01Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "This new PvE survival game is basically like Valheim if you were six inches tall, and you can try it for free now",
-      "url": "https://www.pcgamer.com/games/survival-crafting/this-new-pve-survival-game-is-basically-like-valheim-if-you-were-six-inches-tall-and-you-can-try-it-for-free-now/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-03T21:47:51Z",
-      "games": [
-        "valheim"
-      ],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Drill for resources to upgrade your armoured train and fend off the apocalypse in The Steam Guardian",
-      "url": "https://www.pcgamer.com/games/strategy/drill-for-resources-to-upgrade-your-armoured-train-and-fend-off-the-apocalypse-in-the-steam-guardian/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-03T21:44:17Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "It's worms versus birds in Pecking Order, an asymmetric multiplayer game that puts a big twist in the food chain",
-      "url": "https://www.pcgamer.com/games/action/its-worms-versus-birds-in-pecking-order-an-asymmetric-multiplayer-game-that-puts-a-big-twist-in-the-food-chain/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-03T21:43:16Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Echoranch dares to ask the question: 'What if Arc Raiders was a survival game that let you grow massive pumpkins?'",
-      "url": "https://www.pcgamer.com/games/survival-crafting/echoranch-dares-to-ask-the-question-what-if-arc-raiders-was-a-survival-game-that-let-you-grow-massive-pumpkins/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-03T21:41:39Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Thanks to this new gameplay trailer we now know that upcoming Warhammer Skaven stealth game Deathmaster is basically like if Mark of the Ninja let you control ravenous swarms of rats",
-      "url": "https://www.pcgamer.com/games/action/thanks-to-this-new-gameplay-trailer-we-now-know-that-upcoming-warhammer-skaven-stealth-game-deathmaster-is-basically-like-if-mark-of-the-ninja-let-you-control-ravenous-swarms-of-rats/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-03T21:40:37Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Classless progression lets you freely mix melee and magic in this flashy Arthurian action-RPG",
-      "url": "https://www.pcgamer.com/games/rpg/classless-progression-lets-you-freely-mix-melee-and-magic-in-this-flashy-arthurian-action-rpg/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-03T21:40:21Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Take on horrifying undead monsters with musket and saber in Napoleonic extraction RPG Hunger, out now in early access",
-      "url": "https://www.pcgamer.com/games/fps/take-on-horrifying-undead-monsters-with-musket-and-saber-in-napoleonic-extraction-rpg-hunger-out-now-in-early-access/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-03T21:36:11Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Elta: Defy all Gods is like Banjo-Kazooie with uppercuts, and you can try the demo right now",
-      "url": "https://www.pcgamer.com/games/action/elta-defy-all-gods-is-like-banjo-kazooie-with-uppercuts-and-you-can-try-the-demo-right-now/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-03T21:34:58Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Thief: Reign of Ash is a tactical, deckbuilding spin on the classic stealth series from some of its original creators",
-      "url": "https://www.pcgamer.com/games/strategy/thief-reign-of-ash-is-a-tactical-deckbuilding-spin-on-the-classic-stealth-series-from-some-of-its-original-creators/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-03T21:33:53Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Thief has escaped the boring first-person stealth genre and finally achieved its glorious true form as a deckbuilder, created by former Looking Glass devs",
-      "url": "https://www.rockpapershotgun.com/thief-has-escaped-the-boring-first-person-stealth-genre-and-finally-achieved-its-glorious-true-form-as-a-deckbuilder-created-by-former-looking-glass-devs",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-12-03T21:30:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Cassette Beasts 2002 finally gets a launch date",
-      "url": "https://www.pcgamer.com/games/rpg/cassette-beasts-2002-finally-gets-a-launch-date/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-03T21:29:31Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Street Witch is a pill-popping, spell-slinging, door-kicking boomer shooter where you hunt down the goblins that kidnapped your cat, and it is literally '90s to its bones",
-      "url": "https://www.pcgamer.com/games/fps/street-witch-is-a-pill-popping-spell-slinging-door-kicking-boomer-shooter-where-you-hunt-down-the-goblins-that-kidnapped-your-cat-and-it-is-literally-90s-to-its-bones/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-03T21:27:35Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Tuck into the delicious new trailer for Arcane Eats, a roguelike deckbuilder with a culinary twist",
-      "url": "https://www.pcgamer.com/games/roguelike/tuck-into-the-delicious-new-trailer-for-arcane-eats-a-roguelike-deckbuilder-with-a-culinary-twist/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-03T21:27:02Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Upcoming RTS Sword & Banner tickles all the Mount & Blade-loving parts of my brain, and you can try the demo right now",
-      "url": "https://www.pcgamer.com/games/strategy/upcoming-rts-sword-and-banner-tickles-all-the-mount-and-blade-loving-parts-of-my-brain-and-you-can-try-the-demo-right-now/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-03T21:25:59Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "MindsEye quietly removes the mission that promised 'evidence of the sabotage' against it",
-      "url": "https://www.pcgamer.com/games/action/mindseye-quietly-removes-the-mission-that-promised-evidence-of-the-sabotage-against-it/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-03T21:24:18Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Become a croissant-spitting squirrel in Acornia: Mirror Worlds, a baking sim dungeon crawler where pastries are your weapons",
-      "url": "https://www.pcgamer.com/games/sim/become-a-croissant-spitting-squirrel-in-acornia-mirror-worlds-a-baking-sim-dungeon-crawler-where-pastries-are-your-weapons/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-03T21:23:20Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "\u2018Escape the nonsense\u2019 and enjoy the most relaxing wilderness survival I\u2019ve ever seen in Wild n Chill",
-      "url": "https://www.pcgamer.com/games/survival-crafting/escape-the-nonsense-and-enjoy-the-most-relaxing-wilderness-survival-ive-ever-seen-in-wild-n-chill/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-03T21:22:04Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Thief: The Dark Project Remastered sneaks onto Steam with a brand new campaign featuring Garrett's original voice actor",
-      "url": "https://www.pcgamer.com/games/action/thief-the-dark-project-remastered-sneaks-onto-steam-with-a-brand-new-campaign-featuring-garretts-original-voice-actor/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-03T21:20:57Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Update 1.7 is out now",
-      "url": "https://store.steampowered.com/news/app/294100/view/1851095567575126",
-      "source": "Steam \u00b7 RimWorld",
-      "published_at": "2026-12-03T21:20:32Z",
-      "games": [
-        "rimworld"
-      ],
-      "kind": "patch",
-      "highlight": true
-    },
-    {
-      "title": "Left 4 Dead meets REPO in Hazard Suits, a chaotic co-op FPS where you blast hordes of robot zombies across procedurally generated maps",
-      "url": "https://www.pcgamer.com/games/fps/left-4-dead-meets-repo-in-hazard-suits-a-chaotic-co-op-fps-where-you-blast-hordes-of-robot-zombies-across-procedurally-generated-maps/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-03T21:19:17Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Try powerful new gadgets and take on the deadliest monster yet in the new Lazarus DLC for Cronos: The New Dawn",
-      "url": "https://www.pcgamer.com/games/horror/try-powerful-new-gadgets-and-take-on-the-deadliest-monster-yet-in-the-new-lazarus-dlc-for-cronos-the-new-dawn/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-03T21:18:16Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Every death costs you a decade in this brilliantly unique time-travel roguelike",
-      "url": "https://www.pcgamer.com/games/roguelike/every-death-costs-you-a-decade-in-this-brilliantly-unique-time-travel-roguelike/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-03T21:17:07Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "The original Guild Wars is getting its first expansion in nearly 20 years, including a new story, a new region, and a roguelike-inspired game mode",
-      "url": "https://www.pcgamer.com/games/mmo/the-original-guild-wars-is-getting-its-first-expansion-in-nearly-20-years-including-a-new-story-a-new-region-and-a-roguelike-inspired-game-mode/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-03T21:15:25Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Tactical roguelite Shadowstone is 'more like chess rather than a card game'",
-      "url": "https://www.pcgamer.com/games/roguelike/tactical-roguelite-shadowstone-is-more-like-chess-rather-than-a-card-game/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-03T21:10:22Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "The Talos Principle 3 will release next March, bringing Croteam's sublime puzzling series to an ambitious, physics-defying close",
-      "url": "https://www.pcgamer.com/games/puzzle/the-talos-principle-3-will-release-next-march-bringing-croteams-sublime-puzzling-series-to-an-ambitious-physics-defying-close/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-03T21:09:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "With slick, kinetic combat and Dead Cells DNA, Tenjutsu looks like one of the coolest games of 2027 in this new trailer",
-      "url": "https://www.pcgamer.com/games/roguelike/with-slick-kinetic-combat-and-dead-cells-dna-tenjutsu-looks-like-one-of-the-coolest-games-of-2027-in-this-new-trailer/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-03T21:07:54Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "RoboBash is bringing back fun with its physics-based robot minigames",
-      "url": "https://www.pcgamer.com/games/robobash-is-bringing-back-fun-with-its-physics-based-robot-minigames/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-03T21:06:40Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Prevent the murder of Rome\u2019s most famous ruler as a mystical shadow assassin in DarkShaper: Caesar",
-      "url": "https://www.pcgamer.com/games/action/prevent-the-murder-of-romes-most-famous-ruler-as-a-mystical-shadow-assassin-in-darkshaper-caesar/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-03T21:04:33Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Use crafting, ingenuity, and slapstick to defend medieval England from a zombie horde in God Save Birmingham",
-      "url": "https://www.pcgamer.com/games/survival-crafting/use-crafting-ingenuity-and-slapstick-to-defend-medieval-england-from-a-zombie-horde-in-god-save-birmingham/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-03T21:02:36Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Fight the Great War as three rodent action heroes in Mouse: PI For Hire\u2019s new DLC campaign",
-      "url": "https://www.pcgamer.com/games/fps/fight-the-great-war-as-three-rodent-action-heroes-in-mouse-pi-for-hires-new-dlc-campaign/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-03T21:00:44Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Once imprisoned on the PSP, 2010 JRPG Fate/Extra is now escaping to PC with a cool new deckbuilder combat system",
-      "url": "https://www.pcgamer.com/games/rpg/once-imprisoned-on-the-psp-2010-jrpg-fate-extra-is-now-escaping-to-pc-with-a-cool-new-deckbuilder-combat-system/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-03T20:59:45Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "This 100-player medieval siege simulator that looks like Minecraft but plays like Chivalry 2",
-      "url": "https://www.pcgamer.com/games/action/this-100-player-medieval-siege-simulator-that-looks-like-minecraft-but-plays-like-chivalry-2/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-03T20:57:07Z",
-      "games": [
-        "minecraft"
-      ],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Warhammer 40,000: Dawn of War 4 gets a day one patch that makes painting your fidgety units easier, appeals to the ultrawide monitor crowd, and fixes some bugs",
-      "url": "https://www.rockpapershotgun.com/warhammer-40000-dawn-of-war-4-gets-a-day-one-patch-that-makes-painting-your-fidgety-units-easier-appeals-to-the-ultrawide-mointor-crowd-and-fixes-some-bugs",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-12-03T20:09:20Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "German Ubisoft employees pen scathing open letter over the studio's RTO mandate, claiming staff were \"discouraged from taking legal action against\" the company",
-      "url": "https://www.rockpapershotgun.com/german-ubisoft-employees-pen-scathing-open-letter-over-the-studios-rto-mandate-claiming-staff-were-discouraged-from-taking-legal-action-against-the-company",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-12-03T19:07:00Z",
       "games": [],
       "kind": "news",
       "highlight": false

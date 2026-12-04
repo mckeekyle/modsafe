@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T07:39:11Z",
+  "generated_at": "2026-12-04T20:31:36Z",
   "game": {
     "slug": "minecraft",
     "name": "Minecraft: Java Edition",
@@ -216,8 +216,8 @@
           "name": "Fabric API",
           "status": "Safe",
           "reason": "Fabric API publishes a stable build for Minecraft 26.2.",
-          "release_tag": "0.161.0+26.2",
-          "release_published_at": "2026-09-18T17:31:39.163063Z"
+          "release_tag": "0.161.1+26.2",
+          "release_published_at": "2026-12-04T15:30:39.406530Z"
         },
         {
           "id": "forge",
@@ -288,8 +288,8 @@
           "name": "Fabric API",
           "status": "Safe",
           "reason": "Fabric API publishes a stable build for Minecraft 26.1.2.",
-          "release_tag": "0.155.3+26.1.2",
-          "release_published_at": "2026-09-07T17:43:20.715454Z"
+          "release_tag": "0.155.4+26.1.2",
+          "release_published_at": "2026-12-04T14:47:45.304082Z"
         },
         {
           "id": "forge",
@@ -360,8 +360,8 @@
           "name": "Fabric API",
           "status": "Safe",
           "reason": "Fabric API publishes a stable build for Minecraft 26.1.1.",
-          "release_tag": "0.155.3+26.1.2",
-          "release_published_at": "2026-09-07T17:43:20.715454Z"
+          "release_tag": "0.155.4+26.1.2",
+          "release_published_at": "2026-12-04T14:47:45.304082Z"
         },
         {
           "id": "forge",
@@ -432,8 +432,8 @@
           "name": "Fabric API",
           "status": "Safe",
           "reason": "Fabric API publishes a stable build for Minecraft 26.1.",
-          "release_tag": "0.155.3+26.1.2",
-          "release_published_at": "2026-09-07T17:43:20.715454Z"
+          "release_tag": "0.155.4+26.1.2",
+          "release_published_at": "2026-12-04T14:47:45.304082Z"
         },
         {
           "id": "forge",
@@ -504,8 +504,8 @@
           "name": "Fabric API",
           "status": "Safe",
           "reason": "Fabric API publishes a stable build for Minecraft 1.21.11.",
-          "release_tag": "0.141.6+1.21.11",
-          "release_published_at": "2026-07-28T08:48:35.091772Z"
+          "release_tag": "0.141.7+1.21.11",
+          "release_published_at": "2026-12-04T14:35:28.626031Z"
         },
         {
           "id": "forge",
