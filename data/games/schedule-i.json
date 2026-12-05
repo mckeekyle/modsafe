@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T06:50:47Z",
+  "generated_at": "2026-12-05T18:11:15Z",
   "game": {
     "slug": "schedule-i",
     "name": "Schedule I",
@@ -905,6 +905,12 @@
   ],
   "news": [
     {
+      "title": "v0.4.8 Open Beta",
+      "url": "https://store.steampowered.com/news/app/3164500/view/1851095567581356",
+      "published_at": "2026-12-05T11:20:10Z",
+      "is_patch": false
+    },
+    {
       "title": "v0.4.7: Special Customers",
       "url": "https://store.steampowered.com/news/app/3164500/view/1846018067932462",
       "published_at": "2026-10-09T07:45:33Z",
@@ -956,12 +962,6 @@
       "title": "'Special customers' wins community vote #3",
       "url": "https://store.steampowered.com/news/app/3164500/view/1830797770239647",
       "published_at": "2026-04-26T04:25:35Z",
-      "is_patch": false
-    },
-    {
-      "title": "Community vote #3 is now open!",
-      "url": "https://store.steampowered.com/news/app/3164500/view/1830163047259398",
-      "published_at": "2026-04-17T08:13:51Z",
       "is_patch": false
     }
   ],
