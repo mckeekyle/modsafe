@@ -100,7 +100,7 @@
         "reframework"
       ],
       "note": "Needs ReShade with full add-on support; it's an add-on, not a ReShade effect preset.",
-      "last_updated": "2026-08-04"
+      "last_updated": "2026-12-05"
     },
     {
       "id": "wilds-rehydrated",
