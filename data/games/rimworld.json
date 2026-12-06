@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T20:05:30Z",
+  "generated_at": "2026-12-06T20:10:46Z",
   "game": {
     "slug": "rimworld",
     "name": "RimWorld",
@@ -14,7 +14,7 @@
       "steam_build": "27117547"
     }
   },
-  "verdict": "Just patched, wait",
+  "verdict": "Not ported yet",
   "disclaimer": "Statuses are inferred from public release data (Steam news, GitHub, Thunderstore, Mojang/Fabric/Forge/NeoForge/Modrinth APIs). They are not guarantees \u2014 verify on each project's page before updating.",
   "frameworks": [
     {
@@ -48,9 +48,9 @@
       "repo": "UnlimitedHugs/RimworldHugsLib",
       "tracked": true,
       "sensitive": true,
-      "status": "Just patched, wait",
+      "status": "Not ported yet",
       "base_status": "Unknown / check",
-      "reason": "Latest release predates patch 1.7; compatibility is unverified \u2014 check the project page.",
+      "reason": "Latest release predates patch 1.7; compatibility is unverified \u2014 check the project page. Hand-checked 2026-12-06: HugsLib has no build for 1.7, the update that moved RimWorld to Ludeon's new Waylith engine. Its newest release (v12.0.0, July 2025) and its Workshop version list stop at 1.6. An open community pull request porting it to 1.7 (#118) says the existing build doesn't load on the new engine, players on the 1.7 test branch reported errors on game load, and since Dec 3 its Workshop page has filled with requests for a 1.7 version. Ludeon says most mods work on 1.7 unchanged, but mods that require HugsLib should wait for an official 1.7 release or stay on the version-1.6 branch.",
       "breakage_reports": [],
       "official": null,
       "release_tag": "v12.0.0",
@@ -59,7 +59,18 @@
       "release_url": "https://github.com/UnlimitedHugs/RimworldHugsLib/releases/tag/v12.0.0",
       "mentions_patch": false,
       "newer_than_patch": false,
-      "mention_releases": []
+      "mention_releases": [],
+      "hand_check": {
+        "status": "Not ported yet",
+        "checked": "2026-12-06",
+        "text": "HugsLib has no build for 1.7, the update that moved RimWorld to Ludeon's new Waylith engine. Its newest release (v12.0.0, July 2025) and its Workshop version list stop at 1.6. An open community pull request porting it to 1.7 (#118) says the existing build doesn't load on the new engine, players on the 1.7 test branch reported errors on game load, and since Dec 3 its Workshop page has filled with requests for a 1.7 version. Ludeon says most mods work on 1.7 unchanged, but mods that require HugsLib should wait for an official 1.7 release or stay on the version-1.6 branch.",
+        "sources": [
+          "https://github.com/UnlimitedHugs/RimworldHugsLib/releases",
+          "https://github.com/UnlimitedHugs/RimworldHugsLib/pull/118",
+          "https://steamcommunity.com/sharedfiles/filedetails/comments/818773962",
+          "https://store.steampowered.com/news/app/294100/view/1851095567575126"
+        ]
+      }
     }
   ],
   "history": [
@@ -673,6 +684,21 @@
         {
           "short": "HugsLib",
           "status": "Just patched, wait",
+          "release_tag": "v12.0.0"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-06T20:10:46Z",
+      "patch": "1.7",
+      "patch_key": "1.7",
+      "patch_published_at": "2026-12-03T21:20:32Z",
+      "patch_url": "https://store.steampowered.com/news/app/294100/view/1851095567575126",
+      "verdict": "Not ported yet",
+      "frameworks": [
+        {
+          "short": "HugsLib",
+          "status": "Not ported yet",
           "release_tag": "v12.0.0"
         }
       ]
