@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T20:07:39Z",
+  "generated_at": "2026-12-06T06:38:45Z",
   "sources": [
     {
       "name": "PC Gamer",
@@ -21,6 +21,44 @@
     }
   ],
   "items": [
+    {
+      "title": "Stardew Valley players are theorizing next year's 1.7 update will expand the soulless corporate JojaMart route",
+      "url": "https://www.pcgamer.com/games/life-sim/stardew-valley-players-are-theorizing-next-years-1-7-update-will-expand-the-soulless-corporate-jojamart-route/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-06T02:39:00Z",
+      "games": [
+        "stardew-valley"
+      ],
+      "kind": "news",
+      "highlight": true
+    },
+    {
+      "title": "Jensen Huang said 'I don't know' and 'I do not recall' a total of 260 times during closed-door testimony",
+      "url": "https://www.pcgamer.com/software/ai/jensen-huang-said-i-dont-know-and-i-do-not-recall-a-total-of-260-times-during-closed-door-testimony/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-06T00:14:51Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Thief: The Tarnished Mirror co-director says continuing the series is 'a privilege words can't describe'",
+      "url": "https://www.pcgamer.com/games/sim/thief-the-tarnished-mirror-co-director-says-continuing-the-series-is-a-privilege-words-cant-describe/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-05T21:02:14Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Thief Remastered made surgical QoL changes to its most controversial levels, but the devs thought 'layout changes would have crossed the line'",
+      "url": "https://www.pcgamer.com/games/sim/thief-remastered-made-surgical-qol-changes-to-its-most-controversial-levels-but-the-devs-thought-layout-changes-would-have-crossed-the-line/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-05T20:46:28Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
     {
       "title": "WoW: Forever's profession overhaul needs a lot more care before it exists as-promised",
       "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forevers-profession-overhaul-needs-a-lot-more-care-before-it-exists-as-promised/",
@@ -531,42 +569,6 @@
       "url": "https://www.pcgamer.com/games/grand-theft-auto/while-issuing-takedowns-against-thousands-of-unofficial-gta-6-port-projects-online-take-two-casually-confirmed-its-own-commercial-release-of-gta-6-on-pc/",
       "source": "PC Gamer",
       "published_at": "2026-12-03T23:18:34Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Honking geese aren\u2019t the only danger in North Shore, an \"atmospheric coming-of-age adventure\" about ice skating through rural Canada",
-      "url": "https://www.rockpapershotgun.com/honking-geese-arent-the-only-danger-in-north-shore-an-atmospheric-coming-of-age-adventure-about-ice-skating-through-rural-canada",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-12-03T23:00:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "\"That's going to hit you any minute now\": Larian tease the big multiplayer Divinity world changes you can make that muck up whatever your friends are doing",
-      "url": "https://www.rockpapershotgun.com/thats-going-to-hit-you-any-minute-now-larian-tease-the-big-multiplayer-divinity-world-changes-you-can-make-that-muck-up-whatever-your-friends-are-doing",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-12-03T22:53:30Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Twitch's new CEO is chairman of the board at Discord and a former Google executive",
-      "url": "https://www.pcgamer.com/software/platforms/twitchs-new-ceo-is-chairman-of-the-board-at-discord-and-a-former-google-executive/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-03T22:38:07Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Divinity makes an intoxicating character creation promise: 'If you want to customise your lizard genitals, be my guest'",
-      "url": "https://www.pcgamer.com/games/rpg/divinity-makes-an-intoxicating-character-creation-promise-if-you-want-to-customise-your-lizard-genitals-be-my-guest/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-03T22:11:36Z",
       "games": [],
       "kind": "news",
       "highlight": false

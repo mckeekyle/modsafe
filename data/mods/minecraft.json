@@ -67,7 +67,7 @@
       ],
       "modrinth_slug": "iris",
       "framework_id": "iris",
-      "last_updated": "2026-09-30"
+      "last_updated": "2026-12-05"
     },
     {
       "id": "ferrite-core",
@@ -125,7 +125,7 @@
       "also_requires": [
         "Text Placeholder API"
       ],
-      "last_updated": "2026-12-05"
+      "last_updated": "2026-12-06"
     },
     {
       "id": "cloth-config",
