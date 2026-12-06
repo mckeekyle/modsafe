@@ -24,7 +24,7 @@
       ],
       "modrinth_slug": "fabric-api",
       "framework_id": "fabric-api",
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-06"
     },
     {
       "id": "sodium",
@@ -52,7 +52,7 @@
       ],
       "modrinth_slug": "lithium",
       "framework_id": "lithium",
-      "last_updated": "2026-11-19"
+      "last_updated": "2026-12-06"
     },
     {
       "id": "iris",

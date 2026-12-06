@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T06:37:36Z",
+  "generated_at": "2026-12-06T18:05:09Z",
   "game": {
     "slug": "minecraft",
     "name": "Minecraft: Java Edition",
@@ -116,8 +116,8 @@
       "release_url": "https://modrinth.com/mod/lithium",
       "status": "Safe",
       "reason": "Lithium publishes a stable build for Minecraft 26.3.",
-      "release_tag": "mc26.3-0.26.4-fabric",
-      "release_published_at": "2026-11-19T17:19:43.055881Z",
+      "release_tag": "mc26.3-0.26.5-fabric",
+      "release_published_at": "2026-12-06T14:50:52.589293Z",
       "base_status": "Updated for latest patch"
     }
   ],
@@ -189,8 +189,8 @@
           "name": "Lithium",
           "status": "Safe",
           "reason": "Lithium publishes a stable build for Minecraft 26.3.",
-          "release_tag": "mc26.3-0.26.4-fabric",
-          "release_published_at": "2026-11-19T17:19:43.055881Z"
+          "release_tag": "mc26.3-0.26.5-fabric",
+          "release_published_at": "2026-12-06T14:50:52.589293Z"
         }
       ]
     },

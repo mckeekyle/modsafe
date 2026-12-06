@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T06:38:45Z",
+  "generated_at": "2026-12-06T18:06:19Z",
   "sources": [
     {
       "name": "PC Gamer",
@@ -21,6 +21,105 @@
     }
   ],
   "items": [
+    {
+      "title": "What's your go-to cosy gaming soundtrack for the winter months?",
+      "url": "https://www.pcgamer.com/games/whats-your-go-to-cosy-gaming-soundtrack-for-the-winter-months/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-06T18:00:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Crusader Kings 3's director admits to using AI to help write its latest DLC and concludes that the main problem is the writing was bad, not how it was written",
+      "url": "https://www.rockpapershotgun.com/crusader-kings-3s-director-admits-to-using-ai-to-help-write-its-latest-dlc-and-concludes-that-the-main-problem-is-the-writing-was-bad-not-how-it-was-written",
+      "source": "Rock Paper Shotgun",
+      "published_at": "2026-12-06T17:00:20Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Andrew Hulshult, composer for Amid Evil, Dusk, and Doom, has almost 5,000 hours in Hunt: Showdown: 'I feel like I've corrupted most of the New Blood developers'",
+      "url": "https://www.pcgamer.com/gaming-industry/andrew-hulshult-composer-for-amid-evil-dusk-and-doom-has-almost-5-000-hours-in-hunt-showdown-i-feel-like-ive-corrupted-most-of-the-new-blood-developers/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-06T17:00:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Tar Trek is Subnautica 2's scariest chapter so far, but also its smartest",
+      "url": "https://www.pcgamer.com/games/rpg/tar-trek-is-subnautica-2s-scariest-chapter-so-far-but-also-its-smartest/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-06T16:00:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Thief: The Dark Project Remastered benefited hugely from Nightdive's previous work on System Shock 2: 'Using the same team definitely made things quicker this time around'",
+      "url": "https://www.pcgamer.com/games/sim/thief-the-dark-project-remastered-benefited-hugely-from-nightdives-previous-work-on-system-shock-2-using-the-same-team-definitely-made-things-quicker-this-time-around/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-06T15:04:07Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Not all puzzle games have to be mind-bending migraines, some can just be straightforward fun like Woodo",
+      "url": "https://www.pcgamer.com/games/puzzle/not-all-puzzle-games-have-to-be-mind-bending-migraines-some-can-just-be-straightforward-fun-like-woodo/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-06T15:00:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Tabletop Simulator creator declares the game uses 'zero AI assets', after its massive 2.0 update arouses suspicion from the community",
+      "url": "https://www.pcgamer.com/gaming-industry/game-development/tabletop-simulator-creator-declares-the-game-uses-zero-ai-assets-after-its-massive-2-0-update-arouses-suspicion-from-the-community/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-06T13:03:57Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Rockstar's past is key to understanding GTA 6's present: its message on America is more clear than ever",
+      "url": "https://www.eurogamer.net/rockstars-past-gta-6-present-message-on-america",
+      "source": "Eurogamer",
+      "published_at": "2026-12-06T12:14:50Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Delving through databases has never been as fascinating as in TR-49, Inkle's evocative codebreaking puzzler",
+      "url": "https://www.rockpapershotgun.com/delving-through-databases-has-never-been-as-fascinating-as-in-tr-49-inkles-evocative-codebreaking-puzzler",
+      "source": "Rock Paper Shotgun",
+      "published_at": "2026-12-06T12:00:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Widow's Bay actor Stephen Root says he recorded 15,000 lines of incidental dialogue for Grand Theft Auto 6's Brian: 'It's lots and lots of different scenarios'",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/widows-bay-actor-stephen-root-says-he-recorded-15-000-lines-of-incidental-dialogue-for-grand-theft-auto-6s-brian-its-lots-and-lots-of-different-scenarios/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-06T11:39:09Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "The Sunday Papers",
+      "url": "https://www.rockpapershotgun.com/the-sunday-papers-839",
+      "source": "Rock Paper Shotgun",
+      "published_at": "2026-12-06T10:00:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
     {
       "title": "Stardew Valley players are theorizing next year's 1.7 update will expand the soulless corporate JojaMart route",
       "url": "https://www.pcgamer.com/games/life-sim/stardew-valley-players-are-theorizing-next-years-1-7-update-will-expand-the-soulless-corporate-jojamart-route/",
@@ -462,113 +561,6 @@
       "url": "https://www.pcgamer.com/games/adventure/dispatch-season-2-is-in-development-and-your-choices-from-season-1-will-matter/",
       "source": "PC Gamer",
       "published_at": "2026-12-04T10:58:49Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Enjoy the Holidays in GTA Online with a Free Maibatsu MonstroCiti",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567577386",
-      "source": "Steam \u00b7 GTA V Legacy",
-      "published_at": "2026-12-04T10:40:48Z",
-      "games": [
-        "gta-v-legacy"
-      ],
-      "kind": "announcement",
-      "highlight": false
-    },
-    {
-      "title": "Enjoy the Holidays in GTA Online with a Free Maibatsu MonstroCiti",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567577383",
-      "source": "Steam \u00b7 GTA V Enhanced",
-      "published_at": "2026-12-04T10:40:19Z",
-      "games": [
-        "gta-v-enhanced"
-      ],
-      "kind": "announcement",
-      "highlight": false
-    },
-    {
-      "title": "Gaggles of Geralts can grapple in a PvP arena thanks to The Witcher 3 multiplayer mod's latest update, which also syncs quests for co-op parties",
-      "url": "https://www.rockpapershotgun.com/gaggles-of-geralts-can-grapple-in-a-pvp-arena-thanks-to-the-witcher-3-multiplayer-mods-latest-update-which-also-syncs-quests-for-co-op-parties",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-12-04T10:34:20Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Baldur's Gate 3 dev says there are so many choices in its new game, Divinity, it makes the 2023 RPG seem \"linear\" by comparison",
-      "url": "https://www.eurogamer.net/divinity-baldurs-gate-3-choices-linear",
-      "source": "Eurogamer",
-      "published_at": "2026-12-04T10:19:20Z",
-      "games": [
-        "baldurs-gate-3"
-      ],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Dispatch Season 2 officially confirmed, and yes, your choices from the first game will affect what happens in the new story",
-      "url": "https://www.eurogamer.net/dispatch-season-2-announced-aaron-paul-adhoc",
-      "source": "Eurogamer",
-      "published_at": "2026-12-04T10:14:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "How to get the Gallivanter Baller ST-D in GTA 6",
-      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-gallivanter-baller-std-location/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-04T05:24:23Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "All active Petit Planet codes for December 2026 at launch",
-      "url": "https://www.pcgamer.com/games/life-sim/petit-planet-codes/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-04T04:38:58Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "How to get the Ascot Paragon in GTA 6",
-      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-ascot-paragon-location/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-04T04:09:36Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Sen. Kennedy slams Jensen Huang over affair: 'Do you think Elvis is still alive?'",
-      "url": "https://www.pcgamer.com/software/ai/sen-kennedy-slams-jensen-huang-over-affair-do-you-think-elvis-is-still-alive/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-04T01:50:30Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Palworld: Side by Side Arrives December 15!",
-      "url": "https://store.steampowered.com/news/app/1623730/view/1851095567575831",
-      "source": "Steam \u00b7 Palworld",
-      "published_at": "2026-12-04T01:00:27Z",
-      "games": [
-        "palworld"
-      ],
-      "kind": "announcement",
-      "highlight": false
-    },
-    {
-      "title": "While issuing takedowns against thousands of unofficial GTA 6 port projects online, Take-Two casually confirmed its own 'commercial release' of GTA 6 on PC",
-      "url": "https://www.pcgamer.com/games/grand-theft-auto/while-issuing-takedowns-against-thousands-of-unofficial-gta-6-port-projects-online-take-two-casually-confirmed-its-own-commercial-release-of-gta-6-on-pc/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-03T23:18:34Z",
       "games": [],
       "kind": "news",
       "highlight": false
