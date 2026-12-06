@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T18:06:19Z",
+  "generated_at": "2026-12-06T20:06:45Z",
   "sources": [
     {
       "name": "PC Gamer",
@@ -21,6 +21,42 @@
     }
   ],
   "items": [
+    {
+      "title": "GTA 6 gave Steam a weaker November than the previous year for the first time ever and 83% of new Steam games failed to crack 10 concurrent players, but it's still on track for a record-breaking 2026",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-gave-steam-a-weaker-november-than-the-previous-year-for-the-first-time-ever-and-83-percent-of-new-steam-games-failed-to-crack-10-concurrent-players-but-its-still-on-track-for-a-record-breaking-2026/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-06T19:39:10Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "PlayerUnknown Productions are seemingly no more, having filed for bankruptcy mere months after ending development on Prologue: Go Wayback",
+      "url": "https://www.rockpapershotgun.com/playerunknown-productions-are-seemingly-no-more-having-filed-for-bankruptcy-mere-months-after-ending-development-on-prologue-go-wayback",
+      "source": "Rock Paper Shotgun",
+      "published_at": "2026-12-06T18:53:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Modder breaks into GTA 6's zombie minigame as Jason & Lucia to discover shockingly detailed city",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/modder-breaks-into-gta-6s-zombie-minigame-as-jason-and-lucia-to-discover-shockingly-detailed-city/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-06T18:27:58Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Forager: Kingdoms is an incremental city-building take on the survival idle original that has echoes of Farmville, of all games",
+      "url": "https://www.rockpapershotgun.com/forager-kingdoms-is-an-incremental-city-building-take-on-the-survival-idle-original-that-has-echoes-of-farmville-of-all-games",
+      "source": "Rock Paper Shotgun",
+      "published_at": "2026-12-06T18:10:30Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
     {
       "title": "What's your go-to cosy gaming soundtrack for the winter months?",
       "url": "https://www.pcgamer.com/games/whats-your-go-to-cosy-gaming-soundtrack-for-the-winter-months/",
@@ -525,42 +561,6 @@
       "url": "https://www.eurogamer.net/uk-government-loot-boxes-report",
       "source": "Eurogamer",
       "published_at": "2026-12-04T12:03:50Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Deltarune: Chapter 5 delivers a final goofy misadventure before its endgame, and it's well worth the jaunt",
-      "url": "https://www.rockpapershotgun.com/deltarune-chapter-5-delivers-a-final-goofy-misadventure-before-its-endgame-and-its-well-worth-the-jaunt",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-12-04T12:00:30Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Google, Microsoft, Anthropic and OpenAI join the NSA in push for even more advanced encryption 'as soon as possible'",
-      "url": "https://www.pcgamer.com/software/security/google-microsoft-anthropic-and-openai-join-the-nsa-in-push-for-even-more-advanced-encryption-as-soon-as-possible/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-04T11:26:44Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Resident Evil Requiem producer confirms that 'development is proceeding smoothly' for its upcoming mystery DLC",
-      "url": "https://www.pcgamer.com/games/resident-evil/resident-evil-requiem-producer-confirms-that-development-is-proceeding-smoothly-for-its-upcoming-mystery-dlc/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-04T11:05:20Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Dispatch season 2 is in development, and 'your choices from Season 1' will matter",
-      "url": "https://www.pcgamer.com/games/adventure/dispatch-season-2-is-in-development-and-your-choices-from-season-1-will-matter/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-04T10:58:49Z",
       "games": [],
       "kind": "news",
       "highlight": false
