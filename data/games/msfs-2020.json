@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T07:07:15Z",
+  "generated_at": "2026-12-07T21:57:47Z",
   "game": {
     "slug": "msfs-2020",
     "name": "Microsoft Flight Simulator (2020)",
@@ -16,10 +16,17 @@
         "https://forums.flightsimulator.com/t/release-notes-microsoft-flight-simulator-2020-sim-update-16-1-1-39-12-0/758903 (release date March 2, 2026; stability fixes incl. a SimConnect crash fix)",
         "https://api.steamcmd.net/v1/info/1250410 (public build 21580682, updated 2026-03-02T18:00:47Z)"
       ],
-      "steam_build": "21580682"
+      "steam_build": "26825002",
+      "unannounced_update": {
+        "version": null,
+        "label": "Unannounced update 2026-12-07",
+        "published_at": "2026-12-07T21:44:23Z",
+        "buildid": "26825002",
+        "source": "Steam public branch (api.steamcmd.net / PICS)"
+      }
     }
   },
-  "verdict": "Likely safe",
+  "verdict": "Just patched, wait",
   "disclaimer": "Statuses are inferred from public release data (Steam news, GitHub, Thunderstore, Mojang/Fabric/Forge/NeoForge/Modrinth APIs). They are not guarantees \u2014 verify on each project's page before updating.",
   "frameworks": [
     {
@@ -31,9 +38,9 @@
       "repo": "flybywiresim/aircraft",
       "tracked": true,
       "sensitive": true,
-      "status": "Likely safe",
+      "status": "Just patched, wait",
       "base_status": "Likely OK",
-      "reason": "Latest release is newer than patch Sim Update 16.1, but notes do not explicitly mention that version.",
+      "reason": "Latest release is newer than patch Sim Update 16.1, but notes do not explicitly mention that version. Steam's public build changed on 2026-12-07 (build 26825002) with no announcement, and this tool hasn't released since; wait for confirmation.",
       "breakage_reports": [],
       "official": null,
       "release_tag": "v2020.15.0",
@@ -53,9 +60,9 @@
       "repo": null,
       "tracked": true,
       "sensitive": true,
-      "status": "Likely safe",
+      "status": "Just patched, wait",
       "base_status": "Likely OK",
-      "reason": "Latest release is newer than patch Sim Update 16.1, but notes do not explicitly mention that version.",
+      "reason": "Latest release is newer than patch Sim Update 16.1, but notes do not explicitly mention that version. Steam's public build changed on 2026-12-07 (build 26825002) with no announcement, and this tool hasn't released since; wait for confirmation.",
       "breakage_reports": [],
       "official": null,
       "release_tag": "7.5.10",
@@ -75,9 +82,9 @@
       "repo": "MobiFlight/MobiFlight-Connector",
       "tracked": true,
       "sensitive": true,
-      "status": "Likely safe",
+      "status": "Just patched, wait",
       "base_status": "Likely OK",
-      "reason": "Latest release is newer than patch Sim Update 16.1, but notes do not explicitly mention that version.",
+      "reason": "Latest release is newer than patch Sim Update 16.1, but notes do not explicitly mention that version. Steam's public build changed on 2026-12-07 (build 26825002) with no announcement, and this tool hasn't released since; wait for confirmation.",
       "breakage_reports": [],
       "official": null,
       "release_tag": "11.4.2-signed",
@@ -116,7 +123,14 @@
         "https://forums.flightsimulator.com/t/release-notes-microsoft-flight-simulator-2020-sim-update-16-1-1-39-12-0/758903 (release date March 2, 2026; stability fixes incl. a SimConnect crash fix)",
         "https://api.steamcmd.net/v1/info/1250410 (public build 21580682, updated 2026-03-02T18:00:47Z)"
       ],
-      "steam_build": "21580682",
+      "steam_build": "26825002",
+      "unannounced_update": {
+        "version": null,
+        "label": "Unannounced update 2026-12-07",
+        "published_at": "2026-12-07T21:44:23Z",
+        "buildid": "26825002",
+        "source": "Steam public branch (api.steamcmd.net / PICS)"
+      },
       "frameworks": [
         {
           "id": "fbw-a32nx",
@@ -460,6 +474,31 @@
           "short": "MobiFlight",
           "status": "Likely safe",
           "release_tag": "11.3.1"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-07T21:57:47Z",
+      "patch": "Sim Update 16.1",
+      "patch_key": "16.1",
+      "patch_published_at": "2026-03-02T18:00:47Z",
+      "patch_url": "https://forums.flightsimulator.com/t/release-notes-microsoft-flight-simulator-2020-sim-update-16-1-1-39-12-0/758903",
+      "verdict": "Just patched, wait",
+      "frameworks": [
+        {
+          "short": "FBW A32NX",
+          "status": "Just patched, wait",
+          "release_tag": "v2020.15.0"
+        },
+        {
+          "short": "FSUIPC7",
+          "status": "Just patched, wait",
+          "release_tag": "7.5.10"
+        },
+        {
+          "short": "MobiFlight",
+          "status": "Just patched, wait",
+          "release_tag": "11.4.2-signed"
         }
       ]
     }
