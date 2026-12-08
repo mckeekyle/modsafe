@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T14:58:11Z",
+  "generated_at": "2026-12-08T15:58:13Z",
   "game": {
     "slug": "terraria",
     "name": "Terraria",
@@ -21,7 +21,7 @@
       }
     }
   },
-  "verdict": "Just patched, wait",
+  "verdict": "Likely safe",
   "disclaimer": "Statuses are inferred from public release data (Steam news, GitHub, Thunderstore, Mojang/Fabric/Forge/NeoForge/Modrinth APIs). They are not guarantees \u2014 verify on each project's page before updating.",
   "frameworks": [
     {
@@ -33,9 +33,9 @@
       "repo": "tModLoader/tModLoader",
       "tracked": true,
       "sensitive": true,
-      "status": "Just patched, wait",
+      "status": "Likely safe",
       "base_status": "Likely OK",
-      "reason": "Latest release is newer than patch 1.4.6, but notes do not explicitly mention that version. Steam's public build changed on 2026-12-01 (build 27049944) with no announcement, and this tool hasn't released since; wait for confirmation.",
+      "reason": "Latest release is newer than patch 1.4.6, but notes do not explicitly mention that version. Note: Steam's public build changed on 2026-12-01 (build 27049944) without an announcement; this status reflects the last announced patch, so recheck if you hit problems.",
       "breakage_reports": [],
       "official": null,
       "release_tag": "v2026.10.3.1",
@@ -297,6 +297,21 @@
         {
           "short": "tModLoader",
           "status": "Just patched, wait",
+          "release_tag": "v2026.10.3.1"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-08T15:58:13Z",
+      "patch": "1.4.6",
+      "patch_key": "1.4.6",
+      "patch_published_at": "2026-11-24T15:14:44Z",
+      "patch_url": "https://store.steampowered.com/news/app/105600/view/1849827110446549",
+      "verdict": "Likely safe",
+      "frameworks": [
+        {
+          "short": "tModLoader",
+          "status": "Likely safe",
           "release_tag": "v2026.10.3.1"
         }
       ]
