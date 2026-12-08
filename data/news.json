@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T17:56:52Z",
+  "generated_at": "2026-12-08T23:40:43Z",
   "sources": [
     {
       "name": "PC Gamer",
@@ -21,6 +21,105 @@
     }
   ],
   "items": [
+    {
+      "title": "Fresh from a Star Trek crossover, Magic: The Gathering announces multiple Star Wars sets are coming",
+      "url": "https://www.pcgamer.com/games/card-games/fresh-from-a-star-trek-crossover-magic-the-gathering-announces-multiple-star-wars-sets-are-coming/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-08T23:02:17Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Teardown takes a hard right away from being a heist sim with its new Rally mode update that adds in appropriately destructible racing",
+      "url": "https://www.rockpapershotgun.com/teardown-takes-a-hard-right-away-from-being-a-heist-sim-with-its-new-rally-mode-update-that-adds-in-appropriately-destructible-racing",
+      "source": "Rock Paper Shotgun",
+      "published_at": "2026-12-08T22:55:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "5 months after it was cut loose by Xbox, Compulsion Games gets some good news: 'South of Midnight is coming to TV!'",
+      "url": "https://www.pcgamer.com/movies-tv/5-months-after-it-was-cut-loose-by-xbox-compulsion-games-gets-some-good-news-south-of-midnight-is-coming-to-tv/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-08T22:33:13Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Bungie's head of product says frustration over Destiny's fate is 'justified'",
+      "url": "https://www.pcgamer.com/games/fps/bungies-head-of-product-says-frustration-over-destinys-fate-is-justified/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-08T22:19:30Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Path of Exile 2's 1.0 patch notes are 36,000 words long: Here's what you need to know before launch",
+      "url": "https://www.pcgamer.com/games/rpg/path-of-exile-2s-1-0-patch-notes-are-36-000-words-long-heres-what-you-need-to-know-before-launch/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-08T21:46:07Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Guns of Eschaton, the occultic Western Soulslike FPS from the late art director of Half-Life 2 and Dishonored, is out now",
+      "url": "https://www.rockpapershotgun.com/guns-of-eschaton-the-occultic-western-soulslike-fps-from-the-late-art-director-of-half-life-2-and-dishonored-is-out-now",
+      "source": "Rock Paper Shotgun",
+      "published_at": "2026-12-08T21:40:10Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Amazon's Fallout reality show is going full Traitors, but in a Vault",
+      "url": "https://www.pcgamer.com/movies-tv/amazons-fallout-reality-show-is-going-full-traitors-but-in-a-vault/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-08T19:53:42Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Following Crusader King 3's AI controversy, devs of several other Paradox games like Stellaris, Victoria 3 and Afterworld detail how and why they're using it",
+      "url": "https://www.rockpapershotgun.com/following-crusader-king-3s-ai-controversy-devs-of-several-other-paradox-games-like-stellaris-victoria-3-and-afterworld-detail-how-and-why-theyre-using-it",
+      "source": "Rock Paper Shotgun",
+      "published_at": "2026-12-08T19:11:30Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Back 4 Blood 2 leaked by SteamDB beta test listing",
+      "url": "https://www.pcgamer.com/games/fps/back-4-blood-2-leaked-by-steamdb-beta-test-listing/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-08T18:40:38Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Valve disables Portal 2's 'Find a Friend' matchmaking, and it sure looks like a newly-discovered Source engine exploit is to blame",
+      "url": "https://www.pcgamer.com/games/puzzle/valve-disables-portal-2s-find-a-friend-matchmaking-and-it-sure-looks-like-a-newly-discovered-source-engine-exploit-is-to-blame/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-08T18:37:04Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "\"I don't think Telltale management believed\": How The Wolf Among Us survived false starts, sceptical execs and workplace \"madness\"",
+      "url": "https://www.rockpapershotgun.com/i-dont-think-telltale-management-believed-how-the-wolf-among-us-survived-false-starts-sceptical-execs-and-workplace-madness",
+      "source": "Rock Paper Shotgun",
+      "published_at": "2026-12-08T18:00:10Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
     {
       "title": "RuneScape: Dragonwilds' first big update lets you live out your elven roleplay dreams with some new cosmetics and a snazzy lyre",
       "url": "https://www.rockpapershotgun.com/runescape-dragonwilds-first-big-update-lets-you-live-out-your-elven-roleplay-dreams-with-some-new-cosmetics-and-a-snazzy-lyre",
@@ -469,105 +568,6 @@
       "games": [
         "skyrim-se"
       ],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "This week in PC games: sail Silksong's Sea of Sorrow, play a plant in Caves of Qud: Diaspora, and sharpshoot with six hands in Guns of Eschaton",
-      "url": "https://www.rockpapershotgun.com/this-week-in-pc-games-sail-silksongs-sea-of-sorrow-play-a-plant-in-caves-of-qud-diaspora-and-sharpshoot-with-six-hands-in-guns-of-eschaton",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-12-07T13:05:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Maono PD200W review",
-      "url": "https://www.pcgamer.com/hardware/microphones/maono-pd200w-review/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-07T12:45:58Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Tearing down Virtue and a Sledgehammer's dystopia is neither big nor clever, but it sure makes me feel better",
-      "url": "https://www.rockpapershotgun.com/tearing-down-virtue-and-a-sledgehammers-dystopia-is-neither-big-nor-clever-but-it-sure-makes-me-feel-better",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-12-07T12:01:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "WoW: Forever has bugged talents that can be accessed via chat commands, because they're just tucked away 10,000 pixels off-screen",
-      "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-has-removed-bugged-talents-that-can-be-accessed-via-chat-commands-because-theyre-just-tucked-away-10-000-pixels-off-screen/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-07T12:00:06Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "PlayStation 5 console stock is seemingly so low that Sony is currently taking pre-orders on refurbished consoles",
-      "url": "https://www.eurogamer.net/playstation-5-refurbished-pre-orders-sony-direct-store",
-      "source": "Eurogamer",
-      "published_at": "2026-12-07T11:38:50Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Bethesda flies terminally ill Elder Scrolls fan to play in-development version of The Elder Scrolls 6: Sentinel",
-      "url": "https://www.eurogamer.net/bethesda-terminally-ill-fan-tes-6-elder-scrolls-sentinel",
-      "source": "Eurogamer",
-      "published_at": "2026-12-07T11:24:50Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "No, the next Mortal Kombat game isn't another reboot, confirms NetherRealm boss Ed Boon",
-      "url": "https://www.eurogamer.net/next-mortal-kombat-game-netherrealm-ed-boon-not-a-reboot",
-      "source": "Eurogamer",
-      "published_at": "2026-12-07T11:23:30Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Fire Emblem: Fortune's Weave gets its second bit of Expansion Pass content - and a free update which lets you play as a classic series character - next week",
-      "url": "https://www.eurogamer.net/fortunes-weave-wave-2-dlc-free-update-anna",
-      "source": "Eurogamer",
-      "published_at": "2026-12-07T11:22:20Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Star Wars Galactic Racer's first major update, Speed Legends, adds two new podracers Sebulba merked in episode one and private multiplayer lobbies",
-      "url": "https://www.rockpapershotgun.com/star-wars-galactic-racers-first-major-update-speed-legends-adds-two-new-podracers-sebulba-merked-in-episode-one-and-private-multiplayer-lobbies",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-12-07T10:08:30Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "GTA 6 already has snow, modders discover, sparking even more speculation there's a festive holiday event waiting to happen",
-      "url": "https://www.eurogamer.net/grand-theft-auto-6-snow-weather-tech-modder",
-      "source": "Eurogamer",
-      "published_at": "2026-12-07T09:21:20Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Co-op card game Arkham Horror is getting a digital edition that 'fully implements the award-winning tabletop game, card for card and ruling for ruling'",
-      "url": "https://www.pcgamer.com/games/card-games/co-op-card-game-arkham-horror-is-getting-a-digital-edition-that-fully-implements-the-award-winning-tabletop-game-card-for-card-and-ruling-for-ruling/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-07T01:41:42Z",
-      "games": [],
       "kind": "news",
       "highlight": false
     }

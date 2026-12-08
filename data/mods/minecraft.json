@@ -67,7 +67,7 @@
       ],
       "modrinth_slug": "iris",
       "framework_id": "iris",
-      "last_updated": "2026-12-05"
+      "last_updated": "2026-12-08"
     },
     {
       "id": "ferrite-core",
@@ -94,7 +94,7 @@
         "fabric-api"
       ],
       "modrinth_slug": "entityculling",
-      "last_updated": "2026-11-22"
+      "last_updated": "2026-12-08"
     },
     {
       "id": "dynamic-fps",
