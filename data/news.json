@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T07:07:56Z",
+  "generated_at": "2026-12-08T01:38:01Z",
   "sources": [
     {
       "name": "PC Gamer",
@@ -21,6 +21,269 @@
     }
   ],
   "items": [
+    {
+      "title": "Someone hid an anti-AI message in Rayman Legends Retold: 'You will never reach the same level of love, soul, and passion in your game'",
+      "url": "https://www.pcgamer.com/software/ai/someone-hid-an-anti-ai-message-in-rayman-legends-retold-you-will-never-reach-the-same-level-of-love-soul-and-passion-in-your-game/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-08T00:39:07Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "How to get the Buckingham Windsor Drop in GTA 6",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-buckingham-windsor-drop-location/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-07T23:37:10Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "How to get the Pfister Growler in GTA 6",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-pfister-growler-location/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-07T22:47:19Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "BlizzCon won't be back until November 2028",
+      "url": "https://www.pcgamer.com/games/blizzcon-wont-be-back-until-november-2028/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-07T22:20:34Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "The War Thunder forum, home to so many fun, informative leaks of classified military intelligence, is closing at the end of the year",
+      "url": "https://www.pcgamer.com/games/sim/the-war-thunder-forum-home-to-so-many-fun-informative-leaks-of-classified-military-intelligence-is-closing-at-the-end-of-the-year/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-07T22:07:11Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Overwatch confirms a collaboration with Bethesda's Fallout series, right in time for the shooter's new robot detective hero",
+      "url": "https://www.eurogamer.net/overwatch-bethesda-fallout-collaboration",
+      "source": "Eurogamer",
+      "published_at": "2026-12-07T20:18:10Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Halo co-creator and 'Father of Master Chief' Marcus Lehto is interested in talking to Activision's new studio",
+      "url": "https://www.eurogamer.net/halo-creator-master-chief-activision-new-studio",
+      "source": "Eurogamer",
+      "published_at": "2026-12-07T19:31:30Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Iron Man AI disclosure returns to Steam after a mysterious disappearance, still says only that it 'may have' used generative AI",
+      "url": "https://www.pcgamer.com/software/ai/ea-says-its-iron-man-game-may-have-used-generative-ai-and-im-pretty-sure-that-means-it-did/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-07T19:04:57Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "'You want to show off maps that even NewDark struggles with': Thief: The Tarnished Mirror almost went old-school, but the devs wanted to show what the remaster could do",
+      "url": "https://www.pcgamer.com/games/sim/you-want-to-show-off-maps-that-even-newdark-struggles-with-thief-the-tarnished-mirror-almost-went-old-school-but-the-devs-wanted-to-show-what-the-remaster-could-do/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-07T19:01:15Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Inside accessory creep: How hardware makers' dreams of \"owning the desk\" produced heaps of peculiar PC kit",
+      "url": "https://www.rockpapershotgun.com/inside-accessory-creep-how-hardware-makers-dreams-of-owning-the-desk-produced-heaps-of-peculiar-pc-kit",
+      "source": "Rock Paper Shotgun",
+      "published_at": "2026-12-07T18:30:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "No BlizzCon in 2027, Blizzard reveals, presumably because it announced Diablo 5 and StarCraft and everything else this year",
+      "url": "https://www.eurogamer.net/no-blizzcon-in-2027-but-2028-dates-announced-blizzard",
+      "source": "Eurogamer",
+      "published_at": "2026-12-07T18:00:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Gen-AI \"may have been used\" in EA's Iron Man, the game's confusing Steam disclosure says",
+      "url": "https://www.eurogamer.net/gen-ai-may-have-been-used-ea-iron-man",
+      "source": "Eurogamer",
+      "published_at": "2026-12-07T17:57:40Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Windows will finally point the finger at which app's getting in the way of your dead folder deleting frenzy",
+      "url": "https://www.pcgamer.com/hardware/windows-will-finally-point-the-finger-at-which-apps-getting-in-the-way-of-your-dead-folder-deleting-frenzy/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-07T17:31:37Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "UK government ask for input on how they \"can best support\" game devs, \"including small and independent studios\", as part of freshly launched inquiry",
+      "url": "https://www.rockpapershotgun.com/uk-government-ask-for-input-on-how-they-can-best-support-game-devs-including-small-and-independent-studios-as-part-of-freshly-launched-inquiry",
+      "source": "Rock Paper Shotgun",
+      "published_at": "2026-12-07T17:30:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Intel 13th Gen and 14th Gen CPUs confirmed to have yet more issues, this time thankfully not of the chip-killing variety",
+      "url": "https://www.pcgamer.com/hardware/processors/intel-13th-gen-and-14th-gen-cpus-confirmed-to-have-yet-more-issues-this-time-thankfully-not-of-the-chip-killing-variety/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-07T17:16:56Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Guns Of Eschaton review: A game world whose systems keep stacking, and whose intrigue keeps growing",
+      "url": "https://www.pcgamer.com/games/fps/guns-of-eschaton-review/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-07T16:49:29Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Hell Let Loose: Vietnam gets a 2.0 update with new guns, a new map and new weather to make its large-scale warfare harder than ever before",
+      "url": "https://www.pcgamer.com/games/fps/hell-let-loose-vietnam-gets-a-2-0-update-with-new-guns-a-new-map-and-new-weather-to-make-its-large-scale-warfare-harder-than-ever-before/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-07T16:08:29Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "TSMC's CEO publicly roasts equipment suppliers over chip shortage: 'We have invited all our equipment vendors to come here because they did not give us enough tools. That's why we cannot create enough wafers'",
+      "url": "https://www.pcgamer.com/hardware/tsmcs-ceo-publicly-roasts-equipment-suppliers-over-chip-shortage-we-have-invited-all-our-equipment-vendors-to-come-here-because-they-did-not-give-us-enough-tools-thats-why-we-cannot-create-enough-wafers/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-07T15:42:45Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Skyrim mod Sjolthryn adds a Morrowindy new island to Solstheim and tasks you with unpicking the mysterious fate of a missing House Redoran expedition",
+      "url": "https://www.rockpapershotgun.com/skyrim-mod-sjolthryn-adds-a-morrowindy-new-island-to-solstheim-and-tasks-you-with-unpicking-the-mysterious-fate-of-a-missing-house-redoran-expedition",
+      "source": "Rock Paper Shotgun",
+      "published_at": "2026-12-07T13:30:00Z",
+      "games": [
+        "skyrim-se"
+      ],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "This week in PC games: sail Silksong's Sea of Sorrow, play a plant in Caves of Qud: Diaspora, and sharpshoot with six hands in Guns of Eschaton",
+      "url": "https://www.rockpapershotgun.com/this-week-in-pc-games-sail-silksongs-sea-of-sorrow-play-a-plant-in-caves-of-qud-diaspora-and-sharpshoot-with-six-hands-in-guns-of-eschaton",
+      "source": "Rock Paper Shotgun",
+      "published_at": "2026-12-07T13:05:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Maono PD200W review",
+      "url": "https://www.pcgamer.com/hardware/microphones/maono-pd200w-review/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-07T12:45:58Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Tearing down Virtue and a Sledgehammer's dystopia is neither big nor clever, but it sure makes me feel better",
+      "url": "https://www.rockpapershotgun.com/tearing-down-virtue-and-a-sledgehammers-dystopia-is-neither-big-nor-clever-but-it-sure-makes-me-feel-better",
+      "source": "Rock Paper Shotgun",
+      "published_at": "2026-12-07T12:01:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "WoW: Forever has bugged talents that can be accessed via chat commands, because they're just tucked away 10,000 pixels off-screen",
+      "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-has-removed-bugged-talents-that-can-be-accessed-via-chat-commands-because-theyre-just-tucked-away-10-000-pixels-off-screen/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-07T12:00:06Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "PlayStation 5 console stock is seemingly so low that Sony is currently taking pre-orders on refurbished consoles",
+      "url": "https://www.eurogamer.net/playstation-5-refurbished-pre-orders-sony-direct-store",
+      "source": "Eurogamer",
+      "published_at": "2026-12-07T11:38:50Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Bethesda flies terminally ill Elder Scrolls fan to play in-development version of The Elder Scrolls 6: Sentinel",
+      "url": "https://www.eurogamer.net/bethesda-terminally-ill-fan-tes-6-elder-scrolls-sentinel",
+      "source": "Eurogamer",
+      "published_at": "2026-12-07T11:24:50Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "No, the next Mortal Kombat game isn't another reboot, confirms NetherRealm boss Ed Boon",
+      "url": "https://www.eurogamer.net/next-mortal-kombat-game-netherrealm-ed-boon-not-a-reboot",
+      "source": "Eurogamer",
+      "published_at": "2026-12-07T11:23:30Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Fire Emblem: Fortune's Weave gets its second bit of Expansion Pass content - and a free update which lets you play as a classic series character - next week",
+      "url": "https://www.eurogamer.net/fortunes-weave-wave-2-dlc-free-update-anna",
+      "source": "Eurogamer",
+      "published_at": "2026-12-07T11:22:20Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Star Wars Galactic Racer's first major update, Speed Legends, adds two new podracers Sebulba merked in episode one and private multiplayer lobbies",
+      "url": "https://www.rockpapershotgun.com/star-wars-galactic-racers-first-major-update-speed-legends-adds-two-new-podracers-sebulba-merked-in-episode-one-and-private-multiplayer-lobbies",
+      "source": "Rock Paper Shotgun",
+      "published_at": "2026-12-07T10:08:30Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "GTA 6 already has snow, modders discover, sparking even more speculation there's a festive holiday event waiting to happen",
+      "url": "https://www.eurogamer.net/grand-theft-auto-6-snow-weather-tech-modder",
+      "source": "Eurogamer",
+      "published_at": "2026-12-07T09:21:20Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
     {
       "title": "Co-op card game Arkham Horror is getting a digital edition that 'fully implements the award-winning tabletop game, card for card and ruling for ruling'",
       "url": "https://www.pcgamer.com/games/card-games/co-op-card-game-arkham-horror-is-getting-a-digital-edition-that-fully-implements-the-award-winning-tabletop-game-card-for-card-and-ruling-for-ruling/",
@@ -298,269 +561,6 @@
       "url": "https://www.pcgamer.com/games/strategy/crusader-kings-3-game-director-admits-to-using-ai-in-writing-its-latest-dlc-but-claims-the-bigger-problem-is-he-didnt-let-anyone-check-the-results-a-portion-of-the-events-have-writing-that-is-significantly-below-our-quality-standards/",
       "source": "PC Gamer",
       "published_at": "2026-12-05T12:39:45Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Thousand Hells is this year's most charming storyteller, with a bottomless bag of twists",
-      "url": "https://www.rockpapershotgun.com/thousand-hells-is-this-years-most-charming-storyteller-with-a-bottomless-bag-of-twists",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-12-05T12:00:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "From Umurangi Generation to Penguin Colony: the small indigenous developer tackling the world's biggest issues",
-      "url": "https://www.eurogamer.net/umurangi-generation-penguin-colony-origame-digital-interview",
-      "source": "Eurogamer",
-      "published_at": "2026-12-05T11:40:40Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "v0.4.8 Open Beta",
-      "url": "https://store.steampowered.com/news/app/3164500/view/1851095567581356",
-      "source": "Steam \u00b7 Schedule I",
-      "published_at": "2026-12-05T11:20:10Z",
-      "games": [
-        "schedule-i"
-      ],
-      "kind": "announcement",
-      "highlight": false
-    },
-    {
-      "title": "What are we all playing this weekend?",
-      "url": "https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-411",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-12-05T09:00:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "What we've been playing - \"it was deliriously ridiculous in a way that reminded me sharply of TV series 24\"",
-      "url": "https://www.eurogamer.net/what-weve-been-playing-reminded-me-of-24",
-      "source": "Eurogamer",
-      "published_at": "2026-12-05T08:00:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "A new technology 'that will literally change your future' will be revealed at The Game Awards, says Geoff Keighley",
-      "url": "https://www.pcgamer.com/gaming-industry/events-conferences/a-new-technology-that-will-literally-change-your-future-will-be-revealed-at-the-game-awards-says-geoff-keighley/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-05T00:41:02Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Twitch's new CEO donated more than $160,000 to MAGA-aligned politicians and PACs over the past 4 years",
-      "url": "https://www.pcgamer.com/hardware/streaming/twitchs-new-ceo-donated-more-than-usd160-000-to-maga-aligned-politicians-and-pacs-over-the-past-4-years/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-04T23:38:18Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "PUBG creator's studio quietly filed for bankruptcy and ceased operations in August",
-      "url": "https://www.pcgamer.com/games/survival-crafting/pubg-creators-studio-quietly-filed-for-bankruptcy-and-ceased-operations-in-august/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-04T22:13:26Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Crusader Kings 3 game director admits he used AI to help write new scenes that \"did not meet our quality standards\"",
-      "url": "https://www.eurogamer.net/crusader-kings-3-director-ai-new-scenes",
-      "source": "Eurogamer",
-      "published_at": "2026-12-04T20:08:50Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "GTA 6 players manage to boundary break into the zombie minigame, and some fans reckon it looks a lot like Liberty City",
-      "url": "https://www.eurogamer.net/gta-6-liberty-city-zombie-minigame",
-      "source": "Eurogamer",
-      "published_at": "2026-12-04T19:12:30Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Darktide's design director was 'really scared' about adding a Meltagun, but it's now his 'favorite weapon we've ever made'",
-      "url": "https://www.pcgamer.com/games/fps/darktides-design-director-was-really-scared-about-adding-a-meltagun-but-its-now-his-favorite-weapon-weve-ever-made/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-04T19:00:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Darktide's new Sisters of Battle class can whip teammates to make them fight harder: 'This is lifted straight from the tabletop game'",
-      "url": "https://www.pcgamer.com/games/fps/darktides-new-sisters-of-battle-class-can-whip-teammates-to-make-them-fight-harder-this-is-lifted-straight-from-the-tabletop-game/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-04T19:00:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "North Shore is a 'skating exploration game' that blends the wonder of childhood with the gothic horror of 19th century Canadian winters",
-      "url": "https://www.pcgamer.com/games/action/north-shore-is-a-skating-exploration-game-that-blends-the-wonder-of-childhood-with-the-gothic-horror-of-19th-century-canadian-winters/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-04T18:34:37Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Dawn of War 4 has me hankering for a Warhammer 40K game as lop-sided as terrific boardgame Root",
-      "url": "https://www.rockpapershotgun.com/dawn-of-war-4-has-me-hankering-for-a-warhammer-40k-game-as-lop-sided-as-terrific-boardgame-root",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-12-04T18:00:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "A Marvel's Wolverine update expands the game's combat, adds permadeath, introduces a beefy boss rush trial, and much more",
-      "url": "https://www.eurogamer.net/marvels-wolverine-update-combat-permadeath-boss-rush",
-      "source": "Eurogamer",
-      "published_at": "2026-12-04T17:58:20Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "TriggerKey is an odd yet original way to make your mechanical keyboard faster",
-      "url": "https://www.pcgamer.com/hardware/gaming-keyboards/triggerkey-is-an-odd-yet-original-way-to-make-your-mechanical-keyboard-faster/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-04T17:29:48Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "This game about terraforming Mars in Windows 98 pleases my lizard brain like nothing else",
-      "url": "https://www.pcgamer.com/games/sim/this-game-about-terraforming-mars-in-windows-98-pleases-my-lizard-brain-like-nothing-else/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-04T17:22:08Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Invention that makes Lego PlayStation sets play actual PlayStation games reaches goal on Kickstarter",
-      "url": "https://www.eurogamer.net/play-games-on-lego-playstation-brickstation-kickstarter",
-      "source": "Eurogamer",
-      "published_at": "2026-12-04T16:57:40Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Alien Trilogy, the 90s shooter which handed you a gun, pointed at the Xenomorph and said good luck, is getting the Nightdive remaster treatment",
-      "url": "https://www.rockpapershotgun.com/alien-trilogy-the-90s-shooter-which-handed-you-a-gun-pointed-at-the-xenomorph-and-said-good-luck-is-getting-the-nightdive-remaster-treatment",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-12-04T16:53:10Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Two years after losing its developer and being indefinitely delayed, Prison Architect 2 resurfaces with a new release window - and yet another developer",
-      "url": "https://www.eurogamer.net/prison-architect-2-indefinite-delay-finally-release-date",
-      "source": "Eurogamer",
-      "published_at": "2026-12-04T16:26:50Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "AMD says neural rendering is in the works to match Nvidia\u2014and of backporting FSR, 'we did it for love'",
-      "url": "https://www.pcgamer.com/hardware/graphics-cards/amd-says-neural-rendering-is-in-the-works-to-match-nvidia-and-of-backporting-fsr-we-did-it-for-love/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-04T16:10:04Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "PUBG creator Brendan Greene's studio PlayerUnknown Productions has filed for bankruptcy",
-      "url": "https://www.eurogamer.net/brendan-greene-playerunknown-productions-brankruptcy",
-      "source": "Eurogamer",
-      "published_at": "2026-12-04T15:48:30Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "WoW: Forever's sweeping changes to health values are a massive shake-up to the entire game, despite being thrown into a random 'hotfix' on a Tuesday",
-      "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forevers-sweeping-changes-to-health-values-are-a-massive-shake-up-to-the-entire-game-despite-being-thrown-into-a-random-hotfix-on-a-tuesday/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-04T15:21:24Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Dispatch Season 2 is on the way, AdHoc confirm, and you will face the consequences of your actions in Season 1",
-      "url": "https://www.rockpapershotgun.com/dispatch-season-2-is-on-the-way-adhoc-confirm-and-you-will-face-the-consequences-of-your-actions-in-season-1",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-12-04T14:55:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "How a \"keen ear\" helped save Thief: The Dark Project Remastered from a potential copyright showdown with Silent Hill",
-      "url": "https://www.rockpapershotgun.com/how-a-keen-ear-helped-save-thief-the-dark-project-remastered-from-a-potential-copyright-showdown-with-silent-hill",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-12-04T14:21:40Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Dressmaker review",
-      "url": "https://www.eurogamer.net/dressmaker-review",
-      "source": "Eurogamer",
-      "published_at": "2026-12-04T14:12:10Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Guilty Gear Strive takes a leaf out of Street Fighter 6's book, reintroduces its own version of Capcom's controversial 'Modern Controls'",
-      "url": "https://www.eurogamer.net/guilty-gear-strive-modern-controls-nexus-simplified",
-      "source": "Eurogamer",
-      "published_at": "2026-12-04T13:07:40Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "No Man's Sky boss assures eager fans planet sim Light No Fire is still on the way, but the studio isn't showing \"anything new just yet\"",
-      "url": "https://www.eurogamer.net/no-mans-sky-light-no-fire-hello-games-sean-murray-its-coming",
-      "source": "Eurogamer",
-      "published_at": "2026-12-04T12:58:10Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Microsoft confirms some PCs aren't starting after the latest Windows update and gives a whole string of commands to get them working",
-      "url": "https://www.pcgamer.com/software/windows/microsoft-confirms-some-pcs-arent-starting-after-the-latest-windows-update-and-gives-a-whole-string-of-commands-to-get-them-working/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-04T12:53:18Z",
       "games": [],
       "kind": "news",
       "highlight": false
