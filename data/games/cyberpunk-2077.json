@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-08T01:35:22Z",
+  "generated_at": "2026-12-08T11:28:10Z",
   "game": {
     "slug": "cyberpunk-2077",
     "name": "Cyberpunk 2077",
     "steam_appid": 1091500,
     "latest_patch": {
-      "version": "2.5",
-      "label": "Patch 2.5",
-      "title": "Cyberpunk 2077's Edgerunners 2 Update (2.5) is out now!",
-      "published_at": "2026-10-22T10:06:54Z",
-      "published_unix": 1792663614,
-      "url": "https://store.steampowered.com/news/app/1091500/view/1847286114032016",
-      "steam_build": "26161058"
+      "version": "2.51",
+      "label": "Patch 2.51",
+      "title": "Patch 2.51 hits Cyberpunk 2077!",
+      "published_at": "2026-12-08T11:11:12Z",
+      "published_unix": 1796728272,
+      "url": "https://store.steampowered.com/news/app/1091500/view/1851095567590846",
+      "steam_build": "27201887"
     }
   },
-  "verdict": "Likely safe",
+  "verdict": "Just patched, wait",
   "disclaimer": "Statuses are inferred from public release data (Steam news, GitHub, Thunderstore, Mojang/Fabric/Forge/NeoForge/Modrinth APIs). They are not guarantees \u2014 verify on each project's page before updating.",
   "frameworks": [
     {
@@ -26,20 +26,18 @@
       "repo": "maximegmd/CyberEngineTweaks",
       "tracked": true,
       "sensitive": true,
-      "status": "Safe",
-      "base_status": "Updated for latest patch",
-      "reason": "Latest release is on/after patch Patch 2.5; an earlier post-patch release (v1.38.0) explicitly mentioned that version.",
+      "status": "Just patched, wait",
+      "base_status": "Unknown / check",
+      "reason": "Latest release predates patch Patch 2.51; compatibility is unverified \u2014 check the project page.",
       "breakage_reports": [],
       "official": null,
       "release_tag": "v1.38.1",
       "release_name": "v1.38.1",
       "release_published_at": "2026-10-26T01:28:51Z",
       "release_url": "https://github.com/maximegmd/CyberEngineTweaks/releases/tag/v1.38.1",
-      "mentions_patch": true,
-      "newer_than_patch": true,
-      "mention_releases": [
-        "v1.38.0"
-      ]
+      "mentions_patch": false,
+      "newer_than_patch": false,
+      "mention_releases": []
     },
     {
       "id": "red4ext",
@@ -50,20 +48,18 @@
       "repo": "WopsS/RED4ext",
       "tracked": true,
       "sensitive": true,
-      "status": "Safe",
-      "base_status": "Updated for latest patch",
-      "reason": "Latest release is on/after patch Patch 2.5; an earlier post-patch release (v1.31.0) explicitly mentioned that version.",
+      "status": "Just patched, wait",
+      "base_status": "Unknown / check",
+      "reason": "Latest release predates patch Patch 2.51; compatibility is unverified \u2014 check the project page.",
       "breakage_reports": [],
       "official": null,
       "release_tag": "v1.31.1",
       "release_name": "v1.31.1",
       "release_published_at": "2026-11-11T07:24:05Z",
       "release_url": "https://github.com/wopss/RED4ext/releases/tag/v1.31.1",
-      "mentions_patch": true,
-      "newer_than_patch": true,
-      "mention_releases": [
-        "v1.31.0"
-      ]
+      "mentions_patch": false,
+      "newer_than_patch": false,
+      "mention_releases": []
     },
     {
       "id": "redscript",
@@ -74,9 +70,9 @@
       "repo": "jac3km4/redscript",
       "tracked": true,
       "sensitive": true,
-      "status": "Likely safe",
-      "base_status": "Likely OK",
-      "reason": "Latest release is newer than patch Patch 2.5, but notes do not explicitly mention that version.",
+      "status": "Just patched, wait",
+      "base_status": "Unknown / check",
+      "reason": "Latest release predates patch Patch 2.51; compatibility is unverified \u2014 check the project page.",
       "breakage_reports": [],
       "official": null,
       "release_tag": "v1.0.5",
@@ -84,7 +80,7 @@
       "release_published_at": "2026-12-06T23:53:45Z",
       "release_url": "https://github.com/jac3km4/redscript/releases/tag/v1.0.5",
       "mentions_patch": false,
-      "newer_than_patch": true,
+      "newer_than_patch": false,
       "mention_releases": []
     },
     {
@@ -96,20 +92,18 @@
       "repo": "psiberx/cp2077-archive-xl",
       "tracked": true,
       "sensitive": true,
-      "status": "Safe",
-      "base_status": "Updated for latest patch",
-      "reason": "Latest release is on/after patch Patch 2.5; an earlier post-patch release (v1.28.0) explicitly mentioned that version.",
+      "status": "Just patched, wait",
+      "base_status": "Unknown / check",
+      "reason": "Latest release predates patch Patch 2.51; compatibility is unverified \u2014 check the project page.",
       "breakage_reports": [],
       "official": null,
       "release_tag": "v1.28.13",
       "release_name": "ArchiveXL 1.28.13",
       "release_published_at": "2026-11-25T20:44:30Z",
       "release_url": "https://github.com/psiberx/cp2077-archive-xl/releases/tag/v1.28.13",
-      "mentions_patch": true,
-      "newer_than_patch": true,
-      "mention_releases": [
-        "v1.28.0"
-      ]
+      "mentions_patch": false,
+      "newer_than_patch": false,
+      "mention_releases": []
     },
     {
       "id": "tweak-xl",
@@ -120,20 +114,18 @@
       "repo": "psiberx/cp2077-tweak-xl",
       "tracked": true,
       "sensitive": true,
-      "status": "Safe",
-      "base_status": "Updated for latest patch",
-      "reason": "Latest release is on/after patch Patch 2.5; an earlier post-patch release (v1.12.0) explicitly mentioned that version.",
+      "status": "Just patched, wait",
+      "base_status": "Unknown / check",
+      "reason": "Latest release predates patch Patch 2.51; compatibility is unverified \u2014 check the project page.",
       "breakage_reports": [],
       "official": null,
       "release_tag": "v1.12.2",
       "release_name": "TweakXL 1.12.2",
       "release_published_at": "2026-11-13T08:56:08Z",
       "release_url": "https://github.com/psiberx/cp2077-tweak-xl/releases/tag/v1.12.2",
-      "mentions_patch": true,
-      "newer_than_patch": true,
-      "mention_releases": [
-        "v1.12.0"
-      ]
+      "mentions_patch": false,
+      "newer_than_patch": false,
+      "mention_releases": []
     },
     {
       "id": "codeware",
@@ -144,23 +136,116 @@
       "repo": "psiberx/cp2077-codeware",
       "tracked": true,
       "sensitive": true,
-      "status": "Safe",
-      "base_status": "Updated for latest patch",
-      "reason": "Latest release is on/after patch Patch 2.5; an earlier post-patch release (v1.21.0) explicitly mentioned that version.",
+      "status": "Just patched, wait",
+      "base_status": "Unknown / check",
+      "reason": "Latest release predates patch Patch 2.51; compatibility is unverified \u2014 check the project page.",
       "breakage_reports": [],
       "official": null,
       "release_tag": "v1.21.6",
       "release_name": "Codeware 1.21.6",
       "release_published_at": "2026-11-27T15:35:49Z",
       "release_url": "https://github.com/psiberx/cp2077-codeware/releases/tag/v1.21.6",
-      "mentions_patch": true,
-      "newer_than_patch": true,
-      "mention_releases": [
-        "v1.21.0"
-      ]
+      "mentions_patch": false,
+      "newer_than_patch": false,
+      "mention_releases": []
     }
   ],
   "history": [
+    {
+      "version": "2.51",
+      "label": "Patch 2.51",
+      "title": "Patch 2.51 hits Cyberpunk 2077!",
+      "published_at": "2026-12-08T11:11:12Z",
+      "published_unix": 1796728272,
+      "url": "https://store.steampowered.com/news/app/1091500/view/1851095567590846",
+      "steam_build": "27201887",
+      "frameworks": [
+        {
+          "id": "cet",
+          "short": "CET",
+          "name": "Cyber Engine Tweaks",
+          "status": "No post-patch release",
+          "release_tag": null,
+          "release_published_at": null,
+          "mentions_patch": false,
+          "first_release_tag": null,
+          "first_release_at": null,
+          "data_from": "2023-09-26T22:10:25Z",
+          "first_mention_tag": null,
+          "first_mention_at": null
+        },
+        {
+          "id": "red4ext",
+          "short": "RED4ext",
+          "name": "RED4ext",
+          "status": "No post-patch release",
+          "release_tag": null,
+          "release_published_at": null,
+          "mentions_patch": false,
+          "first_release_tag": null,
+          "first_release_at": null,
+          "data_from": "2023-04-11T20:07:28Z",
+          "first_mention_tag": null,
+          "first_mention_at": null
+        },
+        {
+          "id": "redscript",
+          "short": "redscript",
+          "name": "redscript",
+          "status": "No post-patch release",
+          "release_tag": null,
+          "release_published_at": null,
+          "mentions_patch": false,
+          "first_release_tag": null,
+          "first_release_at": null,
+          "data_from": "2025-02-16T16:56:13Z",
+          "first_mention_tag": null,
+          "first_mention_at": null
+        },
+        {
+          "id": "archive-xl",
+          "short": "ArchiveXL",
+          "name": "ArchiveXL",
+          "status": "No post-patch release",
+          "release_tag": null,
+          "release_published_at": null,
+          "mentions_patch": false,
+          "first_release_tag": null,
+          "first_release_at": null,
+          "data_from": "2026-04-26T10:50:42Z",
+          "first_mention_tag": null,
+          "first_mention_at": null
+        },
+        {
+          "id": "tweak-xl",
+          "short": "TweakXL",
+          "name": "TweakXL",
+          "status": "No post-patch release",
+          "release_tag": null,
+          "release_published_at": null,
+          "mentions_patch": false,
+          "first_release_tag": null,
+          "first_release_at": null,
+          "data_from": "2024-03-02T12:11:36Z",
+          "first_mention_tag": null,
+          "first_mention_at": null
+        },
+        {
+          "id": "codeware",
+          "short": "Codeware",
+          "name": "Codeware",
+          "status": "No post-patch release",
+          "release_tag": null,
+          "release_published_at": null,
+          "mentions_patch": false,
+          "first_release_tag": null,
+          "first_release_at": null,
+          "data_from": "2024-10-23T09:40:54Z",
+          "first_mention_tag": null,
+          "first_mention_at": null
+        }
+      ]
+    },
     {
       "version": "2.5",
       "label": "Patch 2.5",
@@ -168,7 +253,6 @@
       "published_at": "2026-10-22T10:06:54Z",
       "published_unix": 1792663614,
       "url": "https://store.steampowered.com/news/app/1091500/view/1847286114032016",
-      "steam_build": "26161058",
       "frameworks": [
         {
           "id": "cet",
@@ -1195,103 +1279,15 @@
           "first_mention_at": null
         }
       ]
-    },
-    {
-      "version": "2.0",
-      "label": "Patch 2.0",
-      "title": "Update 2.0",
-      "published_at": "2023-09-21T15:02:39Z",
-      "published_unix": 1695308559,
-      "url": "https://store.steampowered.com/news/app/1091500/view/5219165352624021366",
-      "frameworks": [
-        {
-          "id": "cet",
-          "short": "CET",
-          "name": "Cyber Engine Tweaks",
-          "status": "Safe",
-          "release_tag": "v1.26.0-rc1",
-          "release_published_at": "2023-09-26T22:10:25Z",
-          "mentions_patch": true,
-          "first_release_tag": "v1.26.0",
-          "first_release_at": "2023-09-27T08:15:43Z",
-          "data_from": "2023-09-26T22:10:25Z",
-          "first_mention_tag": null,
-          "first_mention_at": null
-        },
-        {
-          "id": "red4ext",
-          "short": "RED4ext",
-          "name": "RED4ext",
-          "status": "Safe",
-          "release_tag": "v1.16.0",
-          "release_published_at": "2023-09-27T19:43:40Z",
-          "mentions_patch": true,
-          "first_release_tag": "v1.16.0",
-          "first_release_at": "2023-09-27T19:43:40Z",
-          "data_from": "2023-04-11T20:07:28Z",
-          "first_mention_tag": "v1.16.0",
-          "first_mention_at": "2023-09-27T19:43:40Z"
-        },
-        {
-          "id": "redscript",
-          "short": "redscript",
-          "name": "redscript",
-          "status": "Safe",
-          "release_tag": "v1.0.0",
-          "release_published_at": "2026-11-10T21:12:08Z",
-          "mentions_patch": true,
-          "first_release_tag": "v1.0.0",
-          "first_release_at": "2026-11-10T21:12:08Z",
-          "data_from": "2025-02-16T16:56:13Z",
-          "first_mention_tag": "v1.0.0",
-          "first_mention_at": "2026-11-10T21:12:08Z"
-        },
-        {
-          "id": "archive-xl",
-          "short": "ArchiveXL",
-          "name": "ArchiveXL",
-          "status": "Likely safe",
-          "release_tag": "v1.26.4",
-          "release_published_at": "2026-04-26T10:50:42Z",
-          "mentions_patch": false,
-          "first_release_tag": "v1.26.4",
-          "first_release_at": "2026-04-26T10:50:42Z",
-          "data_from": "2026-04-26T10:50:42Z",
-          "first_mention_tag": null,
-          "first_mention_at": null
-        },
-        {
-          "id": "tweak-xl",
-          "short": "TweakXL",
-          "name": "TweakXL",
-          "status": "Likely safe",
-          "release_tag": "v1.8.1",
-          "release_published_at": "2024-03-02T12:11:36Z",
-          "mentions_patch": false,
-          "first_release_tag": "v1.8.1",
-          "first_release_at": "2024-03-02T12:11:36Z",
-          "data_from": "2024-03-02T12:11:36Z",
-          "first_mention_tag": null,
-          "first_mention_at": null
-        },
-        {
-          "id": "codeware",
-          "short": "Codeware",
-          "name": "Codeware",
-          "status": "Likely safe",
-          "release_tag": "v1.12.9",
-          "release_published_at": "2024-10-23T09:40:54Z",
-          "mentions_patch": false,
-          "first_release_tag": "v1.12.9",
-          "first_release_at": "2024-10-23T09:40:54Z",
-          "data_from": "2024-10-23T09:40:54Z",
-          "first_mention_tag": null,
-          "first_mention_at": null
-        }
-      ]
     }
   ],
   "news": [
+    {
+      "title": "Patch 2.51 hits Cyberpunk 2077!",
+      "url": "https://store.steampowered.com/news/app/1091500/view/1851095567590846",
+      "published_at": "2026-12-08T11:11:12Z",
+      "is_patch": true
+    },
     {
       "title": "It\u2019s All About You! \u2014 Cyberpunk: Edgerunners 2: The Next Edgerunners Legend",
       "url": "https://store.steampowered.com/news/app/1091500/view/1850460852989830",
@@ -1345,12 +1341,6 @@
       "url": "https://store.steampowered.com/news/app/1091500/view/1810503566412448",
       "published_at": "2025-09-11T10:09:03Z",
       "is_patch": true
-    },
-    {
-      "title": "It\u2019s All About You! \u2014 Edgerunners duos: To the Moon Together",
-      "url": "https://store.steampowered.com/news/app/1091500/view/1808601382440513",
-      "published_at": "2025-08-21T10:20:44Z",
-      "is_patch": false
     }
   ],
   "channels": [],
@@ -1595,6 +1585,46 @@
           "short": "Codeware",
           "status": "Safe",
           "release_tag": "v1.21.2"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-08T11:28:10Z",
+      "patch": "Patch 2.51",
+      "patch_key": "2.51",
+      "patch_published_at": "2026-12-08T11:11:12Z",
+      "patch_url": "https://store.steampowered.com/news/app/1091500/view/1851095567590846",
+      "verdict": "Just patched, wait",
+      "frameworks": [
+        {
+          "short": "CET",
+          "status": "Just patched, wait",
+          "release_tag": "v1.38.1"
+        },
+        {
+          "short": "RED4ext",
+          "status": "Just patched, wait",
+          "release_tag": "v1.31.1"
+        },
+        {
+          "short": "redscript",
+          "status": "Just patched, wait",
+          "release_tag": "v1.0.5"
+        },
+        {
+          "short": "ArchiveXL",
+          "status": "Just patched, wait",
+          "release_tag": "v1.28.13"
+        },
+        {
+          "short": "TweakXL",
+          "status": "Just patched, wait",
+          "release_tag": "v1.12.2"
+        },
+        {
+          "short": "Codeware",
+          "status": "Just patched, wait",
+          "release_tag": "v1.21.6"
         }
       ]
     }
