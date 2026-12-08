@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T17:56:08Z",
+  "generated_at": "2026-12-08T18:28:19Z",
   "game": {
     "slug": "satisfactory",
     "name": "Satisfactory",
@@ -21,7 +21,7 @@
       }
     }
   },
-  "verdict": "Just patched, wait",
+  "verdict": "Safe",
   "disclaimer": "Statuses are inferred from public release data (Steam news, GitHub, Thunderstore, Mojang/Fabric/Forge/NeoForge/Modrinth APIs). They are not guarantees \u2014 verify on each project's page before updating.",
   "frameworks": [
     {
@@ -33,9 +33,9 @@
       "repo": null,
       "tracked": true,
       "sensitive": true,
-      "status": "Just patched, wait",
+      "status": "Safe",
       "base_status": "Updated for latest patch",
-      "reason": "Latest release notes mention patch 1.2.5.1 and the release is on/after the patch date. ficsit.app lists SML as Works on the stable branch. SML requires game build CL 520140 or newer (a minimum, not a match: Steam doesn't publish the game's CL, so ModSafe can't compare builds directly). Steam's public build changed on 2026-12-01 (build 27064678) with no announcement, and this tool hasn't released since; wait for confirmation.",
+      "reason": "Latest release notes mention patch 1.2.5.1 and the release is on/after the patch date. ficsit.app lists SML as Works on the stable branch. SML requires game build CL 520140 or newer (a minimum, not a match: Steam doesn't publish the game's CL, so ModSafe can't compare builds directly). Note: Steam's public build changed on 2026-12-01 (build 27064678) without an announcement; this status reflects the last announced patch, so recheck if you hit problems.",
       "breakage_reports": [],
       "official": null,
       "release_tag": "v3.12.1",
@@ -720,6 +720,21 @@
         {
           "short": "SML",
           "status": "Just patched, wait",
+          "release_tag": "v3.12.1"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-08T18:28:19Z",
+      "patch": "1.2.5.1",
+      "patch_key": "1.2.5.1",
+      "patch_published_at": "2026-11-18T16:26:17Z",
+      "patch_url": "https://store.steampowered.com/news/app/526870/view/1849827110424942",
+      "verdict": "Safe",
+      "frameworks": [
+        {
+          "short": "SML",
+          "status": "Safe",
           "release_tag": "v3.12.1"
         }
       ]
