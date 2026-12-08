@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T11:28:33Z",
+  "generated_at": "2026-12-08T14:58:28Z",
   "game": {
     "slug": "total-war-warhammer-3",
     "name": "Total War: WARHAMMER III",
@@ -49,7 +49,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 816315,
+      "subscriptions": 816330,
       "mentions_patch": false,
       "newer_than_patch": false
     },
@@ -77,7 +77,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 802354,
+      "subscriptions": 802359,
       "mentions_patch": false,
       "newer_than_patch": false
     },
@@ -90,13 +90,13 @@
       "workshop_id": "2792731173",
       "tracked": true,
       "sensitive": true,
-      "status": "Just patched, wait",
-      "base_status": "Just patched, wait",
-      "reason": "Last Workshop update 2026-12-04, before 9.0.6 went live on 2026-12-08. It doesn't use Workshop version tags. 9.0.6 is under a week old: wait for a post-release update.",
+      "status": "Likely safe",
+      "base_status": "Likely safe",
+      "reason": "Updated on the Workshop on 2026-12-08, after 9.0.6 went live on 2026-12-08. It doesn't use Workshop version tags. Support is inferred from the update date.",
       "breakage_reports": [],
       "release_tag": null,
       "release_name": "SFO: Grimhammer III - REALM OF RENOWN",
-      "release_published_at": "2026-12-04T07:33:58Z",
+      "release_published_at": "2026-12-08T14:55:41Z",
       "release_url": "https://steamcommunity.com/sharedfiles/filedetails/changelog/2792731173",
       "workshop_title": "SFO: Grimhammer III - REALM OF RENOWN",
       "workshop_tags": [
@@ -105,9 +105,9 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 337677,
+      "subscriptions": 337651,
       "mentions_patch": false,
-      "newer_than_patch": false
+      "newer_than_patch": true
     },
     {
       "id": "radious",
@@ -133,7 +133,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 217034,
+      "subscriptions": 217006,
       "mentions_patch": false,
       "newer_than_patch": false
     },
@@ -161,7 +161,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 250312,
+      "subscriptions": 250326,
       "mentions_patch": false,
       "newer_than_patch": false
     },
@@ -189,7 +189,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 258438,
+      "subscriptions": 258435,
       "mentions_patch": false,
       "newer_than_patch": false
     },
@@ -217,7 +217,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 563126,
+      "subscriptions": 563103,
       "mentions_patch": false,
       "newer_than_patch": false
     },
@@ -300,13 +300,13 @@
           "id": "sfo",
           "short": "SFO",
           "name": "SFO: Grimhammer III",
-          "status": "Just patched, wait",
+          "status": "Likely safe",
           "release_tag": null,
-          "release_published_at": null,
+          "release_published_at": "2026-12-08T14:55:41Z",
           "mentions_patch": false,
           "first_release_tag": null,
-          "first_release_at": null,
-          "data_from": "2026-12-04T07:33:58Z",
+          "first_release_at": "2026-12-08T14:55:41Z",
+          "data_from": "2026-12-08T14:55:41Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -424,11 +424,11 @@
           "name": "SFO: Grimhammer III",
           "status": "Likely safe",
           "release_tag": null,
-          "release_published_at": "2026-12-04T07:33:58Z",
+          "release_published_at": "2026-12-08T14:55:41Z",
           "mentions_patch": false,
           "first_release_tag": null,
-          "first_release_at": "2026-12-04T07:33:58Z",
-          "data_from": "2026-12-04T07:33:58Z",
+          "first_release_at": "2026-12-08T14:55:41Z",
+          "data_from": "2026-12-08T14:55:41Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -546,11 +546,11 @@
           "name": "SFO: Grimhammer III",
           "status": "Likely safe",
           "release_tag": null,
-          "release_published_at": "2026-12-04T07:33:58Z",
+          "release_published_at": "2026-12-08T14:55:41Z",
           "mentions_patch": false,
           "first_release_tag": null,
-          "first_release_at": "2026-12-04T07:33:58Z",
-          "data_from": "2026-12-04T07:33:58Z",
+          "first_release_at": "2026-12-08T14:55:41Z",
+          "data_from": "2026-12-08T14:55:41Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -668,11 +668,11 @@
           "name": "SFO: Grimhammer III",
           "status": "Likely safe",
           "release_tag": null,
-          "release_published_at": "2026-12-04T07:33:58Z",
+          "release_published_at": "2026-12-08T14:55:41Z",
           "mentions_patch": false,
           "first_release_tag": null,
-          "first_release_at": "2026-12-04T07:33:58Z",
-          "data_from": "2026-12-04T07:33:58Z",
+          "first_release_at": "2026-12-08T14:55:41Z",
+          "data_from": "2026-12-08T14:55:41Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -790,11 +790,11 @@
           "name": "SFO: Grimhammer III",
           "status": "Likely safe",
           "release_tag": null,
-          "release_published_at": "2026-12-04T07:33:58Z",
+          "release_published_at": "2026-12-08T14:55:41Z",
           "mentions_patch": false,
           "first_release_tag": null,
-          "first_release_at": "2026-12-04T07:33:58Z",
-          "data_from": "2026-12-04T07:33:58Z",
+          "first_release_at": "2026-12-08T14:55:41Z",
+          "data_from": "2026-12-08T14:55:41Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -912,11 +912,11 @@
           "name": "SFO: Grimhammer III",
           "status": "Likely safe",
           "release_tag": null,
-          "release_published_at": "2026-12-04T07:33:58Z",
+          "release_published_at": "2026-12-08T14:55:41Z",
           "mentions_patch": false,
           "first_release_tag": null,
-          "first_release_at": "2026-12-04T07:33:58Z",
-          "data_from": "2026-12-04T07:33:58Z",
+          "first_release_at": "2026-12-08T14:55:41Z",
+          "data_from": "2026-12-08T14:55:41Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -1039,11 +1039,11 @@
           "name": "SFO: Grimhammer III",
           "status": "Likely safe",
           "release_tag": null,
-          "release_published_at": "2026-12-04T07:33:58Z",
+          "release_published_at": "2026-12-08T14:55:41Z",
           "mentions_patch": false,
           "first_release_tag": null,
-          "first_release_at": "2026-12-04T07:33:58Z",
-          "data_from": "2026-12-04T07:33:58Z",
+          "first_release_at": "2026-12-08T14:55:41Z",
+          "data_from": "2026-12-08T14:55:41Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -1161,11 +1161,11 @@
           "name": "SFO: Grimhammer III",
           "status": "Likely safe",
           "release_tag": null,
-          "release_published_at": "2026-12-04T07:33:58Z",
+          "release_published_at": "2026-12-08T14:55:41Z",
           "mentions_patch": false,
           "first_release_tag": null,
-          "first_release_at": "2026-12-04T07:33:58Z",
-          "data_from": "2026-12-04T07:33:58Z",
+          "first_release_at": "2026-12-08T14:55:41Z",
+          "data_from": "2026-12-08T14:55:41Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -1283,11 +1283,11 @@
           "name": "SFO: Grimhammer III",
           "status": "Likely safe",
           "release_tag": null,
-          "release_published_at": "2026-12-04T07:33:58Z",
+          "release_published_at": "2026-12-08T14:55:41Z",
           "mentions_patch": false,
           "first_release_tag": null,
-          "first_release_at": "2026-12-04T07:33:58Z",
-          "data_from": "2026-12-04T07:33:58Z",
+          "first_release_at": "2026-12-08T14:55:41Z",
+          "data_from": "2026-12-08T14:55:41Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -1405,11 +1405,11 @@
           "name": "SFO: Grimhammer III",
           "status": "Likely safe",
           "release_tag": null,
-          "release_published_at": "2026-12-04T07:33:58Z",
+          "release_published_at": "2026-12-08T14:55:41Z",
           "mentions_patch": false,
           "first_release_tag": null,
-          "first_release_at": "2026-12-04T07:33:58Z",
-          "data_from": "2026-12-04T07:33:58Z",
+          "first_release_at": "2026-12-08T14:55:41Z",
+          "data_from": "2026-12-08T14:55:41Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -1527,11 +1527,11 @@
           "name": "SFO: Grimhammer III",
           "status": "Likely safe",
           "release_tag": null,
-          "release_published_at": "2026-12-04T07:33:58Z",
+          "release_published_at": "2026-12-08T14:55:41Z",
           "mentions_patch": false,
           "first_release_tag": null,
-          "first_release_at": "2026-12-04T07:33:58Z",
-          "data_from": "2026-12-04T07:33:58Z",
+          "first_release_at": "2026-12-08T14:55:41Z",
+          "data_from": "2026-12-08T14:55:41Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -1649,11 +1649,11 @@
           "name": "SFO: Grimhammer III",
           "status": "Likely safe",
           "release_tag": null,
-          "release_published_at": "2026-12-04T07:33:58Z",
+          "release_published_at": "2026-12-08T14:55:41Z",
           "mentions_patch": false,
           "first_release_tag": null,
-          "first_release_at": "2026-12-04T07:33:58Z",
-          "data_from": "2026-12-04T07:33:58Z",
+          "first_release_at": "2026-12-08T14:55:41Z",
+          "data_from": "2026-12-08T14:55:41Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -1771,11 +1771,11 @@
           "name": "SFO: Grimhammer III",
           "status": "Likely safe",
           "release_tag": null,
-          "release_published_at": "2026-12-04T07:33:58Z",
+          "release_published_at": "2026-12-08T14:55:41Z",
           "mentions_patch": false,
           "first_release_tag": null,
-          "first_release_at": "2026-12-04T07:33:58Z",
-          "data_from": "2026-12-04T07:33:58Z",
+          "first_release_at": "2026-12-08T14:55:41Z",
+          "data_from": "2026-12-08T14:55:41Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -2241,6 +2241,56 @@
         {
           "short": "SFO",
           "status": "Just patched, wait",
+          "release_tag": null
+        },
+        {
+          "short": "Radious",
+          "status": "Just patched, wait",
+          "release_tag": null
+        },
+        {
+          "short": "IEE",
+          "status": "Just patched, wait",
+          "release_tag": null
+        },
+        {
+          "short": "Mixu's LL",
+          "status": "Just patched, wait",
+          "release_tag": null
+        },
+        {
+          "short": "Recruit Defeated LL",
+          "status": "Just patched, wait",
+          "release_tag": null
+        },
+        {
+          "short": "Better Camera",
+          "status": "Just patched, wait",
+          "release_tag": null
+        }
+      ]
+    },
+    {
+      "at": "2026-12-08T14:58:28Z",
+      "patch": "Patch 9.0.6",
+      "patch_key": "9.0.6",
+      "patch_published_at": "2026-12-08T11:03:35Z",
+      "patch_url": "https://store.steampowered.com/news/app/1142710/view/1851095567590825",
+      "verdict": "Just patched, wait",
+      "frameworks": [
+        {
+          "short": "MCT",
+          "status": "Just patched, wait",
+          "release_tag": null
+        },
+        {
+          "short": "MIXER",
+          "status": "Just patched, wait",
+          "release_tag": null
+        },
+        {
+          "short": "SFO",
+          "status": "Likely safe",
           "release_tag": null
         },
         {
