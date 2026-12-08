@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T18:58:27Z",
+  "generated_at": "2026-12-08T21:28:08Z",
   "game": {
     "slug": "minecraft",
     "name": "Minecraft: Java Edition",
@@ -216,8 +216,8 @@
           "name": "Fabric API",
           "status": "Safe",
           "reason": "Fabric API publishes a stable build for Minecraft 26.3.",
-          "release_tag": "0.168.0+26.3",
-          "release_published_at": "2026-12-01T13:42:17.159419Z"
+          "release_tag": "0.169.0+26.3",
+          "release_published_at": "2026-12-04T15:50:20.188478Z"
         },
         {
           "id": "forge",
