@@ -52,7 +52,7 @@
       ],
       "modrinth_slug": "lithium",
       "framework_id": "lithium",
-      "last_updated": "2026-12-06"
+      "last_updated": "2026-12-08"
     },
     {
       "id": "iris",
@@ -108,7 +108,7 @@
         "fabric-api"
       ],
       "modrinth_slug": "dynamic-fps",
-      "last_updated": "2026-09-16"
+      "last_updated": "2026-12-08"
     },
     {
       "id": "modmenu",
@@ -152,7 +152,7 @@
         "fabric-api"
       ],
       "modrinth_slug": "xaeros-minimap",
-      "last_updated": "2026-10-25"
+      "last_updated": "2026-12-08"
     },
     {
       "id": "xaeros-world-map",
@@ -166,7 +166,7 @@
         "fabric-api"
       ],
       "modrinth_slug": "xaeros-world-map",
-      "last_updated": "2026-10-25"
+      "last_updated": "2026-12-08"
     },
     {
       "id": "appleskin",
