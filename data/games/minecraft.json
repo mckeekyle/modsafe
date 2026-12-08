@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T16:28:15Z",
+  "generated_at": "2026-12-08T16:58:05Z",
   "game": {
     "slug": "minecraft",
     "name": "Minecraft: Java Edition",
@@ -69,11 +69,11 @@
       "tracked": true,
       "sensitive": true,
       "release_url": "https://neoforged.net/",
-      "status": "Just patched, wait",
-      "reason": "No NeoForge build found for Minecraft 26.4 yet.",
-      "release_tag": null,
+      "status": "Likely safe",
+      "reason": "NeoForge has only beta/latest (not recommended/stable) builds for Minecraft 26.4.",
+      "release_tag": "26.4.0.0-beta",
       "release_published_at": null,
-      "base_status": "Unknown / check"
+      "base_status": "Likely OK"
     },
     {
       "id": "sodium",
@@ -114,11 +114,11 @@
       "tracked": true,
       "sensitive": true,
       "release_url": "https://modrinth.com/mod/lithium",
-      "status": "Just patched, wait",
-      "reason": "No Lithium build found for Minecraft 26.4 yet.",
-      "release_tag": null,
-      "release_published_at": null,
-      "base_status": "Unknown / check"
+      "status": "Safe",
+      "reason": "Lithium publishes a stable build for Minecraft 26.4.",
+      "release_tag": "mc26.4-0.27.0-fabric",
+      "release_published_at": "2026-12-08T16:30:23.991630Z",
+      "base_status": "Updated for latest patch"
     }
   ],
   "history": [
@@ -160,9 +160,9 @@
           "id": "neoforge",
           "short": "NeoForge",
           "name": "NeoForge",
-          "status": "Not ported",
-          "reason": "No NeoForge build found for Minecraft 26.4 yet.",
-          "release_tag": null,
+          "status": "Likely safe",
+          "reason": "NeoForge has only beta/latest (not recommended/stable) builds for Minecraft 26.4.",
+          "release_tag": "26.4.0.0-beta",
           "release_published_at": null
         },
         {
@@ -187,10 +187,10 @@
           "id": "lithium",
           "short": "Lithium",
           "name": "Lithium",
-          "status": "Not ported",
-          "reason": "No Lithium build found for Minecraft 26.4 yet.",
-          "release_tag": null,
-          "release_published_at": null
+          "status": "Safe",
+          "reason": "Lithium publishes a stable build for Minecraft 26.4.",
+          "release_tag": "mc26.4-0.27.0-fabric",
+          "release_published_at": "2026-12-08T16:30:23.991630Z"
         }
       ]
     },
@@ -872,6 +872,51 @@
           "short": "Lithium",
           "status": "Just patched, wait",
           "release_tag": null
+        }
+      ]
+    },
+    {
+      "at": "2026-12-08T16:58:05Z",
+      "patch": "26.4",
+      "patch_key": "26.4",
+      "patch_published_at": "2026-12-08T09:55:40Z",
+      "patch_url": "https://www.minecraft.net/en-us/article/minecraft-java-edition-26-4",
+      "verdict": "Just patched, wait",
+      "frameworks": [
+        {
+          "short": "Fabric",
+          "status": "Safe",
+          "release_tag": "0.20.1"
+        },
+        {
+          "short": "Fabric API",
+          "status": "Safe",
+          "release_tag": "0.169.2+26.4"
+        },
+        {
+          "short": "Forge",
+          "status": "Just patched, wait",
+          "release_tag": null
+        },
+        {
+          "short": "NeoForge",
+          "status": "Likely safe",
+          "release_tag": "26.4.0.0-beta"
+        },
+        {
+          "short": "Sodium",
+          "status": "Just patched, wait",
+          "release_tag": null
+        },
+        {
+          "short": "Iris",
+          "status": "Just patched, wait",
+          "release_tag": null
+        },
+        {
+          "short": "Lithium",
+          "status": "Safe",
+          "release_tag": "mc26.4-0.27.0-fabric"
         }
       ]
     }
