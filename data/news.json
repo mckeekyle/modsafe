@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T06:00:38Z",
+  "generated_at": "2026-12-09T12:00:46Z",
   "sources": [
     {
       "name": "PC Gamer",
@@ -21,6 +21,89 @@
     }
   ],
   "items": [
+    {
+      "title": "It's now possible to play GTA 6 on Samsung TVs without owning a console",
+      "url": "https://www.eurogamer.net/grand-theft-auto-6-samsung-tvs-xbox-cloud-gaming",
+      "source": "Eurogamer",
+      "published_at": "2026-12-09T11:33:50Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "WoW: Forever makes one of its new systems actually worthwhile in its latest hotfix",
+      "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-makes-one-of-its-new-systems-actually-worthwhile-in-its-latest-hotfix/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-09T11:28:40Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "'You thought you were just playing Solitaire': Ex-Microsoft engineer Dave Plummer explains how Windows games weren't just for fun but had real purpose",
+      "url": "https://www.pcgamer.com/software/windows/you-thought-you-were-just-playing-solitaire-ex-microsoft-engineer-dave-plummer-explains-how-windows-games-werent-just-for-fun-but-had-real-purpose/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-09T11:13:59Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "My insatiable lust for windmill flirtation will have to stay contained until 2027, as Building Relationships has just been delayed again",
+      "url": "https://www.rockpapershotgun.com/my-insatiable-lust-for-windmill-flirtation-will-have-to-stay-contained-until-2027-as-building-relationships-has-just-been-delayed-again",
+      "source": "Rock Paper Shotgun",
+      "published_at": "2026-12-09T10:57:30Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "New report seemingly reveals Nintendo has been using \"NDSR\" on the Switch 2, upscaling tech similar to PlayStation 5's remarkable \"PSSR\"",
+      "url": "https://www.eurogamer.net/nintendo-switch-2-ndsr-tech-revealed-games-list",
+      "source": "Eurogamer",
+      "published_at": "2026-12-09T10:54:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Months after separating from Xbox, Compulsion announces a South of Midnight TV show, made by the Obama's production company",
+      "url": "https://www.eurogamer.net/south-of-midnight-tv-show-obama-compulsion",
+      "source": "Eurogamer",
+      "published_at": "2026-12-09T10:52:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Ardenfall, with its Morrowind-like world full of judgy NPCs and clever baddies, makes its way into early access in January 2027",
+      "url": "https://www.rockpapershotgun.com/ardenfall-with-its-morrowind-like-world-full-of-judgy-npcs-and-clever-baddies-makes-its-way-into-early-access-in-january-2027",
+      "source": "Rock Paper Shotgun",
+      "published_at": "2026-12-09T10:30:10Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Patch 1.4.10",
+      "url": "https://store.steampowered.com/news/app/3450310/view/1851729137109747",
+      "source": "Steam \u00b7 EU5",
+      "published_at": "2026-12-09T10:05:39Z",
+      "games": [
+        "europa-universalis-v"
+      ],
+      "kind": "patch",
+      "highlight": true
+    },
+    {
+      "title": "Sony's cut-off point for new PlayStation games ordering discs is reportedly less than a year away",
+      "url": "https://www.eurogamer.net/sonys-cut-off-point-for-new-playstation-games-ordering-discs-is-reportedly-less-than-a-year-away",
+      "source": "Eurogamer",
+      "published_at": "2026-12-09T09:31:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
     {
       "title": "Frank Miller, creator of Batman: The Dark Knight Returns, has died",
       "url": "https://www.pcgamer.com/movies-tv/frank-miller-creator-of-batman-the-dark-knight-returns-has-died/",
@@ -114,7 +197,7 @@
       "highlight": false
     },
     {
-      "title": "Following Crusader King 3's AI controversy, devs of several other Paradox games like Stellaris, Victoria 3 and Afterworld detail how and why they're using it",
+      "title": "Following Crusader Kings 3's AI controversy, devs of several other Paradox games like Stellaris, Victoria 3 and Afterworld detail how and why they're using it",
       "url": "https://www.rockpapershotgun.com/following-crusader-king-3s-ai-controversy-devs-of-several-other-paradox-games-like-stellaris-victoria-3-and-afterworld-detail-how-and-why-theyre-using-it",
       "source": "Rock Paper Shotgun",
       "published_at": "2026-12-08T19:11:30Z",
@@ -486,87 +569,6 @@
       "url": "https://www.eurogamer.net/halo-creator-master-chief-activision-new-studio",
       "source": "Eurogamer",
       "published_at": "2026-12-07T19:31:30Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Iron Man AI disclosure returns to Steam after a mysterious disappearance, still says only that it 'may have' used generative AI",
-      "url": "https://www.pcgamer.com/software/ai/ea-says-its-iron-man-game-may-have-used-generative-ai-and-im-pretty-sure-that-means-it-did/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-07T19:04:57Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "'You want to show off maps that even NewDark struggles with': Thief: The Tarnished Mirror almost went old-school, but the devs wanted to show what the remaster could do",
-      "url": "https://www.pcgamer.com/games/sim/you-want-to-show-off-maps-that-even-newdark-struggles-with-thief-the-tarnished-mirror-almost-went-old-school-but-the-devs-wanted-to-show-what-the-remaster-could-do/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-07T19:01:15Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Inside accessory creep: How hardware makers' dreams of \"owning the desk\" produced heaps of peculiar PC kit",
-      "url": "https://www.rockpapershotgun.com/inside-accessory-creep-how-hardware-makers-dreams-of-owning-the-desk-produced-heaps-of-peculiar-pc-kit",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-12-07T18:30:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "No BlizzCon in 2027, Blizzard reveals, presumably because it announced Diablo 5 and StarCraft and everything else this year",
-      "url": "https://www.eurogamer.net/no-blizzcon-in-2027-but-2028-dates-announced-blizzard",
-      "source": "Eurogamer",
-      "published_at": "2026-12-07T18:00:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Gen-AI \"may have been used\" in EA's Iron Man, the game's confusing Steam disclosure says",
-      "url": "https://www.eurogamer.net/gen-ai-may-have-been-used-ea-iron-man",
-      "source": "Eurogamer",
-      "published_at": "2026-12-07T17:57:40Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Windows will finally point the finger at which app's getting in the way of your dead folder deleting frenzy",
-      "url": "https://www.pcgamer.com/hardware/windows-will-finally-point-the-finger-at-which-apps-getting-in-the-way-of-your-dead-folder-deleting-frenzy/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-07T17:31:37Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "UK government ask for input on how they \"can best support\" game devs, \"including small and independent studios\", as part of freshly launched inquiry",
-      "url": "https://www.rockpapershotgun.com/uk-government-ask-for-input-on-how-they-can-best-support-game-devs-including-small-and-independent-studios-as-part-of-freshly-launched-inquiry",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-12-07T17:30:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Intel 13th Gen and 14th Gen CPUs confirmed to have yet more issues, this time thankfully not of the chip-killing variety",
-      "url": "https://www.pcgamer.com/hardware/processors/intel-13th-gen-and-14th-gen-cpus-confirmed-to-have-yet-more-issues-this-time-thankfully-not-of-the-chip-killing-variety/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-07T17:16:56Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Guns Of Eschaton review: A game world whose systems keep stacking, and whose intrigue keeps growing",
-      "url": "https://www.pcgamer.com/games/fps/guns-of-eschaton-review/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-07T16:49:29Z",
       "games": [],
       "kind": "news",
       "highlight": false

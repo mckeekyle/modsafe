@@ -138,7 +138,7 @@
         "fabric-loader"
       ],
       "modrinth_slug": "cloth-config",
-      "last_updated": "2026-11-25"
+      "last_updated": "2026-12-09"
     },
     {
       "id": "xaeros-minimap",
@@ -152,7 +152,7 @@
         "fabric-api"
       ],
       "modrinth_slug": "xaeros-minimap",
-      "last_updated": "2026-12-08"
+      "last_updated": "2026-12-09"
     },
     {
       "id": "xaeros-world-map",
@@ -166,7 +166,7 @@
         "fabric-api"
       ],
       "modrinth_slug": "xaeros-world-map",
-      "last_updated": "2026-12-08"
+      "last_updated": "2026-12-09"
     },
     {
       "id": "appleskin",
