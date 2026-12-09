@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T17:59:39Z",
+  "generated_at": "2026-12-09T18:28:16Z",
   "game": {
     "slug": "msfs-2024",
     "name": "Microsoft Flight Simulator 2024",
@@ -11,10 +11,17 @@
       "published_at": "2026-11-05T23:46:06Z",
       "published_unix": 1793922366,
       "url": "https://store.steampowered.com/news/app/2537590/view/1848664643343555",
-      "steam_build": "26385953"
+      "steam_build": "27142086",
+      "unannounced_update": {
+        "version": null,
+        "label": "Unannounced update 2026-12-09",
+        "published_at": "2026-12-09T18:00:51Z",
+        "buildid": "27142086",
+        "source": "Steam public branch (api.steamcmd.net / PICS)"
+      }
     }
   },
-  "verdict": "Likely safe",
+  "verdict": "Just patched, wait",
   "disclaimer": "Statuses are inferred from public release data (Steam news, GitHub, Thunderstore, Mojang/Fabric/Forge/NeoForge/Modrinth APIs). They are not guarantees \u2014 verify on each project's page before updating.",
   "frameworks": [
     {
@@ -26,9 +33,9 @@
       "repo": "flybywiresim/aircraft",
       "tracked": true,
       "sensitive": true,
-      "status": "Likely safe",
+      "status": "Just patched, wait",
       "base_status": "Unknown / check",
-      "reason": "Latest release predates patch Sim Update 7.2; compatibility is unverified \u2014 check the project page. No open breakage reports 33 days after the patch.",
+      "reason": "Latest release predates patch Sim Update 7.2; compatibility is unverified \u2014 check the project page. No open breakage reports 33 days after the patch. Steam's public build changed on 2026-12-09 (build 27142086) with no announcement, and this tool hasn't released since; wait for confirmation.",
       "breakage_reports": [],
       "official": null,
       "release_tag": "v2024.1.0",
@@ -48,9 +55,9 @@
       "repo": null,
       "tracked": true,
       "sensitive": true,
-      "status": "Likely safe",
+      "status": "Just patched, wait",
       "base_status": "Likely OK",
-      "reason": "Latest release is newer than patch Sim Update 7.2, but notes do not explicitly mention that version.",
+      "reason": "Latest release is newer than patch Sim Update 7.2, but notes do not explicitly mention that version. Steam's public build changed on 2026-12-09 (build 27142086) with no announcement, and this tool hasn't released since; wait for confirmation.",
       "breakage_reports": [],
       "official": null,
       "release_tag": "7.5.10",
@@ -70,9 +77,9 @@
       "repo": "MobiFlight/MobiFlight-Connector",
       "tracked": true,
       "sensitive": true,
-      "status": "Likely safe",
+      "status": "Just patched, wait",
       "base_status": "Likely OK",
-      "reason": "Latest release is newer than patch Sim Update 7.2, but notes do not explicitly mention that version.",
+      "reason": "Latest release is newer than patch Sim Update 7.2, but notes do not explicitly mention that version. Steam's public build changed on 2026-12-09 (build 27142086) with no announcement, and this tool hasn't released since; wait for confirmation.",
       "breakage_reports": [],
       "official": null,
       "release_tag": "11.4.2",
@@ -106,7 +113,14 @@
       "published_at": "2026-11-05T23:46:06Z",
       "published_unix": 1793922366,
       "url": "https://store.steampowered.com/news/app/2537590/view/1848664643343555",
-      "steam_build": "26385953",
+      "steam_build": "27142086",
+      "unannounced_update": {
+        "version": null,
+        "label": "Unannounced update 2026-12-09",
+        "published_at": "2026-12-09T18:00:51Z",
+        "buildid": "27142086",
+        "source": "Steam public branch (api.steamcmd.net / PICS)"
+      },
       "frameworks": [
         {
           "id": "fbw-a32nx",
@@ -756,6 +770,31 @@
           "short": "MobiFlight",
           "status": "Likely safe",
           "release_tag": "11.3.1"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-09T18:28:16Z",
+      "patch": "Sim Update 7.2",
+      "patch_key": "7.2",
+      "patch_published_at": "2026-11-05T23:46:06Z",
+      "patch_url": "https://store.steampowered.com/news/app/2537590/view/1848664643343555",
+      "verdict": "Just patched, wait",
+      "frameworks": [
+        {
+          "short": "FBW A32NX",
+          "status": "Just patched, wait",
+          "release_tag": "v2024.1.0"
+        },
+        {
+          "short": "FSUIPC7",
+          "status": "Just patched, wait",
+          "release_tag": "7.5.10"
+        },
+        {
+          "short": "MobiFlight",
+          "status": "Just patched, wait",
+          "release_tag": "11.4.2"
         }
       ]
     }
