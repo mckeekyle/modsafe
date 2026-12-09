@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T23:40:43Z",
+  "generated_at": "2026-12-09T03:30:30Z",
   "sources": [
     {
       "name": "PC Gamer",
@@ -21,6 +21,35 @@
     }
   ],
   "items": [
+    {
+      "title": "Frank Miller, creator of Batman: The Dark Knight Returns, has died",
+      "url": "https://www.pcgamer.com/movies-tv/frank-miller-creator-of-batman-the-dark-knight-returns-has-died/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-09T02:23:59Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "SteamOS 3.9.8 Beta",
+      "url": "https://store.steampowered.com/news/app/1675200/view/1851729137108741",
+      "source": "Steam \u00b7 Steam Deck",
+      "published_at": "2026-12-09T02:14:11Z",
+      "games": [
+        "steam-deck"
+      ],
+      "kind": "announcement",
+      "highlight": false
+    },
+    {
+      "title": "Nvidia is being sued for rehiring Jensen Huang as CEO",
+      "url": "https://www.pcgamer.com/software/ai/nvidia-is-being-sued-for-rehiring-jensen-huang-as-ceo/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-08T23:51:19Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
     {
       "title": "Fresh from a Star Trek crossover, Magic: The Gathering announces multiple Star Wars sets are coming",
       "url": "https://www.pcgamer.com/games/card-games/fresh-from-a-star-trek-crossover-magic-the-gathering-announces-multiple-star-wars-sets-are-coming/",
@@ -539,35 +568,6 @@
       "source": "PC Gamer",
       "published_at": "2026-12-07T16:49:29Z",
       "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Hell Let Loose: Vietnam gets a 2.0 update with new guns, a new map and new weather to make its large-scale warfare harder than ever before",
-      "url": "https://www.pcgamer.com/games/fps/hell-let-loose-vietnam-gets-a-2-0-update-with-new-guns-a-new-map-and-new-weather-to-make-its-large-scale-warfare-harder-than-ever-before/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-07T16:08:29Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "TSMC's CEO publicly roasts equipment suppliers over chip shortage: 'We have invited all our equipment vendors to come here because they did not give us enough tools. That's why we cannot create enough wafers'",
-      "url": "https://www.pcgamer.com/hardware/tsmcs-ceo-publicly-roasts-equipment-suppliers-over-chip-shortage-we-have-invited-all-our-equipment-vendors-to-come-here-because-they-did-not-give-us-enough-tools-thats-why-we-cannot-create-enough-wafers/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-07T15:42:45Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Skyrim mod Sjolthryn adds a Morrowindy new island to Solstheim and tasks you with unpicking the mysterious fate of a missing House Redoran expedition",
-      "url": "https://www.rockpapershotgun.com/skyrim-mod-sjolthryn-adds-a-morrowindy-new-island-to-solstheim-and-tasks-you-with-unpicking-the-mysterious-fate-of-a-missing-house-redoran-expedition",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-12-07T13:30:00Z",
-      "games": [
-        "skyrim-se"
-      ],
       "kind": "news",
       "highlight": false
     }
