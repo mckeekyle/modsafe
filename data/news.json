@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T18:00:43Z",
+  "generated_at": "2026-12-09T20:18:53Z",
   "sources": [
     {
       "name": "PC Gamer",
@@ -21,6 +21,60 @@
     }
   ],
   "items": [
+    {
+      "title": "How to get the Pegassi Toros in GTA 6",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-pegassi-toros-location/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-09T19:39:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Marvel Rivals fans are convinced the game's next hero Dracula is an elaborate ruse to hide Doctor Doom's arrival at The Game Awards",
+      "url": "https://www.eurogamer.net/marvel-rivals-dracula-doom-game-awards",
+      "source": "Eurogamer",
+      "published_at": "2026-12-09T19:13:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Twin Peaks is getting a video game adaptation inspired by Dino Crisis and Resident Evil",
+      "url": "https://www.eurogamer.net/twin-peaks-the-game-announced",
+      "source": "Eurogamer",
+      "published_at": "2026-12-09T19:12:10Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "The makers of Monument Valley announce Hoot, an \"owl taxi service\" game set in magnificent French countryside, also feat. rat-burning",
+      "url": "https://www.rockpapershotgun.com/the-makers-of-monument-valley-announce-hoot-an-owl-taxi-service-game-set-in-magnificent-french-countryside-also-feat-rat-burning",
+      "source": "Rock Paper Shotgun",
+      "published_at": "2026-12-09T19:00:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Here's everything announced in December's big Day of the Devs showcase",
+      "url": "https://www.eurogamer.net/everything-announced-day-of-the-devs-showcase-december-2026",
+      "source": "Eurogamer",
+      "published_at": "2026-12-09T18:45:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Charles O'Rear, photographer who captured Windows XP's iconic 'Bliss' wallpaper, has died",
+      "url": "https://www.pcgamer.com/software/windows/charles-orear-photographer-who-captured-windows-xps-iconic-bliss-wallpaper-has-died/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-09T18:42:19Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
     {
       "title": "The Twin Peaks videogame is set in the '90s and it looks '90s as heck",
       "url": "https://www.pcgamer.com/games/adventure/the-twin-peaks-videogame-is-set-in-the-90s-and-it-looks-90s-as-heck/",
@@ -426,8 +480,8 @@
       "highlight": false
     },
     {
-      "title": "Warframe creative director says it'll be playable even if hardware manufacturers 'abandon the gaming consumer altogether'",
-      "url": "https://www.pcgamer.com/games/third-person-shooter/warframe-creative-director-says-itll-be-playable-even-if-hardware-manufacturers-abandon-the-gaming-consumer-altogether/",
+      "title": "You can start earning Guild Wars 3 goodies by playing Guild Wars 2 now",
+      "url": "https://www.pcgamer.com/games/mmo/you-can-start-earning-guild-wars-3-goodies-by-playing-guild-wars-2-now/",
       "source": "PC Gamer",
       "published_at": "2026-12-08T17:00:00Z",
       "games": [],
@@ -435,8 +489,8 @@
       "highlight": false
     },
     {
-      "title": "You can start earning Guild Wars 3 goodies by playing Guild Wars 2 now",
-      "url": "https://www.pcgamer.com/games/mmo/you-can-start-earning-guild-wars-3-goodies-by-playing-guild-wars-2-now/",
+      "title": "Warframe creative director says it'll be playable even if hardware manufacturers 'abandon the gaming consumer altogether'",
+      "url": "https://www.pcgamer.com/games/third-person-shooter/warframe-creative-director-says-itll-be-playable-even-if-hardware-manufacturers-abandon-the-gaming-consumer-altogether/",
       "source": "PC Gamer",
       "published_at": "2026-12-08T17:00:00Z",
       "games": [],
@@ -513,60 +567,6 @@
       "url": "https://www.pcgamer.com/games/rpg/aspyrs-kotor-remake-purportedly-shown-in-leaked-screens-and-yup-looks-like-kotor-to-me/",
       "source": "PC Gamer",
       "published_at": "2026-12-08T14:08:42Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "We're finally getting a blind ability in Overwatch after a decade and some failed attempts: 'It felt right for this hero'",
-      "url": "https://www.pcgamer.com/games/fps/were-finally-getting-a-blind-ability-in-overwatch-after-a-decade-and-some-failed-attempts-it-felt-right-for-this-hero/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-08T14:08:35Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Why is Persona 4 Revival's nearly \"impossible\" Switch 2 version shipping three months late? Because of \"a lot of Unreal Engine features\", apparently",
-      "url": "https://www.eurogamer.net/persona-4-revival-switch-2-late-port-unreal",
-      "source": "Eurogamer",
-      "published_at": "2026-12-08T13:04:40Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Helldivers 2's Wings of Annihilation major update launches an Automaton armada assault with new missions, enemies and embiggened megacities",
-      "url": "https://www.rockpapershotgun.com/helldivers-2s-wings-of-annihilation-major-update-launches-an-automaton-armada-assault-with-new-missions-enemies-and-embiggened-megacities",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-12-08T13:00:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Linus Torvalds' one-line Linux Wi-Fi driver fix means 'wireless no longer needs a manual restart when the firmware goes tits up'",
-      "url": "https://www.pcgamer.com/hardware/networking/linus-torvalds-one-line-linux-wi-fi-driver-fix-means-wireless-no-longer-needs-a-manual-restart-when-the-firmware-goes-tits-up/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-08T12:45:36Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Portal 2 and other multiplayer Source 1 games affected by remote code execution exploit, with Portal 2's co-op disabled entirely for now",
-      "url": "https://www.rockpapershotgun.com/portal-2-and-other-multiplayer-source-1-games-affected-by-remote-code-execution-exploit-with-portal-2s-co-op-disabled-entirely-for-now",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-12-08T12:35:20Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "A PSU brand has reportedly been fined by the Chinese government for faking power efficiency certificates",
-      "url": "https://www.pcgamer.com/hardware/power-supplies/a-psu-brand-has-reportedly-been-fined-by-the-chinese-government-for-faking-power-efficiency-certificates/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-08T12:34:05Z",
       "games": [],
       "kind": "news",
       "highlight": false
