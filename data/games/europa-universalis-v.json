@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T12:00:31Z",
+  "generated_at": "2026-12-09T18:00:25Z",
   "game": {
     "slug": "europa-universalis-v",
     "name": "Europa Universalis V",
@@ -45,7 +45,7 @@
       "sensitive": true,
       "status": "Breakage reported",
       "base_status": "Likely safe",
-      "reason": "Last Workshop update 2026-10-03, before 1.4 went live on 2026-10-28. It already carries the 1.4 version tag, but that build predates the release (open-beta era), so it isn't confirmed for the live 1.4. 1.4 has been out 41 days with no update needed so far; no breakage signal available. 1.4.10 is a hotfix within 1.4: it rarely breaks mods that already work on 1.4, but this mod changes the interface (UI), and UI mods can still break when a hotfix touches the same files. No open breakage reports on its GitHub tracker since 1.4 went live. Workshop comments since 1.4 went live report CMF breaking some interface graphics on 1.4.5 and the country-selection bonus icons (a UI function it calls was removed in 1.4). (Checked by hand 2026-10-30; user comments, not counted as confirmed breakage.) Hand-checked 2026-12-06: Since 1.4 went live, Workshop comments from many players report CMF crashing saves to desktop, hiding the laws tab and causing multiplayer checksum mismatches, and a Nov 18 comment says the Workshop download is still CMF 2.4.1 with metadata for EU5 1.3.*. On Dec 4 players reported it isn't fully compatible with 1.4.9: it reverts newer UI and country bonus pictures no longer show. It hasn't updated since Oct 3 and its GitHub shows no 1.4 work (last commit Aug 19). Leave CMF, and mods that require it, off for 1.4 until it updates.",
+      "reason": "Last Workshop update 2026-10-03, before 1.4 went live on 2026-10-28. It already carries the 1.4 version tag, but that build predates the release (open-beta era), so it isn't confirmed for the live 1.4. 1.4 has been out 42 days with no update needed so far; no breakage signal available. 1.4.10 is a hotfix within 1.4: it rarely breaks mods that already work on 1.4, but this mod changes the interface (UI), and UI mods can still break when a hotfix touches the same files. No open breakage reports on its GitHub tracker since 1.4 went live. Workshop comments since 1.4 went live report CMF breaking some interface graphics on 1.4.5 and the country-selection bonus icons (a UI function it calls was removed in 1.4). (Checked by hand 2026-10-30; user comments, not counted as confirmed breakage.) Hand-checked 2026-12-06: Since 1.4 went live, Workshop comments from many players report CMF crashing saves to desktop, hiding the laws tab and causing multiplayer checksum mismatches, and a Nov 18 comment says the Workshop download is still CMF 2.4.1 with metadata for EU5 1.3.*. On Dec 4 players reported it isn't fully compatible with 1.4.9: it reverts newer UI and country bonus pictures no longer show. It hasn't updated since Oct 3 and its GitHub shows no 1.4 work (last commit Aug 19). Leave CMF, and mods that require it, off for 1.4 until it updates.",
       "breakage_reports": [],
       "release_tag": "1.3, 1.4",
       "release_name": "Community Mod Framework - 1.4 R\u00edo Salado",
@@ -63,7 +63,7 @@
         "1.4"
       ],
       "tagged_for_series": true,
-      "subscriptions": 52061,
+      "subscriptions": 52073,
       "mentions_patch": false,
       "newer_than_patch": false,
       "hand_check": {
@@ -104,7 +104,7 @@
         "1.3"
       ],
       "tagged_for_series": false,
-      "subscriptions": 51304,
+      "subscriptions": 51321,
       "mentions_patch": false,
       "newer_than_patch": false
     },
@@ -134,7 +134,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 60618,
+      "subscriptions": 60631,
       "mentions_patch": false,
       "newer_than_patch": false
     },
@@ -162,7 +162,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 50111,
+      "subscriptions": 50107,
       "mentions_patch": false,
       "newer_than_patch": false
     },
@@ -193,7 +193,7 @@
         "1.4"
       ],
       "tagged_for_series": true,
-      "subscriptions": 14007,
+      "subscriptions": 14029,
       "mentions_patch": false,
       "newer_than_patch": false
     },
@@ -220,7 +220,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 23673,
+      "subscriptions": 23668,
       "mentions_patch": false,
       "newer_than_patch": false
     },
@@ -247,7 +247,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 18663,
+      "subscriptions": 18664,
       "mentions_patch": false,
       "newer_than_patch": false
     },
@@ -278,7 +278,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 11873,
+      "subscriptions": 11880,
       "mentions_patch": false,
       "newer_than_patch": false
     },
@@ -320,7 +320,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 8718,
+      "subscriptions": 8723,
       "mentions_patch": false,
       "newer_than_patch": false
     },
@@ -347,7 +347,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 6964,
+      "subscriptions": 6965,
       "mentions_patch": false,
       "newer_than_patch": false
     }
@@ -2174,6 +2174,12 @@
   ],
   "news": [
     {
+      "title": "Tinto Talks 135 - Incidents",
+      "url": "https://store.steampowered.com/news/app/3450310/view/1851729137110570",
+      "is_patch": false,
+      "published_at": "2026-12-09T14:12:16Z"
+    },
+    {
       "title": "Patch 1.4.10",
       "url": "https://store.steampowered.com/news/app/3450310/view/1851729137109747",
       "is_patch": true,
@@ -2226,12 +2232,6 @@
       "url": "https://store.steampowered.com/news/app/3450310/view/1848557880479245",
       "is_patch": false,
       "published_at": "2026-11-04T14:01:24Z"
-    },
-    {
-      "title": "Patch 1.4.7",
-      "url": "https://store.steampowered.com/news/app/3450310/view/1847920302251349",
-      "is_patch": true,
-      "published_at": "2026-11-03T10:02:03Z"
     }
   ],
   "sources": {
