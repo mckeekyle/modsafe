@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-09T06:00:23Z",
+  "generated_at": "2026-12-09T10:28:23Z",
   "game": {
     "slug": "europa-universalis-v",
     "name": "Europa Universalis V",
     "steam_appid": 3450310,
     "latest_patch": {
-      "version": "1.4.9",
-      "label": "1.4.9",
-      "title": "Patch 1.4.9",
-      "published_at": "2026-11-18T10:48:55Z",
-      "published_unix": 1794998935,
-      "url": "https://store.steampowered.com/news/app/3450310/view/1849827110423687",
+      "version": "1.4.10",
+      "label": "1.4.10",
+      "title": "Patch 1.4.10",
+      "published_at": "2026-12-09T10:05:39Z",
+      "published_unix": 1796810739,
+      "url": "https://store.steampowered.com/news/app/3450310/view/1851729137109747",
       "series": "1.4",
       "series_released_at": "2026-10-28T17:07:25Z",
       "series_url": "https://store.steampowered.com/news/app/3450310/view/1847920302231984",
       "series_label": "1.4",
       "is_major": false,
-      "steam_build": "26655995",
+      "steam_build": "27086590",
       "rollback_branches": [
         "1.3.11",
         "1.3.10",
@@ -45,7 +45,7 @@
       "sensitive": true,
       "status": "Breakage reported",
       "base_status": "Likely safe",
-      "reason": "Last Workshop update 2026-10-03, before 1.4 went live on 2026-10-28. It already carries the 1.4 version tag, but that build predates the release (open-beta era), so it isn't confirmed for the live 1.4. 1.4 has been out 41 days with no update needed so far; no breakage signal available. 1.4.9 is a hotfix within 1.4: it rarely breaks mods that already work on 1.4, but this mod changes the interface (UI), and UI mods can still break when a hotfix touches the same files. No open breakage reports on its GitHub tracker since 1.4 went live. Workshop comments since 1.4 went live report CMF breaking some interface graphics on 1.4.5 and the country-selection bonus icons (a UI function it calls was removed in 1.4). (Checked by hand 2026-10-30; user comments, not counted as confirmed breakage.) Hand-checked 2026-12-06: Since 1.4 went live, Workshop comments from many players report CMF crashing saves to desktop, hiding the laws tab and causing multiplayer checksum mismatches, and a Nov 18 comment says the Workshop download is still CMF 2.4.1 with metadata for EU5 1.3.*. On Dec 4 players reported it isn't fully compatible with 1.4.9: it reverts newer UI and country bonus pictures no longer show. It hasn't updated since Oct 3 and its GitHub shows no 1.4 work (last commit Aug 19). Leave CMF, and mods that require it, off for 1.4 until it updates.",
+      "reason": "Last Workshop update 2026-10-03, before 1.4 went live on 2026-10-28. It already carries the 1.4 version tag, but that build predates the release (open-beta era), so it isn't confirmed for the live 1.4. 1.4 has been out 41 days with no update needed so far; no breakage signal available. 1.4.10 is a hotfix within 1.4: it rarely breaks mods that already work on 1.4, but this mod changes the interface (UI), and UI mods can still break when a hotfix touches the same files. No open breakage reports on its GitHub tracker since 1.4 went live. Workshop comments since 1.4 went live report CMF breaking some interface graphics on 1.4.5 and the country-selection bonus icons (a UI function it calls was removed in 1.4). (Checked by hand 2026-10-30; user comments, not counted as confirmed breakage.) Hand-checked 2026-12-06: Since 1.4 went live, Workshop comments from many players report CMF crashing saves to desktop, hiding the laws tab and causing multiplayer checksum mismatches, and a Nov 18 comment says the Workshop download is still CMF 2.4.1 with metadata for EU5 1.3.*. On Dec 4 players reported it isn't fully compatible with 1.4.9: it reverts newer UI and country bonus pictures no longer show. It hasn't updated since Oct 3 and its GitHub shows no 1.4 work (last commit Aug 19). Leave CMF, and mods that require it, off for 1.4 until it updates.",
       "breakage_reports": [],
       "release_tag": "1.3, 1.4",
       "release_name": "Community Mod Framework - 1.4 R\u00edo Salado",
@@ -63,7 +63,7 @@
         "1.4"
       ],
       "tagged_for_series": true,
-      "subscriptions": 52038,
+      "subscriptions": 52055,
       "mentions_patch": false,
       "newer_than_patch": false,
       "hand_check": {
@@ -87,7 +87,7 @@
       "sensitive": true,
       "status": "Likely safe",
       "base_status": "Likely safe",
-      "reason": "Updated on the Workshop on 2026-11-30, after 1.4 went live on 2026-10-28. Its Workshop version tags (1.3) don't include 1.4. Support is inferred from the update date. 1.4.9 is a hotfix within 1.4: it rarely breaks mods that already work on 1.4, but this mod changes the interface (UI), and UI mods can still break when a hotfix touches the same files.",
+      "reason": "Updated on the Workshop on 2026-11-30, after 1.4 went live on 2026-10-28. Its Workshop version tags (1.3) don't include 1.4. Support is inferred from the update date. 1.4.10 is a hotfix within 1.4: it rarely breaks mods that already work on 1.4, but this mod changes the interface (UI), and UI mods can still break when a hotfix touches the same files.",
       "breakage_reports": [],
       "release_tag": "1.3",
       "release_name": "Glorp UI - 1.4.9 R\u00edo Salado",
@@ -104,9 +104,9 @@
         "1.3"
       ],
       "tagged_for_series": false,
-      "subscriptions": 51281,
+      "subscriptions": 51294,
       "mentions_patch": false,
-      "newer_than_patch": true
+      "newer_than_patch": false
     },
     {
       "id": "cheat-menu-pro",
@@ -119,7 +119,7 @@
       "sensitive": true,
       "status": "Likely safe",
       "base_status": "Likely safe",
-      "reason": "Updated on the Workshop on 2026-10-30, after 1.4 went live on 2026-10-28. It doesn't use Workshop version tags. Support is inferred from the update date. 1.4.9 is a hotfix within 1.4: it rarely breaks mods that already work on 1.4, but this mod changes the interface (UI), and UI mods can still break when a hotfix touches the same files.",
+      "reason": "Updated on the Workshop on 2026-10-30, after 1.4 went live on 2026-10-28. It doesn't use Workshop version tags. Support is inferred from the update date. 1.4.10 is a hotfix within 1.4: it rarely breaks mods that already work on 1.4, but this mod changes the interface (UI), and UI mods can still break when a hotfix touches the same files.",
       "breakage_reports": [],
       "release_tag": null,
       "release_name": "Cheat Menu Pro",
@@ -134,7 +134,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 60590,
+      "subscriptions": 60610,
       "mentions_patch": false,
       "newer_than_patch": false
     },
@@ -149,7 +149,7 @@
       "sensitive": true,
       "status": "Likely safe",
       "base_status": "Likely safe",
-      "reason": "Updated on the Workshop on 2026-10-28, after 1.4 went live on 2026-10-28. It doesn't use Workshop version tags. Support is inferred from the update date. 1.4.9 is a hotfix within 1.4: it rarely breaks mods that already work on 1.4, but this mod changes the interface (UI), and UI mods can still break when a hotfix touches the same files.",
+      "reason": "Updated on the Workshop on 2026-10-28, after 1.4 went live on 2026-10-28. It doesn't use Workshop version tags. Support is inferred from the update date. 1.4.10 is a hotfix within 1.4: it rarely breaks mods that already work on 1.4, but this mod changes the interface (UI), and UI mods can still break when a hotfix touches the same files.",
       "breakage_reports": [],
       "release_tag": null,
       "release_name": "Better Road Builder",
@@ -162,7 +162,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 50108,
+      "subscriptions": 50110,
       "mentions_patch": false,
       "newer_than_patch": false
     },
@@ -177,7 +177,7 @@
       "sensitive": true,
       "status": "Likely safe",
       "base_status": "Likely safe",
-      "reason": "Updated on the Workshop on 2026-12-01, after 1.4 went live on 2026-10-28. It carries the 1.4 version tag. 1.4.9 is a hotfix within 1.4: it rarely breaks mods that already work on 1.4, but this mod changes the interface (UI), and UI mods can still break when a hotfix touches the same files.",
+      "reason": "Updated on the Workshop on 2026-12-01, after 1.4 went live on 2026-10-28. It carries the 1.4 version tag. 1.4.10 is a hotfix within 1.4: it rarely breaks mods that already work on 1.4, but this mod changes the interface (UI), and UI mods can still break when a hotfix touches the same files.",
       "breakage_reports": [],
       "release_tag": "1.4",
       "release_name": "[1.4 & 1.3] Construction Manager",
@@ -193,9 +193,9 @@
         "1.4"
       ],
       "tagged_for_series": true,
-      "subscriptions": 13984,
+      "subscriptions": 13999,
       "mentions_patch": false,
-      "newer_than_patch": true
+      "newer_than_patch": false
     },
     {
       "id": "thick-borders",
@@ -208,7 +208,7 @@
       "sensitive": true,
       "status": "Likely safe",
       "base_status": "Likely safe",
-      "reason": "Updated on the Workshop on 2026-10-29, after 1.4 went live on 2026-10-28. It doesn't use Workshop version tags. Support is inferred from the update date. 1.4.9 is a hotfix within 1.4; hotfixes rarely break mods that already work on 1.4.",
+      "reason": "Updated on the Workshop on 2026-10-29, after 1.4 went live on 2026-10-28. It doesn't use Workshop version tags. Support is inferred from the update date. 1.4.10 is a hotfix within 1.4; hotfixes rarely break mods that already work on 1.4.",
       "breakage_reports": [],
       "release_tag": null,
       "release_name": "Thick borders",
@@ -235,7 +235,7 @@
       "sensitive": true,
       "status": "Likely safe",
       "base_status": "Likely safe",
-      "reason": "Updated on the Workshop on 2026-10-29, after 1.4 went live on 2026-10-28. It doesn't use Workshop version tags. Support is inferred from the update date. 1.4.9 is a hotfix within 1.4; hotfixes rarely break mods that already work on 1.4.",
+      "reason": "Updated on the Workshop on 2026-10-29, after 1.4 went live on 2026-10-28. It doesn't use Workshop version tags. Support is inferred from the update date. 1.4.10 is a hotfix within 1.4; hotfixes rarely break mods that already work on 1.4.",
       "breakage_reports": [],
       "release_tag": null,
       "release_name": "Free Console Access",
@@ -262,7 +262,7 @@
       "sensitive": true,
       "status": "Likely safe",
       "base_status": "Likely safe",
-      "reason": "Updated on the Workshop on 2026-11-23, after 1.4 went live on 2026-10-28. It doesn't use Workshop version tags. Support is inferred from the update date. 1.4.9 is a hotfix within 1.4; hotfixes rarely break mods that already work on 1.4.",
+      "reason": "Updated on the Workshop on 2026-11-23, after 1.4 went live on 2026-10-28. It doesn't use Workshop version tags. Support is inferred from the update date. 1.4.10 is a hotfix within 1.4; hotfixes rarely break mods that already work on 1.4.",
       "breakage_reports": [],
       "release_tag": null,
       "release_name": "National Destinies - Formables Content",
@@ -278,9 +278,9 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 11875,
+      "subscriptions": 11876,
       "mentions_patch": false,
-      "newer_than_patch": true
+      "newer_than_patch": false
     },
     {
       "id": "basileia-romaion",
@@ -293,7 +293,7 @@
       "sensitive": true,
       "status": "Likely safe",
       "base_status": "Likely safe",
-      "reason": "Updated on the Workshop on 2026-11-04, after 1.4 went live on 2026-10-28. It doesn't use Workshop version tags. Support is inferred from the update date. 1.4.9 is a hotfix within 1.4; hotfixes rarely break mods that already work on 1.4.",
+      "reason": "Updated on the Workshop on 2026-11-04, after 1.4 went live on 2026-10-28. It doesn't use Workshop version tags. Support is inferred from the update date. 1.4.10 is a hotfix within 1.4; hotfixes rarely break mods that already work on 1.4.",
       "breakage_reports": [],
       "release_tag": null,
       "release_name": "[1.4] Basileia Romaion 1337",
@@ -320,7 +320,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 8713,
+      "subscriptions": 8716,
       "mentions_patch": false,
       "newer_than_patch": false
     },
@@ -335,7 +335,7 @@
       "sensitive": true,
       "status": "Likely safe",
       "base_status": "Likely safe",
-      "reason": "Updated on the Workshop on 2026-12-04, after 1.4 went live on 2026-10-28. It doesn't use Workshop version tags. Support is inferred from the update date. 1.4.9 is a hotfix within 1.4; hotfixes rarely break mods that already work on 1.4.",
+      "reason": "Updated on the Workshop on 2026-12-04, after 1.4 went live on 2026-10-28. It doesn't use Workshop version tags. Support is inferred from the update date. 1.4.10 is a hotfix within 1.4; hotfixes rarely break mods that already work on 1.4.",
       "breakage_reports": [],
       "release_tag": null,
       "release_name": "MEIOU and Taxes",
@@ -347,25 +347,25 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 6961,
+      "subscriptions": 6964,
       "mentions_patch": false,
-      "newer_than_patch": true
+      "newer_than_patch": false
     }
   ],
   "history": [
     {
-      "version": "1.4.9",
-      "label": "1.4.9",
-      "title": "Patch 1.4.9",
-      "published_at": "2026-11-18T10:48:55Z",
-      "published_unix": 1794998935,
-      "url": "https://store.steampowered.com/news/app/3450310/view/1849827110423687",
+      "version": "1.4.10",
+      "label": "1.4.10",
+      "title": "Patch 1.4.10",
+      "published_at": "2026-12-09T10:05:39Z",
+      "published_unix": 1796810739,
+      "url": "https://store.steampowered.com/news/app/3450310/view/1851729137109747",
       "series": "1.4",
       "series_released_at": "2026-10-28T17:07:25Z",
       "series_url": "https://store.steampowered.com/news/app/3450310/view/1847920302231984",
       "series_label": "1.4",
       "is_major": false,
-      "steam_build": "26655995",
+      "steam_build": "27086590",
       "rollback_branches": [
         "1.3.11",
         "1.3.10",
@@ -398,11 +398,11 @@
           "short": "Glorp UI",
           "name": "Glorp UI",
           "status": "Likely safe",
-          "release_tag": "1.3",
-          "release_published_at": "2026-11-30T15:15:03Z",
+          "release_tag": null,
+          "release_published_at": null,
           "mentions_patch": false,
-          "first_release_tag": "1.3",
-          "first_release_at": "2026-11-30T15:15:03Z",
+          "first_release_tag": null,
+          "first_release_at": null,
           "data_from": "2026-11-30T15:15:03Z",
           "first_mention_tag": null,
           "first_mention_at": null
@@ -440,11 +440,11 @@
           "short": "Construction Mgr",
           "name": "Construction Manager",
           "status": "Likely safe",
-          "release_tag": "1.4",
-          "release_published_at": "2026-12-01T07:54:22Z",
+          "release_tag": null,
+          "release_published_at": null,
           "mentions_patch": false,
-          "first_release_tag": "1.4",
-          "first_release_at": "2026-12-01T07:54:22Z",
+          "first_release_tag": null,
+          "first_release_at": null,
           "data_from": "2026-12-01T07:54:22Z",
           "first_mention_tag": null,
           "first_mention_at": null
@@ -483,6 +483,156 @@
           "name": "National Destinies - Formables Content",
           "status": "Likely safe",
           "release_tag": null,
+          "release_published_at": null,
+          "mentions_patch": false,
+          "first_release_tag": null,
+          "first_release_at": null,
+          "data_from": "2026-11-23T05:29:37Z",
+          "first_mention_tag": null,
+          "first_mention_at": null
+        },
+        {
+          "id": "basileia-romaion",
+          "short": "BR 1337",
+          "name": "Basileia Romaion 1337",
+          "status": "Likely safe",
+          "release_tag": null,
+          "release_published_at": null,
+          "mentions_patch": false,
+          "first_release_tag": null,
+          "first_release_at": null,
+          "data_from": "2026-11-04T12:10:03Z",
+          "first_mention_tag": null,
+          "first_mention_at": null
+        },
+        {
+          "id": "meiou",
+          "short": "MEIOU",
+          "name": "MEIOU and Taxes",
+          "status": "Likely safe",
+          "release_tag": null,
+          "release_published_at": null,
+          "mentions_patch": false,
+          "first_release_tag": null,
+          "first_release_at": null,
+          "data_from": "2026-12-04T11:07:27Z",
+          "first_mention_tag": null,
+          "first_mention_at": null
+        }
+      ]
+    },
+    {
+      "version": "1.4.9",
+      "label": "1.4.9",
+      "title": "Patch 1.4.9",
+      "published_at": "2026-11-18T10:48:55Z",
+      "published_unix": 1794998935,
+      "url": "https://store.steampowered.com/news/app/3450310/view/1849827110423687",
+      "frameworks": [
+        {
+          "id": "cmf",
+          "short": "CMF",
+          "name": "Community Mod Framework (CMF)",
+          "status": "No post-patch release",
+          "release_tag": null,
+          "release_published_at": null,
+          "mentions_patch": false,
+          "first_release_tag": null,
+          "first_release_at": null,
+          "data_from": "2026-10-03T08:32:15Z",
+          "first_mention_tag": null,
+          "first_mention_at": null
+        },
+        {
+          "id": "glorp-ui",
+          "short": "Glorp UI",
+          "name": "Glorp UI",
+          "status": "Likely safe",
+          "release_tag": "1.3",
+          "release_published_at": "2026-11-30T15:15:03Z",
+          "mentions_patch": false,
+          "first_release_tag": "1.3",
+          "first_release_at": "2026-11-30T15:15:03Z",
+          "data_from": "2026-11-30T15:15:03Z",
+          "first_mention_tag": null,
+          "first_mention_at": null
+        },
+        {
+          "id": "cheat-menu-pro",
+          "short": "Cheat Menu Pro",
+          "name": "Cheat Menu Pro",
+          "status": "No post-patch release",
+          "release_tag": null,
+          "release_published_at": null,
+          "mentions_patch": false,
+          "first_release_tag": null,
+          "first_release_at": null,
+          "data_from": "2026-10-30T08:43:56Z",
+          "first_mention_tag": null,
+          "first_mention_at": null
+        },
+        {
+          "id": "better-road-builder",
+          "short": "Road Builder",
+          "name": "Better Road Builder",
+          "status": "No post-patch release",
+          "release_tag": null,
+          "release_published_at": null,
+          "mentions_patch": false,
+          "first_release_tag": null,
+          "first_release_at": null,
+          "data_from": "2026-10-28T17:22:58Z",
+          "first_mention_tag": null,
+          "first_mention_at": null
+        },
+        {
+          "id": "construction-manager",
+          "short": "Construction Mgr",
+          "name": "Construction Manager",
+          "status": "Likely safe",
+          "release_tag": "1.4",
+          "release_published_at": "2026-12-01T07:54:22Z",
+          "mentions_patch": false,
+          "first_release_tag": "1.4",
+          "first_release_at": "2026-12-01T07:54:22Z",
+          "data_from": "2026-12-01T07:54:22Z",
+          "first_mention_tag": null,
+          "first_mention_at": null
+        },
+        {
+          "id": "thick-borders",
+          "short": "Thick borders",
+          "name": "Thick borders",
+          "status": "No post-patch release",
+          "release_tag": null,
+          "release_published_at": null,
+          "mentions_patch": false,
+          "first_release_tag": null,
+          "first_release_at": null,
+          "data_from": "2026-10-29T10:42:39Z",
+          "first_mention_tag": null,
+          "first_mention_at": null
+        },
+        {
+          "id": "free-console-access",
+          "short": "Console Access",
+          "name": "Free Console Access",
+          "status": "No post-patch release",
+          "release_tag": null,
+          "release_published_at": null,
+          "mentions_patch": false,
+          "first_release_tag": null,
+          "first_release_at": null,
+          "data_from": "2026-10-29T20:32:16Z",
+          "first_mention_tag": null,
+          "first_mention_at": null
+        },
+        {
+          "id": "national-destinies",
+          "short": "National Destinies",
+          "name": "National Destinies - Formables Content",
+          "status": "Likely safe",
+          "release_tag": null,
           "release_published_at": "2026-11-23T05:29:37Z",
           "mentions_patch": false,
           "first_release_tag": null,
@@ -495,7 +645,7 @@
           "id": "basileia-romaion",
           "short": "BR 1337",
           "name": "Basileia Romaion 1337",
-          "status": "Likely safe",
+          "status": "No post-patch release",
           "release_tag": null,
           "release_published_at": null,
           "mentions_patch": false,
@@ -2020,159 +2170,15 @@
           "first_mention_at": null
         }
       ]
-    },
-    {
-      "version": "1.2",
-      "label": "1.2",
-      "title": "Update 1.2 Echinades is out now!",
-      "published_at": "2026-05-06T13:00:00Z",
-      "published_unix": 1778072400,
-      "url": "https://store.steampowered.com/news/app/3450310/view/1832065502808806",
-      "frameworks": [
-        {
-          "id": "cmf",
-          "short": "CMF",
-          "name": "Community Mod Framework (CMF)",
-          "status": "Likely safe",
-          "release_tag": "1.3, 1.4",
-          "release_published_at": "2026-10-03T08:32:15Z",
-          "mentions_patch": false,
-          "first_release_tag": "1.3, 1.4",
-          "first_release_at": "2026-10-03T08:32:15Z",
-          "data_from": "2026-10-03T08:32:15Z",
-          "first_mention_tag": null,
-          "first_mention_at": null
-        },
-        {
-          "id": "glorp-ui",
-          "short": "Glorp UI",
-          "name": "Glorp UI",
-          "status": "Likely safe",
-          "release_tag": "1.3",
-          "release_published_at": "2026-11-30T15:15:03Z",
-          "mentions_patch": false,
-          "first_release_tag": "1.3",
-          "first_release_at": "2026-11-30T15:15:03Z",
-          "data_from": "2026-11-30T15:15:03Z",
-          "first_mention_tag": null,
-          "first_mention_at": null
-        },
-        {
-          "id": "cheat-menu-pro",
-          "short": "Cheat Menu Pro",
-          "name": "Cheat Menu Pro",
-          "status": "Likely safe",
-          "release_tag": null,
-          "release_published_at": "2026-10-30T08:43:56Z",
-          "mentions_patch": false,
-          "first_release_tag": null,
-          "first_release_at": "2026-10-30T08:43:56Z",
-          "data_from": "2026-10-30T08:43:56Z",
-          "first_mention_tag": null,
-          "first_mention_at": null
-        },
-        {
-          "id": "better-road-builder",
-          "short": "Road Builder",
-          "name": "Better Road Builder",
-          "status": "Likely safe",
-          "release_tag": null,
-          "release_published_at": "2026-10-28T17:22:58Z",
-          "mentions_patch": false,
-          "first_release_tag": null,
-          "first_release_at": "2026-10-28T17:22:58Z",
-          "data_from": "2026-10-28T17:22:58Z",
-          "first_mention_tag": null,
-          "first_mention_at": null
-        },
-        {
-          "id": "construction-manager",
-          "short": "Construction Mgr",
-          "name": "Construction Manager",
-          "status": "Likely safe",
-          "release_tag": "1.4",
-          "release_published_at": "2026-12-01T07:54:22Z",
-          "mentions_patch": false,
-          "first_release_tag": "1.4",
-          "first_release_at": "2026-12-01T07:54:22Z",
-          "data_from": "2026-12-01T07:54:22Z",
-          "first_mention_tag": null,
-          "first_mention_at": null
-        },
-        {
-          "id": "thick-borders",
-          "short": "Thick borders",
-          "name": "Thick borders",
-          "status": "Likely safe",
-          "release_tag": null,
-          "release_published_at": "2026-10-29T10:42:39Z",
-          "mentions_patch": false,
-          "first_release_tag": null,
-          "first_release_at": "2026-10-29T10:42:39Z",
-          "data_from": "2026-10-29T10:42:39Z",
-          "first_mention_tag": null,
-          "first_mention_at": null
-        },
-        {
-          "id": "free-console-access",
-          "short": "Console Access",
-          "name": "Free Console Access",
-          "status": "Likely safe",
-          "release_tag": null,
-          "release_published_at": "2026-10-29T20:32:16Z",
-          "mentions_patch": false,
-          "first_release_tag": null,
-          "first_release_at": "2026-10-29T20:32:16Z",
-          "data_from": "2026-10-29T20:32:16Z",
-          "first_mention_tag": null,
-          "first_mention_at": null
-        },
-        {
-          "id": "national-destinies",
-          "short": "National Destinies",
-          "name": "National Destinies - Formables Content",
-          "status": "Likely safe",
-          "release_tag": null,
-          "release_published_at": "2026-11-23T05:29:37Z",
-          "mentions_patch": false,
-          "first_release_tag": null,
-          "first_release_at": "2026-11-23T05:29:37Z",
-          "data_from": "2026-11-23T05:29:37Z",
-          "first_mention_tag": null,
-          "first_mention_at": null
-        },
-        {
-          "id": "basileia-romaion",
-          "short": "BR 1337",
-          "name": "Basileia Romaion 1337",
-          "status": "Likely safe",
-          "release_tag": null,
-          "release_published_at": "2026-11-04T12:10:03Z",
-          "mentions_patch": false,
-          "first_release_tag": null,
-          "first_release_at": "2026-11-04T12:10:03Z",
-          "data_from": "2026-11-04T12:10:03Z",
-          "first_mention_tag": null,
-          "first_mention_at": null
-        },
-        {
-          "id": "meiou",
-          "short": "MEIOU",
-          "name": "MEIOU and Taxes",
-          "status": "Likely safe",
-          "release_tag": null,
-          "release_published_at": "2026-12-04T11:07:27Z",
-          "mentions_patch": false,
-          "first_release_tag": null,
-          "first_release_at": "2026-12-04T11:07:27Z",
-          "data_from": "2026-12-04T11:07:27Z",
-          "first_mention_tag": null,
-          "first_mention_at": null
-        }
-      ]
     }
   ],
   "news": [
+    {
+      "title": "Patch 1.4.10",
+      "url": "https://store.steampowered.com/news/app/3450310/view/1851729137109747",
+      "is_patch": true,
+      "published_at": "2026-12-09T10:05:39Z"
+    },
     {
       "title": "Tinto Talks #134 - Integration and Coring",
       "url": "https://store.steampowered.com/news/app/3450310/view/1851095567568641",
@@ -2226,12 +2232,6 @@
       "url": "https://store.steampowered.com/news/app/3450310/view/1847920302251349",
       "is_patch": true,
       "published_at": "2026-11-03T10:02:03Z"
-    },
-    {
-      "title": "Hotfix 1.4.6",
-      "url": "https://store.steampowered.com/news/app/3450310/view/1847920302237902",
-      "is_patch": true,
-      "published_at": "2026-10-30T10:00:27Z"
     }
   ],
   "sources": {
@@ -2606,6 +2606,66 @@
       "patch_key": "1.4.9",
       "patch_published_at": "2026-11-18T10:48:55Z",
       "patch_url": "https://store.steampowered.com/news/app/3450310/view/1849827110423687",
+      "verdict": "Breakage reported",
+      "frameworks": [
+        {
+          "short": "CMF",
+          "status": "Breakage reported",
+          "release_tag": "1.3, 1.4"
+        },
+        {
+          "short": "Glorp UI",
+          "status": "Likely safe",
+          "release_tag": "1.3"
+        },
+        {
+          "short": "Cheat Menu Pro",
+          "status": "Likely safe",
+          "release_tag": null
+        },
+        {
+          "short": "Road Builder",
+          "status": "Likely safe",
+          "release_tag": null
+        },
+        {
+          "short": "Construction Mgr",
+          "status": "Likely safe",
+          "release_tag": "1.4"
+        },
+        {
+          "short": "Thick borders",
+          "status": "Likely safe",
+          "release_tag": null
+        },
+        {
+          "short": "Console Access",
+          "status": "Likely safe",
+          "release_tag": null
+        },
+        {
+          "short": "National Destinies",
+          "status": "Likely safe",
+          "release_tag": null
+        },
+        {
+          "short": "BR 1337",
+          "status": "Likely safe",
+          "release_tag": null
+        },
+        {
+          "short": "MEIOU",
+          "status": "Likely safe",
+          "release_tag": null
+        }
+      ]
+    },
+    {
+      "at": "2026-12-09T10:28:23Z",
+      "patch": "1.4.10",
+      "patch_key": "1.4.10",
+      "patch_published_at": "2026-12-09T10:05:39Z",
+      "patch_url": "https://store.steampowered.com/news/app/3450310/view/1851729137109747",
       "verdict": "Breakage reported",
       "frameworks": [
         {
