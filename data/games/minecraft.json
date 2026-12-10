@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T23:59:23Z",
+  "generated_at": "2026-12-10T01:58:06Z",
   "game": {
     "slug": "minecraft",
     "name": "Minecraft: Java Edition",
@@ -101,8 +101,8 @@
       "release_url": "https://modrinth.com/mod/iris",
       "status": "Safe",
       "reason": "Iris Shaders publishes a stable build for Minecraft 26.4.",
-      "release_tag": "1.12.3+26.4-fabric",
-      "release_published_at": "2026-12-08T22:55:53.902910Z",
+      "release_tag": "1.12.4+26.4-fabric",
+      "release_published_at": "2026-12-10T01:53:13.066314Z",
       "base_status": "Updated for latest patch"
     },
     {
@@ -180,8 +180,8 @@
           "name": "Iris Shaders",
           "status": "Safe",
           "reason": "Iris Shaders publishes a stable build for Minecraft 26.4.",
-          "release_tag": "1.12.3+26.4-fabric",
-          "release_published_at": "2026-12-08T22:55:53.902910Z"
+          "release_tag": "1.12.4+26.4-fabric",
+          "release_published_at": "2026-12-10T01:53:13.066314Z"
         },
         {
           "id": "lithium",
