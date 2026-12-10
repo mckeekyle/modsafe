@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-09T23:59:28Z",
+  "generated_at": "2026-12-10T04:28:16Z",
   "game": {
     "slug": "steam-deck",
     "name": "Steam Deck (SteamOS)",
     "steam_appid": 1675200,
     "latest_patch": {
-      "version": "3.9",
-      "label": "SteamOS 3.9",
-      "title": "SteamOS 3.9",
-      "published_at": "2026-10-23T22:04:26Z",
-      "published_unix": 1792793066,
-      "url": "https://store.steampowered.com/news/app/1675200/view/1847286114038096"
+      "version": "3.9.8",
+      "label": "SteamOS 3.9.8",
+      "title": "SteamOS 3.9.8",
+      "published_at": "2026-12-10T03:30:09Z",
+      "published_unix": 1796873409,
+      "url": "https://store.steampowered.com/news/app/1675200/view/1851729137112839"
     }
   },
-  "verdict": "Likely safe",
+  "verdict": "Just patched, wait",
   "disclaimer": "Statuses are inferred from public release data (Steam news, GitHub, Thunderstore, Mojang/Fabric/Forge/NeoForge/Modrinth APIs). They are not guarantees \u2014 verify on each project's page before updating.",
   "frameworks": [
     {
@@ -25,9 +25,9 @@
       "repo": "SteamDeckHomebrew/decky-loader",
       "tracked": true,
       "sensitive": true,
-      "status": "Likely safe",
-      "base_status": "Likely OK",
-      "reason": "Latest release is newer than patch SteamOS 3.9, but notes do not explicitly mention that version.",
+      "status": "Just patched, wait",
+      "base_status": "Unknown / check",
+      "reason": "Latest release predates patch SteamOS 3.9.8; compatibility is unverified \u2014 check the project page.",
       "breakage_reports": [],
       "official": null,
       "release_tag": "v3.3.1",
@@ -35,7 +35,7 @@
       "release_published_at": "2026-10-27T04:26:19Z",
       "release_url": "https://github.com/SteamDeckHomebrew/decky-loader/releases/tag/v3.3.1",
       "mentions_patch": false,
-      "newer_than_patch": true,
+      "newer_than_patch": false,
       "mention_releases": []
     },
     {
@@ -128,6 +128,86 @@
     }
   ],
   "history": [
+    {
+      "version": "3.9.8",
+      "label": "SteamOS 3.9.8",
+      "title": "SteamOS 3.9.8",
+      "published_at": "2026-12-10T03:30:09Z",
+      "published_unix": 1796873409,
+      "url": "https://store.steampowered.com/news/app/1675200/view/1851729137112839",
+      "frameworks": [
+        {
+          "id": "decky-loader",
+          "short": "Decky",
+          "name": "Decky Loader",
+          "status": "No post-patch release",
+          "release_tag": null,
+          "release_published_at": null,
+          "mentions_patch": false,
+          "first_release_tag": null,
+          "first_release_at": null,
+          "data_from": "2025-07-23T18:29:08Z",
+          "first_mention_tag": null,
+          "first_mention_at": null
+        },
+        {
+          "id": "decky-steamgriddb",
+          "short": "SteamGridDB",
+          "name": "SteamGridDB (Decky plugin)",
+          "status": "Not affected by patches",
+          "release_tag": null,
+          "release_published_at": null,
+          "mentions_patch": false,
+          "first_release_tag": null,
+          "first_release_at": null,
+          "data_from": "2023-11-14T20:46:32Z",
+          "first_mention_tag": null,
+          "first_mention_at": null
+        },
+        {
+          "id": "decky-cssloader",
+          "short": "CSS Loader",
+          "name": "CSS Loader (Decky plugin)",
+          "status": "Not affected by patches",
+          "release_tag": null,
+          "release_published_at": null,
+          "mentions_patch": false,
+          "first_release_tag": null,
+          "first_release_at": null,
+          "data_from": "2023-09-30T18:41:10Z",
+          "first_mention_tag": null,
+          "first_mention_at": null
+        },
+        {
+          "id": "decky-protondb",
+          "short": "ProtonDB Badges",
+          "name": "ProtonDB Badges (Decky plugin)",
+          "status": "Not affected by patches",
+          "release_tag": null,
+          "release_published_at": null,
+          "mentions_patch": false,
+          "first_release_tag": null,
+          "first_release_at": null,
+          "data_from": "2023-04-01T16:53:50Z",
+          "first_mention_tag": null,
+          "first_mention_at": null
+        },
+        {
+          "id": "decky-powertools",
+          "short": "PowerTools",
+          "name": "PowerTools (Decky plugin)",
+          "status": "Not affected by patches",
+          "release_tag": null,
+          "release_published_at": null,
+          "mentions_patch": false,
+          "first_release_tag": null,
+          "first_release_at": null,
+          "data_from": "2023-02-19T02:28:43Z",
+          "first_mention_tag": null,
+          "first_mention_at": null
+        }
+      ]
+    },
     {
       "version": "3.9",
       "label": "SteamOS 3.9",
@@ -851,6 +931,12 @@
   ],
   "news": [
     {
+      "title": "SteamOS 3.9.8",
+      "url": "https://store.steampowered.com/news/app/1675200/view/1851729137112839",
+      "published_at": "2026-12-10T03:30:09Z",
+      "is_patch": true
+    },
+    {
       "title": "SteamOS 3.9.8 Beta",
       "url": "https://store.steampowered.com/news/app/1675200/view/1851729137108741",
       "published_at": "2026-12-09T02:14:11Z",
@@ -902,12 +988,6 @@
       "title": "SteamOS 3.9.3 Beta",
       "url": "https://store.steampowered.com/news/app/1675200/view/1846651706682826",
       "published_at": "2026-10-16T19:02:10Z",
-      "is_patch": false
-    },
-    {
-      "title": "SteamOS 3.9.2 Beta",
-      "url": "https://store.steampowered.com/news/app/1675200/view/1844751498226130",
-      "published_at": "2026-09-25T23:16:19Z",
       "is_patch": false
     }
   ],
@@ -976,6 +1056,21 @@
         {
           "short": "Decky",
           "status": "Likely safe",
+          "release_tag": "v3.3.1"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-10T04:28:16Z",
+      "patch": "SteamOS 3.9.8",
+      "patch_key": "3.9.8",
+      "patch_published_at": "2026-12-10T03:30:09Z",
+      "patch_url": "https://store.steampowered.com/news/app/1675200/view/1851729137112839",
+      "verdict": "Just patched, wait",
+      "frameworks": [
+        {
+          "short": "Decky",
+          "status": "Just patched, wait",
           "release_tag": "v3.3.1"
         }
       ]
