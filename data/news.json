@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T20:18:53Z",
+  "generated_at": "2026-12-10T00:00:41Z",
   "sources": [
     {
       "name": "PC Gamer",
@@ -21,6 +21,45 @@
     }
   ],
   "items": [
+    {
+      "title": "Lucasfilm Games veteran Hal Barwood has died",
+      "url": "https://www.pcgamer.com/games/lucasfilm-games-veteran-hal-barwood-has-died/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-09T21:52:13Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Substrata is a multiplayer shooter set in an asphyxiating blend of concrete and metal one nonillion years in the future",
+      "url": "https://www.rockpapershotgun.com/substrata-is-a-multiplayer-shooter-set-in-an-asphyxiating-blend-of-concrete-and-metal-one-nonillion-years-in-the-future",
+      "source": "Rock Paper Shotgun",
+      "published_at": "2026-12-09T21:00:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Heck yeah, another word nerd game about deduction and translation has me hooked",
+      "url": "https://www.pcgamer.com/games/puzzle/heck-yeah-another-word-nerd-game-about-deduction-and-translation-has-me-hooked/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-09T20:25:38Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "GTA 6 Online reportedly won't come until summer 2027 at the earliest, unlike GTA 5 and Red Dead Redemption 2's quick turnarounds",
+      "url": "https://www.eurogamer.net/gta-6-online-summer-2027",
+      "source": "Eurogamer",
+      "published_at": "2026-12-09T20:19:10Z",
+      "games": [
+        "gta-v-legacy",
+        "gta-v-enhanced"
+      ],
+      "kind": "news",
+      "highlight": false
+    },
     {
       "title": "How to get the Pegassi Toros in GTA 6",
       "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-pegassi-toros-location/",
@@ -531,42 +570,6 @@
       "url": "https://www.rockpapershotgun.com/the-war-thunder-forums-are-soon-to-close-which-im-sure-will-definitely-stop-classified-military-documents-being-posted-on-the-new-discord-instead",
       "source": "Rock Paper Shotgun",
       "published_at": "2026-12-08T15:49:50Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Warframe's creative director is going to keep going sicko mode: 'Being decisive can sometimes be more important than making a perfect choice'",
-      "url": "https://www.pcgamer.com/games/third-person-shooter/warframes-creative-director-is-going-to-keep-going-sicko-mode-being-decisive-can-sometimes-be-more-important-than-making-a-perfect-choice/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-08T15:00:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Ex-Blizzard CCO's studio shuts down after its first game's early access: 'We're clearly much better at making games than we are at marketing them'",
-      "url": "https://www.pcgamer.com/games/action/ex-blizzard-ccos-studio-shuts-down-after-its-first-games-early-access-were-clearly-much-better-at-making-games-than-we-are-at-marketing-them/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-08T14:35:39Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Square Enix Collective, the company's indie publishing arm that helped launch Powerwash Simulator, is relaunching for \"content originating beyond Japan\"",
-      "url": "https://www.rockpapershotgun.com/square-enix-collective-the-companys-indie-publishing-arm-that-helped-launch-powerwash-simulator-is-relaunching-for-content-originating-beyond-japan",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-12-08T14:19:40Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Aspyr's KOTOR remake purportedly shown in leaked screens and, yup, looks like KOTOR to me",
-      "url": "https://www.pcgamer.com/games/rpg/aspyrs-kotor-remake-purportedly-shown-in-leaked-screens-and-yup-looks-like-kotor-to-me/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-08T14:08:42Z",
       "games": [],
       "kind": "news",
       "highlight": false
