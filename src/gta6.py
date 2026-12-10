@@ -91,7 +91,12 @@ def faq(d: dict) -> list[dict]:
                  + (f"{rep['by'].split(',')[0]} has reported a {rep['window']} PC window, but that's unconfirmed. " if rep else "")
                  + "Rockstar's last two big games reached PC "
                  + " and ".join(f"{x['gap']} after console ({x['game']})" for x in h) + ".")
-    return [
+    ups = updates(d)
+    upd = ([{"q": "What's in the latest GTA 6 update?",
+             "a": f"The latest update came out on {fmt(ups[0]['date'])} ({ups[0]['label']}). {ups[0]['summary']} "
+                  f"There have been {len(ups)} updates since launch; the list above summarises each one from Rockstar's official notes."}]
+           if ups else [])
+    return upd + [
         {"q": "Does GTA 6 have mods?",
          "a": f"Not yet. GTA 6 launched on {fmt(c['date'])} on {' and '.join(c['platforms'])} only, and console versions can't load mods. "
               "GTA mods have always needed the PC version, so they'll start once GTA 6 comes to PC."},
@@ -113,6 +118,35 @@ def faq(d: dict) -> list[dict]:
          "a": "No. There's no official PC version, so any 'GTA 6 PC download', 'crack', 'early access' or 'beta' file is fake and "
               "likely malware. Don't run it."},
     ]
+
+
+def updates(d: dict) -> list[dict]:
+    """Console title updates from Rockstar's official notes, newest first."""
+    return sorted(d.get("title_updates") or [], key=lambda u: u["date"], reverse=True)
+
+
+def latest_update_text(d: dict) -> str:
+    u = updates(d)
+    return f"{fmt(u[0]['date'])} ({u[0]['label']}): {u[0]['summary']}" if u else "No updates since launch"
+
+
+def updates_html(d: dict) -> str:
+    """'GTA 6 updates and patch notes': one card per update (summary, key fixes, official source)."""
+    ups = updates(d)
+    if not ups:
+        return ""
+    cards = "".join(
+        f'<article class="g6-update"><h3>{esc(u["label"])} <span class="muted">· {esc(fmt(u["date"]))} · {esc(u["kind"])}</span></h3>'
+        f'<p>{esc(u["summary"])}</p><ul>{"".join(f"<li>{esc(x)}</li>" for x in u["fixes"])}</ul>'
+        f'<p class="muted">Full notes: <a href="{esc(u["source"])}" rel="noopener external">{esc(u["source_title"])}</a></p></article>'
+        for u in ups)
+    return f"""<div class="sec-head"><h2 id="updates">GTA 6 updates and patch notes</h2></div>
+<section class="panel guide"><p>Every GTA 6 update since launch (PS5 and Xbox Series X|S), newest first, with the main bugs each one fixed.
+Summarised from Rockstar's official notes. Latest update: <strong>{esc(fmt(ups[0]["date"]))}</strong> ({esc(ups[0]["label"])}).</p>
+{cards}
+<p class="muted">Last checked {esc(fmt(d['last_verified']))}. Once GTA 6 is on PC, ModSafe will also show whether each update breaks mods.</p>
+</section>
+"""
 
 
 def countdown_html(d: dict) -> str:
@@ -168,7 +202,7 @@ mod while you wait.</p></section>
 <div class="ed-id"><h2 class="panel-h">Mods</h2><p>{esc(mods_status_text(d))}.</p>
 <p class="muted">ModSafe will track GTA 6's PC patches and mod tools the way it tracks <a href="/gta-v/">GTA V</a>.</p></div>
 </div></section>
-<div class="sec-head"><h2 id="pc">When is GTA 6 coming to PC?</h2></div>
+{updates_html(d)}<div class="sec-head"><h2 id="pc">When is GTA 6 coming to PC?</h2></div>
 <section class="panel guide">
 <p>Rockstar hasn't said. {reported}</p>
 <p>Rockstar's recent big releases came to PC well after console:</p><ul>{hist}</ul>

@@ -65,5 +65,23 @@ class TestGta6(unittest.TestCase):
         self.assertIn(gta6.PATH, build.sitemap_urls())
 
 
+    def test_updates_are_official_and_sorted(self):
+        ups = gta6.updates(self.d)
+        self.assertTrue(ups)
+        self.assertEqual([u["date"] for u in ups], sorted((u["date"] for u in ups), reverse=True))
+        for u in ups:
+            date.fromisoformat(u["date"])
+            self.assertTrue(u["source"].startswith("https://support.rockstargames.com/"), u["label"])
+            self.assertTrue(u["summary"] and u["fixes"])
+        html = gta6.updates_html(self.d)
+        self.assertIn('id="updates"', html)
+        self.assertIn(ups[0]["label"], html)
+        self.assertEqual(gta6.faq(self.d)[0]["q"], "What's in the latest GTA 6 update?")
+        d = copy.deepcopy(self.d)
+        d["title_updates"] = []
+        self.assertEqual(gta6.updates_html(d), "")
+        self.assertNotIn("latest GTA 6 update", " ".join(x["q"] for x in gta6.faq(d)))
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -1,9 +1,12 @@
 {
   "_comment": "Hand-maintained facts for /gta-6/ ('Does GTA 6 have mods?'). Every fact needs a primary or clearly attributed source. pc_release.status is 'not-announced', 'announced' (date set by Rockstar) or 'released'. The countdown on the page appears ONLY when status is 'announced' and date is an official Rockstar date (YYYY-MM-DD); reported/rumoured windows go in 'reported' and are never counted down. When Rockstar announces a PC date: set status, date, date_source (the Newswire URL) and bump last_verified. When the PC version ships, ModSafe can start tracking it like GTA V. HOME PAGE (owner's request, 2026-11-21): once status is 'announced' (or 'released'), the home hero gets a GTA 6 button with the date, and its background switches from Cyberpunk to static/img/gta-6-hero.webp IF that file exists. Add that art only from the same source as other games' art (GTA VI's Steam store CDN library_hero, cropped/converted like the others), never from fan sites.",
-  "last_verified": "2026-12-06",
+  "last_verified": "2026-12-10",
   "console_release": {
     "date": "2026-11-19",
-    "platforms": ["PlayStation 5", "Xbox Series X|S"],
+    "platforms": [
+      "PlayStation 5",
+      "Xbox Series X|S"
+    ],
     "source": "https://www.rockstargames.com/newswire/article/ak3ak31a49a221/grand-theft-auto-vi-is-now-set-to-launch-november-19-2026",
     "source_title": "Rockstar Newswire: Grand Theft Auto VI is now set to launch November 19, 2026"
   },
@@ -21,11 +24,57 @@
     }
   },
   "history": [
-    {"game": "GTA V", "console": "2013-09-17", "pc": "2015-04-14", "gap": "about 19 months"},
-    {"game": "Red Dead Redemption 2", "console": "2018-10-26", "pc": "2019-11-05", "gap": "about 12 months"}
+    {
+      "game": "GTA V",
+      "console": "2013-09-17",
+      "pc": "2015-04-14",
+      "gap": "about 19 months"
+    },
+    {
+      "game": "Red Dead Redemption 2",
+      "console": "2018-10-26",
+      "pc": "2019-11-05",
+      "gap": "about 12 months"
+    }
   ],
   "mod_policy": {
     "source": "https://support.rockstargames.com/articles/5NVOAYjcTomO8v6SX2k76k/pc-single-player-mods",
     "source_title": "Rockstar Support: PC Single-Player Mods"
-  }
+  },
+  "title_updates_note": "Console updates from Rockstar's official notes only (newest first). Summaries, not copies; list fixed bugs, never exploit how-tos. Add a row when Rockstar posts new notes (the daily check watches Rockstar Support).",
+  "title_updates": [
+    {
+      "date": "2026-12-08",
+      "label": "Mission hotfix",
+      "kind": "Small update",
+      "summary": "Fixes three missions that could stop the story progressing, plus autosave and graphics problems.",
+      "fixes": [
+        "Fully Catered no longer shows twice in the mission list or crashes on completion",
+        "Power Play: objective items can be photographed and the whiteboard flipped again",
+        "The Cartel Heist: explosive bags no longer go missing from the van after dying",
+        "Autosaves work more reliably",
+        "Wanted levels apply correctly; invisible or merged player models fixed",
+        "No more getting stuck in Joey's Mod Shop or clipping through the map when using the phone"
+      ],
+      "source": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s",
+      "source_title": "Rockstar Support: GTAVI Title Update 930.087.001 Notes"
+    },
+    {
+      "date": "2026-11-30",
+      "label": "Title Update 930.087.001",
+      "kind": "Major fix update",
+      "summary": "The first big patch: fixes many progress-blocking story bugs, crashes, stuck weather and time, and a long list of gameplay glitches.",
+      "fixes": [
+        "Many progress blockers across all chapters, and story missions that wouldn't appear",
+        "Weather stuck or changing very fast; time of day not moving in Chapter 2",
+        "Crashes, black screens, missing or out-of-sync audio",
+        "Wrong 'unable to autosave' warnings; Xbox Series X|S frame rate after resuming",
+        "Wanted levels, police behaviour, NPC and partner AI, and vehicle physics",
+        "Stunt Jumps not counting, so the all-jumps reward never unlocked",
+        "Unlimited Zombix during a mission (removed) and BuckMe interest payments blocked"
+      ],
+      "source": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s",
+      "source_title": "Rockstar Support: GTAVI Title Update 930.087.001 Notes"
+    }
+  ]
 }

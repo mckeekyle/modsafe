@@ -547,6 +547,9 @@ html, body { overflow-x: hidden; }
 .ed-ids { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: var(--s3); margin: var(--s3) 0; }
 .ed-id { padding: .8rem 1rem; border: 1px solid var(--line); border-radius: 12px; }
 .ed-id h3 { margin: 0 0 .4rem; }
+.g6-update { padding: .8rem 1rem; border: 1px solid var(--line); border-radius: 12px; margin: .8rem 0; }
+.g6-update h3 { margin: 0 0 .4rem; font-size: 1.05rem; }
+.g6-update ul { margin: .4rem 0; padding-left: 1.2rem; }
 .ed-id dl { margin: 0; display: grid; grid-template-columns: max-content 1fr; gap: .25rem .8rem; }
 .ed-id dt { color: var(--muted, #9aa7bd); font-size: .85rem; }
 .ed-id dd { margin: 0; overflow-wrap: anywhere; }
@@ -2019,6 +2022,7 @@ def build_llms_txt(games_data) -> str:
               f"- PC version: {gta6_mod.pc_status_text(g6)}"
               + (f"; reported, unconfirmed: {g6['pc_release']['reported']['window']} ({g6['pc_release']['reported']['by']})"
                  if g6["pc_release"].get("reported") and g6["pc_release"].get("status") == "not-announced" else ""),
+              f"- Latest console update: {gta6_mod.latest_update_text(g6)} (patch notes: {SITE_URL}{gta6_mod.PATH}#updates)",
               f"- Mods: {gta6_mod.mods_status_text(g6)}; hand-maintained, last verified {g6['last_verified']}", ""]
     lines += ["## Pages", f"- Patch timeline (newest game patches across all games, with verdicts and recent verdict changes): {SITE_URL}/patches/",
               f"- FAQ: {SITE_URL}/faq/", f"- Guides: {SITE_URL}/guides/",
