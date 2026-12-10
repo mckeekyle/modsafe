@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T13:46:45Z",
+  "generated_at": "2026-12-10T18:30:03Z",
   "game": {
     "slug": "palworld",
     "name": "Palworld",
@@ -523,6 +523,12 @@
   ],
   "news": [
     {
+      "title": "Play Palworld for Free This Weekend on Steam!",
+      "url": "https://store.steampowered.com/news/app/1623730/view/1851729137115638",
+      "published_at": "2026-12-10T18:01:17Z",
+      "is_patch": false
+    },
+    {
       "title": "Palworld: Side by Side Arrives December 15!",
       "url": "https://store.steampowered.com/news/app/1623730/view/1851095567575831",
       "published_at": "2026-12-04T01:00:27Z",
@@ -575,12 +581,6 @@
       "url": "https://store.steampowered.com/news/app/1623730/view/1842212951313335",
       "published_at": "2026-09-01T13:00:38Z",
       "is_patch": false
-    },
-    {
-      "title": "v1.0.3: Balance Adjustments & Bug Fixes",
-      "url": "https://store.steampowered.com/news/app/1623730/view/1840944183772872",
-      "published_at": "2026-08-12T03:13:23Z",
-      "is_patch": true
     }
   ],
   "channels": [],
