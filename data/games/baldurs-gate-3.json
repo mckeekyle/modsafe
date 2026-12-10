@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T13:44:57Z",
+  "generated_at": "2026-12-10T14:58:11Z",
   "game": {
     "slug": "baldurs-gate-3",
     "name": "Baldur's Gate 3",
@@ -17,10 +17,17 @@
         "https://bg3.wiki/wiki/Patch_notes (2026-09-29, 4.1.1.7631656, Larian Forum, 'Not given number')",
         "https://api.steamcmd.net/v1/info/1086940 (public build 25605617, updated 2026-09-29T14:55:18Z)"
       ],
-      "steam_build": "25605617"
+      "steam_build": "27290467",
+      "unannounced_update": {
+        "version": null,
+        "label": "Unannounced update 2026-12-10",
+        "published_at": "2026-12-10T14:31:37Z",
+        "buildid": "27290467",
+        "source": "Steam public branch (api.steamcmd.net / PICS)"
+      }
     }
   },
-  "verdict": "Likely safe",
+  "verdict": "Just patched, wait",
   "disclaimer": "Statuses are inferred from public release data (Steam news, GitHub, Thunderstore, Mojang/Fabric/Forge/NeoForge/Modrinth APIs). They are not guarantees \u2014 verify on each project's page before updating.",
   "frameworks": [
     {
@@ -32,9 +39,9 @@
       "repo": "Norbyte/bg3se",
       "tracked": true,
       "sensitive": true,
-      "status": "Likely safe",
+      "status": "Just patched, wait",
       "base_status": "Likely OK",
-      "reason": "Latest release is newer than patch Update 4.1.1.7631656, but notes do not explicitly mention that version.",
+      "reason": "Latest release is newer than patch Update 4.1.1.7631656, but notes do not explicitly mention that version. Steam's public build changed on 2026-12-10 (build 27290467) with no announcement, and this tool hasn't released since; wait for confirmation.",
       "breakage_reports": [],
       "official": null,
       "release_tag": "v33",
@@ -82,7 +89,14 @@
         "https://bg3.wiki/wiki/Patch_notes (2026-09-29, 4.1.1.7631656, Larian Forum, 'Not given number')",
         "https://api.steamcmd.net/v1/info/1086940 (public build 25605617, updated 2026-09-29T14:55:18Z)"
       ],
-      "steam_build": "25605617",
+      "steam_build": "27290467",
+      "unannounced_update": {
+        "version": null,
+        "label": "Unannounced update 2026-12-10",
+        "published_at": "2026-12-10T14:31:37Z",
+        "buildid": "27290467",
+        "source": "Steam public branch (api.steamcmd.net / PICS)"
+      },
       "frameworks": [
         {
           "id": "bg3se",
@@ -649,6 +663,21 @@
         {
           "short": "BG3SE",
           "status": "Likely safe",
+          "release_tag": "v33"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-10T14:58:11Z",
+      "patch": "Update 4.1.1.7631656",
+      "patch_key": "4.1.1.7631656",
+      "patch_published_at": "2026-09-29T14:55:18Z",
+      "patch_url": "https://x.com/larianstudios/status/2104950573405704200",
+      "verdict": "Just patched, wait",
+      "frameworks": [
+        {
+          "short": "BG3SE",
+          "status": "Just patched, wait",
           "release_tag": "v33"
         }
       ]
