@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T06:27:55Z",
+  "generated_at": "2026-12-10T11:58:05Z",
   "game": {
     "slug": "cyberpunk-2077",
     "name": "Cyberpunk 2077",
@@ -26,18 +26,20 @@
       "repo": "maximegmd/CyberEngineTweaks",
       "tracked": true,
       "sensitive": true,
-      "status": "Just patched, wait",
-      "base_status": "Unknown / check",
-      "reason": "Latest release predates patch Patch 2.51; compatibility is unverified \u2014 check the project page.",
+      "status": "Safe",
+      "base_status": "Updated for latest patch",
+      "reason": "Latest release notes mention patch Patch 2.51 and the release is on/after the patch date.",
       "breakage_reports": [],
       "official": null,
-      "release_tag": "v1.38.1",
-      "release_name": "v1.38.1",
-      "release_published_at": "2026-10-26T01:28:51Z",
-      "release_url": "https://github.com/maximegmd/CyberEngineTweaks/releases/tag/v1.38.1",
-      "mentions_patch": false,
-      "newer_than_patch": false,
-      "mention_releases": []
+      "release_tag": "v1.39.0",
+      "release_name": "Game version 2.51",
+      "release_published_at": "2026-12-10T11:56:36Z",
+      "release_url": "https://github.com/maximegmd/CyberEngineTweaks/releases/tag/v1.39.0",
+      "mentions_patch": true,
+      "newer_than_patch": true,
+      "mention_releases": [
+        "v1.39.0"
+      ]
     },
     {
       "id": "red4ext",
@@ -164,13 +166,13 @@
           "id": "cet",
           "short": "CET",
           "name": "Cyber Engine Tweaks",
-          "status": "No post-patch release",
-          "release_tag": null,
-          "release_published_at": null,
+          "status": "Likely safe",
+          "release_tag": "v1.39.0",
+          "release_published_at": "2026-12-10T11:56:36Z",
           "mentions_patch": false,
-          "first_release_tag": null,
-          "first_release_at": null,
-          "data_from": "2023-09-26T22:10:25Z",
+          "first_release_tag": "v1.39.0",
+          "first_release_at": "2026-12-10T11:56:36Z",
+          "data_from": "2023-09-27T08:15:43Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -259,12 +261,12 @@
           "short": "CET",
           "name": "Cyber Engine Tweaks",
           "status": "Safe",
-          "release_tag": "v1.38.0",
-          "release_published_at": "2026-10-22T12:57:17Z",
+          "release_tag": "v1.39.0",
+          "release_published_at": "2026-12-10T11:56:36Z",
           "mentions_patch": true,
           "first_release_tag": "v1.38.0",
           "first_release_at": "2026-10-22T12:57:17Z",
-          "data_from": "2023-09-26T22:10:25Z",
+          "data_from": "2023-09-27T08:15:43Z",
           "first_mention_tag": "v1.38.0",
           "first_mention_at": "2026-10-22T12:57:17Z"
         },
@@ -358,7 +360,7 @@
           "mentions_patch": true,
           "first_release_tag": "v1.37.0",
           "first_release_at": "2025-09-11T22:02:22Z",
-          "data_from": "2023-09-26T22:10:25Z",
+          "data_from": "2023-09-27T08:15:43Z",
           "first_mention_tag": "v1.37.0",
           "first_mention_at": "2025-09-11T22:02:22Z"
         },
@@ -452,7 +454,7 @@
           "mentions_patch": true,
           "first_release_tag": "v1.36.0",
           "first_release_at": "2025-07-17T22:22:54Z",
-          "data_from": "2023-09-26T22:10:25Z",
+          "data_from": "2023-09-27T08:15:43Z",
           "first_mention_tag": "v1.36.0",
           "first_mention_at": "2025-07-17T22:22:54Z"
         },
@@ -546,7 +548,7 @@
           "mentions_patch": true,
           "first_release_tag": "v1.35.0",
           "first_release_at": "2025-01-23T17:27:20Z",
-          "data_from": "2023-09-26T22:10:25Z",
+          "data_from": "2023-09-27T08:15:43Z",
           "first_mention_tag": "v1.35.0",
           "first_mention_at": "2025-01-23T17:27:20Z"
         },
@@ -640,7 +642,7 @@
           "mentions_patch": true,
           "first_release_tag": "v1.34.0",
           "first_release_at": "2024-12-11T08:31:27Z",
-          "data_from": "2023-09-26T22:10:25Z",
+          "data_from": "2023-09-27T08:15:43Z",
           "first_mention_tag": "v1.34.0",
           "first_mention_at": "2024-12-11T08:31:27Z"
         },
@@ -734,7 +736,7 @@
           "mentions_patch": true,
           "first_release_tag": "v1.33.0",
           "first_release_at": "2024-09-13T13:27:55Z",
-          "data_from": "2023-09-26T22:10:25Z",
+          "data_from": "2023-09-27T08:15:43Z",
           "first_mention_tag": "v1.33.0",
           "first_mention_at": "2024-09-13T13:27:55Z"
         },
@@ -828,7 +830,7 @@
           "mentions_patch": true,
           "first_release_tag": "v1.31.0",
           "first_release_at": "2024-02-29T16:18:09Z",
-          "data_from": "2023-09-26T22:10:25Z",
+          "data_from": "2023-09-27T08:15:43Z",
           "first_mention_tag": "v1.31.0",
           "first_mention_at": "2024-02-29T16:18:09Z"
         },
@@ -922,7 +924,7 @@
           "mentions_patch": true,
           "first_release_tag": "v1.30.0",
           "first_release_at": "2024-01-31T17:30:14Z",
-          "data_from": "2023-09-26T22:10:25Z",
+          "data_from": "2023-09-27T08:15:43Z",
           "first_mention_tag": "v1.30.0",
           "first_mention_at": "2024-01-31T17:30:14Z"
         },
@@ -1016,7 +1018,7 @@
           "mentions_patch": false,
           "first_release_tag": "v1.29.0",
           "first_release_at": "2023-12-05T14:42:53Z",
-          "data_from": "2023-09-26T22:10:25Z",
+          "data_from": "2023-09-27T08:15:43Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -1110,7 +1112,7 @@
           "mentions_patch": true,
           "first_release_tag": "v1.28.0",
           "first_release_at": "2023-10-26T12:21:30Z",
-          "data_from": "2023-09-26T22:10:25Z",
+          "data_from": "2023-09-27T08:15:43Z",
           "first_mention_tag": "v1.28.0",
           "first_mention_at": "2023-10-26T12:21:30Z"
         },
@@ -1204,7 +1206,7 @@
           "mentions_patch": false,
           "first_release_tag": "v1.27.0",
           "first_release_at": "2023-10-05T11:46:34Z",
-          "data_from": "2023-09-26T22:10:25Z",
+          "data_from": "2023-09-27T08:15:43Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -1600,6 +1602,46 @@
           "short": "CET",
           "status": "Just patched, wait",
           "release_tag": "v1.38.1"
+        },
+        {
+          "short": "RED4ext",
+          "status": "Just patched, wait",
+          "release_tag": "v1.31.1"
+        },
+        {
+          "short": "redscript",
+          "status": "Just patched, wait",
+          "release_tag": "v1.0.5"
+        },
+        {
+          "short": "ArchiveXL",
+          "status": "Just patched, wait",
+          "release_tag": "v1.28.13"
+        },
+        {
+          "short": "TweakXL",
+          "status": "Just patched, wait",
+          "release_tag": "v1.12.2"
+        },
+        {
+          "short": "Codeware",
+          "status": "Just patched, wait",
+          "release_tag": "v1.21.6"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-10T11:58:05Z",
+      "patch": "Patch 2.51",
+      "patch_key": "2.51",
+      "patch_published_at": "2026-12-08T11:11:12Z",
+      "patch_url": "https://store.steampowered.com/news/app/1091500/view/1851095567590846",
+      "verdict": "Just patched, wait",
+      "frameworks": [
+        {
+          "short": "CET",
+          "status": "Safe",
+          "release_tag": "v1.39.0"
         },
         {
           "short": "RED4ext",
