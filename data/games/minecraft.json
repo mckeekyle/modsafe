@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T01:58:06Z",
+  "generated_at": "2026-12-10T02:28:04Z",
   "game": {
     "slug": "minecraft",
     "name": "Minecraft: Java Edition",
@@ -12,7 +12,7 @@
       "url": "https://www.minecraft.net/en-us/article/minecraft-java-edition-26-4"
     }
   },
-  "verdict": "Just patched, wait",
+  "verdict": "Likely safe",
   "disclaimer": "Statuses are inferred from public release data (Steam news, GitHub, Thunderstore, Mojang/Fabric/Forge/NeoForge/Modrinth APIs). They are not guarantees \u2014 verify on each project's page before updating.",
   "frameworks": [
     {
@@ -54,11 +54,11 @@
       "tracked": true,
       "sensitive": true,
       "release_url": "https://files.minecraftforge.net/",
-      "status": "Just patched, wait",
-      "reason": "No Forge build found for Minecraft 26.4 yet.",
-      "release_tag": null,
+      "status": "Likely safe",
+      "reason": "Forge has only beta/latest (not recommended/stable) builds for Minecraft 26.4.",
+      "release_tag": "67.0.0",
       "release_published_at": null,
-      "base_status": "Unknown / check"
+      "base_status": "Likely OK"
     },
     {
       "id": "neoforge",
@@ -151,9 +151,9 @@
           "id": "forge",
           "short": "Forge",
           "name": "Minecraft Forge",
-          "status": "Not ported",
-          "reason": "No Forge build found for Minecraft 26.4 yet.",
-          "release_tag": null,
+          "status": "Likely safe",
+          "reason": "Forge has only beta/latest (not recommended/stable) builds for Minecraft 26.4.",
+          "release_tag": "67.0.0",
           "release_published_at": null
         },
         {
@@ -1002,6 +1002,51 @@
           "short": "Iris",
           "status": "Safe",
           "release_tag": "1.12.3+26.4-fabric"
+        },
+        {
+          "short": "Lithium",
+          "status": "Safe",
+          "release_tag": "mc26.4-0.27.0-fabric"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-10T02:28:04Z",
+      "patch": "26.4",
+      "patch_key": "26.4",
+      "patch_published_at": "2026-12-08T09:55:40Z",
+      "patch_url": "https://www.minecraft.net/en-us/article/minecraft-java-edition-26-4",
+      "verdict": "Likely safe",
+      "frameworks": [
+        {
+          "short": "Fabric",
+          "status": "Safe",
+          "release_tag": "0.20.1"
+        },
+        {
+          "short": "Fabric API",
+          "status": "Safe",
+          "release_tag": "0.169.3+26.4"
+        },
+        {
+          "short": "Forge",
+          "status": "Likely safe",
+          "release_tag": "67.0.0"
+        },
+        {
+          "short": "NeoForge",
+          "status": "Likely safe",
+          "release_tag": "26.4.0.4-beta"
+        },
+        {
+          "short": "Sodium",
+          "status": "Safe",
+          "release_tag": "mc26.4-0.9.4-fabric"
+        },
+        {
+          "short": "Iris",
+          "status": "Safe",
+          "release_tag": "1.12.4+26.4-fabric"
         },
         {
           "short": "Lithium",
