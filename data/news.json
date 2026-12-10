@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T00:00:41Z",
+  "generated_at": "2026-12-10T06:30:41Z",
   "sources": [
     {
       "name": "PC Gamer",
@@ -21,6 +21,53 @@
     }
   ],
   "items": [
+    {
+      "title": "Looks like Injustice 3 has leaked right before The Game Awards",
+      "url": "https://www.pcgamer.com/games/fighting/looks-like-injustice-3-has-leaked-right-before-the-game-awards/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-10T05:00:46Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "SteamOS 3.9.8",
+      "url": "https://store.steampowered.com/news/app/1675200/view/1851729137112839",
+      "source": "Steam \u00b7 Steam Deck",
+      "published_at": "2026-12-10T03:30:09Z",
+      "games": [
+        "steam-deck"
+      ],
+      "kind": "patch",
+      "highlight": true
+    },
+    {
+      "title": "When does Silksong: Sea of Sorrow release?",
+      "url": "https://www.pcgamer.com/games/action/silksong-sea-of-sorrow-release-date-launch-time/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-10T03:00:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "The Game Awards premieres live on Thursday, here's exactly when and where to watch and what to expect",
+      "url": "https://www.pcgamer.com/gaming-industry/events-conferences/what-time-is-the-game-awards-2026/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-10T02:00:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "How to pull off the perfect Cartel Heist in GTA 6",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-perfect-cartel-heist/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-10T00:41:20Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
     {
       "title": "Lucasfilm Games veteran Hal Barwood has died",
       "url": "https://www.pcgamer.com/games/lucasfilm-games-veteran-hal-barwood-has-died/",
@@ -519,57 +566,10 @@
       "highlight": false
     },
     {
-      "title": "You can start earning Guild Wars 3 goodies by playing Guild Wars 2 now",
-      "url": "https://www.pcgamer.com/games/mmo/you-can-start-earning-guild-wars-3-goodies-by-playing-guild-wars-2-now/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-08T17:00:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
       "title": "Warframe creative director says it'll be playable even if hardware manufacturers 'abandon the gaming consumer altogether'",
       "url": "https://www.pcgamer.com/games/third-person-shooter/warframe-creative-director-says-itll-be-playable-even-if-hardware-manufacturers-abandon-the-gaming-consumer-altogether/",
       "source": "PC Gamer",
       "published_at": "2026-12-08T17:00:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Things not expensive enough for you yet? Samsung has just the thing, with a reported 20% hike in DRAM prices \u2013 happy holidays, everyone",
-      "url": "https://www.pcgamer.com/hardware/memory/things-not-expensive-enough-for-you-yet-samsung-has-just-the-thing-with-a-reported-20-percent-hike-in-dram-prices-happy-holidays-everyone/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-08T16:31:14Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Fallout Shelter: The Experiment Trailer",
-      "url": "https://store.steampowered.com/news/app/377160/view/1851095567591948",
-      "source": "Steam \u00b7 Fallout 4",
-      "published_at": "2026-12-08T16:06:54Z",
-      "games": [
-        "fallout-4"
-      ],
-      "kind": "announcement",
-      "highlight": false
-    },
-    {
-      "title": "Onimusha: Way of the Sword has sold 2 million copies within just 3 months, and the devs are astounded that 'so many of you are still playing'",
-      "url": "https://www.pcgamer.com/games/action/onimusha-way-of-the-sword-has-sold-2-million-copies-within-just-3-months-and-the-devs-are-astounded-that-so-many-of-you-are-still-playing/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-08T16:05:05Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "The War Thunder forums are soon to close, which I'm sure will definitely stop classified military documents being posted on the new Discord instead",
-      "url": "https://www.rockpapershotgun.com/the-war-thunder-forums-are-soon-to-close-which-im-sure-will-definitely-stop-classified-military-documents-being-posted-on-the-new-discord-instead",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-12-08T15:49:50Z",
       "games": [],
       "kind": "news",
       "highlight": false
