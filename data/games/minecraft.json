@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T12:29:16Z",
+  "generated_at": "2026-12-10T13:46:03Z",
   "game": {
     "slug": "minecraft",
     "name": "Minecraft: Java Edition",
@@ -731,7 +731,7 @@
       "published_at": "2026-04-01T09:06:36Z"
     }
   ],
-  "latest_snapshot": "26.4",
+  "latest_snapshot": "26.4.1-rc-1",
   "sources": {
     "mojang_manifest": "https://piston-meta.mojang.com/mc/game/version_manifest_v2.json",
     "fabric_meta": "https://meta.fabricmc.net/v2/versions/game",

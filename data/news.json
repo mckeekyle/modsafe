@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T12:30:32Z",
+  "generated_at": "2026-12-10T13:47:20Z",
   "sources": [
     {
       "name": "PC Gamer",
@@ -21,6 +21,51 @@
     }
   ],
   "items": [
+    {
+      "title": "Beat 'em up RPG Unrivaled Under The Sun will hone your fighting skills though the pugnacious application of cooking and gardening",
+      "url": "https://www.rockpapershotgun.com/beat-em-up-rpg-unrivaled-under-the-sun-will-hone-your-fighting-skills-though-the-pugnacious-application-of-cooking-and-gardening",
+      "source": "Rock Paper Shotgun",
+      "published_at": "2026-12-10T13:30:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Tencent throw Ubisoft another \u20ac448 million in return for more control over Assassin's Creed, Far Cry and Rainbow Six subsidiary Vantage Studios",
+      "url": "https://www.rockpapershotgun.com/tencent-throw-ubisoft-another-448-million-in-return-for-more-control-over-assassins-creed-far-cry-and-rainbow-six-subsidiary-vantage-studios",
+      "source": "Rock Paper Shotgun",
+      "published_at": "2026-12-10T13:02:50Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "After its demo was cancelled to avoid AI vibe coders, Drunken Goddess Reflux scores a spot on Steam's most played list with 128,399 concurrent players in just 2 days",
+      "url": "https://www.pcgamer.com/games/roguelike/after-its-demo-was-cancelled-to-avoid-ai-vibe-coders-drunken-goddess-reflux-scores-a-spot-on-steams-most-played-list-with-128-399-concurrent-players-in-just-2-days/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-10T13:00:25Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "The Game Awards 2026 live report - all the big game reveals while GTA 6 maybe wins everything",
+      "url": "https://www.eurogamer.net/the-game-awards-2026-live-report-news-announcements",
+      "source": "Eurogamer",
+      "published_at": "2026-12-10T12:55:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Intel VP seems to confirm upcoming Nova Lake's compute tiles will use the latest 18A-P process \u2013 not long to wait now, folks",
+      "url": "https://www.pcgamer.com/hardware/processors/intel-vp-seems-to-confirm-upcoming-nova-lakes-compute-tiles-will-use-the-latest-18a-p-process-not-long-to-wait-now-folks/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-10T12:40:05Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
     {
       "title": "Nvidia reveals it has cut CEO Jensen Huang's salary to $1 and warns of potential risk of export fines in its SEC filings",
       "url": "https://www.pcgamer.com/hardware/nvidia-reveals-it-has-cut-ceo-jensen-huangs-salary-to-usd1-and-warns-of-potential-risk-of-export-fines-in-its-sec-filings/",
@@ -523,53 +568,6 @@
       "url": "https://www.pcgamer.com/movies-tv/frank-miller-creator-of-batman-the-dark-knight-returns-has-died/",
       "source": "PC Gamer",
       "published_at": "2026-12-09T02:23:59Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "SteamOS 3.9.8 Beta",
-      "url": "https://store.steampowered.com/news/app/1675200/view/1851729137108741",
-      "source": "Steam \u00b7 Steam Deck",
-      "published_at": "2026-12-09T02:14:11Z",
-      "games": [
-        "steam-deck"
-      ],
-      "kind": "announcement",
-      "highlight": false
-    },
-    {
-      "title": "Nvidia is being sued for rehiring Jensen Huang as CEO",
-      "url": "https://www.pcgamer.com/software/ai/nvidia-is-being-sued-for-rehiring-jensen-huang-as-ceo/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-08T23:51:19Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Fresh from a Star Trek crossover, Magic: The Gathering announces multiple Star Wars sets are coming",
-      "url": "https://www.pcgamer.com/games/card-games/fresh-from-a-star-trek-crossover-magic-the-gathering-announces-multiple-star-wars-sets-are-coming/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-08T23:02:17Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Teardown takes a hard right away from being a heist sim with its new Rally mode update that adds in appropriately destructible racing",
-      "url": "https://www.rockpapershotgun.com/teardown-takes-a-hard-right-away-from-being-a-heist-sim-with-its-new-rally-mode-update-that-adds-in-appropriately-destructible-racing",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-12-08T22:55:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "5 months after it was cut loose by Xbox, Compulsion Games gets some good news: 'South of Midnight is coming to TV!'",
-      "url": "https://www.pcgamer.com/movies-tv/5-months-after-it-was-cut-loose-by-xbox-compulsion-games-gets-some-good-news-south-of-midnight-is-coming-to-tv/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-08T22:33:13Z",
       "games": [],
       "kind": "news",
       "highlight": false
