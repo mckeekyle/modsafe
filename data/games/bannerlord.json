@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T09:02:01Z",
+  "generated_at": "2026-12-11T12:29:12Z",
   "game": {
     "slug": "bannerlord",
     "name": "Mount & Blade II: Bannerlord",
@@ -523,6 +523,12 @@
   ],
   "news": [
     {
+      "title": "Mount & Blade Winter Sale!",
+      "url": "https://store.steampowered.com/news/app/261550/view/1851729137118484",
+      "published_at": "2026-12-11T09:10:52Z",
+      "is_patch": false
+    },
+    {
       "title": "WS Modding Competition - Vote Now!",
       "url": "https://store.steampowered.com/news/app/261550/view/1850460852995799",
       "published_at": "2026-11-29T14:51:54Z",
@@ -574,12 +580,6 @@
       "title": "Patch Notes - WS v1.2.6 / BL v1.4.6",
       "url": "https://store.steampowered.com/news/app/261550/view/1835236783559860",
       "published_at": "2026-06-11T10:03:09Z",
-      "is_patch": true
-    },
-    {
-      "title": "Patch Notes - WS v1.2.5 / BL v1.4.5",
-      "url": "https://store.steampowered.com/news/app/261550/view/1833334318569123",
-      "published_at": "2026-05-21T14:27:02Z",
       "is_patch": true
     }
   ],

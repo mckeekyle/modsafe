@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T09:02:57Z",
+  "generated_at": "2026-12-11T12:30:08Z",
   "game": {
     "slug": "monster-hunter-wilds",
     "name": "Monster Hunter Wilds",
@@ -347,6 +347,12 @@
   ],
   "news": [
     {
+      "title": "Monster Hunter Wilds: Ascendance Beta Test",
+      "url": "https://store.steampowered.com/news/app/2246340/view/1851729137118523",
+      "published_at": "2026-12-11T09:20:54Z",
+      "is_patch": false
+    },
+    {
       "title": "Update Summary (Ver.1.043.00.00)",
       "url": "https://store.steampowered.com/news/app/2246340/view/1851095567572276",
       "published_at": "2026-12-03T10:00:08Z",
@@ -398,12 +404,6 @@
       "title": "Check out the first wave of intro videos for Monster Hunter Wilds: Ascendance!",
       "url": "https://store.steampowered.com/news/app/2246340/view/1842846814455054",
       "published_at": "2026-09-08T08:52:12Z",
-      "is_patch": false
-    },
-    {
-      "title": "Monster Hunter Wilds: Ascendance \u2014 Trailer #1 is out!",
-      "url": "https://store.steampowered.com/news/app/2246340/view/1842846814445479",
-      "published_at": "2026-09-04T06:20:25Z",
       "is_patch": false
     }
   ],
