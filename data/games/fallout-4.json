@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T00:28:05Z",
+  "generated_at": "2026-12-11T06:28:08Z",
   "game": {
     "slug": "fallout-4",
     "name": "Fallout 4",
@@ -366,6 +366,12 @@
   ],
   "news": [
     {
+      "title": "Watch the Fallout Season 3 Sneak Peek Trailer",
+      "url": "https://store.steampowered.com/news/app/377160/view/1851729137117027",
+      "published_at": "2026-12-11T02:11:48Z",
+      "is_patch": false
+    },
+    {
       "title": "Fallout Shelter: The Experiment Trailer",
       "url": "https://store.steampowered.com/news/app/377160/view/1851095567591948",
       "published_at": "2026-12-08T16:06:54Z",
@@ -418,12 +424,6 @@
       "url": "https://store.steampowered.com/news/app/377160/view/1819386365100052",
       "published_at": "2025-12-21T17:41:06Z",
       "is_patch": false
-    },
-    {
-      "title": "Fallout 4 December Patch - now available",
-      "url": "https://store.steampowered.com/news/app/377160/view/1818752592136433",
-      "published_at": "2025-12-16T16:35:30Z",
-      "is_patch": true
     }
   ],
   "channels": [],

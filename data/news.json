@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T00:30:35Z",
+  "generated_at": "2026-12-11T06:30:33Z",
   "sources": [
     {
       "name": "PC Gamer",
@@ -22,10 +22,495 @@
   ],
   "items": [
     {
+      "title": "How to get the Devil's Rope Gauntlet in GTA 6",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-devils-rope-gauntlet/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-11T06:04:45Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "BioWare gets tributes from the presenter and the winner of Best RPG at The Game Awards",
+      "url": "https://www.pcgamer.com/games/mass-effect/bioware-gets-tributes-from-the-presenter-and-the-winner-of-best-rpg-at-the-game-awards/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-11T04:35:26Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Grand Theft Auto 6 dominates The Game Awards 2026",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto-6-dominates-the-game-awards-2026/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-11T04:34:23Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Resident Evil: Veronica is coming fall 2027",
+      "url": "https://www.pcgamer.com/games/resident-evil/resident-evil-veronica-is-coming-fall-2027/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-11T04:17:40Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "The games featured in Secret Level Season 2 have been announced, and I guess this time Microsoft said yes when they asked for Halo",
+      "url": "https://www.pcgamer.com/movies-tv/the-games-featured-in-secret-level-season-2-have-been-announced-and-i-guess-this-time-microsoft-said-yes-when-they-asked-for-halo/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-11T04:07:42Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Injustice 3 is real and it's coming April 2027",
+      "url": "https://www.eurogamer.net/injustice-3-reveal-the-game-awards-2026",
+      "source": "Eurogamer",
+      "published_at": "2026-12-11T03:58:10Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Persona 6 appeared at The Game Awards 2026, but it's more a treat for the ears than for the eyes",
+      "url": "https://www.eurogamer.net/persona-6-game-awards-2026",
+      "source": "Eurogamer",
+      "published_at": "2026-12-11T03:54:10Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "'I f**kin' love Johnny Silverhand': Keanu Reeves announces new Cyberpunk anthology on Netflix",
+      "url": "https://www.pcgamer.com/movies-tv/i-f-kin-love-johnny-silverhand-keanu-reeves-announces-new-cyberpunk-anthology-on-netflix/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-11T03:48:05Z",
+      "games": [
+        "cyberpunk-2077"
+      ],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Resident Evil Veronica gets autumn 2027 release date at The Game Awards 2026",
+      "url": "https://www.eurogamer.net/resident-evil-veronica-the-game-awards-2026",
+      "source": "Eurogamer",
+      "published_at": "2026-12-11T03:45:30Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Judas is coming in 2027 and tracking your choices with a hand-implanted soul",
+      "url": "https://www.pcgamer.com/games/fps/judas-is-coming-in-2027-and-tracking-your-choices-with-a-hand-implanted-soul/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-11T03:45:24Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Until Dawn 2's tropical horror makes a fresh splash with new trailer ahead of January's arrival",
+      "url": "https://www.eurogamer.net/until-dawn-2-new-trailer-game-awards-2026",
+      "source": "Eurogamer",
+      "published_at": "2026-12-11T03:43:40Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "FromSoftware announces Armored Core 6 follow-up, Prisoner's Vigil, 'the largest entry' in the series with 'an all-new branching story' and co-op multiplayer",
+      "url": "https://www.pcgamer.com/games/action/fromsoftware-announces-armored-core-6-follow-up-prisoners-vigil/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-11T03:36:13Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "CD Projekt Red reveals another Cyberpunk TV show, Night City Stories",
+      "url": "https://www.eurogamer.net/cyberpunk-night-city-stories-reveal-cd-projekt-red-the-game-awards-2026",
+      "source": "Eurogamer",
+      "published_at": "2026-12-11T03:36:00Z",
+      "games": [
+        "cyberpunk-2077"
+      ],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Armored Core Prisoner's Vigil is FromSoftware's next single-player title, coming 2027",
+      "url": "https://www.eurogamer.net/armored-core-prisoners-vigil-fromsoftware-the-game-awards-2026",
+      "source": "Eurogamer",
+      "published_at": "2026-12-11T03:31:20Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Welcome to Cyberpunk: Night City Stories",
+      "url": "https://store.steampowered.com/news/app/1091500/view/1851729137117309",
+      "source": "Steam \u00b7 Cyberpunk",
+      "published_at": "2026-12-11T03:25:51Z",
+      "games": [
+        "cyberpunk-2077"
+      ],
+      "kind": "announcement",
+      "highlight": false
+    },
+    {
+      "title": "Resident Evil is getting a wild Animatrix-style animated anthology and new Requiem DLC",
+      "url": "https://www.pcgamer.com/games/resident-evil/resident-evil-is-getting-a-wild-animatrix-style-animated-anthology-and-new-requiem-dlc/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-11T03:15:56Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Josef Fares drops a couple F-bombs, announces It Takes Two sequel",
+      "url": "https://www.pcgamer.com/games/puzzle/josef-fares-drops-a-couple-f-bombs-announces-it-takes-two-sequel/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-11T03:12:07Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Spyro: A Realm Beyond is an open world sequel, launches April 2027, includes 'chonky Spyro' skin for anyone that pre-orders",
+      "url": "https://www.eurogamer.net/spyro-realm-reborn-reveal-game-awards-release-date",
+      "source": "Eurogamer",
+      "published_at": "2026-12-11T02:56:10Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Back 4 Blood 2 officially unveiled at The Game Awards 2026",
+      "url": "https://www.eurogamer.net/back-4-blood-2-turtle-rock-reveal-the-game-awards-2026",
+      "source": "Eurogamer",
+      "published_at": "2026-12-11T02:55:40Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Here comes a singleplayer Ready or Not spinoff where you arrest people as a plain clothes cop",
+      "url": "https://www.pcgamer.com/games/fps/here-comes-a-singleplayer-ready-or-not-spinoff-where-you-arrest-people-as-a-plain-clothes-cop/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-11T02:52:08Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Back 4 Blood 2 is a ferocious follow-up to Turtle Rock's co-op zombie FPS with big maps, bigger bosses, and custom characters",
+      "url": "https://www.pcgamer.com/games/fps/back-4-blood-2-is-a-ferocious-follow-up-to-turtle-rocks-co-op-zombie-fps-with-big-maps-bigger-bosses-and-custom-characters/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-11T02:47:13Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Tomb Raider: Legacy of Atlantis gets a new trailer, shows off Lara Croft's newest look",
+      "url": "https://www.eurogamer.net/tomb-raider-legacy-of-atlantis-tga-trailer",
+      "source": "Eurogamer",
+      "published_at": "2026-12-11T02:47:10Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Big Walk developer sounds off at The Game Awards: 'Free Palestine. Cancel your Game Pass subscription, boycott Xbox games'",
+      "url": "https://www.pcgamer.com/games/puzzle/big-walk-developer-sounds-off-at-the-game-awards-free-palestine-cancel-your-game-pass-subscription-boycott-xbox-games/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-11T02:44:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "The Simpsons: Hit & Run remaster is real, not cancelled, and coming next year",
+      "url": "https://www.pcgamer.com/games/the-simpsons-hit-and-run-remaster-is-real-not-cancelled-and-coming-next-year/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-11T02:32:12Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Lord of the Rings: Legolas game announced, from Marvel's Avengers and Tomb Raider dev Crystal Dynamics",
+      "url": "https://www.eurogamer.net/lord-of-the-rings-legolas-game-announced-crystal-dynamics",
+      "source": "Eurogamer",
+      "published_at": "2026-12-11T02:25:30Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Resident Evil director Shinji Mikami unveils his latest project and it's just one of three in the works at his new studio",
+      "url": "https://www.eurogamer.net/resident-evil-director-shinji-mikami-project-sanguis",
+      "source": "Eurogamer",
+      "published_at": "2026-12-11T02:12:10Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Everyone's favorite communism-hating robot, Liberty Prime, just appeared in the teaser for Fallout Season 3",
+      "url": "https://www.pcgamer.com/games/fallout/everyones-favorite-communism-hating-robot-liberty-prime-just-appeared-in-the-teaser-for-fallout-season-3/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-11T02:12:04Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Forza Horizon veterans' story-led racing game Clutch gets a release date",
+      "url": "https://www.eurogamer.net/clutch-release-date-tga-forza-horizon-racing-game",
+      "source": "Eurogamer",
+      "published_at": "2026-12-11T02:12:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Watch the Fallout Season 3 Sneak Peek Trailer",
+      "url": "https://store.steampowered.com/news/app/377160/view/1851729137117027",
+      "source": "Steam \u00b7 Fallout 4",
+      "published_at": "2026-12-11T02:11:48Z",
+      "games": [
+        "fallout-4"
+      ],
+      "kind": "announcement",
+      "highlight": false
+    },
+    {
+      "title": "FromSoftware's The Duskbloods finally gets a release date at The Game Awards 2026",
+      "url": "https://www.eurogamer.net/the-duskbloods-switch-2-release-date-the-game-awards-2026",
+      "source": "Eurogamer",
+      "published_at": "2026-12-11T02:09:30Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "One of the best Tales games ever is getting a remake 20 years later",
+      "url": "https://www.pcgamer.com/games/rpg/one-of-the-best-tales-games-ever-is-getting-a-remake-20-years-later/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-11T02:09:19Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "You can play an hour of Exodus right now on Steam",
+      "url": "https://www.pcgamer.com/games/rpg/you-can-play-an-hour-of-exodus-right-now-on-steam/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-11T02:09:10Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "A demo for the Mass Effect-like Exodus is available to play right now, and here's what's in it",
+      "url": "https://www.eurogamer.net/exodus-demo-released-mass-effect-sci-fi-rpg",
+      "source": "Eurogamer",
+      "published_at": "2026-12-11T02:08:30Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Capcom announces a new Dead Rising, the first in 10 years",
+      "url": "https://www.pcgamer.com/games/action/dead-rising-is-finally-coming-back-after-10-years/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-11T02:04:45Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Metro 2039 sets the scene with a dark new trailer that puts real in-game footage onto 35mm film for authenticity",
+      "url": "https://www.eurogamer.net/metro-2039-35mm-film-trailer-game-awards",
+      "source": "Eurogamer",
+      "published_at": "2026-12-11T01:52:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Who is Aurelia Vanderhoff in The Witcher 4?",
+      "url": "https://www.pcgamer.com/games/the-witcher/witcher-4-aurelia-vanderhoff/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-11T01:51:38Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Who is Iorveth in The Witcher 4?",
+      "url": "https://www.pcgamer.com/games/the-witcher/witcher-4-iorveth/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-11T01:50:09Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Who is Tankred in The Witcher 4?",
+      "url": "https://www.pcgamer.com/games/the-witcher/witcher-4-tankred-thyssen/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-11T01:49:20Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Who is Zayin in The Witcher 4?",
+      "url": "https://www.pcgamer.com/games/the-witcher/witcher-4-zayin/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-11T01:48:38Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "The Witcher 4 got a new trailer at The Game Awards, revealing new characters, celebrity actors, and a returning fan favourite from The Witcher 2",
+      "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4-got-a-new-trailer-at-the-game-awards-revealing-new-characters-celebrity-actors-and-a-returning-fan-favourite-from-the-witcher-2/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-11T01:46:56Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Dead Rising Wreckoning gets surprise The Game Awards 2026 reveal, coming in 2028",
+      "url": "https://www.eurogamer.net/dead-rising-wreckoning-the-game-awards-2028",
+      "source": "Eurogamer",
+      "published_at": "2026-12-11T01:39:30Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "The next BioShock game, plus 'a complete ground-up remake' of the original, revealed at The Game Awards",
+      "url": "https://www.pcgamer.com/games/fps/the-next-bioshock-game-and-a-complete-ground-up-remake-of-the-original-revealed-at-the-game-awards/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-11T01:37:23Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "The Witcher 3 just won its first Game Award in a decade",
+      "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-3-just-won-its-first-game-award-in-over-a-decade/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-11T01:33:23Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Move aside Keanu Reeves, megastar Lady Gaga is in The Witcher 4 - and it looks like she's the baddie",
+      "url": "https://www.eurogamer.net/lady-gaga-witcher-4-cd-projekt-red",
+      "source": "Eurogamer",
+      "published_at": "2026-12-11T01:33:10Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Yep, Lady frickin' Gaga is in The Witcher 4",
+      "url": "https://www.pcgamer.com/games/the-witcher/lady-gaga-the-witcher-4/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-11T01:27:46Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Lucia actor Manni L Perez wins Best Performance at The Game Awards, says GTA 6 is a testament to the work of 'actual artists, real people, real creatives'",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/lucia-actor-manni-l-perez-wins-best-performance-at-the-game-awards-says-gta-6-is-a-testament-to-the-work-of-actual-artists-real-people-real-creatives/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-11T01:26:06Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "The original BioShock is getting a remake, but you're going to have to wait until 2028 to dive back into Rapture",
+      "url": "https://www.eurogamer.net/bioshock-remake-game-awards-reveal-trailer",
+      "source": "Eurogamer",
+      "published_at": "2026-12-11T01:23:20Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Here's everything announced at The Game Awards 2026",
+      "url": "https://www.eurogamer.net/heres-everything-announced-at-the-game-awards-2026",
+      "source": "Eurogamer",
+      "published_at": "2026-12-11T01:22:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "2K's troubled new BioShock game, Memento Mori, rears its head at The Game Awards, shows a brief teaser trailer",
+      "url": "https://www.eurogamer.net/bioshock-4-game-awards-2k-reveal",
+      "source": "Eurogamer",
+      "published_at": "2026-12-11T01:21:20Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Chants of Sennaar studio reveals its next game: A puzzle adventure where you'll ensure a city's survival, or seal its downfall",
+      "url": "https://www.pcgamer.com/games/puzzle/chants-of-sennaar-studio-reveals-its-next-game-a-puzzle-adventure-where-youll-ensure-a-citys-survival-or-seal-its-downfall/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-11T01:06:25Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Besiege Together brings 4-player co-op chaos to the hit medieval destruction simulator",
+      "url": "https://www.pcgamer.com/games/action/besiege-together-brings-4-player-co-op-chaos-to-the-hit-medieval-destruction-simulator/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-11T00:36:15Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
       "title": "The Bioshock Remasters are now Bioshock Legacy Editions, updated with 'Lore-expanding Newspaper and Journal collectibles' and some quality-of-life tweaks",
       "url": "https://www.pcgamer.com/games/fps/the-bioshock-remasters-are-now-bioshock-legacy-editions-updated-with-lore-expanding-newspaper-and-journal-collectibles-and-some-quality-of-life-tweaks/",
       "source": "PC Gamer",
       "published_at": "2026-12-10T23:11:34Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Boomer shooter turned dungeon crawler Dungeons of DUSK sets its bloody sights on an early access release window",
+      "url": "https://www.rockpapershotgun.com/boomer-shooter-turned-dungeon-crawler-dungeons-of-dusk-sets-its-bloody-sights-on-an-early-access-release-window",
+      "source": "Rock Paper Shotgun",
+      "published_at": "2026-12-10T22:52:10Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "\"The numbers to keep Arkheron alive are achievable\": After Bonfire Studios announced the end of their debut game, they're making one last shot to keep it going",
+      "url": "https://www.rockpapershotgun.com/the-numbers-to-keep-arkheron-alive-are-achievable-after-bonfire-studios-announced-the-end-of-their-debut-game-theyre-making-one-last-shot-to-keep-it-going",
+      "source": "Rock Paper Shotgun",
+      "published_at": "2026-12-10T21:39:10Z",
       "games": [],
       "kind": "news",
       "highlight": false
@@ -44,6 +529,15 @@
       "url": "https://www.pcgamer.com/games/get-the-worlds-first-quadruple-a-game-for-free-in-the-epic-games-stores-2026-holiday-sale/",
       "source": "PC Gamer",
       "published_at": "2026-12-10T21:26:28Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "The original three BioShock games have received a suspiciously timed update that adds in new bits of collectible lore and quality of life improvements",
+      "url": "https://www.rockpapershotgun.com/the-original-three-bioshock-games-have-received-a-suspiciously-timed-update-that-adds-in-new-bits-of-collectible-lore-and-quality-of-life-improvements",
+      "source": "Rock Paper Shotgun",
+      "published_at": "2026-12-10T19:57:20Z",
       "games": [],
       "kind": "news",
       "highlight": false
@@ -71,503 +565,6 @@
       "url": "https://www.rockpapershotgun.com/rizz-dungeon-skeleton-key-to-my-hearts-name-still-makes-my-millenial-heart-cringe-but-with-its-release-date-now-in-sight-im-still-looking-forward-to-it",
       "source": "Rock Paper Shotgun",
       "published_at": "2026-12-10T18:08:40Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Play Palworld for Free This Weekend on Steam!",
-      "url": "https://store.steampowered.com/news/app/1623730/view/1851729137115638",
-      "source": "Steam \u00b7 Palworld",
-      "published_at": "2026-12-10T18:01:17Z",
-      "games": [
-        "palworld"
-      ],
-      "kind": "announcement",
-      "highlight": false
-    },
-    {
-      "title": "I'm enjoying my time as a Darktide Sister Novitiate, whose kit is ideal for smiting heretics and blinding teammates",
-      "url": "https://www.rockpapershotgun.com/im-enjoying-my-time-as-a-darktide-sister-novitiate-whose-kit-is-ideal-for-smiting-heretics-and-blinding-teammates",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-12-10T17:38:20Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Control Resonant gets a free demo on Steam, plus a major update that adds photo mode and 'Story mode' difficulty",
-      "url": "https://www.pcgamer.com/games/action/control-resonant-gets-a-free-demo-on-steam-plus-a-major-update-that-adds-photo-mode-and-story-mode-difficulty/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-10T17:31:50Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Rockstar chose GTA 6's location because 'Florida is a good place to give you a wide range of craziness'",
-      "url": "https://www.pcgamer.com/games/grand-theft-auto/rockstar-chose-gta-6s-location-because-florida-is-a-good-place-to-give-you-a-wide-range-of-craziness/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-10T17:23:13Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Warhammer 40,000: Dawn of War 4's first major patch makes getting back into multiplayer matches a lot quicker and does away with that pesky input delay problem",
-      "url": "https://www.rockpapershotgun.com/warhammer-40000-dawn-of-war-4s-first-major-patch-makes-getting-back-into-multiplayer-matches-a-lot-quicker-and-does-away-with-that-pesky-input-delay-problem",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-12-10T17:06:30Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "For just $1 a year, you could reportedly pay the salary of a reinstated Nvidia boss, the very much not endangered Jensen Huang",
-      "url": "https://www.rockpapershotgun.com/for-just-1-a-year-you-could-reportedly-pay-the-salary-of-a-reinstated-nvidia-boss-the-very-much-not-endangered-jensen-huang",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-12-10T16:25:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Following Timberborn and Whiskerwood, the squirrels are getting in on the animal city-building craze with Nutopia",
-      "url": "https://www.rockpapershotgun.com/following-timberborn-and-whiskerwood-the-squirrels-are-getting-in-on-the-animal-city-building-craze-with-nutopia",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-12-10T15:53:50Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "PlayStation Studios CTO warns that ballooning game budgets are becoming 'dangerous' for the industry",
-      "url": "https://www.pcgamer.com/software/ai/playstation-studios-cto-warns-that-ballooning-game-budgets-are-becoming-dangerous-for-the-industry/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-10T15:32:31Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "New Control Resonant demo lets you try the action-RPG's most sublimely surreal level, as its latest update adds new items and photo mode",
-      "url": "https://www.rockpapershotgun.com/new-control-resonant-demo-lets-you-try-the-action-rpgs-most-sublimely-surreal-level-as-its-latest-update-adds-new-items-and-photo-mode",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-12-10T15:18:20Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Control Resonant gets Steam demo alongside major update, adding a new difficulty, QSSR support on PS5, Photo Mode, and more",
-      "url": "https://www.eurogamer.net/control-resonant-update-1-5-steam-demo-ps5-qssr",
-      "source": "Eurogamer",
-      "published_at": "2026-12-10T15:18:20Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Total War: Show & Tell - End of Year 2026",
-      "url": "https://store.steampowered.com/news/app/1142710/view/1851729137114897",
-      "source": "Steam \u00b7 WARHAMMER III",
-      "published_at": "2026-12-10T15:02:09Z",
-      "games": [
-        "total-war-warhammer-3"
-      ],
-      "kind": "announcement",
-      "highlight": false
-    },
-    {
-      "title": "Where to find the Takashiro region Treasure Hunt in Forza Horizon 6",
-      "url": "https://www.pcgamer.com/games/racing/forza-horizon-6-takashiro-treasure-hunt-location/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-10T14:33:25Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "You only live once in 007 First Light's free new DLC, cos it adds campaign permadeath alongside a roguelite challenge mode and weakness-detecting techno goggles",
-      "url": "https://www.rockpapershotgun.com/you-only-live-once-in-007-first-lights-free-new-dlc-cos-it-adds-campaign-permadeath-alongside-a-roguelite-challenge-mode-and-weakness-detecting-techno-goggles",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-12-10T14:30:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "CD Projekt Red reportedly developing \"AI-based tools\" to improve efficiency, but everything the player sees \"is created by people for people\"",
-      "url": "https://www.eurogamer.net/cd-projekt-red-the-witcher-4-cyberpunk-2-gen-ai-made-by-people",
-      "source": "Eurogamer",
-      "published_at": "2026-12-10T13:53:10Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Beat 'em up RPG Unrivaled Under The Sun will hone your fighting skills though the pugnacious application of cooking and gardening",
-      "url": "https://www.rockpapershotgun.com/beat-em-up-rpg-unrivaled-under-the-sun-will-hone-your-fighting-skills-though-the-pugnacious-application-of-cooking-and-gardening",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-12-10T13:30:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Tencent throw Ubisoft another \u20ac448 million in return for more control over Assassin's Creed, Far Cry and Rainbow Six subsidiary Vantage Studios",
-      "url": "https://www.rockpapershotgun.com/tencent-throw-ubisoft-another-448-million-in-return-for-more-control-over-assassins-creed-far-cry-and-rainbow-six-subsidiary-vantage-studios",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-12-10T13:02:50Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "After its demo was cancelled to avoid AI vibe coders, Drunken Goddess Reflux scores a spot on Steam's most played list with 128,399 concurrent players in just 2 days",
-      "url": "https://www.pcgamer.com/games/roguelike/after-its-demo-was-cancelled-to-avoid-ai-vibe-coders-drunken-goddess-reflux-scores-a-spot-on-steams-most-played-list-with-128-399-concurrent-players-in-just-2-days/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-10T13:00:25Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "The Game Awards 2026 live report - all the big game reveals while GTA 6 maybe wins everything",
-      "url": "https://www.eurogamer.net/the-game-awards-2026-live-report-news-announcements",
-      "source": "Eurogamer",
-      "published_at": "2026-12-10T12:55:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Intel VP seems to confirm upcoming Nova Lake's compute tiles will use the latest 18A-P process \u2013 not long to wait now, folks",
-      "url": "https://www.pcgamer.com/hardware/processors/intel-vp-seems-to-confirm-upcoming-nova-lakes-compute-tiles-will-use-the-latest-18a-p-process-not-long-to-wait-now-folks/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-10T12:40:05Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Nvidia reveals it has cut CEO Jensen Huang's salary to $1 and warns of potential risk of export fines in its SEC filings",
-      "url": "https://www.pcgamer.com/hardware/nvidia-reveals-it-has-cut-ceo-jensen-huangs-salary-to-usd1-and-warns-of-potential-risk-of-export-fines-in-its-sec-filings/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-10T12:14:28Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Esoteric Ebb made it a parade of cool cRPGs this year, with fantasy funkiness, dangerous dice rolls and at least one shouty skull",
-      "url": "https://www.rockpapershotgun.com/esoteric-ebb-made-it-a-parade-of-cool-crpgs-this-year-with-fantasy-funkiness-dangerous-dice-rolls-and-at-least-one-shouty-skull",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-12-10T12:00:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Marathon player-numbers bounce back as the new PvE mode goes live in the update Symbiosis",
-      "url": "https://www.eurogamer.net/marathon-steam-numbers-boost-symbiosis-pve-update",
-      "source": "Eurogamer",
-      "published_at": "2026-12-10T11:52:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Leaked KOTOR remake trailer has me hooting and hollering at some familiar voices",
-      "url": "https://www.pcgamer.com/games/rpg/leaked-kotor-remake-trailer-has-me-hooting-and-hollering-at-some-familiar-voices/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-10T11:42:33Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "WoW: Forever players are being very normal about these pants, which are less useful if you're a morning person",
-      "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-players-are-being-very-normal-about-these-pants-which-are-less-useful-if-youre-a-morning-person/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-10T11:36:43Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Twin Peaks is finally getting an official videogame with the David Lynch estate's blessing, and it's an isometric adventure set in the Black Lodge",
-      "url": "https://www.rockpapershotgun.com/twin-peaks-is-finally-getting-an-official-videogame-with-the-david-lynch-estates-blessing-and-its-an-isometric-adventure-set-in-the-black-lodge",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-12-10T11:20:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Star Wars KOTOR Remake re-reveal leaked by the Microsoft Store - screenshots, trailer and all",
-      "url": "https://www.eurogamer.net/star-wars-kotor-remake-leaked-microsoft-store-trailer-screenshots",
-      "source": "Eurogamer",
-      "published_at": "2026-12-10T11:04:20Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "GTA 6's online mode may not arrive until summer 2027 or later, report claims, which would give Rockstar a nice window to get PC folks on board beforehand",
-      "url": "https://www.rockpapershotgun.com/gta-6s-online-mode-may-not-arrive-until-summer-2027-or-later-report-claims-which-would-give-rockstar-a-nice-window-to-get-pc-folks-on-board-beforehand",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-12-10T10:47:20Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Star Wars: Knights of the Old Republic remake trailer and screenshots escape Geoff Keighley's tractor beam, showing off new Ebon Hawk and redesigned cast",
-      "url": "https://www.rockpapershotgun.com/star-wars-knights-of-the-old-republic-remake-trailer-and-screenshots-escape-geoff-keighleys-tractor-beam-showing-off-new-ebon-hawk-and-redesigned-cast",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-12-10T10:17:10Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Nvidia finally launches Reflex 2 in The Finals \u2013 claims up to 74% latency reduction and hopefully more games to join soon",
-      "url": "https://www.pcgamer.com/hardware/nvidia-finally-launches-reflex-2-in-the-finals-claims-up-to-74-percent-latency-reduction-and-hopefully-more-games-to-join-soon/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-10T10:00:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Ubisoft to receive nearly $500m more from Tencent as it increases stake in subsidiary that controls Assassin's Creed, Rainbow Six and Far Cry",
-      "url": "https://www.eurogamer.net/tencent-ubisoft-500-million-investment-vantage-studios",
-      "source": "Eurogamer",
-      "published_at": "2026-12-10T09:33:50Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Looks like Injustice 3 has leaked right before The Game Awards",
-      "url": "https://www.pcgamer.com/games/fighting/looks-like-injustice-3-has-leaked-right-before-the-game-awards/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-10T05:00:46Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "SteamOS 3.9.8",
-      "url": "https://store.steampowered.com/news/app/1675200/view/1851729137112839",
-      "source": "Steam \u00b7 Steam Deck",
-      "published_at": "2026-12-10T03:30:09Z",
-      "games": [
-        "steam-deck"
-      ],
-      "kind": "patch",
-      "highlight": true
-    },
-    {
-      "title": "When does Silksong: Sea of Sorrow release?",
-      "url": "https://www.pcgamer.com/games/action/silksong-sea-of-sorrow-release-date-launch-time/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-10T03:00:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "The Game Awards premieres live on Thursday, here's exactly when and where to watch and what to expect",
-      "url": "https://www.pcgamer.com/gaming-industry/events-conferences/what-time-is-the-game-awards-2026/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-10T02:00:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "How to pull off the perfect Cartel Heist in GTA 6",
-      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-perfect-cartel-heist/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-10T00:41:20Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Lucasfilm Games veteran Hal Barwood has died",
-      "url": "https://www.pcgamer.com/games/lucasfilm-games-veteran-hal-barwood-has-died/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-09T21:52:13Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Substrata is a multiplayer shooter set in an asphyxiating blend of concrete and metal one nonillion years in the future",
-      "url": "https://www.rockpapershotgun.com/substrata-is-a-multiplayer-shooter-set-in-an-asphyxiating-blend-of-concrete-and-metal-one-nonillion-years-in-the-future",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-12-09T21:00:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Heck yeah, another word nerd game about deduction and translation has me hooked",
-      "url": "https://www.pcgamer.com/games/puzzle/heck-yeah-another-word-nerd-game-about-deduction-and-translation-has-me-hooked/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-09T20:25:38Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "GTA 6 Online reportedly won't come until summer 2027 at the earliest, unlike GTA 5 and Red Dead Redemption 2's quick turnarounds",
-      "url": "https://www.eurogamer.net/gta-6-online-summer-2027",
-      "source": "Eurogamer",
-      "published_at": "2026-12-09T20:19:10Z",
-      "games": [
-        "gta-v-legacy",
-        "gta-v-enhanced"
-      ],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "How to get the Pegassi Toros in GTA 6",
-      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-pegassi-toros-location/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-09T19:39:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Marvel Rivals fans are convinced the game's next hero Dracula is an elaborate ruse to hide Doctor Doom's arrival at The Game Awards",
-      "url": "https://www.eurogamer.net/marvel-rivals-dracula-doom-game-awards",
-      "source": "Eurogamer",
-      "published_at": "2026-12-09T19:13:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Twin Peaks is getting a video game adaptation inspired by Dino Crisis and Resident Evil",
-      "url": "https://www.eurogamer.net/twin-peaks-the-game-announced",
-      "source": "Eurogamer",
-      "published_at": "2026-12-09T19:12:10Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "The makers of Monument Valley announce Hoot, an \"owl taxi service\" game set in magnificent French countryside, also feat. rat-burning",
-      "url": "https://www.rockpapershotgun.com/the-makers-of-monument-valley-announce-hoot-an-owl-taxi-service-game-set-in-magnificent-french-countryside-also-feat-rat-burning",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-12-09T19:00:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Here's everything announced in December's big Day of the Devs showcase",
-      "url": "https://www.eurogamer.net/everything-announced-day-of-the-devs-showcase-december-2026",
-      "source": "Eurogamer",
-      "published_at": "2026-12-09T18:45:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Charles O'Rear, photographer who captured Windows XP's iconic 'Bliss' wallpaper, has died",
-      "url": "https://www.pcgamer.com/software/windows/charles-orear-photographer-who-captured-windows-xps-iconic-bliss-wallpaper-has-died/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-09T18:42:19Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "The Twin Peaks videogame is set in the '90s and it looks '90s as heck",
-      "url": "https://www.pcgamer.com/games/adventure/the-twin-peaks-videogame-is-set-in-the-90s-and-it-looks-90s-as-heck/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-09T17:56:40Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Here are our PS Plus Premium and Extra games for December",
-      "url": "https://www.eurogamer.net/playstation-plus-december-2026-games",
-      "source": "Eurogamer",
-      "published_at": "2026-12-09T17:45:40Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Bethesda-sanctioned Fallout game about finding cats launches on Steam, unforgivably isn't called Fallout: Mew Vegas",
-      "url": "https://www.rockpapershotgun.com/bethesda-sanctioned-fallout-game-about-finding-cats-launches-on-steam-unforgivably-isnt-called-fallout-mew-vegas-1",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-12-09T17:30:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "You use this 3D-printed mouse with your foot, and I know it's for people with mobility issues but I really wanna try this in Counter-Strike",
-      "url": "https://www.pcgamer.com/hardware/gaming-mice/you-use-this-3d-printed-mouse-with-your-foot-and-i-know-its-for-people-with-mobility-issues-but-i-really-wanna-try-this-in-counter-strike/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-09T17:14:17Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Battle Net has collected the last 30 years of your stats, which is how I found out I've pushed the payload in Overwatch 181,923 meters, the equivalent of 20.6 Mount Everests",
-      "url": "https://www.pcgamer.com/games/fps/battle-net-has-collected-the-last-30-years-of-your-stats-which-is-how-i-found-out-ive-pushed-the-payload-in-overwatch-181-923-meters-the-equivalent-of-20-6-mount-everests/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-09T17:08:51Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "A new free Wartales update brings horse breeding to the mercenary tactics game, alongside a fresh bit of DLC filled with knights and rebellion",
-      "url": "https://www.rockpapershotgun.com/a-new-free-wartales-update-brings-horse-breeding-to-the-mercenary-tactics-game-alongside-a-fresh-bit-of-dlc-filled-with-knights-and-rebellion",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-12-09T17:02:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Europa Universalis 5's game director says he's trying to save jobs with AI as more Paradox devs defend using Claude: 'Don't f*cking call this corporate greed'",
-      "url": "https://www.pcgamer.com/games/strategy/europa-universalis-5s-game-director-says-hes-trying-to-save-jobs-with-ai-as-more-paradox-devs-defend-using-claude-dont-f-cking-call-this-corporate-greed/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-09T16:37:11Z",
-      "games": [
-        "europa-universalis-v"
-      ],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "5 years, 10 months, and over 700 documents later, a lawsuit against Valve will finally be going to court for a jury trial",
-      "url": "https://www.pcgamer.com/gaming-industry/5-years-10-months-and-over-700-documents-later-a-lawsuit-against-valve-will-finally-be-going-to-court-for-a-jury-trial/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-09T16:37:02Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Surprise! Fallout's cat-themed hidden object spin-off is out today as part of a larger celebration of pets in Fallout",
-      "url": "https://www.pcgamer.com/games/fallout/surprise-fallouts-cat-themed-hidden-object-spin-off-is-out-today-as-part-of-a-larger-celebration-of-pets-in-fallout/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-09T16:00:00Z",
       "games": [],
       "kind": "news",
       "highlight": false
