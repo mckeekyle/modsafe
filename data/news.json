@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T06:30:33Z",
+  "generated_at": "2026-12-11T09:03:18Z",
   "sources": [
     {
       "name": "PC Gamer",
@@ -21,6 +21,33 @@
     }
   ],
   "items": [
+    {
+      "title": "Vote now to have your say in Eurogamer readers' top 50 games of 2026",
+      "url": "https://www.eurogamer.net/vote-now-eurogamer-readers-top-50-games-of-2026",
+      "source": "Eurogamer",
+      "published_at": "2026-12-11T09:00:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Former BioWare devs say studio's closure and cancellation of Mass Effect 5 was \"sad\", but creates a \"void\" for their game Exodus to fill",
+      "url": "https://www.eurogamer.net/bioware-closure-mass-effect-cancellation-exodus-archetype",
+      "source": "Eurogamer",
+      "published_at": "2026-12-11T09:00:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "After 24 years and cancellation worries, The Simpsons: Hit & Run remaster is real and coming from Activision's Crash Team Racing studio",
+      "url": "https://www.eurogamer.net/simpsons-hit-and-run-remake-activision",
+      "source": "Eurogamer",
+      "published_at": "2026-12-11T08:34:40Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
     {
       "title": "How to get the Devil's Rope Gauntlet in GTA 6",
       "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-devils-rope-gauntlet/",
@@ -538,33 +565,6 @@
       "url": "https://www.rockpapershotgun.com/the-original-three-bioshock-games-have-received-a-suspiciously-timed-update-that-adds-in-new-bits-of-collectible-lore-and-quality-of-life-improvements",
       "source": "Rock Paper Shotgun",
       "published_at": "2026-12-10T19:57:20Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Arkheron devs kick off a last-ditch effort to save the game after player numbers spike following closure announcement",
-      "url": "https://www.pcgamer.com/games/action/arkheron-devs-kick-off-a-last-ditch-effort-to-save-the-game-after-player-numbers-spike-following-closure-announcement/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-10T19:55:01Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Here's the Path of Exile 2 release time for your region",
-      "url": "https://www.pcgamer.com/games/rpg/path-of-exile-2-launch-times/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-10T18:37:05Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Rizz Dungeon: Skeleton Key to My Heart's name still makes my millenial heart cringe, but with its release date now in sight I'm still looking forward to it",
-      "url": "https://www.rockpapershotgun.com/rizz-dungeon-skeleton-key-to-my-hearts-name-still-makes-my-millenial-heart-cringe-but-with-its-release-date-now-in-sight-im-still-looking-forward-to-it",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-12-10T18:08:40Z",
       "games": [],
       "kind": "news",
       "highlight": false
