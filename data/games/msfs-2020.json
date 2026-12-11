@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T13:28:44Z",
+  "generated_at": "2026-12-11T17:28:34Z",
   "game": {
     "slug": "msfs-2020",
     "name": "Microsoft Flight Simulator (2020)",
@@ -82,15 +82,15 @@
       "repo": "MobiFlight/MobiFlight-Connector",
       "tracked": true,
       "sensitive": true,
-      "status": "Just patched, wait",
+      "status": "Likely safe",
       "base_status": "Likely OK",
-      "reason": "Latest release is newer than patch Sim Update 16.1, but notes do not explicitly mention that version. Steam's public build changed on 2026-12-07 (build 26825002) with no announcement, and this tool hasn't released since; wait for confirmation.",
+      "reason": "Latest release is newer than patch Sim Update 16.1, but notes do not explicitly mention that version.",
       "breakage_reports": [],
       "official": null,
-      "release_tag": "11.4.2",
-      "release_name": "11.4.2 (Hotfix)",
-      "release_published_at": "2026-12-03T20:39:46Z",
-      "release_url": "https://github.com/MobiFlight/MobiFlight-Connector/releases/tag/11.4.2",
+      "release_tag": "11.4.3",
+      "release_name": "11.4.3 (Hotfix)",
+      "release_published_at": "2026-12-11T17:02:02Z",
+      "release_url": "https://github.com/MobiFlight/MobiFlight-Connector/releases/tag/11.4.3",
       "mentions_patch": false,
       "newer_than_patch": true,
       "mention_releases": []
@@ -165,12 +165,12 @@
           "short": "MobiFlight",
           "name": "MobiFlight Connector (SimConnect/WASM)",
           "status": "Likely safe",
-          "release_tag": "11.1.0",
-          "release_published_at": "2026-05-13T06:49:37Z",
+          "release_tag": "11.2.0",
+          "release_published_at": "2026-07-29T13:25:58Z",
           "mentions_patch": false,
-          "first_release_tag": "11.1.0",
-          "first_release_at": "2026-05-13T06:49:37Z",
-          "data_from": "2026-05-13T06:49:37Z",
+          "first_release_tag": "11.2.0",
+          "first_release_at": "2026-07-29T13:25:58Z",
+          "data_from": "2026-06-09T14:41:06Z",
           "first_mention_tag": null,
           "first_mention_at": null
         }
@@ -217,12 +217,12 @@
           "short": "MobiFlight",
           "name": "MobiFlight Connector (SimConnect/WASM)",
           "status": "Likely safe",
-          "release_tag": "11.1.0",
-          "release_published_at": "2026-05-13T06:49:37Z",
+          "release_tag": "11.2.0",
+          "release_published_at": "2026-07-29T13:25:58Z",
           "mentions_patch": false,
-          "first_release_tag": "11.1.0",
-          "first_release_at": "2026-05-13T06:49:37Z",
-          "data_from": "2026-05-13T06:49:37Z",
+          "first_release_tag": "11.2.0",
+          "first_release_at": "2026-07-29T13:25:58Z",
+          "data_from": "2026-06-09T14:41:06Z",
           "first_mention_tag": null,
           "first_mention_at": null
         }
@@ -269,12 +269,12 @@
           "short": "MobiFlight",
           "name": "MobiFlight Connector (SimConnect/WASM)",
           "status": "Likely safe",
-          "release_tag": "11.1.0",
-          "release_published_at": "2026-05-13T06:49:37Z",
+          "release_tag": "11.2.0",
+          "release_published_at": "2026-07-29T13:25:58Z",
           "mentions_patch": false,
-          "first_release_tag": "11.1.0",
-          "first_release_at": "2026-05-13T06:49:37Z",
-          "data_from": "2026-05-13T06:49:37Z",
+          "first_release_tag": "11.2.0",
+          "first_release_at": "2026-07-29T13:25:58Z",
+          "data_from": "2026-06-09T14:41:06Z",
           "first_mention_tag": null,
           "first_mention_at": null
         }
@@ -321,12 +321,12 @@
           "short": "MobiFlight",
           "name": "MobiFlight Connector (SimConnect/WASM)",
           "status": "Likely safe",
-          "release_tag": "11.1.0",
-          "release_published_at": "2026-05-13T06:49:37Z",
+          "release_tag": "11.2.0",
+          "release_published_at": "2026-07-29T13:25:58Z",
           "mentions_patch": false,
-          "first_release_tag": "11.1.0",
-          "first_release_at": "2026-05-13T06:49:37Z",
-          "data_from": "2026-05-13T06:49:37Z",
+          "first_release_tag": "11.2.0",
+          "first_release_at": "2026-07-29T13:25:58Z",
+          "data_from": "2026-06-09T14:41:06Z",
           "first_mention_tag": null,
           "first_mention_at": null
         }
@@ -373,12 +373,12 @@
           "short": "MobiFlight",
           "name": "MobiFlight Connector (SimConnect/WASM)",
           "status": "Likely safe",
-          "release_tag": "11.1.0",
-          "release_published_at": "2026-05-13T06:49:37Z",
+          "release_tag": "11.2.0",
+          "release_published_at": "2026-07-29T13:25:58Z",
           "mentions_patch": false,
-          "first_release_tag": "11.1.0",
-          "first_release_at": "2026-05-13T06:49:37Z",
-          "data_from": "2026-05-13T06:49:37Z",
+          "first_release_tag": "11.2.0",
+          "first_release_at": "2026-07-29T13:25:58Z",
+          "data_from": "2026-06-09T14:41:06Z",
           "first_mention_tag": null,
           "first_mention_at": null
         }
@@ -499,6 +499,31 @@
           "short": "MobiFlight",
           "status": "Just patched, wait",
           "release_tag": "11.4.2-signed"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-11T17:28:34Z",
+      "patch": "Sim Update 16.1",
+      "patch_key": "16.1",
+      "patch_published_at": "2026-03-02T18:00:47Z",
+      "patch_url": "https://forums.flightsimulator.com/t/release-notes-microsoft-flight-simulator-2020-sim-update-16-1-1-39-12-0/758903",
+      "verdict": "Just patched, wait",
+      "frameworks": [
+        {
+          "short": "FBW A32NX",
+          "status": "Just patched, wait",
+          "release_tag": "v2020.15.0"
+        },
+        {
+          "short": "FSUIPC7",
+          "status": "Just patched, wait",
+          "release_tag": "7.5.10"
+        },
+        {
+          "short": "MobiFlight",
+          "status": "Likely safe",
+          "release_tag": "11.4.3"
         }
       ]
     }
