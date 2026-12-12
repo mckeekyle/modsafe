@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T18:31:35Z",
+  "generated_at": "2026-12-12T00:31:16Z",
   "sources": [
     {
       "name": "PC Gamer",
@@ -21,6 +21,60 @@
     }
   ],
   "items": [
+    {
+      "title": "The BioShock remake will 'fully realize' Rapture in a way the original game never could: 'There were so many places where we scaled back our ambitions ... now, we can bring that vision fully to life'",
+      "url": "https://www.pcgamer.com/games/fps/the-bioshock-remake-will-fully-realize-rapture-in-a-way-the-original-game-never-could-there-were-so-many-places-where-we-scaled-back-our-ambitions-now-we-can-bring-that-vision-fully-to-life/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-11T22:48:52Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Sea of Sorrow sends Silksong back up the Steam charts with over 250,000 concurrent patch day players",
+      "url": "https://www.pcgamer.com/games/action/sea-of-sorrow-sends-silksong-back-up-the-steam-charts-with-over-250-000-concurrent-patch-day-players/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-11T20:56:18Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "The 6 biggest no-shows of The Game Awards",
+      "url": "https://www.pcgamer.com/games/the-6-biggest-no-shows-of-the-game-awards/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-11T20:19:01Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "GOG's Winter Sale has more than 600 games on sale for less than $2",
+      "url": "https://www.pcgamer.com/games/gogs-winter-sale-has-more-than-600-games-on-sale-for-less-than-usd2/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-11T20:06:20Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "How to reach Gamorga in Silksong",
+      "url": "https://www.pcgamer.com/games/action/silksong-gamorga-bugs-adrift/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-11T19:51:47Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "All Silksong Squib Jig locations",
+      "url": "https://www.pcgamer.com/games/action/silksong-squib-jig-locations/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-11T19:10:15Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
     {
       "title": "Amplitude reveal Humankind 2's early access release date with a trailer about that meddling oaf, Mother Nature",
       "url": "https://www.rockpapershotgun.com/amplitude-reveal-humankind-2s-early-access-release-date-with-a-trailer-about-that-meddling-oaf-mother-nature",
@@ -515,62 +569,6 @@
       "url": "https://www.eurogamer.net/resident-evil-director-shinji-mikami-project-sanguis",
       "source": "Eurogamer",
       "published_at": "2026-12-11T02:12:10Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Everyone's favorite communism-hating robot, Liberty Prime, just appeared in the teaser for Fallout Season 3",
-      "url": "https://www.pcgamer.com/games/fallout/everyones-favorite-communism-hating-robot-liberty-prime-just-appeared-in-the-teaser-for-fallout-season-3/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-11T02:12:04Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Forza Horizon veterans' story-led racing game Clutch gets a release date",
-      "url": "https://www.eurogamer.net/clutch-release-date-tga-forza-horizon-racing-game",
-      "source": "Eurogamer",
-      "published_at": "2026-12-11T02:12:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Watch the Fallout Season 3 Sneak Peek Trailer",
-      "url": "https://store.steampowered.com/news/app/377160/view/1851729137117027",
-      "source": "Steam \u00b7 Fallout 4",
-      "published_at": "2026-12-11T02:11:48Z",
-      "games": [
-        "fallout-4"
-      ],
-      "kind": "announcement",
-      "highlight": false
-    },
-    {
-      "title": "FromSoftware's The Duskbloods finally gets a release date at The Game Awards 2026",
-      "url": "https://www.eurogamer.net/the-duskbloods-switch-2-release-date-the-game-awards-2026",
-      "source": "Eurogamer",
-      "published_at": "2026-12-11T02:09:30Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "One of the best Tales games ever is getting a remake 20 years later",
-      "url": "https://www.pcgamer.com/games/rpg/one-of-the-best-tales-games-ever-is-getting-a-remake-20-years-later/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-11T02:09:19Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "You can play an hour of Exodus right now on Steam",
-      "url": "https://www.pcgamer.com/games/rpg/you-can-play-an-hour-of-exodus-right-now-on-steam/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-11T02:09:10Z",
       "games": [],
       "kind": "news",
       "highlight": false
