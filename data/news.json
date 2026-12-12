@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T13:00:30Z",
+  "generated_at": "2026-12-12T19:33:05Z",
   "sources": [
     {
       "name": "PC Gamer",
@@ -21,6 +21,163 @@
     }
   ],
   "items": [
+    {
+      "title": "All hope is not lost for Wild Arms successor Armed Fantasia despite its apparent cancellation, as its devs share their intent to get it made",
+      "url": "https://www.rockpapershotgun.com/all-hope-is-not-lost-for-wild-arms-successor-armed-fantasia-despite-its-apparent-cancellation-as-its-devs-share-their-intent-to-get-it-made",
+      "source": "Rock Paper Shotgun",
+      "published_at": "2026-12-12T19:09:40Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Cyberpunk 2077 patch 2.51 writes 18 modders into the game's credits",
+      "url": "https://www.eurogamer.net/cyberpunk-2077-credits-modders-patch-2-51",
+      "source": "Eurogamer",
+      "published_at": "2026-12-12T18:59:20Z",
+      "games": [
+        "cyberpunk-2077"
+      ],
+      "kind": "news",
+      "highlight": true
+    },
+    {
+      "title": "How to use the Knight Sword in Path of Exile 2",
+      "url": "https://www.pcgamer.com/games/rpg/path-of-exile-2-knight-sword-quest-item/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-12T18:23:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Crimson Desert's latest update lets you hire 100 Greymanes and finally fills your wedding with guests",
+      "url": "https://www.eurogamer.net/crimson-desert-patch-2-07-00-greymanes-wedding-castle",
+      "source": "Eurogamer",
+      "published_at": "2026-12-12T18:20:20Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "CD Projekt Red adds modders to Cyberpunk 2077 credits 'who contributed to foundations, tooling, or documentation of modding our game'",
+      "url": "https://www.pcgamer.com/games/rpg/cd-projekt-red-adds-modders-to-cyberpunk-2077-credits-who-contributed-to-foundations-tooling-or-documentation-of-modding-our-game/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-12T18:06:18Z",
+      "games": [
+        "cyberpunk-2077"
+      ],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "\"It's an opportunity\": Exodus devs Archetype are sad about the death of BioWare, but they are hoping they can hold a candle to the Mass Effect studio",
+      "url": "https://www.rockpapershotgun.com/its-an-opportunity-exodus-devs-archetype-are-sad-about-the-death-of-bioware-but-they-are-hoping-they-can-hold-a-candle-to-the-mass-effect-studio",
+      "source": "Rock Paper Shotgun",
+      "published_at": "2026-12-12T18:00:30Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Grand Theft Auto: Vice City review (2003)",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-vice-city-review-2003/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-12T18:00:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "House House pulls Untitled Goose Game from Xbox store, donates revenue to BDS movement",
+      "url": "https://www.pcgamer.com/gaming-industry/house-house-pulls-untitled-goose-game-from-xbox-store-donates-revenue-to-bds-movement/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-12T17:17:19Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "As Symbiosis breathes a bit more life back into Marathon, Bungie detail new PvP modes and how that big March update will let you individualise your shell more",
+      "url": "https://www.rockpapershotgun.com/as-symbiosis-breathes-a-bit-more-life-back-into-marathon-bungie-detail-new-pvp-modes-and-how-that-big-march-update-will-let-you-individualise-your-shell-more",
+      "source": "Rock Paper Shotgun",
+      "published_at": "2026-12-12T17:11:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Where to find Boatbug in Silksong",
+      "url": "https://www.pcgamer.com/games/action/silksong-boatbug-location/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-12T17:00:55Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "How much customisation is too much customisation in MMOs?",
+      "url": "https://www.pcgamer.com/games/mmo/how-much-customisation-is-too-much-customisation-in-mmos/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-12T17:00:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "How to complete Reelers' Rite in Silksong",
+      "url": "https://www.pcgamer.com/games/action/silksong-reelers-rite-reelbug-locations/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-12T16:25:20Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "How to fish in Silksong",
+      "url": "https://www.pcgamer.com/games/action/silksong-how-to-fish/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-12T16:25:12Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Resident Evil Fragments is the lore drop I've been craving from Capcom\u2014here's what I think we'll see in the anthology series",
+      "url": "https://www.pcgamer.com/games/resident-evil/resident-evil-fragments-is-the-lore-drop-ive-been-craving-from-capcom-heres-what-i-think-well-see-in-the-anthology-series/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-12T16:00:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Undead Labs studio head says that surviving the summer after Xbox's departure 'was like catching falling knives every day'",
+      "url": "https://www.pcgamer.com/games/survival-crafting/undead-labs-studio-head-says-that-surviving-the-summer-after-xboxs-departure-was-like-catching-falling-knives-every-day/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-12T15:41:46Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Mandrake is the only rural life sim in which the rivers will loudly object to overfishing: 'It rather resents the whole affair'",
+      "url": "https://www.pcgamer.com/games/life-sim/mandrake-is-the-only-rural-life-sim-in-which-the-rivers-will-loudly-object-to-overfishing-it-rather-resents-the-whole-affair/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-12T15:00:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "One of the BioShock remake's 'starting points' was to ask Ken Levine 'What do you wish you could have done better in the original game?'",
+      "url": "https://www.pcgamer.com/games/fps/one-of-the-bioshock-remakes-starting-points-was-to-ask-ken-levine-what-do-you-wish-you-could-have-done-better-in-the-original-game/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-12T13:43:24Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
     {
       "title": "Ali-A video claiming his creator code would unlock Fortnite's rumoured Infinite Token pulled after Epic calls it \"misleading\"",
       "url": "https://www.eurogamer.net/ali-a-fortnite-infinite-token-video-taken-down-epic",
@@ -410,165 +567,6 @@
       "url": "https://www.pcgamer.com/games/mass-effect/bioware-gets-tributes-from-the-presenter-and-the-winner-of-best-rpg-at-the-game-awards/",
       "source": "PC Gamer",
       "published_at": "2026-12-11T04:35:26Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Grand Theft Auto 6 dominates The Game Awards 2026",
-      "url": "https://www.pcgamer.com/games/grand-theft-auto-6-dominates-the-game-awards-2026/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-11T04:34:23Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Resident Evil: Veronica is coming fall 2027",
-      "url": "https://www.pcgamer.com/games/resident-evil/resident-evil-veronica-is-coming-fall-2027/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-11T04:17:40Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "The games featured in Secret Level Season 2 have been announced, and I guess this time Microsoft said yes when they asked for Halo",
-      "url": "https://www.pcgamer.com/movies-tv/the-games-featured-in-secret-level-season-2-have-been-announced-and-i-guess-this-time-microsoft-said-yes-when-they-asked-for-halo/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-11T04:07:42Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Injustice 3 is real and it's coming April 2027",
-      "url": "https://www.eurogamer.net/injustice-3-reveal-the-game-awards-2026",
-      "source": "Eurogamer",
-      "published_at": "2026-12-11T03:58:10Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Persona 6 appeared at The Game Awards 2026, but it's more a treat for the ears than for the eyes",
-      "url": "https://www.eurogamer.net/persona-6-game-awards-2026",
-      "source": "Eurogamer",
-      "published_at": "2026-12-11T03:54:10Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "'I f**kin' love Johnny Silverhand': Keanu Reeves announces new Cyberpunk anthology on Netflix",
-      "url": "https://www.pcgamer.com/movies-tv/i-f-kin-love-johnny-silverhand-keanu-reeves-announces-new-cyberpunk-anthology-on-netflix/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-11T03:48:05Z",
-      "games": [
-        "cyberpunk-2077"
-      ],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Resident Evil Veronica gets autumn 2027 release date at The Game Awards 2026",
-      "url": "https://www.eurogamer.net/resident-evil-veronica-the-game-awards-2026",
-      "source": "Eurogamer",
-      "published_at": "2026-12-11T03:45:30Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Judas is coming in 2027 and tracking your choices with a hand-implanted soul",
-      "url": "https://www.pcgamer.com/games/fps/judas-is-coming-in-2027-and-tracking-your-choices-with-a-hand-implanted-soul/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-11T03:45:24Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Until Dawn 2's tropical horror makes a fresh splash with new trailer ahead of January's arrival",
-      "url": "https://www.eurogamer.net/until-dawn-2-new-trailer-game-awards-2026",
-      "source": "Eurogamer",
-      "published_at": "2026-12-11T03:43:40Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "FromSoftware announces Armored Core 6 follow-up, Prisoner's Vigil, 'the largest entry' in the series with 'an all-new branching story' and co-op multiplayer",
-      "url": "https://www.pcgamer.com/games/action/fromsoftware-announces-armored-core-6-follow-up-prisoners-vigil/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-11T03:36:13Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "CD Projekt Red reveals another Cyberpunk TV show, Night City Stories",
-      "url": "https://www.eurogamer.net/cyberpunk-night-city-stories-reveal-cd-projekt-red-the-game-awards-2026",
-      "source": "Eurogamer",
-      "published_at": "2026-12-11T03:36:00Z",
-      "games": [
-        "cyberpunk-2077"
-      ],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Armored Core Prisoner's Vigil is FromSoftware's next single-player title, coming 2027",
-      "url": "https://www.eurogamer.net/armored-core-prisoners-vigil-fromsoftware-the-game-awards-2026",
-      "source": "Eurogamer",
-      "published_at": "2026-12-11T03:31:20Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Welcome to Cyberpunk: Night City Stories",
-      "url": "https://store.steampowered.com/news/app/1091500/view/1851729137117309",
-      "source": "Steam \u00b7 Cyberpunk",
-      "published_at": "2026-12-11T03:25:51Z",
-      "games": [
-        "cyberpunk-2077"
-      ],
-      "kind": "announcement",
-      "highlight": false
-    },
-    {
-      "title": "Resident Evil is getting a wild Animatrix-style animated anthology and new Requiem DLC",
-      "url": "https://www.pcgamer.com/games/resident-evil/resident-evil-is-getting-a-wild-animatrix-style-animated-anthology-and-new-requiem-dlc/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-11T03:15:56Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Josef Fares drops a couple F-bombs, announces It Takes Two sequel",
-      "url": "https://www.pcgamer.com/games/puzzle/josef-fares-drops-a-couple-f-bombs-announces-it-takes-two-sequel/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-11T03:12:07Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Spyro: A Realm Beyond is an open world sequel, launches April 2027, includes 'chonky Spyro' skin for anyone that pre-orders",
-      "url": "https://www.eurogamer.net/spyro-realm-reborn-reveal-game-awards-release-date",
-      "source": "Eurogamer",
-      "published_at": "2026-12-11T02:56:10Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Back 4 Blood 2 officially unveiled at The Game Awards 2026",
-      "url": "https://www.eurogamer.net/back-4-blood-2-turtle-rock-reveal-the-game-awards-2026",
-      "source": "Eurogamer",
-      "published_at": "2026-12-11T02:55:40Z",
       "games": [],
       "kind": "news",
       "highlight": false

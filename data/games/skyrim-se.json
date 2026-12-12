@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T12:58:00Z",
+  "generated_at": "2026-12-12T19:28:40Z",
   "game": {
     "slug": "skyrim-se",
     "name": "Skyrim Special Edition",
@@ -32,16 +32,11 @@
       "repo": "ianpatt/skse64",
       "tracked": true,
       "sensitive": true,
-      "status": "Safe",
+      "status": "Likely safe",
       "base_status": "Likely OK",
-      "reason": "Official page (https://skse.silverlock.org/) lists build 2.3.1 for runtime 1.7.104, matching the latest tag (Bethesda often ships updates to a beta branch first). (Date is the tagged commit on GitHub; builds are published on the official site.)",
+      "reason": "Latest release is newer than patch 1.7.104, but notes do not explicitly mention that version. (Date is the tagged commit on GitHub; builds are published on the official site.)",
       "breakage_reports": [],
-      "official": {
-        "runtime": "1.7.104",
-        "build": "2.3.1",
-        "supports_current": true,
-        "page": "https://skse.silverlock.org/"
-      },
+      "official": null,
       "release_tag": "v2.3.1",
       "release_name": "v2.3.1",
       "release_published_at": "2026-08-27T15:43:38Z",
@@ -61,7 +56,7 @@
       "sensitive": true,
       "status": "Not ported yet",
       "base_status": "Unknown / check",
-      "reason": "Latest release predates patch 1.7.104; compatibility is unverified \u2014 check the project page. No open breakage reports 106 days after the patch. (Note: the author labels this build a beta/pre-release in its tag.) Hand-checked 2026-12-06: The newest official Engine Fixes release (7.0.21-beta5, Aug 23) predates 1.7.104. The author committed a \"1.7.104 build\" on Aug 29 but hasn't published a release; players asked for one (issues #103 and #105) and many use an unofficial fork (kxgcayh 7.0.23) instead. Mods that require Engine Fixes, such as Community Shaders, need that fork or a downgrade to 1.7.99 until an official release.",
+      "reason": "Latest release predates patch 1.7.104; compatibility is unverified \u2014 check the project page. No open breakage reports 107 days after the patch. (Note: the author labels this build a beta/pre-release in its tag.) Hand-checked 2026-12-06: The newest official Engine Fixes release (7.0.21-beta5, Aug 23) predates 1.7.104. The author committed a \"1.7.104 build\" on Aug 29 but hasn't published a release; players asked for one (issues #103 and #105) and many use an unofficial fork (kxgcayh 7.0.23) instead. Mods that require Engine Fixes, such as Community Shaders, need that fork or a downgrade to 1.7.99 until an official release.",
       "breakage_reports": [],
       "official": null,
       "release_tag": "7.0.21-beta5",
@@ -1194,6 +1189,36 @@
           "short": "CrashLogger",
           "status": "Likely safe",
           "release_tag": "v1.27.0"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-12T19:28:40Z",
+      "patch": "1.7.104",
+      "patch_key": "1.7.104",
+      "patch_published_at": "2026-08-27T14:00:00Z",
+      "patch_url": "https://store.steampowered.com/news/app/489830/view/1841579228665884",
+      "verdict": "Not ported yet",
+      "frameworks": [
+        {
+          "short": "SKSE64",
+          "status": "Likely safe",
+          "release_tag": "v2.3.1"
+        },
+        {
+          "short": "Engine Fixes",
+          "status": "Not ported yet",
+          "release_tag": "7.0.21-beta5"
+        },
+        {
+          "short": "PapyrusExt",
+          "status": "Likely safe",
+          "release_tag": "v6.5.2"
+        },
+        {
+          "short": "CrashLogger",
+          "status": "Likely safe",
+          "release_tag": "v1.29.2"
         }
       ]
     }
