@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T07:00:31Z",
+  "generated_at": "2026-12-12T13:00:30Z",
   "sources": [
     {
       "name": "PC Gamer",
@@ -21,6 +21,69 @@
     }
   ],
   "items": [
+    {
+      "title": "Ali-A video claiming his creator code would unlock Fortnite's rumoured Infinite Token pulled after Epic calls it \"misleading\"",
+      "url": "https://www.eurogamer.net/ali-a-fortnite-infinite-token-video-taken-down-epic",
+      "source": "Eurogamer",
+      "published_at": "2026-12-12T12:35:50Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "The developers of Exodus are 'sad' about BioWare's closure, but want to think of it as more of an 'opportunity': 'We would love someday to be a titan in the industry'",
+      "url": "https://www.pcgamer.com/games/rpg/the-developers-of-exodus-are-sad-about-biowares-closure-but-want-to-think-of-it-as-more-of-an-opportunity-we-would-love-someday-to-be-a-titan-in-the-industry/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-12T12:22:48Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Subnautica 2 is a tour of familiar waters, but it's got depth and mystery to spare",
+      "url": "https://www.rockpapershotgun.com/subnautica-2-is-a-tour-of-familiar-waters-but-its-got-depth-and-mystery-to-spare",
+      "source": "Rock Paper Shotgun",
+      "published_at": "2026-12-12T12:00:20Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Xbox employees' confidence in leadership is falling, according to leaked internal survey",
+      "url": "https://www.eurogamer.net/xbox-internal-signals-survey-belonging-leadership-confidence",
+      "source": "Eurogamer",
+      "published_at": "2026-12-12T11:44:40Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "007 First Light tops 5 million sales",
+      "url": "https://www.eurogamer.net/007-first-light-5-million-copies-sold",
+      "source": "Eurogamer",
+      "published_at": "2026-12-12T11:04:10Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "What are we all playing this weekend?",
+      "url": "https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-412",
+      "source": "Rock Paper Shotgun",
+      "published_at": "2026-12-12T08:00:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "What we've been playing - \"If there's not a big update coming to them after launch, that'll be a real bummer\"",
+      "url": "https://www.eurogamer.net/what-weve-been-playing-big-update-after-launch",
+      "source": "Eurogamer",
+      "published_at": "2026-12-12T08:00:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
     {
       "title": "The BioShock remake will 'fully realize' Rapture in a way the original game never could: 'There were so many places where we scaled back our ambitions ... now, we can bring that vision fully to life'",
       "url": "https://www.pcgamer.com/games/fps/the-bioshock-remake-will-fully-realize-rapture-in-a-way-the-original-game-never-could-there-were-so-many-places-where-we-scaled-back-our-ambitions-now-we-can-bring-that-vision-fully-to-life/",
@@ -506,69 +569,6 @@
       "url": "https://www.eurogamer.net/back-4-blood-2-turtle-rock-reveal-the-game-awards-2026",
       "source": "Eurogamer",
       "published_at": "2026-12-11T02:55:40Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Here comes a singleplayer Ready or Not spinoff where you arrest people as a plain clothes cop",
-      "url": "https://www.pcgamer.com/games/fps/here-comes-a-singleplayer-ready-or-not-spinoff-where-you-arrest-people-as-a-plain-clothes-cop/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-11T02:52:08Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Back 4 Blood 2 is a ferocious follow-up to Turtle Rock's co-op zombie FPS with big maps, bigger bosses, and custom characters",
-      "url": "https://www.pcgamer.com/games/fps/back-4-blood-2-is-a-ferocious-follow-up-to-turtle-rocks-co-op-zombie-fps-with-big-maps-bigger-bosses-and-custom-characters/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-11T02:47:13Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Tomb Raider: Legacy of Atlantis gets a new trailer, shows off Lara Croft's newest look",
-      "url": "https://www.eurogamer.net/tomb-raider-legacy-of-atlantis-tga-trailer",
-      "source": "Eurogamer",
-      "published_at": "2026-12-11T02:47:10Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Big Walk developer sounds off at The Game Awards: 'Free Palestine. Cancel your Game Pass subscription, boycott Xbox games'",
-      "url": "https://www.pcgamer.com/games/puzzle/big-walk-developer-sounds-off-at-the-game-awards-free-palestine-cancel-your-game-pass-subscription-boycott-xbox-games/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-11T02:44:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "The Simpsons: Hit & Run remaster is real, not cancelled, and coming next year",
-      "url": "https://www.pcgamer.com/games/the-simpsons-hit-and-run-remaster-is-real-not-cancelled-and-coming-next-year/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-11T02:32:12Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Lord of the Rings: Legolas game announced, from Marvel's Avengers and Tomb Raider dev Crystal Dynamics",
-      "url": "https://www.eurogamer.net/lord-of-the-rings-legolas-game-announced-crystal-dynamics",
-      "source": "Eurogamer",
-      "published_at": "2026-12-11T02:25:30Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Resident Evil director Shinji Mikami unveils his latest project and it's just one of three in the works at his new studio",
-      "url": "https://www.eurogamer.net/resident-evil-director-shinji-mikami-project-sanguis",
-      "source": "Eurogamer",
-      "published_at": "2026-12-11T02:12:10Z",
       "games": [],
       "kind": "news",
       "highlight": false
