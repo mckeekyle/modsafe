@@ -81,9 +81,9 @@ class TestApiV1(unittest.TestCase):
         self.assertIn("Access-Control-Allow-Origin: *", block)
         self.assertEqual(h.count("Access-Control-Allow-Origin"), 1)  # duplicate rules would join to "*, *"
 
-    def test_listed_in_llms_and_sitemap(self):
+    def test_listed_in_llms_not_sitemap(self):
         self.assertIn("/api/v1/status.json", build.build_llms_txt(self.games_data))
-        self.assertIn("/api/v1/status.json", build.sitemap_urls())
+        self.assertNotIn("/api/v1/status.json", build.sitemap_urls())  # sitemap lists pages only (2026-12-13)
 
 
 if __name__ == "__main__":

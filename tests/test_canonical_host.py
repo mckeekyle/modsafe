@@ -84,7 +84,7 @@ class TestCanonicalHost(unittest.TestCase):
     def test_robots_tag_single_rule_per_path(self):
         rules = header_rules(build.HEADERS)
         sitemap = set(build.sitemap_urls())
-        files = ["/" + str(p.relative_to(self.dist)) for p in self.dist.rglob("*") if p.is_file()]
+        files = ["/" + p.relative_to(self.dist).as_posix() for p in self.dist.rglob("*") if p.is_file()]
         for path in files:
             tagged = [pat for pat, h in rules if "x-robots-tag" in h and rule_matches(pat, path)]
             self.assertLessEqual(len(tagged), 1, (path, tagged))
@@ -109,7 +109,7 @@ class TestCanonicalHost(unittest.TestCase):
             if p.name == "404.html":
                 self.assertIsNone(m)
                 continue
-            rel = str(p.relative_to(self.dist))
+            rel = p.relative_to(self.dist).as_posix()
             self.assertTrue(rel.endswith("index.html"), rel)
             self.assertEqual(m.group(1), f"{site}/{rel[:-len('index.html')]}")
             canon[m.group(1)] = rel

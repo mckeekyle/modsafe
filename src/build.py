@@ -2137,24 +2137,53 @@ def build_redirects(games_data) -> str:
     return REDIRECTS + ("# Games without enough patch history for a history page\n" + "\n".join(extra) + "\n" if extra else "")
 
 
-def sitemap_urls() -> list[str]:
-    urls = ["/", "/games/", "/patches/", "/news/", "/faq/", "/guides/", guides_mod.STEAM_GUIDE_PATH]
-    urls += [f"/{h}/" for h in HUBS] + [gta6_mod.PATH]
+def _day(iso: str | None) -> str | None:
+    return iso[:10] if iso and re.match(r"\d{4}-\d{2}-\d{2}", iso) else None
+
+
+def content_changed(data: dict) -> str | None:
+    """When a game page last really changed: its latest patch or its last verdict-log entry (YYYY-MM-DD)."""
+    days = [_day((data.get("game") or {}).get("latest_patch", {}).get("published_at"))]
+    days += [_day(e.get("at")) for e in data.get("verdict_log") or []]
+    days = [d for d in days if d]
+    return max(days) if days else None
+
+
+def sitemap_entries() -> list[tuple[str, str | None]]:
+    """(path, lastmod) for every indexable page. lastmod is when the content last changed (a verdict or patch),
+    not the build date; pages with no meaningful change date get none. Machine files (games.json, the API,
+    llms.txt) are left out."""
+    game_day = {g["slug"]: content_changed(_game_data(g["slug"])) for g in GAMES}
+    newest = max((d for d in game_day.values() if d), default=None)
+    news_days = [_day(i.get("published_at")) for i in load_news().get("items", [])]
+    g6 = gta6_mod.load()
+    g6_day = max([g6["last_verified"]] + [u["date"] for u in g6.get("title_updates") or []])
+    out = [("/", newest), ("/games/", newest), ("/patches/", newest), ("/news/", max((d for d in news_days if d), default=None)),
+           ("/faq/", None), ("/guides/", None), (guides_mod.STEAM_GUIDE_PATH, guides_mod.load_branches().get("verified"))]
+    for h, eds in HUBS.items():
+        out.append((f"/{h}/", max((game_day.get(e) or "" for e in eds), default="") or None))
+    out.append((gta6_mod.PATH, g6_day))
     for g in GAMES:
-        urls.append(f"/{g['slug']}/")
-        if has_history(_game_data(g["slug"])):
-            urls.append(f"/{g['slug']}/history/")
-        if mods_mod.load_mods(g["slug"]):
-            urls.append(f"/{g['slug']}/mods/")
-        if mods_mod.load_guide(g["slug"]):
-            urls.append(f"/{g['slug']}/install/")
-    return urls + ["/games.json", "/api/v1/status.json", "/llms.txt"]
+        slug, day = g["slug"], game_day.get(g["slug"])
+        out.append((f"/{slug}/", day))
+        if has_history(_game_data(slug)):
+            out.append((f"/{slug}/history/", day))
+        m = mods_mod.load_mods(slug)
+        if m:
+            out.append((f"/{slug}/mods/", max(d for d in (day, m.get("verified_at")) if d) if (day or m.get("verified_at")) else None))
+        if mods_mod.load_guide(slug):
+            out.append((f"/{slug}/install/", day))
+    return out
+
+
+def sitemap_urls() -> list[str]:
+    return [u for u, _ in sitemap_entries()]
 
 
 def build_sitemap() -> str:
-    now = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     parts = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
-    parts += [f"  <url><loc>{esc(SITE_URL + u)}</loc><lastmod>{now}</lastmod></url>" for u in sitemap_urls()]
+    parts += [f"  <url><loc>{esc(SITE_URL + u)}</loc>" + (f"<lastmod>{d}</lastmod>" if d else "") + "</url>"
+              for u, d in sitemap_entries()]
     return "\n".join(parts + ["</urlset>"]) + "\n"
 
 
@@ -2288,6 +2317,9 @@ HEADERS = """/*
   Access-Control-Allow-Origin: *
   Access-Control-Allow-Methods: GET, HEAD, OPTIONS
   Cache-Control: public, max-age=300
+  X-Robots-Tag: noindex
+/games.json
+  X-Robots-Tag: noindex
 /feed.xml
   Content-Type: application/atom+xml; charset=utf-8
   Cache-Control: public, max-age=600
@@ -2310,8 +2342,8 @@ HEADERS = """/*
 """
 # X-Robots-Tag: machine-readable files that are NOT in the sitemap get noindex (one
 # matching rule per path, or Pages joins duplicates as "noindex, noindex").
-# /api/v1/status.json, /games.json and /llms.txt stay indexable: they are listed in
-# the sitemap on purpose, and noindex + sitemap = "Submitted URL marked noindex".
+# Since 2026-12-13 /api/*, /games.json and /llms.txt are NOT in the sitemap (it lists pages only);
+# the API and games.json get noindex, llms.txt (plain text for AI crawlers) needs no rule.
 
 
 def build_routes() -> str:
