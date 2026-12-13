@@ -19,7 +19,7 @@ from status_logic import FRAMEWORKS as CP_FRAMEWORKS
 
 GTA_FRAMEWORKS = [
     {"id": "scripthookv", "name": "Script Hook V", "short": "ScriptHookV", "source": "manual_shv",
-     "url": "http://www.dev-c.com/gtav/scripthookv/"},
+     "url": "https://www.dev-c.com/gtav/scripthookv/"},
     {"id": "asi-loader", "name": "Ultimate ASI Loader", "short": "ASI Loader", "source": "github",
      "repo": "ThirteenAG/Ultimate-ASI-Loader", "url": "https://github.com/ThirteenAG/Ultimate-ASI-Loader",
      "agnostic": True, "agnostic_note": "Generic DLL/ASI loader used across many games; not tied to a GTA V build."},
@@ -284,7 +284,7 @@ GAMES = [
         "steam_appids": {"legacy": 271590},
         "frameworks": GTA_FRAMEWORKS,
         "note": GTA_NOTE,
-        "wiki": "http://www.dev-c.com/gtav/scripthookv/",
+        "wiki": "https://www.dev-c.com/gtav/scripthookv/",
         "blurb": ("The original 2015 PC edition (Steam: Grand Theft Auto V Legacy, GTA5.exe, current builds 1.0.3xxx). Every "
                   "Legacy title update breaks Script Hook V, and every .asi script that depends on it, until Alexander "
                   "Blade ships a build for the new executable."),
@@ -306,7 +306,7 @@ GAMES = [
         "steam_appids": {"enhanced": 3240220},
         "frameworks": GTA_FRAMEWORKS,
         "note": GTA_NOTE,
-        "wiki": "http://www.dev-c.com/gtav/scripthookv/",
+        "wiki": "https://www.dev-c.com/gtav/scripthookv/",
         "blurb": ("The March 2025 next-gen PC edition (Steam: Grand Theft Auto V Enhanced, GTA5_Enhanced.exe, builds 1.0.8xx to 1.0.11xx) "
                   "with ray tracing and DirectStorage. Rockstar ships Enhanced-only PC builds, so Script Hook V and "
                   "Enhanced-ready .asi scripts can lag behind Legacy."),
@@ -880,7 +880,7 @@ COMPAT_GAMES = [
         "steam_appids": {"legacy": 271590, "enhanced": 3240220},
         "frameworks": GTA_FRAMEWORKS,
         "note": GTA_NOTE,
-        "wiki": "http://www.dev-c.com/gtav/scripthookv/",
+        "wiki": "https://www.dev-c.com/gtav/scripthookv/",
         "blurb": "Every GTA V title update breaks Script Hook V (and every .asi script that depends on it) until Alexander Blade ships a new build for the new executable version.",
     },
 ]

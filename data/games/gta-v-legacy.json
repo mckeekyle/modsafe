@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T13:28:42Z",
+  "generated_at": "2026-12-13T17:09:21Z",
   "game": {
     "slug": "gta-v-legacy",
     "name": "Grand Theft Auto V Legacy",
@@ -32,11 +32,11 @@
       "id": "scripthookv",
       "name": "Script Hook V",
       "short": "ScriptHookV",
-      "url": "http://www.dev-c.com/gtav/scripthookv/",
+      "url": "https://www.dev-c.com/gtav/scripthookv/",
       "source": "manual_shv",
       "tracked": true,
       "sensitive": true,
-      "release_url": "http://www.dev-c.com/gtav/scripthookv/",
+      "release_url": "https://www.dev-c.com/gtav/scripthookv/",
       "status": "Safe",
       "reason": "Supports the current game build(s): Legacy 1.0.3889.0. (Manually verified 2026-12-12.)",
       "release_tag": "v3889.0",
