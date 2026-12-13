@@ -48,6 +48,14 @@ def _last_logged_verdicts(data: dict) -> dict:
     return out
 
 
+MIN_HISTORY = 2  # keep in step with build.MIN_HISTORY (a game gets a /history/ page from this many patches)
+
+
+def patch_anchor(entry: dict) -> str:
+    """Stable id of a patch's section on its game's /history/ page, e.g. 'patch-2.51'."""
+    return "patch-" + feeds.patch_key(entry)
+
+
 def collect_patches(games_data, now: datetime | None = None, window_days: int = PATCH_WINDOW_DAYS,
                     limit: int = PATCH_LIMIT) -> list[dict]:
     """Newest-first list of game patches across all games.
@@ -62,7 +70,8 @@ def collect_patches(games_data, now: datetime | None = None, window_days: int = 
     for game, data in games_data:
         lp = data["game"]["latest_patch"]
         logged = _last_logged_verdicts(data)
-        entries = list(data.get("history") or [])
+        hist = list(data.get("history") or [])
+        entries = list(hist)
         if not any(e.get("label") == lp.get("label") for e in entries):
             entries.insert(0, lp)
         seen = set()
@@ -75,7 +84,8 @@ def collect_patches(games_data, now: datetime | None = None, window_days: int = 
             current = e.get("label") == lp.get("label")
             verdict = data["verdict"] if current else logged.get(feeds.patch_key(e))
             items.append({"game": game, "label": e.get("label") or "Update", "title": e.get("title") or "",
-                          "url": e.get("url"), "at": at, "current": current, "verdict": verdict, "unannounced": False})
+                          "url": e.get("url"), "at": at, "current": current, "verdict": verdict, "unannounced": False,
+                          "anchor": patch_anchor(e) if any(e is h for h in hist) and len(hist) >= MIN_HISTORY else None})
         uu = lp.get("unannounced_update")
         if uu and parse(uu.get("published_at")):
             ed = f"{uu['edition'].title()} " if uu.get("edition") else ""

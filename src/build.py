@@ -313,6 +313,7 @@ section { margin: 0 0 1.75rem; }
 .patch-meta dt { color: var(--dim); text-transform: uppercase; font-size: .76rem; letter-spacing: .08em; padding-top: .2rem; }
 .patch-meta dd { margin: 0; }
 .big-say { font-size: 1.12rem; margin: .3rem 0 0; }
+.hist-todo { margin: .3rem 0; max-width: var(--measure); }
 .answer { font-size: 1.08rem; margin: .7rem 0 .2rem; max-width: var(--measure); color: #e9f0ff; }
 
 /* framework cards */
@@ -1106,7 +1107,7 @@ def history_cards(data: dict, limit: int | None = None) -> str:
         cells = "".join(
             f'<li>{badge(fw["status"])} <strong>{esc(fw["short"])}</strong> <code>{esc(display_tag(fw.get("release_tag")))}</code></li>'
             for fw in entry.get("frameworks", []))
-        sections.append(f"""<article class="hist-card" id="patch-{esc(entry['label']).replace(' ', '-')}">
+        sections.append(f"""<article class="hist-card" id="{esc(patches_mod.patch_anchor(entry))}">
 <h3>{esc(entry['label'])}</h3>
 <p class="muted">{esc(fmt_date(entry.get('published_at')))} · <a href="{esc(entry.get('url', ''))}">{esc(entry.get('title', ''))}</a></p>
 <ul class="hist-fw">{cells}</ul>
@@ -1186,7 +1187,7 @@ def mods_teaser(game: dict, data: dict) -> str:
             f'<section class="mod-grid">{mod_cards(game, data, mods, 6)}</section>')
 
 
-MIN_HISTORY = 2  # a history page needs at least two patches to say anything beyond the main page
+MIN_HISTORY = patches_mod.MIN_HISTORY  # a history page needs at least two patches to say anything beyond the main page
 
 
 def has_history(data: dict) -> bool:
@@ -1354,13 +1355,29 @@ def build_game_history(game: dict, data: dict) -> str:
 <p class="muted">“Patches named”: releases whose notes name the patch. “Median to next release” covers any release, not only fixes, and counts it only if it shipped before the following patch. “Not named” pairs may simply not have needed an update. “Older than data”: the patch predates the releases we have for that framework.</p></section>""" if rows else "")
     faq = history_faq(game, data, s)
     cards = []
-    for entry, until in zip(hist, bounds):
+    logged = patches_mod._last_logged_verdicts(data)
+    latest_label = data["game"]["latest_patch"].get("label")
+    for n, (entry, until) in enumerate(zip(hist, bounds)):
+        current = entry.get("label") == latest_label
+        pv = data["verdict"] if current else logged.get(feeds.patch_key(entry))
+        nxt = hist[n - 1]["label"] if n else None
+        if current:
+            todo = quick_answer(game, data)
+        elif pv:
+            todo = (f"Superseded by {nxt}. While it was current, ModSafe's last verdict was {pv}; "
+                    "for today's answer see ")
+        else:
+            todo = (f"Superseded by {nxt}. This patch predates ModSafe's verdict log; the framework support below "
+                    "comes from release notes.")
+        vhtml = badge(pv) if pv else '<span class="chip">No verdict logged</span>'
         cells = "".join(
             f'<li>{badge(fw["status"])} <strong>{esc(fw["short"])}</strong> <code>{esc(display_tag(fw.get("release_tag")))}</code> {_fw_timing(entry, fw, until)}</li>'
             for fw in entry.get("frameworks", []))
-        cards.append(f"""<article class="hist-card" id="patch-{esc(entry['label']).replace(' ', '-')}">
-<h3>{esc(entry['label'])}</h3>
-<p class="muted">{esc(fmt_date(entry.get('published_at')))} · <a href="{esc(entry.get('url', ''))}">{esc(entry.get('title', ''))}</a></p>
+        cards.append(f"""<article class="hist-card" id="{esc(patches_mod.patch_anchor(entry))}">
+<h3>Is {esc(name)} {esc(entry['label'])} safe for mods?</h3>
+<p>{vhtml} <span class="muted">{"Current patch · " if current else ""}released {esc(short_date(entry.get('published_at')))}</span></p>
+<p class="hist-todo"><strong>What to do:</strong> {esc(todo)}{f'<a href="/{slug}/">the current status</a>.' if pv and not current else ''}</p>
+<p class="muted"><a href="{esc(entry.get('url', ''))}">{esc(entry.get('title', ''))}</a></p>
 <ul class="hist-fw">{cells}</ul>
 </article>""")
     body = f"""
@@ -1855,7 +1872,7 @@ def patch_rows(items: list[dict], now: datetime | None = None) -> str:
         out.append(f"""<li class="pt-row v-{cls}">
 <a class="pt-art" href="/{slug}/" tabindex="-1" aria-hidden="true"><img src="{busted(game_img(slug))}" width="112" height="64" loading="lazy" decoding="async" alt=""></a>
 <div class="pt-main"><p class="pt-game"><a href="/{slug}/">{esc(g["name"])}</a>{' <span class="pt-new">NEW</span>' if fresh else ''}</p>
-<p class="pt-patch">{patch_label_html(i["label"])}{src}</p>
+<p class="pt-patch">{f'<a href="/{slug}/history/#{esc(i["anchor"])}">' + patch_label_html(i["label"]) + '</a>' if i.get("anchor") else patch_label_html(i["label"])}{src}</p>
 <p class="pt-time"><time class="utc" datetime="{i["at"].strftime('%Y-%m-%dT%H:%M:%SZ')}">{esc(patches_mod.fmt_utc(i["at"]))}</time> <span class="local muted"></span></p></div>
 <div class="pt-verdict">{right}</div>
 </li>""")
