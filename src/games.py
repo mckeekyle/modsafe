@@ -133,6 +133,23 @@ GAMES = [
         ],
         "wiki": "https://skse.silverlock.org/",
         "blurb": "Every runtime bump breaks SKSE64 and native SKSE plugins (DLLs) until SKSE, Address Library and plugin authors catch up.",
+        # Short SE vs AE explainer (Dec 13 review). Sourced: UESP patch history, Bethesda's Anniversary Edition news.
+        "explainer": {
+            "id": "se-vs-ae",
+            "title": "Skyrim SE vs AE: which one do you have?",
+            "paras": [
+                "Special Edition (SE) is the 2016 64-bit remaster. Anniversary Edition (AE) is the same game plus a bundle "
+                "of Creation Club content, sold as a paid upgrade since November 11, 2021.",
+                "On that day Bethesda also updated every Steam copy to version 1.6, whether or not you bought the upgrade. "
+                "So when a mod page says \u201cAE\u201d it usually means the game version (1.6 and later, now 1.7), not the "
+                "upgrade. \u201cSE\u201d files are for 1.5.97, the last version before that update.",
+                "SKSE64, Address Library and SKSE plugins (DLL mods) have separate files for 1.5.97 and for 1.6+. Pick the "
+                "one matching your game: right-click SkyrimSE.exe, then Properties > Details > Product version. This page "
+                "tracks the current Steam version, so if you stay on 1.5.97 new patches don't affect you.",
+            ],
+            "sources": [("UESP: Special Edition patch history", "https://en.uesp.net/wiki/Skyrim:Special_Edition_Patch"),
+                        ("PC Gamer: Skyrim updated to 1.6 with the Anniversary Edition", "https://www.pcgamer.com/bethesda-is-working-on-a-patch-for-the-skyrim-anniversary-edition-update/")],
+        },
     },
     {
         "slug": "fallout-4",

@@ -1007,6 +1007,16 @@ def follow_section(game: dict, data: dict) -> str:
 </section>"""
 
 
+def explainer_html(game: dict) -> str:
+    """A short, sourced background panel for a game (e.g. Skyrim SE vs AE), from games.py "explainer"."""
+    e = game.get("explainer")
+    if not e:
+        return ""
+    paras = "".join(f"<p>{esc(x)}</p>" for x in e["paras"])
+    src = " · ".join(f'<a href="{esc(u)}" rel="noopener external">{esc(n)}</a>' for n, u in e.get("sources", []))
+    return (f'<section class="panel guide" aria-labelledby="{esc(e["id"])}"><h2 id="{esc(e["id"])}">{esc(e["title"])}</h2>'
+            f'{paras}{f"<p class=muted>Sources: {src}</p>" if src else ""}</section>')
+
 def build_game_page(game: dict, data: dict) -> str:
     p = data["game"]["latest_patch"]
     slug = game["slug"]
@@ -1062,6 +1072,7 @@ def build_game_page(game: dict, data: dict) -> str:
 </dl>
 </section>
 </div>
+{explainer_html(game)}
 {rollback_callout(game, data)}
 <div class="sec-head"><h2 id="fw-heading">Frameworks &amp; loaders</h2></div>
 <section class="fw-grid" aria-labelledby="fw-heading">{framework_cards(data)}</section>
