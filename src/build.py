@@ -313,6 +313,7 @@ section { margin: 0 0 1.75rem; }
 .patch-meta dt { color: var(--dim); text-transform: uppercase; font-size: .76rem; letter-spacing: .08em; padding-top: .2rem; }
 .patch-meta dd { margin: 0; }
 .big-say { font-size: 1.12rem; margin: .3rem 0 0; }
+.answer { font-size: 1.08rem; margin: .7rem 0 .2rem; max-width: var(--measure); color: #e9f0ff; }
 
 /* framework cards */
 .fw-grid { display: grid; gap: .8rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr)); }
@@ -711,6 +712,42 @@ def and_join(items: list) -> str:
     return items[0] if len(items) == 1 else ", ".join(items[:-1]) + " and " + items[-1] if items else ""
 
 
+def short_date(iso: str | None) -> str:
+    """'2026-12-13...' -> 'Dec 13, 2026' (no platform-specific strftime flags)."""
+    if not iso:
+        return ""
+    try:
+        dt = datetime.fromisoformat(iso.replace("Z", "+00:00")) if "T" in iso else datetime.fromisoformat(iso + "T00:00:00+00:00")
+    except ValueError:
+        return iso[:10]
+    return f"{dt:%b} {dt.day}, {dt.year}"
+
+
+def answer_date(data: dict) -> str:
+    """When the answer was last confirmed: the hand-check date for hand-maintained games, else the last data refresh."""
+    return short_date(data.get("last_verified") or data.get("generated_at"))
+
+
+def quick_answer(game: dict, data: dict) -> str:
+    """One plain sentence a player can act on, for the top of the status page (and search snippets)."""
+    v = data["verdict"]
+    p = data["game"]["latest_patch"]["label"]
+    fws = [f for f in data["frameworks"] if f.get("tracked", True) and f.get("sensitive", True)]
+    worst = and_join([f["name"] for f in fws if f["status"] == v]) or "a key framework"
+    one = sum(1 for f in fws if f["status"] == v) == 1
+    if v == "Safe":
+        return f"Every mod framework ModSafe tracks supports {p}, so it’s safe to update."
+    if v == "Likely safe":
+        return f"No breakage reported after {p}. It’s probably safe to update; skim the patch notes first."
+    if v == "Just patched, wait":
+        return f"{p} is new and {worst} {'hasn’t' if one else 'haven’t'} confirmed support yet. If you use mods, wait a few days before updating."
+    if v == "Not ported yet":
+        return f"{worst} {'doesn’t' if one else 'don’t'} support {p} yet, so don’t update if you use mods that need {'it' if one else 'them'}."
+    if v == "Breakage reported":
+        return f"Players report {worst} broke after {p}. Don’t update yet if you use {'it' if one else 'them'}."
+    return "Some data couldn’t be fetched, so check the frameworks below before updating."
+
+
 def verdict_sentence(game: dict, data: dict) -> str:
     v = data["verdict"]
     p = data["game"]["latest_patch"]["label"]
@@ -984,6 +1021,7 @@ def build_game_page(game: dict, data: dict) -> str:
 <div>
 <h1>{esc(seo_text(game, "status_h1", f"Is it safe to update {game['name']}?"))}</h1>
 <p>{vbadge(data['verdict'])}<span class="micro">{esc(MICROCOPY.get(data['verdict'], ''))}</span></p>
+<p class="answer"><strong>As of {esc(answer_date(data))}:</strong> {esc(quick_answer(game, data))}</p>
 <p class="lede">{esc(game['blurb'])}</p>
 {f'<p class="note" role="note"><strong>⚠ {esc(game["note"])}</strong></p>' if game.get("note") else ''}
 {edition_switch(game)}
