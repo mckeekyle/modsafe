@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T19:27:39Z",
+  "generated_at": "2026-12-13T20:14:24Z",
   "game": {
     "slug": "cyberpunk-2077",
     "name": "Cyberpunk 2077",
@@ -14,7 +14,7 @@
       "steam_build": "27201887"
     }
   },
-  "verdict": "Just patched, wait",
+  "verdict": "Breakage reported",
   "disclaimer": "Statuses are inferred from public release data (Steam news, GitHub, Thunderstore, Mojang/Fabric/Forge/NeoForge/Modrinth APIs). They are not guarantees \u2014 verify on each project's page before updating.",
   "frameworks": [
     {
@@ -50,10 +50,21 @@
       "repo": "WopsS/RED4ext",
       "tracked": true,
       "sensitive": true,
-      "status": "Just patched, wait",
+      "status": "Breakage reported",
       "base_status": "Unknown / check",
-      "reason": "Latest release predates patch Patch 2.51; compatibility is unverified \u2014 check the project page.",
-      "breakage_reports": [],
+      "reason": "Latest release predates patch Patch 2.51; compatibility is unverified \u2014 check the project page. 1 open issue(s) report breakage since the patch/latest release.",
+      "breakage_reports": [
+        {
+          "title": "RED4ext 1.31.1 fails to initialize after Cyberpunk 2077 Patch 2.51 \u2013 Detour error code 6",
+          "url": "https://github.com/wopss/RED4ext/issues/171",
+          "created_at": "2026-12-08T14:30:26Z",
+          "labels": [
+            "bug"
+          ],
+          "comments": 21,
+          "thumbs_up": 3
+        }
+      ],
       "official": null,
       "release_tag": "v1.31.1",
       "release_name": "v1.31.1",
@@ -96,7 +107,7 @@
       "sensitive": true,
       "status": "Just patched, wait",
       "base_status": "Unknown / check",
-      "reason": "Latest release predates patch Patch 2.51; compatibility is unverified \u2014 check the project page.",
+      "reason": "Latest release predates patch Patch 2.51; compatibility is unverified \u2014 check the project page. Hand-checked 2026-12-13: Support for Patch 2.51 is so far only in a pre-release build (v1.29.0-beta.2, Dec 11); the newest stable release (v1.28.13, Nov 25) predates 2.51. The author's commits on Dec 10 and 11 are titled \"Support patch 2.51\". Wait for a stable release, or use the beta from the GitHub releases page at your own risk.",
       "breakage_reports": [],
       "official": null,
       "release_tag": "v1.28.13",
@@ -105,7 +116,16 @@
       "release_url": "https://github.com/psiberx/cp2077-archive-xl/releases/tag/v1.28.13",
       "mentions_patch": false,
       "newer_than_patch": false,
-      "mention_releases": []
+      "mention_releases": [],
+      "hand_check": {
+        "status": "Just patched, wait",
+        "checked": "2026-12-13",
+        "text": "Support for Patch 2.51 is so far only in a pre-release build (v1.29.0-beta.2, Dec 11); the newest stable release (v1.28.13, Nov 25) predates 2.51. The author's commits on Dec 10 and 11 are titled \"Support patch 2.51\". Wait for a stable release, or use the beta from the GitHub releases page at your own risk.",
+        "sources": [
+          "https://github.com/psiberx/cp2077-archive-xl/releases",
+          "https://github.com/psiberx/cp2077-archive-xl/commits"
+        ]
+      }
     },
     {
       "id": "tweak-xl",
@@ -118,7 +138,7 @@
       "sensitive": true,
       "status": "Just patched, wait",
       "base_status": "Unknown / check",
-      "reason": "Latest release predates patch Patch 2.51; compatibility is unverified \u2014 check the project page.",
+      "reason": "Latest release predates patch Patch 2.51; compatibility is unverified \u2014 check the project page. Hand-checked 2026-12-13: Support for Patch 2.51 is so far only in a pre-release build (v1.13.0-beta.2, Dec 11); the newest stable release (v1.12.2, Nov 13) predates 2.51. The author's commits on Dec 9 and 11 are titled \"Support patch 2.51\", and a community pull request on Dec 8 (#27) reported the older build shutting the game down on 2.51. Wait for a stable release, or use the beta from the GitHub releases page at your own risk.",
       "breakage_reports": [],
       "official": null,
       "release_tag": "v1.12.2",
@@ -127,7 +147,16 @@
       "release_url": "https://github.com/psiberx/cp2077-tweak-xl/releases/tag/v1.12.2",
       "mentions_patch": false,
       "newer_than_patch": false,
-      "mention_releases": []
+      "mention_releases": [],
+      "hand_check": {
+        "status": "Just patched, wait",
+        "checked": "2026-12-13",
+        "text": "Support for Patch 2.51 is so far only in a pre-release build (v1.13.0-beta.2, Dec 11); the newest stable release (v1.12.2, Nov 13) predates 2.51. The author's commits on Dec 9 and 11 are titled \"Support patch 2.51\", and a community pull request on Dec 8 (#27) reported the older build shutting the game down on 2.51. Wait for a stable release, or use the beta from the GitHub releases page at your own risk.",
+        "sources": [
+          "https://github.com/psiberx/cp2077-tweak-xl/releases",
+          "https://github.com/psiberx/cp2077-tweak-xl/pull/27"
+        ]
+      }
     },
     {
       "id": "codeware",
@@ -140,7 +169,7 @@
       "sensitive": true,
       "status": "Just patched, wait",
       "base_status": "Unknown / check",
-      "reason": "Latest release predates patch Patch 2.51; compatibility is unverified \u2014 check the project page.",
+      "reason": "Latest release predates patch Patch 2.51; compatibility is unverified \u2014 check the project page. Hand-checked 2026-12-13: Support for Patch 2.51 is so far only in a pre-release build (v1.22.0-beta.1, Dec 11); the newest stable release (v1.21.6, Nov 27) predates 2.51. A player reported it incompatible with the new game version on Dec 8 (#77). Wait for a stable release, or use the beta from the GitHub releases page at your own risk.",
       "breakage_reports": [],
       "official": null,
       "release_tag": "v1.21.6",
@@ -149,7 +178,16 @@
       "release_url": "https://github.com/psiberx/cp2077-codeware/releases/tag/v1.21.6",
       "mentions_patch": false,
       "newer_than_patch": false,
-      "mention_releases": []
+      "mention_releases": [],
+      "hand_check": {
+        "status": "Just patched, wait",
+        "checked": "2026-12-13",
+        "text": "Support for Patch 2.51 is so far only in a pre-release build (v1.22.0-beta.1, Dec 11); the newest stable release (v1.21.6, Nov 27) predates 2.51. A player reported it incompatible with the new game version on Dec 8 (#77). Wait for a stable release, or use the beta from the GitHub releases page at your own risk.",
+        "sources": [
+          "https://github.com/psiberx/cp2077-codeware/releases",
+          "https://github.com/psiberx/cp2077-codeware/issues/77"
+        ]
+      }
     }
   ],
   "history": [
@@ -1646,6 +1684,46 @@
         {
           "short": "RED4ext",
           "status": "Just patched, wait",
+          "release_tag": "v1.31.1"
+        },
+        {
+          "short": "redscript",
+          "status": "Just patched, wait",
+          "release_tag": "v1.0.5"
+        },
+        {
+          "short": "ArchiveXL",
+          "status": "Just patched, wait",
+          "release_tag": "v1.28.13"
+        },
+        {
+          "short": "TweakXL",
+          "status": "Just patched, wait",
+          "release_tag": "v1.12.2"
+        },
+        {
+          "short": "Codeware",
+          "status": "Just patched, wait",
+          "release_tag": "v1.21.6"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-13T20:14:24Z",
+      "patch": "Patch 2.51",
+      "patch_key": "2.51",
+      "patch_published_at": "2026-12-08T11:11:12Z",
+      "patch_url": "https://store.steampowered.com/news/app/1091500/view/1851095567590846",
+      "verdict": "Breakage reported",
+      "frameworks": [
+        {
+          "short": "CET",
+          "status": "Safe",
+          "release_tag": "v1.39.0"
+        },
+        {
+          "short": "RED4ext",
+          "status": "Breakage reported",
           "release_tag": "v1.31.1"
         },
         {

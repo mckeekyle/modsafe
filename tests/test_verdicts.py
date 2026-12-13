@@ -55,6 +55,9 @@ class TestBreakageTitles(unittest.TestCase):
         self.assertTrue(is_breakage_title("SMAPI crash on 1.6.15", "1.6.15"))
         self.assertFalse(is_breakage_title("Compiler backend crashes with a overflow if you have more than 254 arguments"))
         self.assertFalse(is_breakage_title("Update README"))
+        # RED4ext #171 (Cyberpunk 2.51): "fails to initialize" is a load failure; also a common misspelling.
+        self.assertTrue(is_breakage_title("RED4ext 1.31.1 fails to initialize after Cyberpunk 2077 Patch 2.51 – Detour error code 6", "2.51"))
+        self.assertTrue(is_breakage_title("Mod incompatable with latest update"))
         self.assertFalse(is_breakage_title("Issues with Dying and exiting to menu."))
 
 

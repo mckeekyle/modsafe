@@ -628,7 +628,7 @@ FRESH_PATCH_DAYS = 7
 
 BREAK_WORD_RE = re.compile(
     r"(?i)\b(crash\w*|broken|breaks?|not working|doesn'?t work|does not work|won'?t (?:load|launch|start)|"
-    r"fails? to (?:load|launch|start)|incompatib\w*|not compatible|stopped working)\b"
+    r"fails? to (?:load|launch|start|initiali[sz]e)|incompat[ai]b\w*|not compatible|stopped working)\b"
 )
 PATCH_WORD_RE = re.compile(r"(?i)\b(patch|update[ds]?|hotfix|new version|game version|latest version|runtime)\b")
 

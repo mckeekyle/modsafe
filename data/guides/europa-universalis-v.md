@@ -33,7 +33,7 @@ Most Europa Universalis V mods are on the **Steam Workshop**. You turn them on i
 ## Rolling back
 
 - Paradox keeps older EU5 versions on Steam. Right-click the game → **Properties** → **Game Versions & Betas**, pick a version and let it download. The steps are in [Paradox's 1.4 release notes](https://store.steampowered.com/news/app/3450310/view/1847920302231984).
-- Pick the branch that matches your mods: `1.3.11` is the last 1.3 version, `1.2.5` the last 1.2, `1.1.10` the last 1.1 and `1.0.11` the last 1.0 (checked 2026-10-30). Ignore the open-beta branches.
+- Pick the branch that matches your mods: `1.3.11` is the last 1.3 version, `1.2.5` the last 1.2, `1.1.10` the last 1.1 and `1.0.11` the last 1.0 (checked 2026-12-13). Ignore the open-beta branches.
 - Before loading a save, check the version number in the main menu. If it's wrong, verify the game files in Steam (Properties → Installed Files) and check again, as Paradox's notes advise.
 - Workshop mods always download their newest version, which may target the newer game. Back up the mod's folder from `steamapps\workshop\content\3450310` before you roll back if you need the old copy.
 - Back up saves first: a save made on a newer version may not load on an older one.
