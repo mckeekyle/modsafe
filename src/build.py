@@ -729,6 +729,12 @@ def answer_date(data: dict) -> str:
     return short_date(data.get("last_verified") or data.get("generated_at"))
 
 
+def checked_phrase(data: dict) -> str:
+    """Honest freshness wording for meta descriptions: hand-checked games say so, others give the last refresh date."""
+    if data.get("last_verified"):
+        return f"Hand-checked, last verified {short_date(data['last_verified'])}"
+    return f"Last checked {short_date(data.get('generated_at'))}"
+
 def quick_answer(game: dict, data: dict) -> str:
     """One plain sentence a player can act on, for the top of the status page (and search snippets)."""
     v = data["verdict"]
@@ -1073,8 +1079,8 @@ def build_game_page(game: dict, data: dict) -> str:
         seo_text(game, "status_title", f"Is it safe to update {game['name']}? Mod status for {p['label']} — ModSafe", patch=pshort),
         (_clip if game.get("seo") else str)(seo_text(
             game, "status_desc",
-            f"{game['name']} {p['label']}: {data['verdict']}. Live status of " + ", ".join(f['short'] for f in data['frameworks']) + " after the latest patch.",
-            patch_full=pfull, verdict=data["verdict"])),
+            f"{game['name']} {p['label']}: {data['verdict']}. Status of " + ", ".join(f['short'] for f in data['frameworks']) + f" after the latest patch. {checked_phrase(data)}.",
+            patch_full=pfull, verdict=data["verdict"], checked=checked_phrase(data))),
         f"/{slug}/", slug, body,
         extra_jsonld=[dataset, faq_ld(faq), breadcrumb_ld([("Games", "/")] + hub_crumb(game) + [(game["name"], f"/{slug}/")])],
     )

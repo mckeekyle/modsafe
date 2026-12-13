@@ -31,13 +31,13 @@ GTA_NOTE = ("Single-player only. Never use mods in GTA Online: Script Hook V clo
 def gta_seo(ed: str) -> dict:
     """Search-phrased titles, meta descriptions and H1s for a GTA V edition's status, mods and install pages
     (worded like post-patch searches: "is it safe to update gta v", "gta 5 mods not working after update").
-    build.seo_text() fills {patch} ("Title Update 1.73" or "build 1.0.1158.16"), {patch_full}, {verdict}, {n},
+    build.seo_text() fills {checked} ("Hand-checked, last verified Dec 12, 2026" / "Last checked …"), {patch} ("Title Update 1.73" or "build 1.0.1158.16"), {patch_full}, {verdict}, {n},
     {top}, {fw}, {steps} and {errors}. Page URLs don't change."""
     return {
         "status_title": f"Is it safe to update GTA V {ed}? Mod status after {{patch}}",
         "status_h1": f"Is it safe to update GTA V {ed}? Mod status after the latest patch",
         "status_desc": f"GTA 5 {ed} {{patch_full}}: {{verdict}}. Does Script Hook V work after the latest GTA V update? "
-                       "Live mod status, checked daily.",
+                       "{checked}.",
         "mods_title": f"GTA V {ed} mods that work after {{patch}}: {{n}} essentials",
         "mods_h1": f"GTA V {ed} mods: what works after the latest update",
         "mods_desc": f"{{n}} essential GTA 5 {ed} mods, what each needs, and whether they work after {{patch_full}}. "
@@ -57,7 +57,7 @@ CYBERPUNK_SEO = {
     "status_title": "Is it safe to update Cyberpunk 2077? Mod status after {patch}",
     "status_h1": "Is it safe to update Cyberpunk 2077? Mod status after the latest patch",
     "status_desc": "Cyberpunk 2077 {patch_full}: {verdict}. Do CET, RED4ext, ArchiveXL and TweakXL work after the latest update? "
-                   "Live mod status, updated automatically.",
+                   "{checked}.",
     "mods_title": "Cyberpunk 2077 mods that work after {patch}: {n} essentials",
     "mods_h1": "Cyberpunk 2077 mods: what works after the latest update",
     "mods_desc": "{n} essential Cyberpunk 2077 mods, what each needs, and whether they work after {patch_full}. Install order: {top}…",
@@ -72,7 +72,7 @@ SKYRIM_SEO = {
     "status_title": "Is it safe to update Skyrim SE/AE? SKSE & mod status after {patch}",
     "status_h1": "Is it safe to update Skyrim? Mod status after the latest patch",
     "status_desc": "Skyrim SE/AE {patch_full}: {verdict}. Do SKSE, Engine Fixes and Address Library work after the latest "
-                   "update? Live mod status, updated automatically.",
+                   "update? {checked}.",
     "mods_title": "Skyrim SE/AE mods that work after {patch}: {n} essentials",
     "mods_h1": "Skyrim mods: what works after the latest update",
     "mods_desc": "{n} essential Skyrim SE/AE mods, what each needs, and whether they work after {patch_full}. Install order: {top}…",
