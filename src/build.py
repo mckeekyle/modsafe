@@ -1628,6 +1628,27 @@ def upcoming_notice(e: dict | None) -> str:
             f'</aside>{UPCOMING_JS}')
 
 
+# Extra words the game filter matches (what players type), e.g. "skyrim ae", "gta 5", "bg3".
+SEARCH_ALIASES = {
+    "skyrim-se": "skyrim se ae anniversary sse tes elder scrolls skse",
+    "fallout-4": "fo4 f4se",
+    "baldurs-gate-3": "bg3 baldurs gate baldur's gate",
+    "gta-v-legacy": "gta 5 gta5 gtav grand theft auto 5 legacy",
+    "gta-v-enhanced": "gta 5 gta5 gtav grand theft auto 5 enhanced",
+    "cyberpunk-2077": "cp2077 cyberpunk",
+    "monster-hunter-wilds": "mhw mh wilds",
+    "europa-universalis-v": "eu5 eu 5 europa universalis 5",
+    "total-war-warhammer-3": "wh3 warhammer 3 tww3",
+    "msfs-2024": "msfs fs2024 flight simulator 2024",
+    "msfs-2020": "msfs fs2020 flight simulator 2020",
+    "doom-the-dark-ages": "doom dark ages",
+    "minecraft": "mc java fabric forge",
+    "steam-deck": "steamos deck",
+    "bannerlord": "mount and blade 2 mb2",
+    "repo": "repo r.e.p.o",
+    "stardew-valley": "smapi",
+}
+
 def game_cards(games_data, compact: bool = False) -> str:
     cards = []
     for i, (game, data) in enumerate(games_data):
@@ -1637,7 +1658,7 @@ def game_cards(games_data, compact: bool = False) -> str:
         up = active_upcoming(game["slug"], data)
         up_html = (f'<p class="card-upcoming" data-hide-after="{esc(upcoming_hide_after(up))}">⚡ {esc(up.get("label") or up.get("name"))} arrives {esc(upcoming_date_text(up))}: '
                    f'turn off auto-update</p>') if up else ""
-        cards.append(f"""<article class="game-card v-{cls}" data-name="{esc(game['name'].lower())} {esc(game['short'].lower())}" data-status="{cls}" data-genre="{esc(game.get('genre', ''))}">
+        cards.append(f"""<article class="game-card v-{cls}" data-name="{esc(game['name'].lower())} {esc(game['short'].lower())} {esc(SEARCH_ALIASES.get(game['slug'], ''))}" data-status="{cls}" data-genre="{esc(game.get('genre', ''))}">
 <div class="card-art"><img src="{busted(game_img(game['slug']))}" width="616" height="353" {'loading="lazy" ' if i > 2 else ''}decoding="async" alt="{esc(game['name'])} cover art">{badge(data['verdict'])}</div>
 <div class="card-body">
 <h3><a href="/{game['slug']}/" class="stretched">{esc(game['name'])}</a></h3>
@@ -1658,7 +1679,7 @@ AGO_JS = """<script>
 
 FILTER_JS = """<script>
 (function(){var q=document.getElementById('gq'),st=document.getElementById('gs'),ge=document.getElementById('gg'),cards=[].slice.call(document.querySelectorAll('.game-card')),cnt=document.getElementById('gcount');
-function f(){var t=(q.value||'').toLowerCase().trim(),s=st.value,g=ge.value,n=0;cards.forEach(function(c){var ok=(!t||c.dataset.name.indexOf(t)>-1)&&(!s||c.dataset.status===s)&&(!g||c.dataset.genre===g);c.hidden=!ok;if(ok)n++;});cnt.textContent=n+' of '+cards.length+' pages';}
+function f(){var t=(q.value||'').toLowerCase().trim(),s=st.value,g=ge.value,n=0;cards.forEach(function(c){var ok=(!t||t.split(/\s+/).every(function(w){return c.dataset.name.indexOf(w)>-1;}))&&(!s||c.dataset.status===s)&&(!g||c.dataset.genre===g);c.hidden=!ok;if(ok)n++;});cnt.textContent=n+' of '+cards.length+' pages';var em=document.getElementById('gempty');if(em)em.hidden=n>0;}
 [q,st,ge].forEach(function(e){e.addEventListener('input',f);});f();
 document.addEventListener('keydown',function(e){var t=e.target.tagName;if(e.key==='/'&&!/INPUT|SELECT|TEXTAREA/.test(t)&&!e.ctrlKey&&!e.metaKey){e.preventDefault();q.focus();}if(e.key==='Escape'&&e.target===q){q.value='';f();q.blur();}});})();
 </script>""" + AGO_JS
@@ -1672,7 +1693,7 @@ def filter_bar(games_data) -> str:
 <label class="sr" for="gq">Search games</label><input id="gq" type="search" placeholder="🔍 Search games…  (press / )" autocomplete="off" aria-keyshortcuts="/">
 <label class="sr" for="gs">Status</label><select id="gs"><option value="">All statuses</option><option value="ok">✔ Safe</option><option value="likely">Likely safe</option><option value="wait">⏳ Just patched, wait</option><option value="broken">✖ Breakage / not ported</option></select>
 <label class="sr" for="gg">Genre</label><select id="gg"><option value="">All genres</option>{gopts}</select>
-<span id="gcount" class="muted" aria-live="polite"></span>
+<span id="gcount" class="muted" aria-live="polite"></span><p id="gempty" class="muted" hidden>No game matches that. Try a shorter name, or see <a href="/games/">all games</a>. Looking for GTA 6? <a href="/gta-6/">It’s console-only for now</a>.</p>
 </form>"""
 
 
