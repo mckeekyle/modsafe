@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T13:28:04Z",
+  "generated_at": "2026-12-13T17:17:37Z",
   "game": {
     "slug": "fallout-4",
     "name": "Fallout 4",
@@ -11,7 +11,9 @@
       "published_at": "2026-08-18T16:12:21Z",
       "published_unix": 1787069541,
       "url": "https://store.steampowered.com/news/app/377160/view/1840944183789236",
-      "steam_build": "24564252"
+      "steam_build": "24564252",
+      "runtime": "1.11.240",
+      "runtime_note": "1.11.240, per F4SE's official page (the update post doesn't give a version number)."
     }
   },
   "verdict": "Safe",
@@ -82,6 +84,8 @@
       "published_unix": 1787069541,
       "url": "https://store.steampowered.com/news/app/377160/view/1840944183789236",
       "steam_build": "24564252",
+      "runtime": "1.11.240",
+      "runtime_note": "1.11.240, per F4SE's official page (the update post doesn't give a version number).",
       "frameworks": [
         {
           "id": "f4se",

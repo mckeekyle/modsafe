@@ -525,6 +525,13 @@ def build_steam_game(game: dict) -> dict:
 
     for f in fws:
         off = f.get("official") or {}
+        if off.get("runtime") and not latest.get("version"):
+            # The patch post gives no version (e.g. "Fallout 4 Update - August 18th"): show the runtime the script
+            # extender's official page names as current, without changing the patch label/key.
+            latest["runtime"] = off["runtime"]
+            latest["runtime_note"] = (f"{off['runtime']}, per {f['short']}'s official page (the update post doesn't give a "
+                                      "version number).")
+            break
         if off.get("runtime") and latest.get("version") and off["runtime"] != latest["version"]:
             latest["runtime_note"] = (f"{f['short']}'s official page lists game runtime {off['runtime']} as current "
                                       f"(the announcement title says {latest['version']}; Bethesda often ships silent hotfixes).")

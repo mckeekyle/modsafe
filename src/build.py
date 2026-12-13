@@ -218,6 +218,7 @@ section { margin: 0 0 1.75rem; }
 .badge { display: inline-flex; align-items: center; gap: .35rem; padding: .22rem .65rem; border-radius: 999px; font-size: .8rem; font-weight: 700;
   border: 1px solid currentColor; background: rgba(255,255,255,.04); white-space: nowrap; }
 .badge .ico { font-size: .95em; line-height: 1; }
+.ico-svg { display: inline-block; vertical-align: -0.12em; }
 .badge.ok { color: var(--ok); background: rgba(34,224,122,.1); }
 .badge.likely { color: var(--likely); background: rgba(255,210,63,.1); }
 .badge.wait { color: var(--wait); background: rgba(255,159,28,.12); }
@@ -683,6 +684,9 @@ def busted(url: str) -> str:
     return f"{url}?v={asset_ver(url.lstrip('/'))}" if f.is_file() else url
 
 
+# "◑" renders as an arrow in some mobile fonts (seen 2026-12-13), so badges draw "Likely safe" as an inline SVG.
+LIKELY_SVG = ('<svg class="ico-svg" viewBox="0 0 16 16" width="1em" height="1em" focusable="false"><circle cx="8" cy="8" r="6.3" '
+              'fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8 1.7a6.3 6.3 0 0 1 0 12.6z" fill="currentColor"/></svg>')
 ICONS = {"ok": "✔", "likely": "◑", "wait": "⏳", "broken": "✖", "agnostic": "∞", "manual": "?", "unknown": "?"}
 MICROCOPY = {
     "Safe": "GG — update away.",
@@ -695,7 +699,8 @@ MICROCOPY = {
 
 
 def icon(status: str) -> str:
-    return f'<span class="ico" aria-hidden="true">{ICONS[status_class(status)]}</span>'
+    c = status_class(status)
+    return f'<span class="ico" aria-hidden="true">{LIKELY_SVG if c == "likely" else ICONS[c]}</span>'
 
 
 def vbadge(status: str) -> str:
@@ -1111,7 +1116,9 @@ def history_cards(data: dict, limit: int | None = None) -> str:
     sections = []
     for entry in (data.get("history", []) or [])[:limit] if limit else data.get("history", []):
         cells = "".join(
-            f'<li>{badge(fw["status"])} <strong>{esc(fw["short"])}</strong> <code>{esc(display_tag(fw.get("release_tag")))}</code></li>'
+            f'<li>{badge(fw["status"])} <strong>{esc(fw["short"])}</strong> <code>{esc(display_tag(fw.get("release_tag")))}</code>'
+            + (f' <span class="hist-t">{"names this patch" if fw.get("mentions_patch") else "first release after it"}</span>' if fw.get("release_tag") else "")
+            + '</li>'
             for fw in entry.get("frameworks", []))
         sections.append(f"""<article class="hist-card" id="{esc(patches_mod.patch_anchor(entry))}">
 <h3>{esc(entry['label'])}</h3>
@@ -1619,7 +1626,8 @@ def game_cards(games_data, compact: bool = False) -> str:
 <div class="card-art"><img src="{busted(game_img(game['slug']))}" width="616" height="353" {'loading="lazy" ' if i > 2 else ''}decoding="async" alt="{esc(game['name'])} cover art">{badge(data['verdict'])}</div>
 <div class="card-body">
 <h3><a href="/{game['slug']}/" class="stretched">{esc(game['name'])}</a></h3>
-{up_html}<p class="card-meta"><span>{patch_label_html(p['label'])}</span><span>{esc(fmt_date(p.get('published_at')))}</span></p>
+{up_html}<p class="card-meta"><span>{patch_label_html(p['label'])}{f" · v{esc(p['runtime'])}" if p.get('runtime') else ""}</span><span>{esc(fmt_date(p.get('published_at')))}</span></p>
+{f'<p class="card-meta"><span>+ Steam build with no patch notes</span><span>{esc(fmt_date(p["unannounced_update"]["published_at"]))}</span></p>' if p.get("unannounced_update") else ""}
 <p class="updated">Checked <time class="ago" datetime="{esc(data.get('generated_at', ''))}">{esc(fmt_date(data.get('generated_at')))}</time></p>
 {f'<div class="chips">{chips}</div>' if chips else ''}
 <p class="view">View status →</p>
@@ -1647,7 +1655,7 @@ def filter_bar(games_data) -> str:
     gopts = "".join(f'<option value="{esc(x)}">{esc(x)}</option>' for x in genres)
     return f"""<form class="filters" role="search" onsubmit="return false">
 <label class="sr" for="gq">Search games</label><input id="gq" type="search" placeholder="🔍 Search games…  (press / )" autocomplete="off" aria-keyshortcuts="/">
-<label class="sr" for="gs">Status</label><select id="gs"><option value="">All statuses</option><option value="ok">✔ Safe</option><option value="likely">◑ Likely safe</option><option value="wait">⏳ Just patched, wait</option><option value="broken">✖ Breakage / not ported</option></select>
+<label class="sr" for="gs">Status</label><select id="gs"><option value="">All statuses</option><option value="ok">✔ Safe</option><option value="likely">Likely safe</option><option value="wait">⏳ Just patched, wait</option><option value="broken">✖ Breakage / not ported</option></select>
 <label class="sr" for="gg">Genre</label><select id="gg"><option value="">All genres</option>{gopts}</select>
 <span id="gcount" class="muted" aria-live="polite"></span>
 </form>"""
@@ -1744,7 +1752,7 @@ def build_home(games_data: list[tuple[dict, dict]]) -> str:
 <p class="lede">A new update drops, and script extenders and mod loaders break first. ModSafe watches every game's core frameworks so you know whether to hit update or hold the line.</p>
 <div class="legend"><span class="badge ok">{icon("Safe")}Safe</span><span class="badge likely">{icon("Likely safe")}Likely safe</span><span class="badge wait">{icon("Just patched, wait")}Just patched, wait</span><span class="badge broken">{icon("Breakage reported")}Breakage reported</span></div>
 <div class="hero-actions"><a class="btn" href="#games">🎮 Pick your game</a> <a class="btn ghost" href="/faq/">❓ How it works</a>{gta6_mod.home_cta(g6)}</div>
-<div class="stats"><div><strong>{n_games}</strong>games{f" + {n_plat} platform" if n_plat else ""}</div><div><strong>{n_fw}</strong>frameworks auto-tracked</div><div><strong>{n_ok}/{len(games_data)}</strong>status pages safe or likely safe now</div></div>
+<div class="stats"><div><strong>{len(games_data)}</strong>status pages: {n_games} games{" + Steam Deck" if n_plat else ""}{"".join(f", {h['short']} in {len(h['editions'])} editions" for h in COMPAT_GAMES if h.get("editions"))}</div><div><strong>{n_fw}</strong>frameworks auto-tracked</div><div><strong>{n_ok}/{len(games_data)}</strong>status pages safe or likely safe now</div></div>
 </section>
 <div class="sec-head" id="games"><h2>Choose your game</h2><a href="/games/">All games →</a></div>
 <p class="muted">Every game has its own page with the verdict, each framework, patch history, news and FAQ. Tap a card.</p>

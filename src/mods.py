@@ -86,14 +86,19 @@ def guide_parts(md: str) -> dict:
 
 def compat(mod: dict, game_data: dict) -> tuple[str, str]:
     """(status, explanation) from our framework data: the mod's own status if it is a tracked framework,
-    else the worst status among the tracked frameworks it requires, else 'Check manually'."""
+    else the worst status among the frameworks it requires (untracked ones count as 'Check manually'),
+    else 'Check manually'."""
     fws = {f["id"]: f for f in game_data.get("frameworks", [])}
     if mod.get("framework_id") in fws:
         f = fws[mod["framework_id"]]
+        if not f.get("tracked", True):
+            return f["status"], "Not tracked automatically (no public release feed); check its mod page after a patch."
         return f["status"], f"Tracked framework: {f['status']} for the latest patch."
     # Version-agnostic loaders (e.g. BepInExPack) say nothing about whether the mod itself survived a patch.
-    req = [fws[r] for r in mod.get("requires", []) if r in fws and fws[r].get("tracked", True)
-           and fws[r]["status"] != "Not affected by patches"]
+    # Untracked requirements (e.g. Address Library, Nexus-only) count as "Check manually": a mod is only as
+    # verified as its least-verified dependency, so it can't be "Safe" while one of them is unchecked.
+    req = [fws[r] if fws[r].get("tracked", True) else {**fws[r], "status": "Check manually"}
+           for r in mod.get("requires", []) if r in fws and fws[r]["status"] != "Not affected by patches"]
     if not req:
         return "Check manually", "Doesn't depend on a tracked framework; check its page after big patches."
     worst = min(req, key=lambda f: RANK.index(f["status"]) if f["status"] in RANK else 0)
