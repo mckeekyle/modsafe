@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T21:51:22Z",
+  "generated_at": "2026-12-13T01:30:46Z",
   "game": {
     "slug": "monster-hunter-wilds",
     "name": "Monster Hunter Wilds",
@@ -28,13 +28,15 @@
       "sensitive": true,
       "status": "Likely safe",
       "base_status": "Likely OK",
-      "reason": "Latest release is newer than patch Ver.1.043.00.00, but notes do not explicitly mention that version. Each nightly is one build for every RE Engine game, so a newer nightly doesn't prove a Wilds fix. 1 open crash report against recent builds, not tied to a game patch (newest 2026-12-11: \"Crash at MonsterHunterWilds.exe+0x55a31c3 as soon as the character moves, goes away when Hooks 2-10 aren't installed\"). If the latest build crashes, try an older one. (Searched praydog/REFramework issues that mention Wilds; the nightly repo has no tracker of its own.)",
-      "breakage_reports": [],
-      "crash_reports": [
+      "reason": "Latest release is newer than patch Ver.1.043.00.00, but notes do not explicitly mention that version. One unconfirmed user report of breakage is open ('[MHWilds] Instant startup crash after Ver. 1.43 update (started in REF Nightly 01466 / 2463061)'); not yet confirmed by the maintainers or other users, so it isn't counted as breakage.",
+      "breakage_reports": [
         {
-          "title": "Crash at MonsterHunterWilds.exe+0x55a31c3 as soon as the character moves, goes away when Hooks 2-10 aren't installed",
-          "url": "https://github.com/praydog/REFramework/issues/1914",
-          "created_at": "2026-12-11T22:16:59Z"
+          "title": "[MHWilds] Instant startup crash after Ver. 1.43 update (started in REF Nightly 01466 / 2463061)",
+          "url": "https://github.com/praydog/REFramework/issues/1916",
+          "created_at": "2026-12-13T00:44:26Z",
+          "labels": [],
+          "comments": 0,
+          "thumbs_up": 0
         }
       ],
       "official": null,

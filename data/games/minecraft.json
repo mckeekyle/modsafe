@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T21:50:28Z",
+  "generated_at": "2026-12-13T01:29:07Z",
   "game": {
     "slug": "minecraft",
     "name": "Minecraft: Java Edition",
@@ -297,7 +297,7 @@
           "name": "Minecraft Forge",
           "status": "Safe",
           "reason": "Forge publishes a stable build for Minecraft 26.2.",
-          "release_tag": "65.1.7",
+          "release_tag": "65.1.8",
           "release_published_at": null
         },
         {

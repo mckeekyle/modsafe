@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T21:51:44Z",
+  "generated_at": "2026-12-13T01:31:07Z",
   "sources": [
     {
       "name": "PC Gamer",
@@ -21,6 +21,26 @@
     }
   ],
   "items": [
+    {
+      "title": "The Witcher 4 is taking cues from Cyberpunk 2077's character building and interactive cutscenes: 'Players can play Ciri in some quite different ways'",
+      "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4-is-taking-cues-from-cyberpunk-2077s-character-building-and-interactive-cutscenes-players-can-play-ciri-in-some-quite-different-ways/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-12T23:15:23Z",
+      "games": [
+        "cyberpunk-2077"
+      ],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Probably Stolen gets its first big update, letting you live your junk life dreams, recycle, and get the need for a random midnight snack",
+      "url": "https://www.rockpapershotgun.com/probably-stolen-gets-its-first-big-update-letting-you-live-your-junk-life-dreams-recycle-and-get-the-need-for-a-random-midnight-snack",
+      "source": "Rock Paper Shotgun",
+      "published_at": "2026-12-12T22:53:50Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
     {
       "title": "Final Fantasy Tactics writer's next game Lost Order is rife with themes of class struggle because so many people \"are kind of facing these problems right now\"",
       "url": "https://www.rockpapershotgun.com/final-fantasy-tactics-writers-next-game-lost-order-is-rife-with-themes-of-class-struggle-because-so-many-people-are-kind-of-facing-these-problems-right-now",
@@ -551,24 +571,6 @@
         "bannerlord"
       ],
       "kind": "announcement",
-      "highlight": false
-    },
-    {
-      "title": "Vote now to have your say in Eurogamer readers' top 50 games of 2026",
-      "url": "https://www.eurogamer.net/vote-now-eurogamer-readers-top-50-games-of-2026",
-      "source": "Eurogamer",
-      "published_at": "2026-12-11T09:00:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Former BioWare devs say studio's closure and cancellation of Mass Effect 5 was \"sad\", but creates a \"void\" for their game Exodus to fill",
-      "url": "https://www.eurogamer.net/bioware-closure-mass-effect-cancellation-exodus-archetype",
-      "source": "Eurogamer",
-      "published_at": "2026-12-11T09:00:00Z",
-      "games": [],
-      "kind": "news",
       "highlight": false
     }
   ]
