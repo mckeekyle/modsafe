@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T01:31:07Z",
+  "generated_at": "2026-12-13T07:30:25Z",
   "sources": [
     {
       "name": "PC Gamer",
@@ -21,6 +21,24 @@
     }
   ],
   "items": [
+    {
+      "title": "Sega wants you to vote on which games will be brought 'back into the spotlight' in the 'Sega Universe'",
+      "url": "https://www.pcgamer.com/gaming-industry/sega-wants-you-to-vote-on-which-games-will-be-brought-back-into-the-spotlight-in-the-sega-universe/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-13T04:00:56Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "The Witcher 4's narrative director says, 'The books are our Bible'",
+      "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-narrative-director-says-the-books-are-our-bible/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-13T01:41:30Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
     {
       "title": "The Witcher 4 is taking cues from Cyberpunk 2077's character building and interactive cutscenes: 'Players can play Ciri in some quite different ways'",
       "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4-is-taking-cues-from-cyberpunk-2077s-character-building-and-interactive-cutscenes-players-can-play-ciri-in-some-quite-different-ways/",
@@ -549,28 +567,6 @@
       "published_at": "2026-12-11T09:39:20Z",
       "games": [],
       "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Monster Hunter Wilds: Ascendance Beta Test",
-      "url": "https://store.steampowered.com/news/app/2246340/view/1851729137118523",
-      "source": "Steam \u00b7 MH Wilds",
-      "published_at": "2026-12-11T09:20:54Z",
-      "games": [
-        "monster-hunter-wilds"
-      ],
-      "kind": "announcement",
-      "highlight": false
-    },
-    {
-      "title": "Mount & Blade Winter Sale!",
-      "url": "https://store.steampowered.com/news/app/261550/view/1851729137118484",
-      "source": "Steam \u00b7 Bannerlord",
-      "published_at": "2026-12-11T09:10:52Z",
-      "games": [
-        "bannerlord"
-      ],
-      "kind": "announcement",
       "highlight": false
     }
   ]
