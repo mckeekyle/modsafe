@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T12:29:25Z",
+  "generated_at": "2026-12-13T13:30:30Z",
   "sources": [
     {
       "name": "PC Gamer",
@@ -21,6 +21,24 @@
     }
   ],
   "items": [
+    {
+      "title": "Sega wants you to vote on which classic series it brings \"back into the spotlight\" in 2027",
+      "url": "https://www.eurogamer.net/sega-universe-2027-vote-classic-series",
+      "source": "Eurogamer",
+      "published_at": "2026-12-13T13:04:20Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "EVE Online suffers data breach with player identities compromised, and the community worries this may put in-game spy networks at risk: 'someone could use this information to work out which characters are yours'",
+      "url": "https://www.pcgamer.com/games/mmo/eve-online-suffers-data-breach-with-player-identities-compromised-and-the-community-worries-this-may-put-in-game-spy-networks-at-risk-someone-could-use-this-information-to-work-out-which-characters-are-yours/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-13T12:24:13Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
     {
       "title": "Phasmophobia's final update of 2026 reworks 42 Edgefield Road and brings back Krampus",
       "url": "https://www.eurogamer.net/phasmophobia-42-edgefield-road-rework-winters-jest-2026",
@@ -545,24 +563,6 @@
       "url": "https://www.rockpapershotgun.com/i-hope-crystal-dynamics-just-revealed-lord-of-the-rings-legolas-captures-how-deeply-embarrassing-legolas-is-rather-than-just-reskinning-lara-croft",
       "source": "Rock Paper Shotgun",
       "published_at": "2026-12-11T12:30:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "WoW: Forever nerfs its first raids' melee damage by 25%: 'Raid encounters should generally be approachable'",
-      "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-nerfs-its-first-raids-melee-damage-by-25-percent-raid-encounters-should-generally-be-approachable/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-11T12:02:40Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Assured and arresting, Control Resonant saw Remedy's hack 'n' slash gamble win big",
-      "url": "https://www.rockpapershotgun.com/assured-and-arresting-control-resonant-saw-remedys-hack-n-slash-gamble-win-big",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-12-11T12:00:40Z",
       "games": [],
       "kind": "news",
       "highlight": false
