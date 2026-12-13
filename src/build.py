@@ -1679,7 +1679,7 @@ AGO_JS = """<script>
 
 FILTER_JS = """<script>
 (function(){var q=document.getElementById('gq'),st=document.getElementById('gs'),ge=document.getElementById('gg'),cards=[].slice.call(document.querySelectorAll('.game-card')),cnt=document.getElementById('gcount');
-function f(){var t=(q.value||'').toLowerCase().trim(),s=st.value,g=ge.value,n=0;cards.forEach(function(c){var ok=(!t||t.split(/\s+/).every(function(w){return c.dataset.name.indexOf(w)>-1;}))&&(!s||c.dataset.status===s)&&(!g||c.dataset.genre===g);c.hidden=!ok;if(ok)n++;});cnt.textContent=n+' of '+cards.length+' pages';var em=document.getElementById('gempty');if(em)em.hidden=n>0;}
+function f(){var t=(q.value||'').toLowerCase().trim(),s=st.value,g=ge.value,n=0;cards.forEach(function(c){var ok=(!t||t.split(/\\s+/).every(function(w){return c.dataset.name.indexOf(w)>-1;}))&&(!s||c.dataset.status===s)&&(!g||c.dataset.genre===g);c.hidden=!ok;if(ok)n++;});cnt.textContent=n+' of '+cards.length+' pages';var em=document.getElementById('gempty');if(em)em.hidden=n>0;}
 [q,st,ge].forEach(function(e){e.addEventListener('input',f);});f();
 document.addEventListener('keydown',function(e){var t=e.target.tagName;if(e.key==='/'&&!/INPUT|SELECT|TEXTAREA/.test(t)&&!e.ctrlKey&&!e.metaKey){e.preventDefault();q.focus();}if(e.key==='Escape'&&e.target===q){q.value='';f();q.blur();}});})();
 </script>""" + AGO_JS
