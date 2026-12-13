@@ -1701,6 +1701,31 @@ def news_list(items: list[dict], limit: int | None = None) -> str:
     return f'<ul class="news">{"".join(lis) or '<li class="muted">No headlines in the last few weeks.</li>'}</ul>'
 
 
+def framework_releases(games_data, limit: int = 8) -> list[dict]:
+    """Newest mod framework / loader / key-mod releases across all games, one row per release (games merged)."""
+    rows: dict[tuple, dict] = {}
+    for g, d in games_data:
+        for f in d.get("frameworks") or []:
+            at = f.get("release_published_at")
+            if not at or not f.get("tracked", True):
+                continue
+            key = (f["name"], f.get("release_tag") or at[:10])
+            r = rows.setdefault(key, {"name": f["name"], "tag": f.get("release_tag"), "at": at,
+                                      "url": f.get("release_url") or f.get("url"), "games": []})
+            r["games"].append((g, f["status"]))
+    return sorted(rows.values(), key=lambda r: r["at"], reverse=True)[:limit]
+
+
+def framework_release_list(games_data, limit: int = 8) -> str:
+    lis = []
+    for r in framework_releases(games_data, limit):
+        ver = f' <code>{esc(display_tag(r["tag"]))}</code>' if r["tag"] else ' <span class="muted">Workshop update</span>'
+        chips = "".join(f'<a class="chip" href="/{g["slug"]}/">{esc(g["short"])}: {esc(st)}</a>' for g, st in r["games"])
+        lis.append(f"""<li><a href="{esc(r['url'] or '')}" rel="noopener external">{esc(r['name'])}</a>{ver}
+<span class="nmeta">Released {esc(short_date(r['at']))} {chips}</span></li>""")
+    return f'<ul class="news">{"".join(lis) or '<li class="muted">No framework releases recorded yet.</li>'}</ul>'
+
+
 def build_home(games_data: list[tuple[dict, dict]]) -> str:
     news = load_news()
     itemlist = {"@context": "https://schema.org", "@type": "ItemList", "name": "Games tracked by ModSafe",
@@ -1729,8 +1754,9 @@ def build_home(games_data: list[tuple[dict, dict]]) -> str:
 </section>
 <div class="sec-head"><h2>Latest patches</h2><a href="/patches/">Patch timeline →</a></div>
 <section class="panel"><ul class="pt-list">{patch_rows(patches_mod.collect_patches(games_data, limit=5))}</ul></section>
-<div class="sec-head"><h2>Latest gaming news</h2><a href="/news/">All news →</a></div>
-<section class="panel">{news_list(news.get("items", []), 8)}</section>
+<div class="sec-head"><h2>Latest mod framework updates</h2><a href="/news/">Game news →</a></div>
+<p class="muted">New releases of the script extenders, loaders and key mods ModSafe tracks, newest first, with each one's status for its game.</p>
+<section class="panel">{framework_release_list(games_data, 8)}</section>
 <section class="panel"><h2>How we call it</h2>{legend_html()}
 <p style="margin-top:var(--s4)"><a href="/faq/">Read the FAQ →</a></p></section>
 """
