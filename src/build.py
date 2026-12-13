@@ -751,6 +751,10 @@ def quick_answer(game: dict, data: dict) -> str:
         return f"Every mod framework ModSafe tracks supports {p}, so it’s safe to update."
     if v == "Likely safe":
         return f"No breakage reported after {p}. It’s probably safe to update; skim the patch notes first."
+    uu = data["game"]["latest_patch"].get("unannounced_update")
+    if v == "Just patched, wait" and uu:
+        return (f"Steam shipped a new build on {short_date(uu.get('published_at'))} with no patch notes, and {worst} "
+                f"{'hasn’t' if one else 'haven’t'} confirmed support yet. If you use mods, wait a few days before updating.")
     if v == "Just patched, wait":
         return f"{p} is new and {worst} {'hasn’t' if one else 'haven’t'} confirmed support yet. If you use mods, wait a few days before updating."
     if v == "Not ported yet":
@@ -2088,6 +2092,52 @@ def hub_editions(hub_slug: str, games_data) -> list[tuple[dict, dict]]:
     return [by[s] for s in HUBS.get(hub_slug, []) if s in by]
 
 
+def _md_link_text(t: str) -> str:
+    return t.replace("[", "(").replace("]", ")")
+
+
+def build_llms_index(games_data) -> str:
+    """/llms.txt in the llmstxt.org format: H1, a summary blockquote, a short note, then H2 sections that are lists of
+    markdown links with notes, and an "Optional" section. Per-framework detail lives in /llms-full.txt."""
+    L = [f"# {SITE_NAME}", "", f"> {SITE_DESC}", "",
+         "Each game page answers one question: is it safe to update this game without breaking mods? Verdicts: " + STATUS_EXPLAINER,
+         "", "## Games", ""]
+    for game, data in games_data:
+        p = data["game"]["latest_patch"]
+        L.append(f"- [{_md_link_text(game['name'])}]({SITE_URL}/{game['slug']}/): {data['verdict']} for {p['label']} "
+                 f"(released {short_date(p.get('published_at'))}; {checked_phrase(data)[0].lower() + checked_phrase(data)[1:]}). {quick_answer(game, data)}")
+    hubs = [g for g in COMPAT_GAMES if g.get("editions")]
+    for h in hubs:
+        L.append(f"- [{_md_link_text(h['name'])} (pick an edition)]({SITE_URL}/{h['slug']}/): hub linking to "
+                 + " and ".join(GAMES_BY_SLUG[e]["name"] for e in h["editions"]) + ".")
+    g6 = gta6_mod.load()
+    L.append(f"- [{_md_link_text(gta6_mod.TITLE)}]({SITE_URL}{gta6_mod.PATH}): GTA VI is console-only so far; "
+             f"PC version: {gta6_mod.pc_status_text(g6)}. Console updates: {gta6_mod.latest_update_text(g6)}")
+    L += ["", "## Guides", "",
+          f"- [{_md_link_text(guides_mod.STEAM_GUIDE_TITLE)}]({SITE_URL}{guides_mod.STEAM_GUIDE_PATH}): hold a Steam update, use "
+          "Game Versions & Betas branches, roll back with download_depot.",
+          f"- [All guides]({SITE_URL}/guides/): install guides for each game.",
+          f"- [Patch timeline]({SITE_URL}/patches/): newest patches across all games, each with its verdict.",
+          f"- [FAQ]({SITE_URL}/faq/): how verdicts are decided.", ""]
+    L += ["## Data", "",
+          f"- [API v1]({SITE_URL}/api/v1/status.json): JSON, CORS-enabled, every game with verdict, patch, frameworks and per-mod verdicts.",
+          f"- [games.json]({SITE_URL}/games.json): index of games.",
+          f"- [Atom feed]({SITE_URL}/feed.xml): new patches and verdict changes for all games (per game: /<slug>/feed.xml).", ""]
+    L += ["## Optional", "",
+          f"- [Full details]({SITE_URL}/llms-full.txt): every framework's status, release and reason, essential mods, "
+          "console mods and patch history for each game."]
+    for game, data in games_data:
+        extra = []
+        if has_history(data):
+            extra.append(f"[{_md_link_text(game['short'])} patch history]({SITE_URL}/{game['slug']}/history/)")
+        if mods_mod.load_mods(game["slug"]):
+            extra.append(f"[{_md_link_text(game['short'])} essential mods]({SITE_URL}/{game['slug']}/mods/)")
+        if mods_mod.load_guide(game["slug"]):
+            extra.append(f"[{_md_link_text(game['short'])} install guide]({SITE_URL}/{game['slug']}/install/)")
+        if extra:
+            L.append("- " + extra[0] + (": also " + ", ".join(extra[1:]) if len(extra) > 1 else ""))
+    return "\n".join(L) + "\n"
+
 def build_llms_txt(games_data) -> str:
     lines = [f"# {SITE_NAME}", "", f"> {SITE_DESC}", "", f"Site: {SITE_URL}/", f"Index JSON: {SITE_URL}/games.json",
              f"Stable API (v1, CORS-enabled, all games + per-mod verdicts): {SITE_URL}/api/v1/status.json",
@@ -2449,7 +2499,8 @@ def main() -> int:
     write(DIST / "games.json", json.dumps(games_index(games_data), indent=2) + "\n")
     write(DIST / "api" / "v1" / "status.json", json.dumps(api_v1_status(games_data), indent=2, ensure_ascii=False) + "\n")
     write(DIST / "feed.xml", feeds.site_feed(games_data, SITE_URL))
-    write(DIST / "llms.txt", build_llms_txt(games_data))
+    write(DIST / "llms.txt", build_llms_index(games_data))
+    write(DIST / "llms-full.txt", build_llms_txt(games_data))
     write(DIST / "robots.txt", build_robots())
     write(DIST / f"{INDEXNOW_KEY}.txt", INDEXNOW_KEY)
     write(DIST / "sitemap.xml", build_sitemap())
