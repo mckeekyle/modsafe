@@ -43,7 +43,7 @@ class TestSeoText(unittest.TestCase):
         self.assertEqual(build.patch_names(data("x", None, "Update 2026-12-01"), cp), ("Update 2026-12-01", "Update 2026-12-01"))
         for g in (cp, sk):
             for key in ("status_desc", "mods_desc", "guide_desc"):
-                out = build.seo_text(g, key, "x", patch_full="version 1.7.104", verdict="Not ported yet", n=13,
+                out = build.seo_text(g, key, "x", patch_full="version 1.7.104", verdict="Not ported yet", n=13, checked="Last checked Dec 13, 2026",
                                      top="Skyrim Script Extender (SKSE64), Address Library", fw="SKSE64", steps=8, errors=5)
                 self.assertNotIn("{", out)
                 if key != "mods_desc":  # the mods description ends in a clipped install list by design
@@ -55,7 +55,7 @@ class TestSeoText(unittest.TestCase):
                          "Is it safe to update GTA V Legacy? Mod status after Title Update 1.73")
         self.assertIn("13 essentials", build.seo_text(g, "mods_title", "x", patch="Title Update 1.73", n=13))
         for key in ("status_desc", "mods_desc", "guide_desc"):
-            out = build.seo_text(g, key, "x", patch_full="p", verdict="Safe", n=1, top="A", fw="F", steps=8, errors=4)
+            out = build.seo_text(g, key, "x", patch_full="p", verdict="Safe", n=1, checked="Last checked Dec 13, 2026", top="A", fw="F", steps=8, errors=4)
             self.assertNotIn("{", out, key)
 
     def test_other_games_keep_defaults(self):
