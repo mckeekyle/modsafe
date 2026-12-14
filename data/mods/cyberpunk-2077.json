@@ -35,7 +35,7 @@
       "url": "https://www.nexusmods.com/cyberpunk2077/mods/2380",
       "requires": [],
       "framework_id": "red4ext",
-      "last_updated": "2026-11-11"
+      "last_updated": "2026-12-14"
     },
     {
       "id": "redscript",
@@ -63,7 +63,7 @@
         "red4ext"
       ],
       "framework_id": "archive-xl",
-      "last_updated": "2026-11-26"
+      "last_updated": "2026-12-14"
     },
     {
       "id": "tweak-xl",
@@ -78,7 +78,7 @@
         "red4ext"
       ],
       "framework_id": "tweak-xl",
-      "last_updated": "2026-11-13"
+      "last_updated": "2026-12-14"
     },
     {
       "id": "codeware",
@@ -93,7 +93,7 @@
         "red4ext"
       ],
       "framework_id": "codeware",
-      "last_updated": "2026-11-28"
+      "last_updated": "2026-12-14"
     },
     {
       "id": "native-settings-ui",

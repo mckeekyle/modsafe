@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T08:00:32Z",
+  "generated_at": "2026-12-14T14:00:18Z",
   "sources": [
     {
       "name": "PC Gamer",
@@ -21,6 +21,159 @@
     }
   ],
   "items": [
+    {
+      "title": "Pragmata's early builds were so rough that Capcom's QA team asked for 'that development time back' because it had been wasted",
+      "url": "https://www.pcgamer.com/games/third-person-shooter/pragmatas-early-builds-were-so-rough-that-capcoms-qa-team-asked-for-that-development-time-back-because-it-had-been-wasted/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-14T13:48:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "I installed wheels on my gaming desk and this tiny upgrade has made a huge difference",
+      "url": "https://www.pcgamer.com/hardware/gaming-desks/i-installed-wheels-on-my-gaming-desk-and-this-tiny-upgrade-has-made-a-huge-difference/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-14T13:36:54Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "This week in PC Games: fight an alien horde in a mech carrying a bullet factory on its back, find your twin in a monochromatic crowd, and travel Japan's low poly lowlands in the cabin of a retro train",
+      "url": "https://www.rockpapershotgun.com/this-week-in-pc-games-fight-an-alien-horde-in-a-mech-carrying-a-bullet-factory-on-its-back-find-your-twin-in-a-monochromatic-crowd-and-travel-japans-low-poly-lowlands-in-the-cabin-of-a-retro-train",
+      "source": "Rock Paper Shotgun",
+      "published_at": "2026-12-14T13:14:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Are we going to get Nioh 4? \"Nothing has been decided yet\", says Team Ninja, but the studio would \"like to create a Nioh with a fresh perspective\"",
+      "url": "https://www.eurogamer.net/nioh-4-interview-fresh-perspective-team-ninja",
+      "source": "Eurogamer",
+      "published_at": "2026-12-14T13:06:30Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Sapphire seems to be warning PC gamers of another incoming AMD GPU price hike",
+      "url": "https://www.pcgamer.com/hardware/graphics-cards/sapphire-seems-to-be-warning-pc-gamers-of-another-incoming-amd-gpu-price-hike/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-14T12:40:08Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Overly loud abyssal screams and \"an issue when getting hit by Groll poop\" have been fixed in Hollow Knight: Silksong's first post-Sea of Sorrow update",
+      "url": "https://www.rockpapershotgun.com/overly-loud-abyssal-screams-and-an-issue-when-getting-hit-by-groll-poop-have-been-fixed-in-hollow-knight-silksongs-first-post-sea-of-sorrow-update",
+      "source": "Rock Paper Shotgun",
+      "published_at": "2026-12-14T12:30:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Bungie puts Cryo Archive hostilities on ice this week, as PvE comes to the brutal endgame map amidst community resurgence",
+      "url": "https://www.eurogamer.net/marathon-cryo-archive-pve-expedition",
+      "source": "Eurogamer",
+      "published_at": "2026-12-14T12:11:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "By drawing blood from all its best predecessors, Castlevania: Belmont\u2019s Curse became the PC entry point the series deserved",
+      "url": "https://www.rockpapershotgun.com/by-drawing-blood-from-all-its-best-predecessors-castlevania-belmonts-curse-became-the-pc-entry-point-the-series-deserved",
+      "source": "Rock Paper Shotgun",
+      "published_at": "2026-12-14T12:01:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Ciri's new actor in The Witcher 4 says Geralt's VA Doug Cockle, was 'really down to earth' and is 'so committed to the games and the fan base'",
+      "url": "https://www.pcgamer.com/games/the-witcher/ciris-new-actor-in-the-witcher-4-says-geralts-va-doug-cockle-was-really-down-to-earth-and-is-so-committed-to-the-games-and-the-fan-base/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-14T11:55:31Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Final Fantasy 7 Revelation demands 250 GB of SSD space as a minimum requirement, causing me to exclaim: 'In this economy?!?'",
+      "url": "https://www.pcgamer.com/hardware/storage/final-fantasy-7-revelation-demands-250-gb-of-ssd-space-as-a-minimum-requirement-causing-me-to-exclaim-in-this-economy/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-14T11:48:25Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Capcom dev reveals early Pragmata player feedback was so brutal it probably caused all those delays, but the end result was clearly worth it",
+      "url": "https://www.eurogamer.net/pragmata-capcom-negative-early-tester-feedback",
+      "source": "Eurogamer",
+      "published_at": "2026-12-14T11:38:50Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Escape from Tarkov servers down 'indefinitely' as unscheduled maintenance lasts over 12 hours",
+      "url": "https://www.pcgamer.com/games/fps/escape-from-tarkov-servers-down-indefinitely-as-unscheduled-maintenance-lasts-over-12-hours/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-14T11:13:39Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "EVE Online data breach exposes account info, devs Fenris Creations urge players to turn on two-factor authentication and watch out for phishing",
+      "url": "https://www.rockpapershotgun.com/eve-online-data-breach-exposes-account-info-devs-fenris-creations-urge-players-to-turn-on-two-factor-authentication-and-watch-out-for-phishing",
+      "source": "Rock Paper Shotgun",
+      "published_at": "2026-12-14T10:33:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Path of Exile 2 breaks player records as full 1.0 launch arrives, reaching nearly 1 million concurrent players across all platforms",
+      "url": "https://www.eurogamer.net/path-of-exile-poe-2-launch-player-numbers-steam",
+      "source": "Eurogamer",
+      "published_at": "2026-12-14T10:13:20Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Star Wars Knights of the Old Republic Remake has no 'Day One' Game Pass deal signed yet, says Saber CCO, despite what that leaked trailer says",
+      "url": "https://www.eurogamer.net/knights-of-the-old-republic-remake-game-pay-day-one-deal-not-signed-yet",
+      "source": "Eurogamer",
+      "published_at": "2026-12-14T10:11:50Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Halo: Campaign Evolved gets Firefight mode tomorrow, but it feels a bit overshadowed by Halo Studios' grim recent history",
+      "url": "https://www.eurogamer.net/halo-campaign-firefight-update-release-date",
+      "source": "Eurogamer",
+      "published_at": "2026-12-14T09:43:10Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Escape from Tarkov still unplayable as sudden maintenance \"extended indefinitely\"",
+      "url": "https://www.eurogamer.net/escape-from-tarkov-servers-down-indefinitely",
+      "source": "Eurogamer",
+      "published_at": "2026-12-14T09:15:40Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
     {
       "title": "Thief's light-touch steampunk works because it makes industrialization and technology seem threatening: 'It's an invasion from the future'",
       "url": "https://www.pcgamer.com/games/sim/thiefs-light-touch-steampunk-works-because-it-makes-industrialization-and-technology-seem-threatening-its-an-invasion-from-the-future/",
@@ -410,159 +563,6 @@
       "url": "https://www.pcgamer.com/games/fps/one-of-the-bioshock-remakes-starting-points-was-to-ask-ken-levine-what-do-you-wish-you-could-have-done-better-in-the-original-game/",
       "source": "PC Gamer",
       "published_at": "2026-12-12T13:43:24Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Ali-A video claiming his creator code would unlock Fortnite's rumoured Infinite Token pulled after Epic calls it \"misleading\"",
-      "url": "https://www.eurogamer.net/ali-a-fortnite-infinite-token-video-taken-down-epic",
-      "source": "Eurogamer",
-      "published_at": "2026-12-12T12:35:50Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "The developers of Exodus are 'sad' about BioWare's closure, but want to think of it as more of an 'opportunity': 'We would love someday to be a titan in the industry'",
-      "url": "https://www.pcgamer.com/games/rpg/the-developers-of-exodus-are-sad-about-biowares-closure-but-want-to-think-of-it-as-more-of-an-opportunity-we-would-love-someday-to-be-a-titan-in-the-industry/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-12T12:22:48Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Subnautica 2 is a tour of familiar waters, but it's got depth and mystery to spare",
-      "url": "https://www.rockpapershotgun.com/subnautica-2-is-a-tour-of-familiar-waters-but-its-got-depth-and-mystery-to-spare",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-12-12T12:00:20Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Xbox employees' confidence in leadership is falling, according to leaked internal survey",
-      "url": "https://www.eurogamer.net/xbox-internal-signals-survey-belonging-leadership-confidence",
-      "source": "Eurogamer",
-      "published_at": "2026-12-12T11:44:40Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "007 First Light tops 5 million sales",
-      "url": "https://www.eurogamer.net/007-first-light-5-million-copies-sold",
-      "source": "Eurogamer",
-      "published_at": "2026-12-12T11:04:10Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "What are we all playing this weekend?",
-      "url": "https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-412",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-12-12T08:00:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "What we've been playing - \"If there's not a big update coming to them after launch, that'll be a real bummer\"",
-      "url": "https://www.eurogamer.net/what-weve-been-playing-big-update-after-launch",
-      "source": "Eurogamer",
-      "published_at": "2026-12-12T08:00:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "The BioShock remake will 'fully realize' Rapture in a way the original game never could: 'There were so many places where we scaled back our ambitions ... now, we can bring that vision fully to life'",
-      "url": "https://www.pcgamer.com/games/fps/the-bioshock-remake-will-fully-realize-rapture-in-a-way-the-original-game-never-could-there-were-so-many-places-where-we-scaled-back-our-ambitions-now-we-can-bring-that-vision-fully-to-life/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-11T22:48:52Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Sea of Sorrow sends Silksong back up the Steam charts with over 250,000 concurrent patch day players",
-      "url": "https://www.pcgamer.com/games/action/sea-of-sorrow-sends-silksong-back-up-the-steam-charts-with-over-250-000-concurrent-patch-day-players/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-11T20:56:18Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "The 6 biggest no-shows of The Game Awards",
-      "url": "https://www.pcgamer.com/games/the-6-biggest-no-shows-of-the-game-awards/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-11T20:19:01Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "GOG's Winter Sale has more than 600 games on sale for less than $2",
-      "url": "https://www.pcgamer.com/games/gogs-winter-sale-has-more-than-600-games-on-sale-for-less-than-usd2/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-11T20:06:20Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "How to reach Gamorga in Silksong",
-      "url": "https://www.pcgamer.com/games/action/silksong-gamorga-bugs-adrift/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-11T19:51:47Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "All Silksong Squib Jig locations",
-      "url": "https://www.pcgamer.com/games/action/silksong-squib-jig-locations/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-11T19:10:15Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Amplitude reveal Humankind 2's early access release date with a trailer about that meddling oaf, Mother Nature",
-      "url": "https://www.rockpapershotgun.com/amplitude-reveal-humankind-2s-early-access-release-date-with-a-trailer-about-that-meddling-oaf-mother-nature",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-12-11T18:27:20Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Exodus might not be the Mass Effect successor I'm looking for",
-      "url": "https://www.pcgamer.com/games/rpg/exodus-might-not-be-the-mass-effect-successor-im-looking-for/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-11T18:23:25Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "How to complete Strength of the Sea in Silksong",
-      "url": "https://www.pcgamer.com/games/action/silksong-strength-of-the-sea-riddle-solution/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-11T18:14:57Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "After more than 3 years in early access, Witchfire, the 'RPG shooter' where you do murders for the Vatican, is set to launch in February",
-      "url": "https://www.pcgamer.com/games/fps/after-more-than-3-years-in-early-access-witchfire-the-rpg-shooter-where-you-do-murders-for-the-vatican-is-set-to-launch-in-february/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-11T17:29:05Z",
       "games": [],
       "kind": "news",
       "highlight": false

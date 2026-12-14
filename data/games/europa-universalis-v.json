@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T08:00:18Z",
+  "generated_at": "2026-12-14T13:59:47Z",
   "game": {
     "slug": "europa-universalis-v",
     "name": "Europa Universalis V",
@@ -63,7 +63,7 @@
         "1.4"
       ],
       "tagged_for_series": true,
-      "subscriptions": 52282,
+      "subscriptions": 52291,
       "mentions_patch": false,
       "newer_than_patch": false,
       "hand_check": {
@@ -104,7 +104,7 @@
         "1.3"
       ],
       "tagged_for_series": false,
-      "subscriptions": 51495,
+      "subscriptions": 51504,
       "mentions_patch": false,
       "newer_than_patch": false
     },
@@ -134,7 +134,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 60840,
+      "subscriptions": 60847,
       "mentions_patch": false,
       "newer_than_patch": false
     },
@@ -162,7 +162,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 50144,
+      "subscriptions": 50145,
       "mentions_patch": false,
       "newer_than_patch": false
     },
@@ -193,7 +193,7 @@
         "1.4"
       ],
       "tagged_for_series": true,
-      "subscriptions": 14207,
+      "subscriptions": 14210,
       "mentions_patch": false,
       "newer_than_patch": true
     },
@@ -220,7 +220,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 23734,
+      "subscriptions": 23735,
       "mentions_patch": false,
       "newer_than_patch": false
     },
@@ -247,7 +247,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 18654,
+      "subscriptions": 18651,
       "mentions_patch": false,
       "newer_than_patch": false
     },
@@ -278,7 +278,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 11987,
+      "subscriptions": 11990,
       "mentions_patch": false,
       "newer_than_patch": false
     },
@@ -320,7 +320,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 8741,
+      "subscriptions": 8740,
       "mentions_patch": false,
       "newer_than_patch": false
     },
@@ -347,7 +347,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 7042,
+      "subscriptions": 7054,
       "mentions_patch": false,
       "newer_than_patch": false
     }
