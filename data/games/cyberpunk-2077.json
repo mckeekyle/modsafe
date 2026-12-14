@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T07:57:41Z",
+  "generated_at": "2026-12-14T11:27:35Z",
   "game": {
     "slug": "cyberpunk-2077",
     "name": "Cyberpunk 2077",
@@ -14,7 +14,7 @@
       "steam_build": "27201887"
     }
   },
-  "verdict": "Breakage reported",
+  "verdict": "Just patched, wait",
   "disclaimer": "Statuses are inferred from public release data (Steam news, GitHub, Thunderstore, Mojang/Fabric/Forge/NeoForge/Modrinth APIs). They are not guarantees \u2014 verify on each project's page before updating.",
   "frameworks": [
     {
@@ -50,29 +50,20 @@
       "repo": "WopsS/RED4ext",
       "tracked": true,
       "sensitive": true,
-      "status": "Breakage reported",
-      "base_status": "Unknown / check",
-      "reason": "Latest release predates patch Patch 2.51; compatibility is unverified \u2014 check the project page. 1 open issue(s) report breakage since the patch/latest release.",
-      "breakage_reports": [
-        {
-          "title": "RED4ext 1.31.1 fails to initialize after Cyberpunk 2077 Patch 2.51 \u2013 Detour error code 6",
-          "url": "https://github.com/wopss/RED4ext/issues/171",
-          "created_at": "2026-12-08T14:30:26Z",
-          "labels": [
-            "bug"
-          ],
-          "comments": 21,
-          "thumbs_up": 3
-        }
-      ],
+      "status": "Safe",
+      "base_status": "Updated for latest patch",
+      "reason": "Latest release notes mention patch Patch 2.51 and the release is on/after the patch date.",
+      "breakage_reports": [],
       "official": null,
-      "release_tag": "v1.31.1",
-      "release_name": "v1.31.1",
-      "release_published_at": "2026-11-11T07:24:05Z",
-      "release_url": "https://github.com/wopss/RED4ext/releases/tag/v1.31.1",
-      "mentions_patch": false,
-      "newer_than_patch": false,
-      "mention_releases": []
+      "release_tag": "v1.32.0",
+      "release_name": "v1.32.0",
+      "release_published_at": "2026-12-14T11:01:26Z",
+      "release_url": "https://github.com/wopss/RED4ext/releases/tag/v1.32.0",
+      "mentions_patch": true,
+      "newer_than_patch": true,
+      "mention_releases": [
+        "v1.32.0"
+      ]
     },
     {
       "id": "redscript",
@@ -105,27 +96,20 @@
       "repo": "psiberx/cp2077-archive-xl",
       "tracked": true,
       "sensitive": true,
-      "status": "Just patched, wait",
-      "base_status": "Unknown / check",
-      "reason": "Latest release predates patch Patch 2.51; compatibility is unverified \u2014 check the project page. Hand-checked 2026-12-13: Support for Patch 2.51 is so far only in a pre-release build (v1.29.0-beta.2, Dec 11); the newest stable release (v1.28.13, Nov 25) predates 2.51. The author's commits on Dec 10 and 11 are titled \"Support patch 2.51\". Wait for a stable release, or use the beta from the GitHub releases page at your own risk.",
+      "status": "Safe",
+      "base_status": "Updated for latest patch",
+      "reason": "Latest release notes mention patch Patch 2.51 and the release is on/after the patch date.",
       "breakage_reports": [],
       "official": null,
-      "release_tag": "v1.28.13",
-      "release_name": "ArchiveXL 1.28.13",
-      "release_published_at": "2026-11-25T20:44:30Z",
-      "release_url": "https://github.com/psiberx/cp2077-archive-xl/releases/tag/v1.28.13",
-      "mentions_patch": false,
-      "newer_than_patch": false,
-      "mention_releases": [],
-      "hand_check": {
-        "status": "Just patched, wait",
-        "checked": "2026-12-13",
-        "text": "Support for Patch 2.51 is so far only in a pre-release build (v1.29.0-beta.2, Dec 11); the newest stable release (v1.28.13, Nov 25) predates 2.51. The author's commits on Dec 10 and 11 are titled \"Support patch 2.51\". Wait for a stable release, or use the beta from the GitHub releases page at your own risk.",
-        "sources": [
-          "https://github.com/psiberx/cp2077-archive-xl/releases",
-          "https://github.com/psiberx/cp2077-archive-xl/commits"
-        ]
-      }
+      "release_tag": "v1.29.0",
+      "release_name": "ArchiveXL 1.29.0",
+      "release_published_at": "2026-12-14T11:24:42Z",
+      "release_url": "https://github.com/psiberx/cp2077-archive-xl/releases/tag/v1.29.0",
+      "mentions_patch": true,
+      "newer_than_patch": true,
+      "mention_releases": [
+        "v1.29.0"
+      ]
     },
     {
       "id": "tweak-xl",
@@ -136,27 +120,20 @@
       "repo": "psiberx/cp2077-tweak-xl",
       "tracked": true,
       "sensitive": true,
-      "status": "Just patched, wait",
-      "base_status": "Unknown / check",
-      "reason": "Latest release predates patch Patch 2.51; compatibility is unverified \u2014 check the project page. Hand-checked 2026-12-13: Support for Patch 2.51 is so far only in a pre-release build (v1.13.0-beta.2, Dec 11); the newest stable release (v1.12.2, Nov 13) predates 2.51. The author's commits on Dec 9 and 11 are titled \"Support patch 2.51\", and a community pull request on Dec 8 (#27) reported the older build shutting the game down on 2.51. Wait for a stable release, or use the beta from the GitHub releases page at your own risk.",
+      "status": "Safe",
+      "base_status": "Updated for latest patch",
+      "reason": "Latest release notes mention patch Patch 2.51 and the release is on/after the patch date.",
       "breakage_reports": [],
       "official": null,
-      "release_tag": "v1.12.2",
-      "release_name": "TweakXL 1.12.2",
-      "release_published_at": "2026-11-13T08:56:08Z",
-      "release_url": "https://github.com/psiberx/cp2077-tweak-xl/releases/tag/v1.12.2",
-      "mentions_patch": false,
-      "newer_than_patch": false,
-      "mention_releases": [],
-      "hand_check": {
-        "status": "Just patched, wait",
-        "checked": "2026-12-13",
-        "text": "Support for Patch 2.51 is so far only in a pre-release build (v1.13.0-beta.2, Dec 11); the newest stable release (v1.12.2, Nov 13) predates 2.51. The author's commits on Dec 9 and 11 are titled \"Support patch 2.51\", and a community pull request on Dec 8 (#27) reported the older build shutting the game down on 2.51. Wait for a stable release, or use the beta from the GitHub releases page at your own risk.",
-        "sources": [
-          "https://github.com/psiberx/cp2077-tweak-xl/releases",
-          "https://github.com/psiberx/cp2077-tweak-xl/pull/27"
-        ]
-      }
+      "release_tag": "v1.13.0",
+      "release_name": "TweakXL 1.13.0",
+      "release_published_at": "2026-12-14T11:25:48Z",
+      "release_url": "https://github.com/psiberx/cp2077-tweak-xl/releases/tag/v1.13.0",
+      "mentions_patch": true,
+      "newer_than_patch": true,
+      "mention_releases": [
+        "v1.13.0"
+      ]
     },
     {
       "id": "codeware",
@@ -167,27 +144,20 @@
       "repo": "psiberx/cp2077-codeware",
       "tracked": true,
       "sensitive": true,
-      "status": "Just patched, wait",
-      "base_status": "Unknown / check",
-      "reason": "Latest release predates patch Patch 2.51; compatibility is unverified \u2014 check the project page. Hand-checked 2026-12-13: Support for Patch 2.51 is so far only in a pre-release build (v1.22.0-beta.1, Dec 11); the newest stable release (v1.21.6, Nov 27) predates 2.51. A player reported it incompatible with the new game version on Dec 8 (#77). Wait for a stable release, or use the beta from the GitHub releases page at your own risk.",
+      "status": "Safe",
+      "base_status": "Updated for latest patch",
+      "reason": "Latest release notes mention patch Patch 2.51 and the release is on/after the patch date.",
       "breakage_reports": [],
       "official": null,
-      "release_tag": "v1.21.6",
-      "release_name": "Codeware 1.21.6",
-      "release_published_at": "2026-11-27T15:35:49Z",
-      "release_url": "https://github.com/psiberx/cp2077-codeware/releases/tag/v1.21.6",
-      "mentions_patch": false,
-      "newer_than_patch": false,
-      "mention_releases": [],
-      "hand_check": {
-        "status": "Just patched, wait",
-        "checked": "2026-12-13",
-        "text": "Support for Patch 2.51 is so far only in a pre-release build (v1.22.0-beta.1, Dec 11); the newest stable release (v1.21.6, Nov 27) predates 2.51. A player reported it incompatible with the new game version on Dec 8 (#77). Wait for a stable release, or use the beta from the GitHub releases page at your own risk.",
-        "sources": [
-          "https://github.com/psiberx/cp2077-codeware/releases",
-          "https://github.com/psiberx/cp2077-codeware/issues/77"
-        ]
-      }
+      "release_tag": "v1.22.0",
+      "release_name": "Codeware 1.22.0",
+      "release_published_at": "2026-12-14T11:25:44Z",
+      "release_url": "https://github.com/psiberx/cp2077-codeware/releases/tag/v1.22.0",
+      "mentions_patch": true,
+      "newer_than_patch": true,
+      "mention_releases": [
+        "v1.22.0"
+      ]
     }
   ],
   "history": [
@@ -218,15 +188,15 @@
           "id": "red4ext",
           "short": "RED4ext",
           "name": "RED4ext",
-          "status": "No post-patch release",
-          "release_tag": null,
-          "release_published_at": null,
-          "mentions_patch": false,
-          "first_release_tag": null,
-          "first_release_at": null,
-          "data_from": "2023-04-11T20:07:28Z",
-          "first_mention_tag": null,
-          "first_mention_at": null
+          "status": "Safe",
+          "release_tag": "v1.32.0",
+          "release_published_at": "2026-12-14T11:01:26Z",
+          "mentions_patch": true,
+          "first_release_tag": "v1.32.0",
+          "first_release_at": "2026-12-14T11:01:26Z",
+          "data_from": "2023-04-20T17:27:27Z",
+          "first_mention_tag": "v1.32.0",
+          "first_mention_at": "2026-12-14T11:01:26Z"
         },
         {
           "id": "redscript",
@@ -246,43 +216,43 @@
           "id": "archive-xl",
           "short": "ArchiveXL",
           "name": "ArchiveXL",
-          "status": "No post-patch release",
-          "release_tag": null,
-          "release_published_at": null,
-          "mentions_patch": false,
-          "first_release_tag": null,
-          "first_release_at": null,
-          "data_from": "2026-05-09T20:03:12Z",
-          "first_mention_tag": null,
-          "first_mention_at": null
+          "status": "Safe",
+          "release_tag": "v1.29.0",
+          "release_published_at": "2026-12-14T11:24:42Z",
+          "mentions_patch": true,
+          "first_release_tag": "v1.29.0",
+          "first_release_at": "2026-12-14T11:24:42Z",
+          "data_from": "2026-05-19T14:32:27Z",
+          "first_mention_tag": "v1.29.0",
+          "first_mention_at": "2026-12-14T11:24:42Z"
         },
         {
           "id": "tweak-xl",
           "short": "TweakXL",
           "name": "TweakXL",
-          "status": "No post-patch release",
-          "release_tag": null,
-          "release_published_at": null,
-          "mentions_patch": false,
-          "first_release_tag": null,
-          "first_release_at": null,
-          "data_from": "2024-04-06T16:56:23Z",
-          "first_mention_tag": null,
-          "first_mention_at": null
+          "status": "Safe",
+          "release_tag": "v1.13.0",
+          "release_published_at": "2026-12-14T11:25:48Z",
+          "mentions_patch": true,
+          "first_release_tag": "v1.13.0",
+          "first_release_at": "2026-12-14T11:25:48Z",
+          "data_from": "2024-04-11T14:29:16Z",
+          "first_mention_tag": "v1.13.0",
+          "first_mention_at": "2026-12-14T11:25:48Z"
         },
         {
           "id": "codeware",
           "short": "Codeware",
           "name": "Codeware",
-          "status": "No post-patch release",
-          "release_tag": null,
-          "release_published_at": null,
-          "mentions_patch": false,
-          "first_release_tag": null,
-          "first_release_at": null,
-          "data_from": "2025-01-04T23:15:01Z",
-          "first_mention_tag": null,
-          "first_mention_at": null
+          "status": "Safe",
+          "release_tag": "v1.22.0",
+          "release_published_at": "2026-12-14T11:25:44Z",
+          "mentions_patch": true,
+          "first_release_tag": "v1.22.0",
+          "first_release_at": "2026-12-14T11:25:44Z",
+          "data_from": "2025-01-07T23:06:14Z",
+          "first_mention_tag": "v1.22.0",
+          "first_mention_at": "2026-12-14T11:25:44Z"
         }
       ]
     },
@@ -318,7 +288,7 @@
           "mentions_patch": true,
           "first_release_tag": "v1.31.0",
           "first_release_at": "2026-10-24T17:23:07Z",
-          "data_from": "2023-04-11T20:07:28Z",
+          "data_from": "2023-04-20T17:27:27Z",
           "first_mention_tag": "v1.31.0",
           "first_mention_at": "2026-10-24T17:23:07Z"
         },
@@ -346,7 +316,7 @@
           "mentions_patch": true,
           "first_release_tag": "v1.28.0",
           "first_release_at": "2026-10-25T08:07:26Z",
-          "data_from": "2026-05-09T20:03:12Z",
+          "data_from": "2026-05-19T14:32:27Z",
           "first_mention_tag": "v1.28.0",
           "first_mention_at": "2026-10-25T08:07:26Z"
         },
@@ -360,7 +330,7 @@
           "mentions_patch": true,
           "first_release_tag": "v1.12.0",
           "first_release_at": "2026-10-25T07:49:09Z",
-          "data_from": "2024-04-06T16:56:23Z",
+          "data_from": "2024-04-11T14:29:16Z",
           "first_mention_tag": "v1.12.0",
           "first_mention_at": "2026-10-25T07:49:09Z"
         },
@@ -374,7 +344,7 @@
           "mentions_patch": true,
           "first_release_tag": "v1.21.0",
           "first_release_at": "2026-10-25T08:07:31Z",
-          "data_from": "2025-01-04T23:15:01Z",
+          "data_from": "2025-01-07T23:06:14Z",
           "first_mention_tag": "v1.21.0",
           "first_mention_at": "2026-10-25T08:07:31Z"
         }
@@ -412,7 +382,7 @@
           "mentions_patch": true,
           "first_release_tag": "v1.29.0",
           "first_release_at": "2025-09-11T16:28:57Z",
-          "data_from": "2023-04-11T20:07:28Z",
+          "data_from": "2023-04-20T17:27:27Z",
           "first_mention_tag": "v1.29.0",
           "first_mention_at": "2025-09-11T16:28:57Z"
         },
@@ -435,12 +405,12 @@
           "short": "ArchiveXL",
           "name": "ArchiveXL",
           "status": "Likely safe",
-          "release_tag": "v1.26.7",
-          "release_published_at": "2026-05-09T20:03:12Z",
+          "release_tag": "v1.26.8",
+          "release_published_at": "2026-05-19T14:32:27Z",
           "mentions_patch": false,
-          "first_release_tag": "v1.26.7",
-          "first_release_at": "2026-05-09T20:03:12Z",
-          "data_from": "2026-05-09T20:03:12Z",
+          "first_release_tag": "v1.26.8",
+          "first_release_at": "2026-05-19T14:32:27Z",
+          "data_from": "2026-05-19T14:32:27Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -454,7 +424,7 @@
           "mentions_patch": false,
           "first_release_tag": "v1.11.1",
           "first_release_at": "2025-11-13T17:34:16Z",
-          "data_from": "2024-04-06T16:56:23Z",
+          "data_from": "2024-04-11T14:29:16Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -468,7 +438,7 @@
           "mentions_patch": true,
           "first_release_tag": "v1.18.0",
           "first_release_at": "2025-09-11T18:37:56Z",
-          "data_from": "2025-01-04T23:15:01Z",
+          "data_from": "2025-01-07T23:06:14Z",
           "first_mention_tag": "v1.18.0",
           "first_mention_at": "2025-09-11T18:37:56Z"
         }
@@ -506,7 +476,7 @@
           "mentions_patch": true,
           "first_release_tag": "v1.28.0",
           "first_release_at": "2025-07-17T20:17:38Z",
-          "data_from": "2023-04-11T20:07:28Z",
+          "data_from": "2023-04-20T17:27:27Z",
           "first_mention_tag": "v1.28.0",
           "first_mention_at": "2025-07-17T20:17:38Z"
         },
@@ -529,12 +499,12 @@
           "short": "ArchiveXL",
           "name": "ArchiveXL",
           "status": "Likely safe",
-          "release_tag": "v1.26.7",
-          "release_published_at": "2026-05-09T20:03:12Z",
+          "release_tag": "v1.26.8",
+          "release_published_at": "2026-05-19T14:32:27Z",
           "mentions_patch": false,
-          "first_release_tag": "v1.26.7",
-          "first_release_at": "2026-05-09T20:03:12Z",
-          "data_from": "2026-05-09T20:03:12Z",
+          "first_release_tag": "v1.26.8",
+          "first_release_at": "2026-05-19T14:32:27Z",
+          "data_from": "2026-05-19T14:32:27Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -548,7 +518,7 @@
           "mentions_patch": true,
           "first_release_tag": "v1.11.0",
           "first_release_at": "2025-07-17T21:19:27Z",
-          "data_from": "2024-04-06T16:56:23Z",
+          "data_from": "2024-04-11T14:29:16Z",
           "first_mention_tag": "v1.11.0",
           "first_mention_at": "2025-07-17T21:19:27Z"
         },
@@ -562,7 +532,7 @@
           "mentions_patch": true,
           "first_release_tag": "v1.17.0",
           "first_release_at": "2025-07-17T21:23:37Z",
-          "data_from": "2025-01-04T23:15:01Z",
+          "data_from": "2025-01-07T23:06:14Z",
           "first_mention_tag": "v1.17.0",
           "first_mention_at": "2025-07-17T21:23:37Z"
         }
@@ -600,7 +570,7 @@
           "mentions_patch": true,
           "first_release_tag": "v1.27.0",
           "first_release_at": "2025-01-23T16:58:52Z",
-          "data_from": "2023-04-11T20:07:28Z",
+          "data_from": "2023-04-20T17:27:27Z",
           "first_mention_tag": "v1.27.0",
           "first_mention_at": "2025-01-23T16:58:52Z"
         },
@@ -623,12 +593,12 @@
           "short": "ArchiveXL",
           "name": "ArchiveXL",
           "status": "Likely safe",
-          "release_tag": "v1.26.7",
-          "release_published_at": "2026-05-09T20:03:12Z",
+          "release_tag": "v1.26.8",
+          "release_published_at": "2026-05-19T14:32:27Z",
           "mentions_patch": false,
-          "first_release_tag": "v1.26.7",
-          "first_release_at": "2026-05-09T20:03:12Z",
-          "data_from": "2026-05-09T20:03:12Z",
+          "first_release_tag": "v1.26.8",
+          "first_release_at": "2026-05-19T14:32:27Z",
+          "data_from": "2026-05-19T14:32:27Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -642,7 +612,7 @@
           "mentions_patch": false,
           "first_release_tag": "v1.10.8",
           "first_release_at": "2025-02-02T12:45:58Z",
-          "data_from": "2024-04-06T16:56:23Z",
+          "data_from": "2024-04-11T14:29:16Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -656,7 +626,7 @@
           "mentions_patch": true,
           "first_release_tag": "v1.15.0",
           "first_release_at": "2025-01-23T17:02:14Z",
-          "data_from": "2025-01-04T23:15:01Z",
+          "data_from": "2025-01-07T23:06:14Z",
           "first_mention_tag": "v1.15.0",
           "first_mention_at": "2025-01-23T17:02:14Z"
         }
@@ -694,7 +664,7 @@
           "mentions_patch": true,
           "first_release_tag": "v1.26.0",
           "first_release_at": "2024-12-11T13:15:38Z",
-          "data_from": "2023-04-11T20:07:28Z",
+          "data_from": "2023-04-20T17:27:27Z",
           "first_mention_tag": "v1.26.0",
           "first_mention_at": "2024-12-11T13:15:38Z"
         },
@@ -717,12 +687,12 @@
           "short": "ArchiveXL",
           "name": "ArchiveXL",
           "status": "Likely safe",
-          "release_tag": "v1.26.7",
-          "release_published_at": "2026-05-09T20:03:12Z",
+          "release_tag": "v1.26.8",
+          "release_published_at": "2026-05-19T14:32:27Z",
           "mentions_patch": false,
-          "first_release_tag": "v1.26.7",
-          "first_release_at": "2026-05-09T20:03:12Z",
-          "data_from": "2026-05-09T20:03:12Z",
+          "first_release_tag": "v1.26.8",
+          "first_release_at": "2026-05-19T14:32:27Z",
+          "data_from": "2026-05-19T14:32:27Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -736,7 +706,7 @@
           "mentions_patch": true,
           "first_release_tag": "v1.10.6",
           "first_release_at": "2024-12-15T18:24:07Z",
-          "data_from": "2024-04-06T16:56:23Z",
+          "data_from": "2024-04-11T14:29:16Z",
           "first_mention_tag": "v1.10.6",
           "first_mention_at": "2024-12-15T18:24:07Z"
         },
@@ -745,12 +715,12 @@
           "short": "Codeware",
           "name": "Codeware",
           "status": "Likely safe",
-          "release_tag": "v1.14.0",
-          "release_published_at": "2025-01-04T23:15:01Z",
+          "release_tag": "v1.14.1",
+          "release_published_at": "2025-01-07T23:06:14Z",
           "mentions_patch": false,
-          "first_release_tag": "v1.14.0",
-          "first_release_at": "2025-01-04T23:15:01Z",
-          "data_from": "2025-01-04T23:15:01Z",
+          "first_release_tag": "v1.14.1",
+          "first_release_at": "2025-01-07T23:06:14Z",
+          "data_from": "2025-01-07T23:06:14Z",
           "first_mention_tag": null,
           "first_mention_at": null
         }
@@ -788,7 +758,7 @@
           "mentions_patch": true,
           "first_release_tag": "v1.25.1",
           "first_release_at": "2024-09-12T19:06:46Z",
-          "data_from": "2023-04-11T20:07:28Z",
+          "data_from": "2023-04-20T17:27:27Z",
           "first_mention_tag": "v1.25.1",
           "first_mention_at": "2024-09-12T19:06:46Z"
         },
@@ -811,12 +781,12 @@
           "short": "ArchiveXL",
           "name": "ArchiveXL",
           "status": "Likely safe",
-          "release_tag": "v1.26.7",
-          "release_published_at": "2026-05-09T20:03:12Z",
+          "release_tag": "v1.26.8",
+          "release_published_at": "2026-05-19T14:32:27Z",
           "mentions_patch": false,
-          "first_release_tag": "v1.26.7",
-          "first_release_at": "2026-05-09T20:03:12Z",
-          "data_from": "2026-05-09T20:03:12Z",
+          "first_release_tag": "v1.26.8",
+          "first_release_at": "2026-05-19T14:32:27Z",
+          "data_from": "2026-05-19T14:32:27Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -830,7 +800,7 @@
           "mentions_patch": false,
           "first_release_tag": "v1.10.5",
           "first_release_at": "2024-10-01T14:13:40Z",
-          "data_from": "2024-04-06T16:56:23Z",
+          "data_from": "2024-04-11T14:29:16Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -839,12 +809,12 @@
           "short": "Codeware",
           "name": "Codeware",
           "status": "Likely safe",
-          "release_tag": "v1.14.0",
-          "release_published_at": "2025-01-04T23:15:01Z",
+          "release_tag": "v1.14.1",
+          "release_published_at": "2025-01-07T23:06:14Z",
           "mentions_patch": false,
-          "first_release_tag": "v1.14.0",
-          "first_release_at": "2025-01-04T23:15:01Z",
-          "data_from": "2025-01-04T23:15:01Z",
+          "first_release_tag": "v1.14.1",
+          "first_release_at": "2025-01-07T23:06:14Z",
+          "data_from": "2025-01-07T23:06:14Z",
           "first_mention_tag": null,
           "first_mention_at": null
         }
@@ -882,7 +852,7 @@
           "mentions_patch": true,
           "first_release_tag": "v1.23.0",
           "first_release_at": "2024-02-29T19:42:06Z",
-          "data_from": "2023-04-11T20:07:28Z",
+          "data_from": "2023-04-20T17:27:27Z",
           "first_mention_tag": "v1.23.1",
           "first_mention_at": "2024-03-01T06:20:12Z"
         },
@@ -905,12 +875,12 @@
           "short": "ArchiveXL",
           "name": "ArchiveXL",
           "status": "Likely safe",
-          "release_tag": "v1.26.7",
-          "release_published_at": "2026-05-09T20:03:12Z",
+          "release_tag": "v1.26.8",
+          "release_published_at": "2026-05-19T14:32:27Z",
           "mentions_patch": false,
-          "first_release_tag": "v1.26.7",
-          "first_release_at": "2026-05-09T20:03:12Z",
-          "data_from": "2026-05-09T20:03:12Z",
+          "first_release_tag": "v1.26.8",
+          "first_release_at": "2026-05-19T14:32:27Z",
+          "data_from": "2026-05-19T14:32:27Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -919,12 +889,12 @@
           "short": "TweakXL",
           "name": "TweakXL",
           "status": "Likely safe",
-          "release_tag": "v1.8.3",
-          "release_published_at": "2024-04-06T16:56:23Z",
+          "release_tag": "v1.8.4",
+          "release_published_at": "2024-04-11T14:29:16Z",
           "mentions_patch": false,
-          "first_release_tag": "v1.8.3",
-          "first_release_at": "2024-04-06T16:56:23Z",
-          "data_from": "2024-04-06T16:56:23Z",
+          "first_release_tag": "v1.8.4",
+          "first_release_at": "2024-04-11T14:29:16Z",
+          "data_from": "2024-04-11T14:29:16Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -933,12 +903,12 @@
           "short": "Codeware",
           "name": "Codeware",
           "status": "Likely safe",
-          "release_tag": "v1.14.0",
-          "release_published_at": "2025-01-04T23:15:01Z",
+          "release_tag": "v1.14.1",
+          "release_published_at": "2025-01-07T23:06:14Z",
           "mentions_patch": false,
-          "first_release_tag": "v1.14.0",
-          "first_release_at": "2025-01-04T23:15:01Z",
-          "data_from": "2025-01-04T23:15:01Z",
+          "first_release_tag": "v1.14.1",
+          "first_release_at": "2025-01-07T23:06:14Z",
+          "data_from": "2025-01-07T23:06:14Z",
           "first_mention_tag": null,
           "first_mention_at": null
         }
@@ -976,7 +946,7 @@
           "mentions_patch": true,
           "first_release_tag": "v1.22.0",
           "first_release_at": "2024-01-31T18:26:16Z",
-          "data_from": "2023-04-11T20:07:28Z",
+          "data_from": "2023-04-20T17:27:27Z",
           "first_mention_tag": "v1.22.0",
           "first_mention_at": "2024-01-31T18:26:16Z"
         },
@@ -999,12 +969,12 @@
           "short": "ArchiveXL",
           "name": "ArchiveXL",
           "status": "Likely safe",
-          "release_tag": "v1.26.7",
-          "release_published_at": "2026-05-09T20:03:12Z",
+          "release_tag": "v1.26.8",
+          "release_published_at": "2026-05-19T14:32:27Z",
           "mentions_patch": false,
-          "first_release_tag": "v1.26.7",
-          "first_release_at": "2026-05-09T20:03:12Z",
-          "data_from": "2026-05-09T20:03:12Z",
+          "first_release_tag": "v1.26.8",
+          "first_release_at": "2026-05-19T14:32:27Z",
+          "data_from": "2026-05-19T14:32:27Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -1013,12 +983,12 @@
           "short": "TweakXL",
           "name": "TweakXL",
           "status": "Likely safe",
-          "release_tag": "v1.8.3",
-          "release_published_at": "2024-04-06T16:56:23Z",
+          "release_tag": "v1.8.4",
+          "release_published_at": "2024-04-11T14:29:16Z",
           "mentions_patch": false,
-          "first_release_tag": "v1.8.3",
-          "first_release_at": "2024-04-06T16:56:23Z",
-          "data_from": "2024-04-06T16:56:23Z",
+          "first_release_tag": "v1.8.4",
+          "first_release_at": "2024-04-11T14:29:16Z",
+          "data_from": "2024-04-11T14:29:16Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -1027,12 +997,12 @@
           "short": "Codeware",
           "name": "Codeware",
           "status": "Likely safe",
-          "release_tag": "v1.14.0",
-          "release_published_at": "2025-01-04T23:15:01Z",
+          "release_tag": "v1.14.1",
+          "release_published_at": "2025-01-07T23:06:14Z",
           "mentions_patch": false,
-          "first_release_tag": "v1.14.0",
-          "first_release_at": "2025-01-04T23:15:01Z",
-          "data_from": "2025-01-04T23:15:01Z",
+          "first_release_tag": "v1.14.1",
+          "first_release_at": "2025-01-07T23:06:14Z",
+          "data_from": "2025-01-07T23:06:14Z",
           "first_mention_tag": null,
           "first_mention_at": null
         }
@@ -1070,7 +1040,7 @@
           "mentions_patch": true,
           "first_release_tag": "v1.19.0",
           "first_release_at": "2023-12-05T14:07:36Z",
-          "data_from": "2023-04-11T20:07:28Z",
+          "data_from": "2023-04-20T17:27:27Z",
           "first_mention_tag": "v1.19.0",
           "first_mention_at": "2023-12-05T14:07:36Z"
         },
@@ -1093,12 +1063,12 @@
           "short": "ArchiveXL",
           "name": "ArchiveXL",
           "status": "Likely safe",
-          "release_tag": "v1.26.7",
-          "release_published_at": "2026-05-09T20:03:12Z",
+          "release_tag": "v1.26.8",
+          "release_published_at": "2026-05-19T14:32:27Z",
           "mentions_patch": false,
-          "first_release_tag": "v1.26.7",
-          "first_release_at": "2026-05-09T20:03:12Z",
-          "data_from": "2026-05-09T20:03:12Z",
+          "first_release_tag": "v1.26.8",
+          "first_release_at": "2026-05-19T14:32:27Z",
+          "data_from": "2026-05-19T14:32:27Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -1107,12 +1077,12 @@
           "short": "TweakXL",
           "name": "TweakXL",
           "status": "Likely safe",
-          "release_tag": "v1.8.3",
-          "release_published_at": "2024-04-06T16:56:23Z",
+          "release_tag": "v1.8.4",
+          "release_published_at": "2024-04-11T14:29:16Z",
           "mentions_patch": false,
-          "first_release_tag": "v1.8.3",
-          "first_release_at": "2024-04-06T16:56:23Z",
-          "data_from": "2024-04-06T16:56:23Z",
+          "first_release_tag": "v1.8.4",
+          "first_release_at": "2024-04-11T14:29:16Z",
+          "data_from": "2024-04-11T14:29:16Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -1121,12 +1091,12 @@
           "short": "Codeware",
           "name": "Codeware",
           "status": "Likely safe",
-          "release_tag": "v1.14.0",
-          "release_published_at": "2025-01-04T23:15:01Z",
+          "release_tag": "v1.14.1",
+          "release_published_at": "2025-01-07T23:06:14Z",
           "mentions_patch": false,
-          "first_release_tag": "v1.14.0",
-          "first_release_at": "2025-01-04T23:15:01Z",
-          "data_from": "2025-01-04T23:15:01Z",
+          "first_release_tag": "v1.14.1",
+          "first_release_at": "2025-01-07T23:06:14Z",
+          "data_from": "2025-01-07T23:06:14Z",
           "first_mention_tag": null,
           "first_mention_at": null
         }
@@ -1164,7 +1134,7 @@
           "mentions_patch": true,
           "first_release_tag": "v1.18.0",
           "first_release_at": "2023-10-26T11:59:15Z",
-          "data_from": "2023-04-11T20:07:28Z",
+          "data_from": "2023-04-20T17:27:27Z",
           "first_mention_tag": "v1.18.0",
           "first_mention_at": "2023-10-26T11:59:15Z"
         },
@@ -1187,12 +1157,12 @@
           "short": "ArchiveXL",
           "name": "ArchiveXL",
           "status": "Likely safe",
-          "release_tag": "v1.26.7",
-          "release_published_at": "2026-05-09T20:03:12Z",
+          "release_tag": "v1.26.8",
+          "release_published_at": "2026-05-19T14:32:27Z",
           "mentions_patch": false,
-          "first_release_tag": "v1.26.7",
-          "first_release_at": "2026-05-09T20:03:12Z",
-          "data_from": "2026-05-09T20:03:12Z",
+          "first_release_tag": "v1.26.8",
+          "first_release_at": "2026-05-19T14:32:27Z",
+          "data_from": "2026-05-19T14:32:27Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -1201,12 +1171,12 @@
           "short": "TweakXL",
           "name": "TweakXL",
           "status": "Likely safe",
-          "release_tag": "v1.8.3",
-          "release_published_at": "2024-04-06T16:56:23Z",
+          "release_tag": "v1.8.4",
+          "release_published_at": "2024-04-11T14:29:16Z",
           "mentions_patch": false,
-          "first_release_tag": "v1.8.3",
-          "first_release_at": "2024-04-06T16:56:23Z",
-          "data_from": "2024-04-06T16:56:23Z",
+          "first_release_tag": "v1.8.4",
+          "first_release_at": "2024-04-11T14:29:16Z",
+          "data_from": "2024-04-11T14:29:16Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -1215,12 +1185,12 @@
           "short": "Codeware",
           "name": "Codeware",
           "status": "Likely safe",
-          "release_tag": "v1.14.0",
-          "release_published_at": "2025-01-04T23:15:01Z",
+          "release_tag": "v1.14.1",
+          "release_published_at": "2025-01-07T23:06:14Z",
           "mentions_patch": false,
-          "first_release_tag": "v1.14.0",
-          "first_release_at": "2025-01-04T23:15:01Z",
-          "data_from": "2025-01-04T23:15:01Z",
+          "first_release_tag": "v1.14.1",
+          "first_release_at": "2025-01-07T23:06:14Z",
+          "data_from": "2025-01-07T23:06:14Z",
           "first_mention_tag": null,
           "first_mention_at": null
         }
@@ -1258,7 +1228,7 @@
           "mentions_patch": true,
           "first_release_tag": "v1.17.0",
           "first_release_at": "2023-10-07T09:19:29Z",
-          "data_from": "2023-04-11T20:07:28Z",
+          "data_from": "2023-04-20T17:27:27Z",
           "first_mention_tag": "v1.17.0",
           "first_mention_at": "2023-10-07T09:19:29Z"
         },
@@ -1281,12 +1251,12 @@
           "short": "ArchiveXL",
           "name": "ArchiveXL",
           "status": "Likely safe",
-          "release_tag": "v1.26.7",
-          "release_published_at": "2026-05-09T20:03:12Z",
+          "release_tag": "v1.26.8",
+          "release_published_at": "2026-05-19T14:32:27Z",
           "mentions_patch": false,
-          "first_release_tag": "v1.26.7",
-          "first_release_at": "2026-05-09T20:03:12Z",
-          "data_from": "2026-05-09T20:03:12Z",
+          "first_release_tag": "v1.26.8",
+          "first_release_at": "2026-05-19T14:32:27Z",
+          "data_from": "2026-05-19T14:32:27Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -1295,12 +1265,12 @@
           "short": "TweakXL",
           "name": "TweakXL",
           "status": "Likely safe",
-          "release_tag": "v1.8.3",
-          "release_published_at": "2024-04-06T16:56:23Z",
+          "release_tag": "v1.8.4",
+          "release_published_at": "2024-04-11T14:29:16Z",
           "mentions_patch": false,
-          "first_release_tag": "v1.8.3",
-          "first_release_at": "2024-04-06T16:56:23Z",
-          "data_from": "2024-04-06T16:56:23Z",
+          "first_release_tag": "v1.8.4",
+          "first_release_at": "2024-04-11T14:29:16Z",
+          "data_from": "2024-04-11T14:29:16Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -1309,12 +1279,12 @@
           "short": "Codeware",
           "name": "Codeware",
           "status": "Likely safe",
-          "release_tag": "v1.14.0",
-          "release_published_at": "2025-01-04T23:15:01Z",
+          "release_tag": "v1.14.1",
+          "release_published_at": "2025-01-07T23:06:14Z",
           "mentions_patch": false,
-          "first_release_tag": "v1.14.0",
-          "first_release_at": "2025-01-04T23:15:01Z",
-          "data_from": "2025-01-04T23:15:01Z",
+          "first_release_tag": "v1.14.1",
+          "first_release_at": "2025-01-07T23:06:14Z",
+          "data_from": "2025-01-07T23:06:14Z",
           "first_mention_tag": null,
           "first_mention_at": null
         }
@@ -1745,6 +1715,46 @@
           "short": "Codeware",
           "status": "Just patched, wait",
           "release_tag": "v1.21.6"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-14T11:27:35Z",
+      "patch": "Patch 2.51",
+      "patch_key": "2.51",
+      "patch_published_at": "2026-12-08T11:11:12Z",
+      "patch_url": "https://store.steampowered.com/news/app/1091500/view/1851095567590846",
+      "verdict": "Just patched, wait",
+      "frameworks": [
+        {
+          "short": "CET",
+          "status": "Safe",
+          "release_tag": "v1.39.0"
+        },
+        {
+          "short": "RED4ext",
+          "status": "Safe",
+          "release_tag": "v1.32.0"
+        },
+        {
+          "short": "redscript",
+          "status": "Just patched, wait",
+          "release_tag": "v1.0.5"
+        },
+        {
+          "short": "ArchiveXL",
+          "status": "Safe",
+          "release_tag": "v1.29.0"
+        },
+        {
+          "short": "TweakXL",
+          "status": "Safe",
+          "release_tag": "v1.13.0"
+        },
+        {
+          "short": "Codeware",
+          "status": "Safe",
+          "release_tag": "v1.22.0"
         }
       ]
     }
