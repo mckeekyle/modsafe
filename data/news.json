@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T14:30:21Z",
+  "generated_at": "2026-12-15T20:32:52Z",
   "sources": [
     {
       "name": "PC Gamer",
@@ -21,6 +21,185 @@
     }
   ],
   "items": [
+    {
+      "title": "As s&box goes free-to-play, its creator Garry Newman is yet to figure out how to properly monetise it, but he's okay with that: \"I'm happy to just break even\"",
+      "url": "https://www.rockpapershotgun.com/as-sbox-goes-free-to-play-its-creator-garry-newman-is-yet-to-figure-out-how-to-properly-monetise-it-but-hes-okay-with-that-im-happy-to-just-break-even",
+      "source": "Rock Paper Shotgun",
+      "published_at": "2026-12-15T20:22:30Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Epic Games exec says GTA 6-style games are 'not out of the reach of AI,' humans are only needed for 'validation of fun' and that'd probably only take a few months",
+      "url": "https://www.pcgamer.com/software/ai/epic-games-exec-says-gta-6-style-games-are-not-out-of-the-reach-of-ai-humans-are-only-needed-for-validation-of-fun-and-thatd-probably-only-take-a-few-months/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-15T20:18:58Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "'We probably made an easy and fun-to-use game engine at the worst time in human history': Garry's Mod successor s&box goes free-to-play",
+      "url": "https://www.pcgamer.com/software/platforms/we-probably-made-an-easy-and-fun-to-use-game-engine-at-the-worst-time-in-human-history-garrys-mod-successor-s-and-box-goes-free-to-play/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-15T19:07:27Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Ubisoft have brought aboard a former head of Total War to oversee the likes of Rayman, Beyond Good & Evil, and Prince of Persia",
+      "url": "https://www.rockpapershotgun.com/ubisoft-have-brought-aboard-a-former-head-of-total-war-to-oversee-the-likes-of-rayman-beyond-good-evil-and-prince-of-persia",
+      "source": "Rock Paper Shotgun",
+      "published_at": "2026-12-15T18:07:40Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Subnautica 2 creative director reveals he had a contingency plan for its story if the early access launch went badly: 'If someone told me I had to end the game in 6 months, here's what I would do'",
+      "url": "https://www.pcgamer.com/games/survival-crafting/subnautica-2-creative-director-reveals-he-had-a-contingency-plan-for-its-story-if-the-early-access-launch-went-badly-if-someone-told-me-i-had-to-end-the-game-in-6-months-heres-what-i-would-do/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-15T17:50:41Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Marvel Rivals has a throwing epidemic, but NetEase has acted quickly, banning 'several accounts' found guilty of intentional deranking",
+      "url": "https://www.pcgamer.com/games/third-person-shooter/marvel-rivals-has-a-throwing-epidemic-but-netease-has-acted-quickly-banning-several-accounts-found-guilty-of-intentional-deranking/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-15T17:39:14Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Xbox Labs' first project is a faster PC app, which the company claims improves initial load times by up to 60%",
+      "url": "https://www.pcgamer.com/gaming-industry/game-development/xbox-labs-first-project-is-a-faster-pc-app-which-the-company-claims-improves-initial-load-times-by-up-to-60-percent/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-15T17:38:10Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Total War: Warhammer's new siege rework includes gates that fight back, rats climbing walls, and ghost units ignoring them entirely",
+      "url": "https://www.pcgamer.com/games/strategy/total-war-warhammers-new-siege-rework-includes-gates-that-fight-back-rats-climbing-walls-and-ghost-units-ignoring-them-entirely/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-15T17:37:24Z",
+      "games": [
+        "total-war-warhammer-3"
+      ],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Vampire Survivors is getting its Final Update in February, 2027, a cheekily named Terraria collab DLC that I'm angry at for lying to me",
+      "url": "https://www.rockpapershotgun.com/vampire-survivors-is-getting-its-final-update-in-february-2027-a-cheekily-named-terraria-collab-dlc-that-im-angry-at-for-lying-to-me",
+      "source": "Rock Paper Shotgun",
+      "published_at": "2026-12-15T17:30:00Z",
+      "games": [
+        "terraria"
+      ],
+      "kind": "news",
+      "highlight": true
+    },
+    {
+      "title": "FICSMAS Hotfix v1.2.5.3",
+      "url": "https://store.steampowered.com/news/app/526870/view/1851729137134510",
+      "source": "Steam \u00b7 Satisfactory",
+      "published_at": "2026-12-15T17:24:54Z",
+      "games": [
+        "satisfactory"
+      ],
+      "kind": "announcement",
+      "highlight": false
+    },
+    {
+      "title": "Final Fantasy VII: Revelation wants a whopping 250GB of SSD space, which sucks when these Shinra-esque corps are making memory so expensive",
+      "url": "https://www.rockpapershotgun.com/final-fantasy-vii-revelation-wants-a-whopping-250gb-of-ssd-space-which-sucks-when-these-shinra-esque-corps-are-making-memory-so-expensive",
+      "source": "Rock Paper Shotgun",
+      "published_at": "2026-12-15T17:00:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Total War: Warhammer 40k gives us our first look at the Aeldari and Orks going toe-to-toe, including Ghazghkull Thraka",
+      "url": "https://www.pcgamer.com/games/strategy/total-war-warhammer-40k-gives-us-our-first-look-at-the-aeldari-and-orks-going-toe-to-toe-including-ghazghkull-thraka/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-15T16:59:00Z",
+      "games": [
+        "total-war-warhammer-3"
+      ],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Generations of AMD Radeon GPUs have a potentially nasty vBIOS vulnerability but only a handful of cards will actually get a fix for it",
+      "url": "https://www.pcgamer.com/hardware/graphics-cards/generations-of-amd-radeon-gpus-have-a-potentially-nasty-vbios-vulnerability-but-only-a-handful-of-cards-will-actually-get-a-fix-for-it/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-15T16:45:47Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "KOTOR Remake devs say they aren't using AI, even for coding",
+      "url": "https://www.pcgamer.com/software/ai/kotor-remake-devs-say-they-arent-using-ai-even-for-coding/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-15T16:41:36Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Wikipedia's hardware costs tripled this year 'with no sign of easing in the near future' as 'costly bot and scraper traffic' hit",
+      "url": "https://www.pcgamer.com/hardware/wikipedias-hardware-costs-tripled-this-year-with-no-sign-of-easing-in-the-near-future-as-costly-bot-and-scraper-traffic-hit/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-15T16:35:09Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "The Rockstar employment tribunal: when might we hear a verdict, what happens next, and what could its outcomes mean?",
+      "url": "https://www.eurogamer.net/rockstar-tribunal-fired-gta-6-employees-iwgb-verdict-possible-outcomes",
+      "source": "Eurogamer",
+      "published_at": "2026-12-15T15:43:10Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Street Fighter V is back online after a month of its online functionality being knocked out, with the game available for purchase and online matchmaking once more",
+      "url": "https://www.rockpapershotgun.com/street-fighter-v-is-back-online-after-a-month-of-its-online-functionality-being-knocked-out-with-the-game-available-for-purchase-and-online-matchmaking-once-more",
+      "source": "Rock Paper Shotgun",
+      "published_at": "2026-12-15T15:36:20Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Grand Theft Auto 6's metal radio station cohost vetoed bands, one of which may have been Avenged Sevenfold: 'I hate this 'f**king band'",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-6s-metal-radio-station-cohost-vetoed-bands-one-of-which-may-have-been-avenged-sevenfold-i-hate-this-f-king-band/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-15T15:00:46Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Build a weapons factory on a mech's back to fend off hordes of space bugs in Crawlers, a game of frenzied optimisation",
+      "url": "https://www.rockpapershotgun.com/build-a-weapons-factory-on-a-mechs-back-to-fend-off-hordes-of-space-bugs-in-crawlers-a-game-of-frenzied-optimisation",
+      "source": "Rock Paper Shotgun",
+      "published_at": "2026-12-15T14:45:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
     {
       "title": "Ciri is replacing Geralt in The Witcher 4, but the White Wolf isn't quite out of the picture just yet: \"We want to say that his story has ended in a way\"",
       "url": "https://www.rockpapershotgun.com/ciri-is-replacing-geralt-in-the-witcher-4-but-the-white-wolf-isnt-quite-out-of-the-picture-just-yet-we-want-to-say-that-his-story-has-ended-in-a-way",
@@ -246,7 +425,7 @@
       "highlight": false
     },
     {
-      "title": "Half-Life 2 history book Raising the Bar is returning to print in 2027 with a new forward by Gabe Newell",
+      "title": "Half-Life 2 history book Raising the Bar is returning to print in 2027 with a new foreward by Gabe Newell",
       "url": "https://www.pcgamer.com/games/fps/half-life-2-history-book-raising-the-bar-is-returning-to-print-in-2027-with-a-new-forward-by-gabe-newell/",
       "source": "PC Gamer",
       "published_at": "2026-12-14T20:17:01Z",
@@ -398,177 +577,6 @@
       "url": "https://www.pcgamer.com/games/rpg/knights-of-the-old-republic-remake-no-longer-based-on-d-and-d-mechanics-but-its-still-party-based-its-still-tactical/",
       "source": "PC Gamer",
       "published_at": "2026-12-14T14:00:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "The KOTOR Remake won't be word-for-word retelling the original: 'It's the same characters, it's the same story, but some things are a little bit different'",
-      "url": "https://www.pcgamer.com/games/rpg/the-kotor-remake-wont-be-word-for-word-retelling-the-original-its-the-same-characters-its-the-same-story-but-some-things-are-a-little-bit-different/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-14T14:00:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Pragmata's early builds were so rough that Capcom's QA team asked for 'that development time back' because it had been wasted",
-      "url": "https://www.pcgamer.com/games/third-person-shooter/pragmatas-early-builds-were-so-rough-that-capcoms-qa-team-asked-for-that-development-time-back-because-it-had-been-wasted/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-14T13:48:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "I installed wheels on my gaming desk and this tiny upgrade has made a huge difference",
-      "url": "https://www.pcgamer.com/hardware/gaming-desks/i-installed-wheels-on-my-gaming-desk-and-this-tiny-upgrade-has-made-a-huge-difference/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-14T13:36:54Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "This week in PC Games: fight an alien horde in a mech carrying a bullet factory on its back, find your twin in a monochromatic crowd, and travel Japan's low poly lowlands in the cabin of a retro train",
-      "url": "https://www.rockpapershotgun.com/this-week-in-pc-games-fight-an-alien-horde-in-a-mech-carrying-a-bullet-factory-on-its-back-find-your-twin-in-a-monochromatic-crowd-and-travel-japans-low-poly-lowlands-in-the-cabin-of-a-retro-train",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-12-14T13:14:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Are we going to get Nioh 4? \"Nothing has been decided yet\", says Team Ninja, but the studio would \"like to create a Nioh with a fresh perspective\"",
-      "url": "https://www.eurogamer.net/nioh-4-interview-fresh-perspective-team-ninja",
-      "source": "Eurogamer",
-      "published_at": "2026-12-14T13:06:30Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Sapphire seems to be warning PC gamers of another incoming AMD GPU price hike",
-      "url": "https://www.pcgamer.com/hardware/graphics-cards/sapphire-seems-to-be-warning-pc-gamers-of-another-incoming-amd-gpu-price-hike/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-14T12:40:08Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Overly loud abyssal screams and \"an issue when getting hit by Groll poop\" have been fixed in Hollow Knight: Silksong's first post-Sea of Sorrow update",
-      "url": "https://www.rockpapershotgun.com/overly-loud-abyssal-screams-and-an-issue-when-getting-hit-by-groll-poop-have-been-fixed-in-hollow-knight-silksongs-first-post-sea-of-sorrow-update",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-12-14T12:30:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Bungie puts Cryo Archive hostilities on ice this week, as PvE comes to the brutal endgame map amidst community resurgence",
-      "url": "https://www.eurogamer.net/marathon-cryo-archive-pve-expedition",
-      "source": "Eurogamer",
-      "published_at": "2026-12-14T12:11:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "By drawing blood from all its best predecessors, Castlevania: Belmont\u2019s Curse became the PC entry point the series deserved",
-      "url": "https://www.rockpapershotgun.com/by-drawing-blood-from-all-its-best-predecessors-castlevania-belmonts-curse-became-the-pc-entry-point-the-series-deserved",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-12-14T12:01:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Ciri's new actor in The Witcher 4 says Geralt's VA Doug Cockle, was 'really down to earth' and is 'so committed to the games and the fan base'",
-      "url": "https://www.pcgamer.com/games/the-witcher/ciris-new-actor-in-the-witcher-4-says-geralts-va-doug-cockle-was-really-down-to-earth-and-is-so-committed-to-the-games-and-the-fan-base/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-14T11:55:31Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Final Fantasy 7 Revelation demands 250 GB of SSD space as a minimum requirement, causing me to exclaim: 'In this economy?!?'",
-      "url": "https://www.pcgamer.com/hardware/storage/final-fantasy-7-revelation-demands-250-gb-of-ssd-space-as-a-minimum-requirement-causing-me-to-exclaim-in-this-economy/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-14T11:48:25Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Capcom dev reveals early Pragmata player feedback was so brutal it probably caused all those delays, but the end result was clearly worth it",
-      "url": "https://www.eurogamer.net/pragmata-capcom-negative-early-tester-feedback",
-      "source": "Eurogamer",
-      "published_at": "2026-12-14T11:38:50Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Escape from Tarkov servers down 'indefinitely' as unscheduled maintenance lasts over 12 hours",
-      "url": "https://www.pcgamer.com/games/fps/escape-from-tarkov-servers-down-indefinitely-as-unscheduled-maintenance-lasts-over-12-hours/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-14T11:13:39Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "EVE Online data breach exposes account info, devs Fenris Creations urge players to turn on two-factor authentication and watch out for phishing",
-      "url": "https://www.rockpapershotgun.com/eve-online-data-breach-exposes-account-info-devs-fenris-creations-urge-players-to-turn-on-two-factor-authentication-and-watch-out-for-phishing",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-12-14T10:33:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Path of Exile 2 breaks player records as full 1.0 launch arrives, reaching nearly 1 million concurrent players across all platforms",
-      "url": "https://www.eurogamer.net/path-of-exile-poe-2-launch-player-numbers-steam",
-      "source": "Eurogamer",
-      "published_at": "2026-12-14T10:13:20Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Star Wars Knights of the Old Republic Remake has no 'Day One' Game Pass deal signed yet, says Saber CCO, despite what that leaked trailer says",
-      "url": "https://www.eurogamer.net/knights-of-the-old-republic-remake-game-pay-day-one-deal-not-signed-yet",
-      "source": "Eurogamer",
-      "published_at": "2026-12-14T10:11:50Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Halo: Campaign Evolved gets Firefight mode tomorrow, but it feels a bit overshadowed by Halo Studios' grim recent history",
-      "url": "https://www.eurogamer.net/halo-campaign-firefight-update-release-date",
-      "source": "Eurogamer",
-      "published_at": "2026-12-14T09:43:10Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Escape from Tarkov still unplayable as sudden maintenance \"extended indefinitely\"",
-      "url": "https://www.eurogamer.net/escape-from-tarkov-servers-down-indefinitely",
-      "source": "Eurogamer",
-      "published_at": "2026-12-14T09:15:40Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Thief's light-touch steampunk works because it makes industrialization and technology seem threatening: 'It's an invasion from the future'",
-      "url": "https://www.pcgamer.com/games/sim/thiefs-light-touch-steampunk-works-because-it-makes-industrialization-and-technology-seem-threatening-its-an-invasion-from-the-future/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-14T01:00:46Z",
       "games": [],
       "kind": "news",
       "highlight": false

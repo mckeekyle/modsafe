@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T14:27:37Z",
+  "generated_at": "2026-12-15T20:28:58Z",
   "game": {
     "slug": "fallout-4",
     "name": "Fallout 4",
@@ -11,12 +11,10 @@
       "published_at": "2026-08-18T16:12:21Z",
       "published_unix": 1787069541,
       "url": "https://store.steampowered.com/news/app/377160/view/1840944183789236",
-      "steam_build": "24564252",
-      "runtime": "1.11.240",
-      "runtime_note": "1.11.240, per F4SE's official page (the update post doesn't give a version number)."
+      "steam_build": "24564252"
     }
   },
-  "verdict": "Safe",
+  "verdict": "Likely safe",
   "disclaimer": "Statuses are inferred from public release data (Steam news, GitHub, Thunderstore, Mojang/Fabric/Forge/NeoForge/Modrinth APIs). They are not guarantees \u2014 verify on each project's page before updating.",
   "frameworks": [
     {
@@ -28,16 +26,11 @@
       "repo": "ianpatt/f4se",
       "tracked": true,
       "sensitive": true,
-      "status": "Safe",
+      "status": "Likely safe",
       "base_status": "Unknown / check",
-      "reason": "Official page (https://f4se.silverlock.org/) lists build 0.7.9 for runtime 1.11.240, matching the latest tag (Bethesda often ships updates to a beta branch first). (Date is the tagged commit on GitHub; builds are published on the official site.)",
+      "reason": "Latest release predates patch Update 2026-08-18; compatibility is unverified \u2014 check the project page. No open breakage reports 119 days after the patch. (Date is the tagged commit on GitHub; builds are published on the official site.)",
       "breakage_reports": [],
-      "official": {
-        "runtime": "1.11.240",
-        "build": "0.7.9",
-        "supports_current": true,
-        "page": "https://f4se.silverlock.org/"
-      },
+      "official": null,
       "release_tag": "v0.7.9",
       "release_name": "v0.7.9",
       "release_published_at": "2026-08-16T18:48:30Z",
@@ -84,8 +77,6 @@
       "published_unix": 1787069541,
       "url": "https://store.steampowered.com/news/app/377160/view/1840944183789236",
       "steam_build": "24564252",
-      "runtime": "1.11.240",
-      "runtime_note": "1.11.240, per F4SE's official page (the update post doesn't give a version number).",
       "frameworks": [
         {
           "id": "f4se",
@@ -506,6 +497,21 @@
         {
           "short": "F4SE",
           "status": "Safe",
+          "release_tag": "v0.7.9"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-15T20:28:58Z",
+      "patch": "Update 2026-08-18",
+      "patch_key": "update-2026-08-18",
+      "patch_published_at": "2026-08-18T16:12:21Z",
+      "patch_url": "https://store.steampowered.com/news/app/377160/view/1840944183789236",
+      "verdict": "Likely safe",
+      "frameworks": [
+        {
+          "short": "F4SE",
+          "status": "Likely safe",
           "release_tag": "v0.7.9"
         }
       ]
