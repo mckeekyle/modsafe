@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T20:00:21Z",
+  "generated_at": "2026-12-15T02:01:02Z",
   "sources": [
     {
       "name": "PC Gamer",
@@ -21,6 +21,62 @@
     }
   ],
   "items": [
+    {
+      "title": "SteamOS 3.10.2 Preview",
+      "url": "https://store.steampowered.com/news/app/1675200/view/1851729137131239",
+      "source": "Steam \u00b7 Steam Deck",
+      "published_at": "2026-12-14T22:57:57Z",
+      "games": [
+        "steam-deck"
+      ],
+      "kind": "announcement",
+      "highlight": false
+    },
+    {
+      "title": "Crowning the greatest FPS mode of all time through 1v1 combat\u2014THE FINALS!",
+      "url": "https://www.pcgamer.com/games/fps/crowning-the-greatest-fps-mode-of-all-time-through-1v1-combat-the-finals/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-14T21:33:23Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "The Witcher 4's Lady Gaga has already played the series, but we're \"going to have to wait\" to see if she sings in CD Projekt Red's RPG",
+      "url": "https://www.eurogamer.net/witcher-4-lady-gaga-already-played-the-series",
+      "source": "Eurogamer",
+      "published_at": "2026-12-14T20:45:50Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Lady Gaga answers our Witcher 4 questions: 'We really love the players'",
+      "url": "https://www.pcgamer.com/games/the-witcher/lady-gaga-answers-our-witcher-4-questions-we-really-love-the-players/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-14T20:38:16Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "My hour with Wuthering Waves' big 4.0 update",
+      "url": "https://www.pcgamer.com/games/rpg/my-hour-with-wuthering-waves-big-4-0-update/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-14T20:21:23Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Half-Life 2 history book Raising the Bar is returning to print in 2027 with a new forward by Gabe Newell",
+      "url": "https://www.pcgamer.com/games/fps/half-life-2-history-book-raising-the-bar-is-returning-to-print-in-2027-with-a-new-forward-by-gabe-newell/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-14T20:17:01Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
     {
       "title": "Spyro: A Realm Beyond devs didn't use AI, but still got the game ready in two years because they've \"worked together for many, many years\"",
       "url": "https://www.eurogamer.net/spyro-realm-beyond-ai-two-years",
@@ -161,8 +217,8 @@
       "highlight": false
     },
     {
-      "title": "Knights of the Old Republic Remake no longer based on D&D mechanics, but 'it's still party-based, it's still tactical'",
-      "url": "https://www.pcgamer.com/games/rpg/knights-of-the-old-republic-remake-no-longer-based-on-d-and-d-mechanics-but-its-still-party-based-its-still-tactical/",
+      "title": "The KOTOR Remake won't be word-for-word retelling the original: 'It's the same characters, it's the same story, but some things are a little bit different'",
+      "url": "https://www.pcgamer.com/games/rpg/the-kotor-remake-wont-be-word-for-word-retelling-the-original-its-the-same-characters-its-the-same-story-but-some-things-are-a-little-bit-different/",
       "source": "PC Gamer",
       "published_at": "2026-12-14T14:00:00Z",
       "games": [],
@@ -170,8 +226,8 @@
       "highlight": false
     },
     {
-      "title": "The KOTOR Remake won't be word-for-word retelling the original: 'It's the same characters, it's the same story, but some things are a little bit different'",
-      "url": "https://www.pcgamer.com/games/rpg/the-kotor-remake-wont-be-word-for-word-retelling-the-original-its-the-same-characters-its-the-same-story-but-some-things-are-a-little-bit-different/",
+      "title": "Knights of the Old Republic Remake no longer based on D&D mechanics, but 'it's still party-based, it's still tactical'",
+      "url": "https://www.pcgamer.com/games/rpg/knights-of-the-old-republic-remake-no-longer-based-on-d-and-d-mechanics-but-its-still-party-based-its-still-tactical/",
       "source": "PC Gamer",
       "published_at": "2026-12-14T14:00:00Z",
       "games": [],
@@ -507,62 +563,6 @@
       "url": "https://www.pcgamer.com/gaming-industry/sega-wants-you-to-vote-on-which-games-will-be-brought-back-into-the-spotlight-in-the-sega-universe/",
       "source": "PC Gamer",
       "published_at": "2026-12-13T04:00:56Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "The Witcher 4's narrative director says, 'The books are our Bible'",
-      "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-narrative-director-says-the-books-are-our-bible/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-13T01:41:30Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "The Witcher 4 is taking cues from Cyberpunk 2077's character building and interactive cutscenes: 'Players can play Ciri in some quite different ways'",
-      "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4-is-taking-cues-from-cyberpunk-2077s-character-building-and-interactive-cutscenes-players-can-play-ciri-in-some-quite-different-ways/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-12T23:15:23Z",
-      "games": [
-        "cyberpunk-2077"
-      ],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Probably Stolen gets its first big update, letting you live your junk life dreams, recycle, and get the need for a random midnight snack",
-      "url": "https://www.rockpapershotgun.com/probably-stolen-gets-its-first-big-update-letting-you-live-your-junk-life-dreams-recycle-and-get-the-need-for-a-random-midnight-snack",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-12-12T22:53:50Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Final Fantasy Tactics writer's next game Lost Order is rife with themes of class struggle because so many people \"are kind of facing these problems right now\"",
-      "url": "https://www.rockpapershotgun.com/final-fantasy-tactics-writers-next-game-lost-order-is-rife-with-themes-of-class-struggle-because-so-many-people-are-kind-of-facing-these-problems-right-now",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-12-12T21:50:40Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Before Queen's Domain, its devs released a free, cursed, scatological Legend of Zelda parody\u2060\u2014and there's weirdly a lot here for QD fans",
-      "url": "https://www.pcgamer.com/games/rpg/before-queens-domain-its-devs-released-a-free-cursed-scatological-legend-of-zelda-parody-and-theres-weirdly-a-lot-here-for-qd-fans/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-12T21:02:18Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "CD Projekt says everything you experience in its games will continue to be 'created by people,' though it is working on AI tools for development",
-      "url": "https://www.pcgamer.com/games/the-witcher/cd-projekt-says-everything-you-experience-in-its-games-will-continue-to-be-created-by-people-though-it-is-working-on-ai-tools-for-development/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-12T20:41:42Z",
       "games": [],
       "kind": "news",
       "highlight": false
