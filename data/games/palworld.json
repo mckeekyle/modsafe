@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T02:00:27Z",
+  "generated_at": "2026-12-15T03:28:55Z",
   "game": {
     "slug": "palworld",
     "name": "Palworld",
@@ -11,10 +11,17 @@
       "published_at": "2026-09-15T03:03:47Z",
       "published_unix": 1789441427,
       "url": "https://store.steampowered.com/news/app/1623730/view/1843481262703464",
-      "steam_build": "25246127"
+      "steam_build": "27199634",
+      "unannounced_update": {
+        "version": null,
+        "label": "Unannounced update 2026-12-15",
+        "published_at": "2026-12-15T03:00:07Z",
+        "buildid": "27199634",
+        "source": "Steam public branch (api.steamcmd.net / PICS)"
+      }
     }
   },
-  "verdict": "Likely safe",
+  "verdict": "Just patched, wait",
   "disclaimer": "Statuses are inferred from public release data (Steam news, GitHub, Thunderstore, Mojang/Fabric/Forge/NeoForge/Modrinth APIs). They are not guarantees \u2014 verify on each project's page before updating.",
   "frameworks": [
     {
@@ -26,9 +33,9 @@
       "repo": "Okaetsu/RE-UE4SS",
       "tracked": true,
       "sensitive": true,
-      "status": "Likely safe",
+      "status": "Just patched, wait",
       "base_status": "Likely OK",
-      "reason": "Latest release is newer than patch v1.0.5, but notes do not explicitly mention that version.",
+      "reason": "Latest release is newer than patch v1.0.5, but notes do not explicitly mention that version. Steam's public build changed on 2026-12-15 (build 27199634) with no announcement, and this tool hasn't released since; wait for confirmation.",
       "breakage_reports": [],
       "official": null,
       "release_tag": "palworld-4.0.0",
@@ -48,9 +55,9 @@
       "repo": "Okaetsu/PalSchema",
       "tracked": true,
       "sensitive": true,
-      "status": "Likely safe",
+      "status": "Just patched, wait",
       "base_status": "Likely OK",
-      "reason": "Latest release is newer than patch v1.0.5, but notes do not explicitly mention that version.",
+      "reason": "Latest release is newer than patch v1.0.5, but notes do not explicitly mention that version. Steam's public build changed on 2026-12-15 (build 27199634) with no announcement, and this tool hasn't released since; wait for confirmation.",
       "breakage_reports": [],
       "official": null,
       "release_tag": "0.6.72",
@@ -70,7 +77,14 @@
       "published_at": "2026-09-15T03:03:47Z",
       "published_unix": 1789441427,
       "url": "https://store.steampowered.com/news/app/1623730/view/1843481262703464",
-      "steam_build": "25246127",
+      "steam_build": "27199634",
+      "unannounced_update": {
+        "version": null,
+        "label": "Unannounced update 2026-12-15",
+        "published_at": "2026-12-15T03:00:07Z",
+        "buildid": "27199634",
+        "source": "Steam public branch (api.steamcmd.net / PICS)"
+      },
       "frameworks": [
         {
           "id": "ue4ss",
@@ -523,6 +537,12 @@
   ],
   "news": [
     {
+      "title": "Palworld: Side by Side Is Out Now",
+      "url": "https://store.steampowered.com/news/app/1623730/view/1851729137131696",
+      "published_at": "2026-12-15T03:04:24Z",
+      "is_patch": false
+    },
+    {
       "title": "Play Palworld for Free This Weekend on Steam!",
       "url": "https://store.steampowered.com/news/app/1623730/view/1851729137115638",
       "published_at": "2026-12-10T18:01:17Z",
@@ -575,12 +595,6 @@
       "url": "https://store.steampowered.com/news/app/1623730/view/1842846814452062",
       "published_at": "2026-09-07T03:04:45Z",
       "is_patch": true
-    },
-    {
-      "title": "Palworld Global Popularity Poll 2026 is LIVE!",
-      "url": "https://store.steampowered.com/news/app/1623730/view/1842212951313335",
-      "published_at": "2026-09-01T13:00:38Z",
-      "is_patch": false
     }
   ],
   "channels": [],
@@ -605,6 +619,26 @@
           "short": "PalSchema",
           "status": "Likely safe",
           "release_tag": "0.6.71"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-15T03:28:55Z",
+      "patch": "v1.0.5",
+      "patch_key": "1.0.5",
+      "patch_published_at": "2026-09-15T03:03:47Z",
+      "patch_url": "https://store.steampowered.com/news/app/1623730/view/1843481262703464",
+      "verdict": "Just patched, wait",
+      "frameworks": [
+        {
+          "short": "UE4SS",
+          "status": "Just patched, wait",
+          "release_tag": "palworld-4.0.0"
+        },
+        {
+          "short": "PalSchema",
+          "status": "Just patched, wait",
+          "release_tag": "0.6.72"
         }
       ]
     }
