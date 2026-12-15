@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T08:00:17Z",
+  "generated_at": "2026-12-15T09:50:04Z",
   "sources": [
     {
       "name": "PC Gamer",
@@ -21,6 +21,15 @@
     }
   ],
   "items": [
+    {
+      "title": "Geralt may be back in The Witcher 4, but that doesn't mean you're going to be able to play as him",
+      "url": "https://www.eurogamer.net/geralt-of-rivia-the-witcher-4-not-playable",
+      "source": "Eurogamer",
+      "published_at": "2026-12-15T09:28:20Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
     {
       "title": "SteamOS 3.9.9 Beta",
       "url": "https://store.steampowered.com/news/app/1675200/view/1851729137131913",
@@ -558,15 +567,6 @@
       "url": "https://www.rockpapershotgun.com/there-may-be-eldritch-tentacles-hunting-my-train-but-i-dont-want-to-stop-talking-to-dreadline-expresss-characters-with-playing-cards",
       "source": "Rock Paper Shotgun",
       "published_at": "2026-12-13T12:00:10Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "The Witcher 4 racks up 1 million wishlists in less than a day after Lady Gaga reveal",
-      "url": "https://www.eurogamer.net/witcher-4-1-million-wishlists-lady-gaga",
-      "source": "Eurogamer",
-      "published_at": "2026-12-13T11:29:50Z",
       "games": [],
       "kind": "news",
       "highlight": false
