@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T10:57:53Z",
+  "generated_at": "2026-12-15T11:27:40Z",
   "game": {
     "slug": "cyberpunk-2077",
     "name": "Cyberpunk 2077",
@@ -14,7 +14,7 @@
       "steam_build": "27201887"
     }
   },
-  "verdict": "Just patched, wait",
+  "verdict": "Likely safe",
   "disclaimer": "Statuses are inferred from public release data (Steam news, GitHub, Thunderstore, Mojang/Fabric/Forge/NeoForge/Modrinth APIs). They are not guarantees \u2014 verify on each project's page before updating.",
   "frameworks": [
     {
@@ -75,9 +75,9 @@
       "repo": "jac3km4/redscript",
       "tracked": true,
       "sensitive": true,
-      "status": "Just patched, wait",
+      "status": "Likely safe",
       "base_status": "Unknown / check",
-      "reason": "Latest release predates patch Patch 2.51; compatibility is unverified \u2014 check the project page.",
+      "reason": "Latest release predates patch Patch 2.51; compatibility is unverified \u2014 check the project page. No open breakage reports 7 days after the patch.",
       "breakage_reports": [],
       "official": null,
       "release_tag": "v1.0.5",
@@ -1756,6 +1756,46 @@
           "short": "Codeware",
           "status": "Safe",
           "release_tag": "v1.22.0"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-15T11:27:40Z",
+      "patch": "Patch 2.51",
+      "patch_key": "2.51",
+      "patch_published_at": "2026-12-08T11:11:12Z",
+      "patch_url": "https://store.steampowered.com/news/app/1091500/view/1851095567590846",
+      "verdict": "Likely safe",
+      "frameworks": [
+        {
+          "short": "CET",
+          "status": "Safe",
+          "release_tag": "v1.39.2"
+        },
+        {
+          "short": "RED4ext",
+          "status": "Safe",
+          "release_tag": "v1.32.0"
+        },
+        {
+          "short": "redscript",
+          "status": "Likely safe",
+          "release_tag": "v1.0.5"
+        },
+        {
+          "short": "ArchiveXL",
+          "status": "Safe",
+          "release_tag": "v1.29.1"
+        },
+        {
+          "short": "TweakXL",
+          "status": "Safe",
+          "release_tag": "v1.13.1"
+        },
+        {
+          "short": "Codeware",
+          "status": "Safe",
+          "release_tag": "v1.22.1"
         }
       ]
     }
