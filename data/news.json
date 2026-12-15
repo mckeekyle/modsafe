@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T02:01:02Z",
+  "generated_at": "2026-12-15T08:00:17Z",
   "sources": [
     {
       "name": "PC Gamer",
@@ -21,6 +21,28 @@
     }
   ],
   "items": [
+    {
+      "title": "SteamOS 3.9.9 Beta",
+      "url": "https://store.steampowered.com/news/app/1675200/view/1851729137131913",
+      "source": "Steam \u00b7 Steam Deck",
+      "published_at": "2026-12-15T05:14:42Z",
+      "games": [
+        "steam-deck"
+      ],
+      "kind": "announcement",
+      "highlight": false
+    },
+    {
+      "title": "Palworld: Side by Side Is Out Now",
+      "url": "https://store.steampowered.com/news/app/1623730/view/1851729137131696",
+      "source": "Steam \u00b7 Palworld",
+      "published_at": "2026-12-15T03:04:24Z",
+      "games": [
+        "palworld"
+      ],
+      "kind": "announcement",
+      "highlight": false
+    },
     {
       "title": "SteamOS 3.10.2 Preview",
       "url": "https://store.steampowered.com/news/app/1675200/view/1851729137131239",
@@ -217,8 +239,8 @@
       "highlight": false
     },
     {
-      "title": "The KOTOR Remake won't be word-for-word retelling the original: 'It's the same characters, it's the same story, but some things are a little bit different'",
-      "url": "https://www.pcgamer.com/games/rpg/the-kotor-remake-wont-be-word-for-word-retelling-the-original-its-the-same-characters-its-the-same-story-but-some-things-are-a-little-bit-different/",
+      "title": "Knights of the Old Republic Remake no longer based on D&D mechanics, but 'it's still party-based, it's still tactical'",
+      "url": "https://www.pcgamer.com/games/rpg/knights-of-the-old-republic-remake-no-longer-based-on-d-and-d-mechanics-but-its-still-party-based-its-still-tactical/",
       "source": "PC Gamer",
       "published_at": "2026-12-14T14:00:00Z",
       "games": [],
@@ -226,8 +248,8 @@
       "highlight": false
     },
     {
-      "title": "Knights of the Old Republic Remake no longer based on D&D mechanics, but 'it's still party-based, it's still tactical'",
-      "url": "https://www.pcgamer.com/games/rpg/knights-of-the-old-republic-remake-no-longer-based-on-d-and-d-mechanics-but-its-still-party-based-its-still-tactical/",
+      "title": "The KOTOR Remake won't be word-for-word retelling the original: 'It's the same characters, it's the same story, but some things are a little bit different'",
+      "url": "https://www.pcgamer.com/games/rpg/the-kotor-remake-wont-be-word-for-word-retelling-the-original-its-the-same-characters-its-the-same-story-but-some-things-are-a-little-bit-different/",
       "source": "PC Gamer",
       "published_at": "2026-12-14T14:00:00Z",
       "games": [],
@@ -545,24 +567,6 @@
       "url": "https://www.eurogamer.net/witcher-4-1-million-wishlists-lady-gaga",
       "source": "Eurogamer",
       "published_at": "2026-12-13T11:29:50Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "The Sunday Papers",
-      "url": "https://www.rockpapershotgun.com/the-sunday-papers-840",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-12-13T10:00:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Sega wants you to vote on which games will be brought 'back into the spotlight' in the 'Sega Universe'",
-      "url": "https://www.pcgamer.com/gaming-industry/sega-wants-you-to-vote-on-which-games-will-be-brought-back-into-the-spotlight-in-the-sega-universe/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-13T04:00:56Z",
       "games": [],
       "kind": "news",
       "highlight": false

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T03:28:32Z",
+  "generated_at": "2026-12-15T07:58:57Z",
   "game": {
     "slug": "steam-deck",
     "name": "Steam Deck (SteamOS)",
@@ -931,6 +931,12 @@
   ],
   "news": [
     {
+      "title": "SteamOS 3.9.9 Beta",
+      "url": "https://store.steampowered.com/news/app/1675200/view/1851729137131913",
+      "published_at": "2026-12-15T05:14:42Z",
+      "is_patch": false
+    },
+    {
       "title": "SteamOS 3.10.2 Preview",
       "url": "https://store.steampowered.com/news/app/1675200/view/1851729137131239",
       "published_at": "2026-12-14T22:57:57Z",
@@ -983,20 +989,14 @@
       "url": "https://store.steampowered.com/news/app/1675200/view/1847286114038094",
       "published_at": "2026-10-23T22:04:14Z",
       "is_patch": false
-    },
-    {
-      "title": "SteamOS 3.9.4 Beta",
-      "url": "https://store.steampowered.com/news/app/1675200/view/1847286114031077",
-      "published_at": "2026-10-22T03:41:55Z",
-      "is_patch": false
     }
   ],
   "channels": [
     {
       "name": "Beta",
-      "title": "SteamOS 3.9.8 Beta",
-      "url": "https://store.steampowered.com/news/app/1675200/view/1851729137108741",
-      "published_at": "2026-12-09T02:14:11Z"
+      "title": "SteamOS 3.9.9 Beta",
+      "url": "https://store.steampowered.com/news/app/1675200/view/1851729137131913",
+      "published_at": "2026-12-15T05:14:42Z"
     },
     {
       "name": "Preview",
