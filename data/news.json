@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T20:32:47Z",
+  "generated_at": "2026-12-16T23:54:21Z",
   "sources": [
     {
       "name": "PC Gamer",
@@ -21,6 +21,33 @@
     }
   ],
   "items": [
+    {
+      "title": "WoW: Forever sleuth discovers 'Dwarf lips' hidden in elf hair texture, horrifying everyone",
+      "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-sleuth-discovers-dwarf-lips-hidden-in-elf-hair-texture-horrifying-everyone/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-16T22:36:48Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Activision's new Halo studio brings back an old Halo veteran to help 'shape the next Halo game'",
+      "url": "https://www.pcgamer.com/games/halo/activisions-new-halo-studio-brings-back-an-old-halo-veteran-to-help-shape-the-next-halo-game/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-16T22:24:36Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "After 92 hours of grinding, Path of Exile 2 player sacrifices level 100 character to become the first martyr of its 1.0 release",
+      "url": "https://www.pcgamer.com/games/rpg/after-92-hours-of-grinding-path-of-exile-2-player-sacrifices-level-100-character-to-become-the-first-martyr-of-its-1-0-release/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-16T21:05:07Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
     {
       "title": "Marathon is getting a free 'Starter Edition' in early 2027",
       "url": "https://www.pcgamer.com/games/fps/marathon-is-getting-a-free-starter-edition-in-early-2027/",
@@ -542,39 +569,6 @@
       "published_at": "2026-12-15T17:38:10Z",
       "games": [],
       "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Total War: Warhammer's new siege rework includes gates that fight back, rats climbing walls, and ghost units ignoring them entirely",
-      "url": "https://www.pcgamer.com/games/strategy/total-war-warhammers-new-siege-rework-includes-gates-that-fight-back-rats-climbing-walls-and-ghost-units-ignoring-them-entirely/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-15T17:37:24Z",
-      "games": [
-        "total-war-warhammer-3"
-      ],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Vampire Survivors is getting its Final Update in February, 2027, a cheekily named Terraria collab DLC that I'm angry at for lying to me",
-      "url": "https://www.rockpapershotgun.com/vampire-survivors-is-getting-its-final-update-in-february-2027-a-cheekily-named-terraria-collab-dlc-that-im-angry-at-for-lying-to-me",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-12-15T17:30:00Z",
-      "games": [
-        "terraria"
-      ],
-      "kind": "news",
-      "highlight": true
-    },
-    {
-      "title": "FICSMAS Hotfix v1.2.5.3",
-      "url": "https://store.steampowered.com/news/app/526870/view/1851729137134510",
-      "source": "Steam \u00b7 Satisfactory",
-      "published_at": "2026-12-15T17:24:54Z",
-      "games": [
-        "satisfactory"
-      ],
-      "kind": "announcement",
       "highlight": false
     }
   ]
