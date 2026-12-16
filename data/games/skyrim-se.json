@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T14:27:38Z",
+  "generated_at": "2026-12-16T16:53:26Z",
   "game": {
     "slug": "skyrim-se",
     "name": "Skyrim Special Edition",
@@ -32,16 +32,11 @@
       "repo": "ianpatt/skse64",
       "tracked": true,
       "sensitive": true,
-      "status": "Safe",
+      "status": "Likely safe",
       "base_status": "Likely OK",
-      "reason": "Official page (https://skse.silverlock.org/) lists build 2.3.1 for runtime 1.7.104, matching the latest tag (Bethesda often ships updates to a beta branch first). (Date is the tagged commit on GitHub; builds are published on the official site.)",
+      "reason": "Latest release is newer than patch 1.7.104, but notes do not explicitly mention that version. (Date is the tagged commit on GitHub; builds are published on the official site.)",
       "breakage_reports": [],
-      "official": {
-        "runtime": "1.7.104",
-        "build": "2.3.1",
-        "supports_current": true,
-        "page": "https://skse.silverlock.org/"
-      },
+      "official": null,
       "release_tag": "v2.3.1",
       "release_name": "v2.3.1",
       "release_published_at": "2026-08-27T15:43:38Z",
@@ -1298,6 +1293,36 @@
         {
           "short": "SKSE64",
           "status": "Safe",
+          "release_tag": "v2.3.1"
+        },
+        {
+          "short": "Engine Fixes",
+          "status": "Not ported yet",
+          "release_tag": "7.0.21-beta5"
+        },
+        {
+          "short": "PapyrusExt",
+          "status": "Likely safe",
+          "release_tag": "v6.5.2"
+        },
+        {
+          "short": "CrashLogger",
+          "status": "Likely safe",
+          "release_tag": "v1.29.3"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-16T16:53:26Z",
+      "patch": "1.7.104",
+      "patch_key": "1.7.104",
+      "patch_published_at": "2026-08-27T14:00:00Z",
+      "patch_url": "https://store.steampowered.com/news/app/489830/view/1841579228665884",
+      "verdict": "Not ported yet",
+      "frameworks": [
+        {
+          "short": "SKSE64",
+          "status": "Likely safe",
           "release_tag": "v2.3.1"
         },
         {

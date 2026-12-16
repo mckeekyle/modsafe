@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T14:30:14Z",
+  "generated_at": "2026-12-16T16:57:56Z",
   "sources": [
     {
       "name": "PC Gamer",
@@ -21,6 +21,118 @@
     }
   ],
   "items": [
+    {
+      "title": "11 years later, Star Citizen spin-off Squadron 42 gets a release date, but it's struggling to hide its age",
+      "url": "https://www.eurogamer.net/star-citizen-squadron-42-release-date-hollywood-actors",
+      "source": "Eurogamer",
+      "published_at": "2026-12-16T16:56:40Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Following its purchase, the Saudi Public Investment Fund is consolidating EA into their Savvy Games Group to form the merged Savvy Entertainment",
+      "url": "https://www.rockpapershotgun.com/following-its-purchase-the-saudi-public-investment-fund-is-consolidating-ea-into-their-savvy-games-group-to-form-the-merged-savvy-entertainment",
+      "source": "Rock Paper Shotgun",
+      "published_at": "2026-12-16T16:45:20Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "During the Avengers: Doomsday press tour Anthony Mackie revealed that he had GTA 6 'months before it came out'",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/during-the-avengers-doomsday-press-tour-anthony-mackie-revealed-that-he-had-gta-6-months-before-it-came-out/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-16T16:30:39Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Tinto Talks 136 - Building Orders",
+      "url": "https://store.steampowered.com/news/app/3450310/view/1852363463725301",
+      "source": "Steam \u00b7 EU5",
+      "published_at": "2026-12-16T16:24:05Z",
+      "games": [
+        "europa-universalis-v"
+      ],
+      "kind": "announcement",
+      "highlight": false
+    },
+    {
+      "title": "Nvidia's superb Android TV box, Nvidia Shield, could make a comeback if recently discovered codenames mean anything",
+      "url": "https://www.pcgamer.com/hardware/streaming/nvidias-superb-android-tv-box-nvidia-shield-could-make-a-comeback-if-recently-discovered-codenames-mean-anything/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-16T16:11:55Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Squadron 42, Star Citizen's singleplayer campaign, is finally set to launch in June 2027\u201415 years after it was announced",
+      "url": "https://www.pcgamer.com/games/sim/squadron-42-star-citizens-singleplayer-campaign-is-finally-set-to-launch-in-june-2027-15-years-after-it-was-announced/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-16T16:06:15Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Why The Witcher 4 is doubling down on schools even though author Andrzej Sapkowski calls them 'unworthy of development and narratively incorrect'",
+      "url": "https://www.pcgamer.com/games/the-witcher/why-the-witcher-4-is-doubling-down-on-schools-even-though-author-andrzej-sapkowski-calls-them-unworthy-of-development-and-narratively-incorrect/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-16T16:05:42Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Demi and the Fractured Dream's tightly woven mix of Zelda and Jak and Daxter makes its February release date all the more tantalising",
+      "url": "https://www.rockpapershotgun.com/demi-and-the-fractured-dreams-tightly-woven-mix-of-zelda-and-jak-and-daxter-makes-its-february-release-date-all-the-more-tantalising",
+      "source": "Rock Paper Shotgun",
+      "published_at": "2026-12-16T16:04:10Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Matthew Mercer says his first role in Warframe was the result of a long 'social dance' between himself and creative director Rebecca Ford",
+      "url": "https://www.pcgamer.com/games/mmo/matthew-mercer-says-his-first-role-in-warframe-was-the-result-of-a-long-social-dance-between-himself-and-creative-director-rebecca-ford/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-16T15:33:18Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "EA is merging with Saudi Arabia's Savvy Games Group to create Savvy Entertainment",
+      "url": "https://www.pcgamer.com/gaming-industry/ea-is-merging-with-saudi-arabias-savvy-games-group-to-create-savvy-entertainment/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-16T15:30:34Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Saudi Arabia's Public Investment Fund confirms EA merger with Savvy Games Group",
+      "url": "https://www.eurogamer.net/saudi-arabia-public-investment-fund-savvy-games-group-ea-merger",
+      "source": "Eurogamer",
+      "published_at": "2026-12-16T15:01:40Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Total War Show & Tell \u2013 End of Year 2026 - Recap",
+      "url": "https://store.steampowered.com/news/app/1142710/view/1852363463724964",
+      "source": "Steam \u00b7 WARHAMMER III",
+      "published_at": "2026-12-16T15:00:32Z",
+      "games": [
+        "total-war-warhammer-3"
+      ],
+      "kind": "announcement",
+      "highlight": false
+    },
     {
       "title": "Path of Exile 2 dev details post launch fixes as players complain that its endgame is too hard: 'There were quite a few things in the endgame that didn't get enough balance attention before launch'",
       "url": "https://www.pcgamer.com/games/rpg/path-of-exile-2-dev-details-post-launch-fixes-as-players-complain-that-its-endgame-is-too-hard-there-were-quite-a-few-things-in-the-endgame-that-didnt-get-enough-balance-attention-before-launch/",
@@ -461,116 +573,6 @@
       "url": "https://www.pcgamer.com/hardware/handheld-gaming-pcs/report-says-lenovos-legion-go-gen-2-will-be-getting-intels-top-of-the-line-mobile-chip-but-theres-a-pricing-shaped-elephant-in-the-room/",
       "source": "PC Gamer",
       "published_at": "2026-12-15T12:37:35Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "\"We're making a game that people remember\": Saber directors say Knights of the Old Republic Remake will be faithful, but not just a retread of the original RPG",
-      "url": "https://www.rockpapershotgun.com/were-making-a-game-that-people-remember-saber-directors-say-knights-of-the-old-republic-remake-will-be-faithful-but-not-just-a-retread-of-the-original-rpg",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-12-15T12:36:20Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Roman Sands RE:Build is the only game I played in 2026 that felt like it genuinely wanted out",
-      "url": "https://www.rockpapershotgun.com/roman-sands-rebuild-is-the-only-game-i-played-in-2026-that-felt-like-it-genuinely-wanted-out",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-12-15T12:00:10Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Epic Games CCO claims Grand Theft Auto 6 features are not \"out of reach of AI\" as the Fortnite community rebels against genAI",
-      "url": "https://www.eurogamer.net/epic-games-cco-grand-theft-auto-6-feature-not-out-of-reach-ai",
-      "source": "Eurogamer",
-      "published_at": "2026-12-15T11:28:50Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "After a chain of bug-ridden patches, WoW'll be slowing down its breakneck pace: 'quantity and frequency of updates don't mean much if quality suffers'",
-      "url": "https://www.pcgamer.com/games/world-of-warcraft/after-a-chain-of-bug-ridden-patches-wowll-be-slowing-down-its-breakneck-pace-quantity-and-frequency-of-updates-dont-mean-much-if-quality-suffers/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-15T11:21:21Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Star Wars: Knights of The Old Republic Remake does not use AI, \"only humans,\" says developer",
-      "url": "https://www.eurogamer.net/star-wars-knights-of-the-old-republic-remake-no-ai",
-      "source": "Eurogamer",
-      "published_at": "2026-12-15T11:20:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Task Manager might have been telling you the wrong CPU speeds since last month, according to MS",
-      "url": "https://www.pcgamer.com/hardware/task-manager-might-have-been-telling-you-the-wrong-cpu-speeds-since-last-month-according-to-ms/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-15T11:17:08Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Nvidia confirms how to pronounce \u2018en-vid-ee-uh\u2019 after politicians kept getting it wrong at Jensen Huang\u2019s congress hearing",
-      "url": "https://www.pcgamer.com/hardware/graphics-cards/nvidia-confirms-how-to-pronounce-en-vid-ee-uh-after-politicians-kept-getting-it-wrong-at-jensen-huangs-congress-hearing/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-15T11:11:52Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Palworld 1.1 brings better base management and lets you recruit every Tower Boss as a companion: 'We've focused on adding things you've been asking us for'",
-      "url": "https://www.pcgamer.com/games/survival-crafting/palworld-1-1-brings-better-base-management-and-lets-you-recruit-every-tower-boss-as-a-companion-weve-focused-on-adding-things-youve-been-asking-us-for/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-15T11:10:41Z",
-      "games": [
-        "palworld"
-      ],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Final Fantasy 7 Revelation specs reveal the game needs \"250GB or more\" SSD space, 40GB more than even GTA 6",
-      "url": "https://www.eurogamer.net/final-fantasy-7-revelation-specs-250gb-or-more-ssd-gta-6",
-      "source": "Eurogamer",
-      "published_at": "2026-12-15T11:07:40Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "OpenAI claims its new ChatGPT feature is better at using your computer than you",
-      "url": "https://www.pcgamer.com/software/ai/openai-claims-its-new-chatgpt-feature-is-better-at-using-your-computer-than-you/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-15T11:02:22Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Armored Core Prisoner's Vigil might not be a numbered sequel, but FromSoft want you to know it's a true followup to AC6 with more to it than just its new co-op crossplay",
-      "url": "https://www.rockpapershotgun.com/armored-core-prisoners-vigil-might-not-be-a-numbered-sequel-but-fromsoft-want-you-to-know-its-a-true-followup-to-ac6-with-more-to-it-than-just-its-new-co-op-crossplay",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-12-15T10:45:10Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Geralt may be back in The Witcher 4, but that doesn't mean you're going to be able to play as him",
-      "url": "https://www.eurogamer.net/geralt-of-rivia-the-witcher-4-not-playable",
-      "source": "Eurogamer",
-      "published_at": "2026-12-15T09:28:20Z",
       "games": [],
       "kind": "news",
       "highlight": false

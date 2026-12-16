@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T14:28:33Z",
+  "generated_at": "2026-12-16T16:55:28Z",
   "game": {
     "slug": "valheim",
     "name": "Valheim",
@@ -28,7 +28,7 @@
       "sensitive": true,
       "status": "Likely safe",
       "base_status": "Unknown / check",
-      "reason": "Latest release predates patch 1.0.32; compatibility is unverified \u2014 check the project page. Patch is 15 days old; no breakage signal available.",
+      "reason": "Latest release predates patch 1.0.32; compatibility is unverified \u2014 check the project page. Patch is 16 days old; no breakage signal available.",
       "breakage_reports": [],
       "official": null,
       "release_tag": "5.4.2360",
@@ -50,7 +50,7 @@
       "sensitive": true,
       "status": "Likely safe",
       "base_status": "Unknown / check",
-      "reason": "Latest release predates patch 1.0.32; compatibility is unverified \u2014 check the project page. No open breakage reports 15 days after the patch.",
+      "reason": "Latest release predates patch 1.0.32; compatibility is unverified \u2014 check the project page. No open breakage reports 16 days after the patch.",
       "breakage_reports": [],
       "official": null,
       "release_tag": "v2.30.3",
