@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T08:28:17Z",
+  "generated_at": "2026-12-16T14:28:17Z",
   "game": {
     "slug": "repo",
     "name": "R.E.P.O.",
@@ -72,7 +72,7 @@
       "sensitive": true,
       "status": "Likely safe",
       "base_status": "Unknown / check",
-      "reason": "Latest release predates patch v0.5.4; compatibility is unverified \u2014 check the project page. No open breakage reports 20 days after the patch.",
+      "reason": "Latest release predates patch v0.5.4; compatibility is unverified \u2014 check the project page. No open breakage reports 21 days after the patch.",
       "breakage_reports": [],
       "official": null,
       "release_tag": "1.4.6",
@@ -94,7 +94,7 @@
       "sensitive": true,
       "status": "Likely safe",
       "base_status": "Unknown / check",
-      "reason": "Latest release predates patch v0.5.4; compatibility is unverified \u2014 check the project page. No open breakage reports 20 days after the patch.",
+      "reason": "Latest release predates patch v0.5.4; compatibility is unverified \u2014 check the project page. No open breakage reports 21 days after the patch.",
       "breakage_reports": [],
       "official": null,
       "release_tag": "1.7.3",
@@ -903,6 +903,12 @@
   ],
   "news": [
     {
+      "title": "FINAL DEVLOG OF THE YEAR!",
+      "url": "https://store.steampowered.com/news/app/3241660/view/1852363463724606",
+      "published_at": "2026-12-16T13:22:21Z",
+      "is_patch": false
+    },
+    {
       "title": "DEVLOG TIME!",
       "url": "https://store.steampowered.com/news/app/3241660/view/1850460852989500",
       "published_at": "2026-11-27T12:50:18Z",
@@ -954,12 +960,6 @@
       "title": "R.E.P.O. v0.4.3",
       "url": "https://store.steampowered.com/news/app/3241660/view/1832700592792065",
       "published_at": "2026-05-15T13:50:06Z",
-      "is_patch": true
-    },
-    {
-      "title": "R.E.P.O. v0.4.2",
-      "url": "https://store.steampowered.com/news/app/3241660/view/1832065502823937",
-      "published_at": "2026-05-12T13:59:55Z",
       "is_patch": true
     }
   ],

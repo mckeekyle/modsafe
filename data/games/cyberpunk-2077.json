@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T08:27:20Z",
+  "generated_at": "2026-12-16T14:27:21Z",
   "game": {
     "slug": "cyberpunk-2077",
     "name": "Cyberpunk 2077",
@@ -77,7 +77,7 @@
       "sensitive": true,
       "status": "Likely safe",
       "base_status": "Unknown / check",
-      "reason": "Latest release predates patch Patch 2.51; compatibility is unverified \u2014 check the project page. No open breakage reports 7 days after the patch.",
+      "reason": "Latest release predates patch Patch 2.51; compatibility is unverified \u2014 check the project page. No open breakage reports 8 days after the patch.",
       "breakage_reports": [],
       "official": null,
       "release_tag": "v1.0.5",
