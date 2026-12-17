@@ -16,8 +16,8 @@ STEAM_GUIDE_PATH = "/guides/stop-steam-auto-updates/"
 STEAM_GUIDE_OG = "guide-stop-steam-auto-updates.png"
 GUIDES_OG = "guides.png"
 STEAM_GUIDE_TITLE = "How to stop Steam auto-updating a game (and protect your mods)"
-STEAM_GUIDE_DESC = ("Steam has no 'never update' button. Here's what actually works in 2026: Wait until I launch the game, "
-                    "launching through your mod loader, Offline Mode, Steam Deck, beta branches, download_depot rollbacks and backups.")
+STEAM_GUIDE_DESC = ("Steam has no 'never update' button. What works in 2026: \"Wait until I launch the game\", Offline Mode, "
+                    "beta branches, download_depot rollbacks and backups.")
 
 
 def esc(s: object) -> str:

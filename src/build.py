@@ -47,6 +47,8 @@ STATIC = ROOT / "static"
 CF_ANALYTICS_TOKEN = os.environ.get("CF_ANALYTICS_TOKEN", "").strip()
 SITE_URL = os.environ.get("SITE_URL", "https://modsafe.app").rstrip("/")
 SITE_NAME = "ModSafe — Mod Compatibility After Game Patches"
+HOME_DESC = (f"Is it safe to update your game? ModSafe checks script extenders, loaders and key mods after every patch "
+             f"for {distinct_games(GAMES)} modded PC games and Steam Deck.")
 SITE_DESC = (
     "Is it safe to update? Live status of core mod frameworks and loaders (script extenders, BepInEx, SMAPI, "
     "tModLoader, Fabric/Forge and more) after each official patch, for " + str(distinct_games(GAMES)) + " heavily modded PC games plus Steam Deck."
@@ -1096,10 +1098,18 @@ def build_game_page(game: dict, data: dict) -> str:
 """
     pshort, pfull = patch_names(data, game)
     return page_shell(
-        seo_text(game, "status_title", f"Is it safe to update {game['name']}? Mod status for {p['label']} — ModSafe", patch=pshort),
-        (_clip if game.get("seo") else str)(seo_text(
+        seo_text(game, "status_title", fit_title(
+            f"Is it safe to update {game['name']}? Mod status for {p['label']} — ModSafe",
+            f"Is it safe to update {game['name']}? Mod status for {p['label']}",
+            f"Is it safe to update {game['short']}? Mod status for {p['label']}",
+            f"Is it safe to update {game['short']}? Mod status for {pshort}",
+            f"Is it safe to update {game['short']}? Mod status after the latest patch",
+            f"Is it safe to update {game['short']}? Mod status"), patch=pshort),
+        _clip(seo_text(
             game, "status_desc",
-            f"{game['name']} {p['label']}: {data['verdict']}. Status of " + ", ".join(f['short'] for f in data['frameworks']) + f" after the latest patch. {checked_phrase(data)}.",
+            next((d for d in (f"{game['name']} {p['label']}: {data['verdict']}. Status of {fw_list(data['frameworks'], k)} after the "
+                              f"latest patch. {checked_phrase(data)}." for k in (4, 3, 2, 1)) if len(d) <= 158),
+                 f"{game['name']} {p['label']}: {data['verdict']}. {checked_phrase(data)}."),
             patch_full=pfull, verdict=data["verdict"], checked=checked_phrase(data))),
         f"/{slug}/", slug, body,
         extra_jsonld=[dataset, faq_ld(faq), breadcrumb_ld([("Games", "/")] + hub_crumb(game) + [(game["name"], f"/{slug}/")])],
@@ -1248,6 +1258,22 @@ def seo_text(game: dict, key: str, default: str, **values) -> str:
     """A game's own search-phrased title/description/H1 (games.py "seo") if it has one, else the default."""
     template = (game.get("seo") or {}).get(key)
     return template.format(**values) if template else default
+
+
+TITLE_MAX = 70  # Google shows roughly 60-70 characters of a title
+
+
+def fit_title(*candidates: str, n: int = TITLE_MAX) -> str:
+    """The first candidate that fits in n characters (longest/most specific first), else the last one."""
+    for c in candidates:
+        if len(c) <= n:
+            return c
+    return candidates[-1]
+
+
+def fw_list(frameworks, n: int = 4) -> str:
+    names = [f["short"] for f in frameworks]
+    return ", ".join(names) if len(names) <= n else ", ".join(names[:n]) + f" and {len(names) - n} more"
 
 
 def _clip(text: str, n: int = 158) -> str:
@@ -1431,7 +1457,10 @@ def build_game_history(game: dict, data: dict) -> str:
     ls = s["longest_stretch"]
     desc = (f"{s['patches']} {name} patches since {s['first'].year}: {hl}"
             + (f"; longest unsafe stretch {hstats.fmt_days(ls['days'])}." if ls else ".") + " Per framework, from our own data.")
-    return page_shell(f"{name} patch history: {s['patches']} patches & mod update times — ModSafe", _clip(desc),
+    return page_shell(fit_title(f"{name} patch history: {s['patches']} patches & mod update times — ModSafe",
+                                f"{name} patch history: {s['patches']} patches & mod update times",
+                                f"{game['short']} patch history: {s['patches']} patches & mod update times",
+                                f"{game['short']} patch history & mod update times"), _clip(desc),
                       f"/{slug}/history/", slug, body,
                       extra_jsonld=[faq_ld(faq), breadcrumb_ld([("Games", "/")] + hub_crumb(game) + [(name, f"/{slug}/"), ("Patch history", f"/{slug}/history/")])])
 
@@ -1497,7 +1526,7 @@ def build_install_page(game: dict, data: dict, md: str) -> str:
     ld = [howto, breadcrumb_ld([("Games", "/")] + hub_crumb(game) + [(game["name"], f"/{slug}/"), ("Install guide", f"/{slug}/install/")])]
     if errors:
         ld.insert(1, faq_ld(errors))
-    return page_shell(seo_text(game, "guide_title", f"{g['title']} (beginner guide) — ModSafe", patch=pshort),
+    return page_shell(seo_text(game, "guide_title", fit_title(f"{g['title']} (beginner guide) — ModSafe", f"{g['title']} (beginner guide)", g['title']), patch=pshort),
                       _clip(desc), f"/{slug}/install/", slug, body, extra_jsonld=ld)
 
 
@@ -1560,7 +1589,10 @@ def build_mods_page(game: dict, data: dict, mods: dict) -> str:
     desc = seo_text(game, "mods_desc",
                     f"{n} essential {game['name']} {noun}, what each needs, and live {data['game']['latest_patch']['label']} status. Install order: {top}…",
                     n=n, patch_full=pfull, top=top)
-    title = seo_text(game, "mods_title", f"Essential {game['name']} {noun} ({n}) & install order — ModSafe", patch=pshort, n=n)
+    title = seo_text(game, "mods_title", fit_title(f"Essential {game['name']} {noun} ({n}) & install order — ModSafe",
+                                                   f"Essential {game['name']} {noun} ({n}) & install order",
+                                                   f"Essential {game['short']} {noun} ({n}) & install order",
+                                                   f"Essential {game['short']} {noun} & install order"), patch=pshort, n=n)
     return page_shell(title, _clip(desc),
                       f"/{slug}/mods/", slug, body,
                       extra_jsonld=[itemlist, faq_ld(faq), breadcrumb_ld([("Games", "/")] + hub_crumb(game) + [(game["name"], f"/{slug}/"), ("Essential mods", f"/{slug}/mods/")])])
@@ -1804,7 +1836,7 @@ def build_home(games_data: list[tuple[dict, dict]]) -> str:
 <section class="panel"><h2>How we call it</h2>{legend_html()}
 <p style="margin-top:var(--s4)"><a href="/faq/">Read the FAQ →</a></p></section>
 """
-    return page_shell(f"ModSafe — Is it safe to update? Mod compatibility for {distinct_games(GAMES)} PC games & Steam Deck", SITE_DESC, "/", "home", body + FILTER_JS + LOCAL_TIME_JS, extra_jsonld=[itemlist])
+    return page_shell(f"ModSafe: Is it safe to update? Mod status for {distinct_games(GAMES)} PC games & Steam Deck", HOME_DESC, "/", "home", body + FILTER_JS + LOCAL_TIME_JS, extra_jsonld=[itemlist])
 
 
 def build_games_index(games_data) -> str:
@@ -1815,7 +1847,7 @@ def build_games_index(games_data) -> str:
     ld = {"@context": "https://schema.org", "@type": "ItemList", "name": "Games tracked by ModSafe",
           "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": g["name"], "url": f"{SITE_URL}/{g['slug']}/"}
                               for i, (g, _) in enumerate(games_data)]}
-    return page_shell(f"All games — {SITE_NAME}", "Mod framework patch status for every game ModSafe tracks.", "/games/", "games",
+    return page_shell(f"All games — {SITE_NAME}", "Mod status for every game ModSafe tracks: the latest patch, whether script extenders and loaders support it, and when it was last checked.", "/games/", "games",
                       body + FILTER_JS, extra_jsonld=[ld, breadcrumb_ld([("Home", "/"), ("Games", "/games/")])])
 
 
@@ -1867,7 +1899,7 @@ def build_faq() -> str:
 <section class="faq-list">{arts}</section>
 <section class="panel"><p>Guide: <a href="{guides_mod.STEAM_GUIDE_PATH}">How to stop Steam auto-updating a game (and roll back)</a> · <a href="/guides/">All guides</a></p>
 <p>Game-specific FAQs: {' · '.join(f'<a href="/{g["slug"]}/#faq-heading">{esc(g["name"])}</a>' for g in GAMES)}</p></section>"""
-    return page_shell(f"FAQ — {SITE_NAME}", "Is it safe to update a modded game? How ModSafe decides — FAQ.", "/faq/", "faq", body,
+    return page_shell(f"FAQ — {SITE_NAME}", "Is it safe to update a modded game? How ModSafe decides each verdict, what Likely safe means, and how to hold or roll back an update.", "/faq/", "faq", body,
                       extra_jsonld=[faq_ld(GENERAL_FAQ)])
 
 
@@ -1880,7 +1912,7 @@ def build_steam_updates_guide() -> str:
                "description": guides_mod.STEAM_GUIDE_DESC, "url": f"{SITE_URL}{path}", "dateModified": b["verified"],
                "image": f"{SITE_URL}/og/{guides_mod.STEAM_GUIDE_OG}", "author": {"@type": "Organization", "name": SITE_NAME},
                "publisher": {"@type": "Organization", "name": SITE_NAME, "logo": {"@type": "ImageObject", "url": f"{SITE_URL}/img/logo.png"}}}
-    return page_shell(f"{guides_mod.STEAM_GUIDE_TITLE} — ModSafe", guides_mod.STEAM_GUIDE_DESC, path, "guides", body,
+    return page_shell(fit_title(f"{guides_mod.STEAM_GUIDE_TITLE} — ModSafe", guides_mod.STEAM_GUIDE_TITLE), guides_mod.STEAM_GUIDE_DESC, path, "guides", body,
                       extra_jsonld=[article, faq_ld(faq), breadcrumb_ld([("Home", "/"), ("Guides", "/guides/"),
                                                                          ("Stop Steam auto-updates", path)])],
                       og=guides_mod.STEAM_GUIDE_OG)
@@ -2014,7 +2046,7 @@ def build_patches_page(games_data, now: datetime | None = None) -> str:
     scope = f"{n_games} modded games" + (" and Steam Deck" if n_plat else "")
     desc = (f"{c['7d']} game patches in the last 7 days and {c['30d']} in 30 days across {scope}, "
             "with the current mod verdict for each: is it safe to update?")
-    return page_shell("Recent game patches & mod status — patch timeline for every game — ModSafe", _clip(desc), "/patches/", "patches",
+    return page_shell("Game patch timeline: mod status after every patch — ModSafe", _clip(desc), "/patches/", "patches",
                       body + LOCAL_TIME_JS, extra_jsonld=[ld, breadcrumb_ld([("Home", "/"), ("Patches", "/patches/")])],
                       og="patches.png")
 

@@ -65,7 +65,7 @@ class TestGuidePage(unittest.TestCase):
     def test_seo_head(self):
         h = self.html
         title = re.search(r"<title>([^<]+)</title>", h).group(1)
-        self.assertTrue(title.startswith("How to stop Steam auto-updating a game") and title.endswith("— ModSafe"), title)
+        self.assertTrue(title.startswith("How to stop Steam auto-updating a game") and len(title) <= build.TITLE_MAX, title)
         desc = re.search(r'<meta name="description" content="([^"]+)"', h).group(1)
         self.assertTrue(80 <= len(desc) <= 300, len(desc))
         self.assertIn(f'<link rel="canonical" href="{build.SITE_URL}{PATH}">', h)
