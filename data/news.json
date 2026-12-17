@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T21:02:47Z",
+  "generated_at": "2026-12-17T21:56:25Z",
   "sources": [
     {
       "name": "PC Gamer",
@@ -21,6 +21,24 @@
     }
   ],
   "items": [
+    {
+      "title": "Paradox employees told to embrace AI or else: 'Be ready to show where AI is part of your work and to explain where it is not'",
+      "url": "https://www.pcgamer.com/software/ai/paradox-employees-told-to-embrace-ai-or-else-be-ready-to-show-where-ai-is-part-of-your-work-and-to-explain-where-it-is-not/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-17T21:04:26Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "'This is going to be a bloodbath': WoW: Forever's upcoming permadeath mode has players worried Blizzard is dropping it too early",
+      "url": "https://www.pcgamer.com/games/world-of-warcraft/this-is-going-to-be-a-bloodbath-wow-forevers-upcoming-permadeath-mode-has-players-worried-blizzard-is-dropping-it-too-early/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-17T21:02:52Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
     {
       "title": "The first 10 GTA 6 mods we want when it comes to PC",
       "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mods/",
@@ -553,24 +571,6 @@
       "url": "https://www.eurogamer.net/star-citizen-squadron-42-release-date-hollywood-actors",
       "source": "Eurogamer",
       "published_at": "2026-12-16T16:56:40Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Following its purchase, the Saudi Public Investment Fund is consolidating EA into their Savvy Games Group to form the merged Savvy Entertainment",
-      "url": "https://www.rockpapershotgun.com/following-its-purchase-the-saudi-public-investment-fund-is-consolidating-ea-into-their-savvy-games-group-to-form-the-merged-savvy-entertainment",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-12-16T16:45:20Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "During the Avengers: Doomsday press tour Anthony Mackie revealed that he had GTA 6 'months before it came out'",
-      "url": "https://www.pcgamer.com/games/grand-theft-auto/during-the-avengers-doomsday-press-tour-anthony-mackie-revealed-that-he-had-gta-6-months-before-it-came-out/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-16T16:30:39Z",
       "games": [],
       "kind": "news",
       "highlight": false

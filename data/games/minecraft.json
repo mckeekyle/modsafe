@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T21:00:33Z",
+  "generated_at": "2026-12-17T21:55:01Z",
   "game": {
     "slug": "minecraft",
     "name": "Minecraft: Java Edition",
@@ -225,7 +225,7 @@
           "name": "Minecraft Forge",
           "status": "Likely safe",
           "reason": "Forge has only beta/latest (not recommended/stable) builds for Minecraft 26.4.",
-          "release_tag": "67.0.6",
+          "release_tag": "67.0.7",
           "release_published_at": null
         },
         {
