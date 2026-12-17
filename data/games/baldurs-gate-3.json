@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T14:57:45Z",
+  "generated_at": "2026-12-17T20:58:57Z",
   "game": {
     "slug": "baldurs-gate-3",
     "name": "Baldur's Gate 3",
@@ -587,6 +587,12 @@
   ],
   "news": [
     {
+      "title": "Steam Winter Sale and Hall of Fame Award",
+      "url": "https://store.steampowered.com/news/app/1086940/view/1852363463732958",
+      "published_at": "2026-12-17T18:53:16Z",
+      "is_patch": false
+    },
+    {
       "title": "Hotfix #36 Now Live!",
       "url": "https://store.steampowered.com/news/app/1086940/view/1827626365770693",
       "published_at": "2026-03-26T14:40:05Z",
@@ -638,12 +644,6 @@
       "title": "Hotfix #30 Now Live!",
       "url": "https://store.steampowered.com/news/app/1086940/view/1798454487574630",
       "published_at": "2025-04-30T15:30:04Z",
-      "is_patch": true
-    },
-    {
-      "title": "The Final Patch: New Subclasses, Photo Mode, and Cross-Play",
-      "url": "https://store.steampowered.com/news/app/1086940/view/1796631172407499",
-      "published_at": "2025-04-15T13:15:34Z",
       "is_patch": true
     }
   ],

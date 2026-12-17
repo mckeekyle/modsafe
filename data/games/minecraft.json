@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T18:27:30Z",
+  "generated_at": "2026-12-17T21:00:33Z",
   "game": {
     "slug": "minecraft",
     "name": "Minecraft: Java Edition",
@@ -99,11 +99,11 @@
       "tracked": true,
       "sensitive": true,
       "release_url": "https://modrinth.com/mod/iris",
-      "status": "Just patched, wait",
-      "reason": "No Iris Shaders build found for Minecraft 26.4.1 yet.",
-      "release_tag": null,
-      "release_published_at": null,
-      "base_status": "Unknown / check"
+      "status": "Safe",
+      "reason": "Iris Shaders publishes a stable build for Minecraft 26.4.1.",
+      "release_tag": "1.12.5+26.4.1-fabric",
+      "release_published_at": "2026-12-17T20:41:57.798835Z",
+      "base_status": "Updated for latest patch"
     },
     {
       "id": "lithium",
@@ -178,10 +178,10 @@
           "id": "iris",
           "short": "Iris",
           "name": "Iris Shaders",
-          "status": "Not ported",
-          "reason": "No Iris Shaders build found for Minecraft 26.4.1 yet.",
-          "release_tag": null,
-          "release_published_at": null
+          "status": "Safe",
+          "reason": "Iris Shaders publishes a stable build for Minecraft 26.4.1.",
+          "release_tag": "1.12.5+26.4.1-fabric",
+          "release_published_at": "2026-12-17T20:41:57.798835Z"
         },
         {
           "id": "lithium",
@@ -252,8 +252,8 @@
           "name": "Iris Shaders",
           "status": "Safe",
           "reason": "Iris Shaders publishes a stable build for Minecraft 26.4.",
-          "release_tag": "1.12.4+26.4-fabric",
-          "release_published_at": "2026-12-10T01:53:13.066314Z"
+          "release_tag": "1.12.5+26.4.1-fabric",
+          "release_published_at": "2026-12-17T20:41:57.798835Z"
         },
         {
           "id": "lithium",
@@ -1182,6 +1182,51 @@
           "short": "Iris",
           "status": "Just patched, wait",
           "release_tag": null
+        },
+        {
+          "short": "Lithium",
+          "status": "Safe",
+          "release_tag": "mc26.4-0.27.1-fabric"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-17T21:00:33Z",
+      "patch": "26.4.1",
+      "patch_key": "26.4.1",
+      "patch_published_at": "2026-12-17T14:36:40Z",
+      "patch_url": "https://www.minecraft.net/en-us/article/minecraft-java-edition-26-4-1",
+      "verdict": "Just patched, wait",
+      "frameworks": [
+        {
+          "short": "Fabric",
+          "status": "Safe",
+          "release_tag": "0.20.1"
+        },
+        {
+          "short": "Fabric API",
+          "status": "Safe",
+          "release_tag": "0.169.5+26.4.1"
+        },
+        {
+          "short": "Forge",
+          "status": "Just patched, wait",
+          "release_tag": null
+        },
+        {
+          "short": "NeoForge",
+          "status": "Just patched, wait",
+          "release_tag": null
+        },
+        {
+          "short": "Sodium",
+          "status": "Just patched, wait",
+          "release_tag": null
+        },
+        {
+          "short": "Iris",
+          "status": "Safe",
+          "release_tag": "1.12.5+26.4.1-fabric"
         },
         {
           "short": "Lithium",

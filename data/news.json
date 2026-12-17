@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T15:00:11Z",
+  "generated_at": "2026-12-17T21:02:47Z",
   "sources": [
     {
       "name": "PC Gamer",
@@ -21,6 +21,187 @@
     }
   ],
   "items": [
+    {
+      "title": "The first 10 GTA 6 mods we want when it comes to PC",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mods/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-17T19:28:13Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Steam Winter Sale and Hall of Fame Award",
+      "url": "https://store.steampowered.com/news/app/1086940/view/1852363463732958",
+      "source": "Steam \u00b7 BG3",
+      "published_at": "2026-12-17T18:53:16Z",
+      "games": [
+        "baldurs-gate-3"
+      ],
+      "kind": "announcement",
+      "highlight": false
+    },
+    {
+      "title": "A notorious puzzle stumped this roguelike's community for seven years, then it was solved using AI: 'It's like running a marathon 90% of the way and then I pick you up with a golf cart'",
+      "url": "https://www.pcgamer.com/games/roguelike/a-notorious-puzzle-stumped-this-roguelikes-community-for-seven-years-then-it-was-solved-using-ai-its-like-running-a-marathon-90-percent-of-the-way-and-then-i-pick-you-up-with-a-golf-cart/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-17T18:14:30Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Palworld Is 30% OFF in the Steam Winter Sale!",
+      "url": "https://store.steampowered.com/news/app/1623730/view/1852363463732475",
+      "source": "Steam \u00b7 Palworld",
+      "published_at": "2026-12-17T18:09:14Z",
+      "games": [
+        "palworld"
+      ],
+      "kind": "announcement",
+      "highlight": false
+    },
+    {
+      "title": "Valheim Needs Your Vote!",
+      "url": "https://store.steampowered.com/news/app/892970/view/1852363463731635",
+      "source": "Steam \u00b7 Valheim",
+      "published_at": "2026-12-17T18:01:29Z",
+      "games": [
+        "valheim"
+      ],
+      "kind": "announcement",
+      "highlight": false
+    },
+    {
+      "title": "The Steam Winter Sale returns for 2026",
+      "url": "https://www.pcgamer.com/games/steam-winter-sale-2026-live/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-17T18:01:07Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Palworld Nominated for Two Steam Awards! Cast Your Votes!",
+      "url": "https://store.steampowered.com/news/app/1623730/view/1852363463731254",
+      "source": "Steam \u00b7 Palworld",
+      "published_at": "2026-12-17T18:00:35Z",
+      "games": [
+        "palworld"
+      ],
+      "kind": "announcement",
+      "highlight": false
+    },
+    {
+      "title": "Phantom Blade Zero made me feel like a martial arts badass in a way few other games have\u2014a panacea for any boss-battered soul",
+      "url": "https://www.pcgamer.com/games/action/phantom-blade-zero-made-me-feel-like-a-martial-arts-badass-in-a-way-few-other-games-have-a-panacea-for-any-boss-battered-soul/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-17T18:00:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Sword Hero is a grim open world RPG inspired by Gothic that's much more intriguing than its tepid title suggests",
+      "url": "https://www.rockpapershotgun.com/sword-hero-is-a-grim-open-world-rpg-inspired-by-gothic-thats-much-more-intriguing-than-its-tepid-title-suggests",
+      "source": "Rock Paper Shotgun",
+      "published_at": "2026-12-17T17:45:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Following the reveal of Injustice 3, fighting game players are reminiscing about the series' best - and wackiest - moments",
+      "url": "https://www.eurogamer.net/injustice-3-fighting-game-players-look-back-at-series",
+      "source": "Eurogamer",
+      "published_at": "2026-12-17T17:27:30Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Stranger Than Heaven unusually leaves would-be PC players in purgatory for a little bit longer, as its demo won't hit our game boxes until launch",
+      "url": "https://www.rockpapershotgun.com/stranger-than-heaven-unusually-leaves-would-be-pc-players-in-purgatory-for-a-little-bit-longer-as-its-demo-wont-hit-our-game-boxes-until-launch",
+      "source": "Rock Paper Shotgun",
+      "published_at": "2026-12-17T17:09:10Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Matthew Mercer's 'very proud' of how Brennan Lee Mulligan has taken to Critical Role's dungeon master seat: 'He's killing it'",
+      "url": "https://www.pcgamer.com/movies-tv/matthew-mercers-very-proud-of-how-brennan-lee-mulligan-has-taken-to-critical-roles-dungeon-master-seat-hes-killing-it/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-17T17:08:16Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Clutch is a triple-threat: three racing games in one eccentric, story-led, open-world racing game - but is that enough to stand out from the pack?",
+      "url": "https://www.eurogamer.net/clutch-forza-horizon-devs-preview",
+      "source": "Eurogamer",
+      "published_at": "2026-12-17T17:00:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "The Witcher 4 won't ignore the The Witcher 3's multiple endings: 'we have a solution to that'",
+      "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4-wont-ignore-the-the-witcher-3s-multiple-endings-we-have-a-solution-to-that/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-17T16:40:06Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Over $200 million worth of stolen Nvidia chips recovered from the back of two trucks in California",
+      "url": "https://www.pcgamer.com/hardware/over-usd200-million-worth-of-stolen-nvidia-chips-recovered-from-the-back-of-two-trucks-in-california/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-17T16:02:45Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Undertale and Spelunky engine builders GameMaker lay off staff, citing need to \"change our business model\"",
+      "url": "https://www.rockpapershotgun.com/undertale-and-spelunky-engine-builders-gamemaker-lay-off-staff-citing-need-to-change-our-business-model",
+      "source": "Rock Paper Shotgun",
+      "published_at": "2026-12-17T15:31:10Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Thief VR developer entered administration after making \u00a3100,000 instead of the \u00a32 million it expected",
+      "url": "https://www.pcgamer.com/games/vr/thief-vr-developer-entered-administration-after-making-gbp100-000-instead-of-the-gbp2-million-it-expected/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-17T15:29:46Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "RuneScape now has an official launcher for Linux, the best and coolest PC gaming operating system",
+      "url": "https://www.pcgamer.com/games/mmo/runescape-now-has-an-official-launcher-for-linux-the-best-and-coolest-pc-gaming-operating-system/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-17T15:14:58Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Minecraft Java Edition 26.4.1 released",
+      "url": "https://www.minecraft.net/en-us/article/minecraft-java-edition-26-4-1",
+      "source": "Steam \u00b7 Minecraft",
+      "published_at": "2026-12-17T14:36:40Z",
+      "games": [
+        "minecraft"
+      ],
+      "kind": "patch",
+      "highlight": true
+    },
     {
       "title": "Surprising no one, GTA 6 had the biggest video game launch in US history - and it lifted up every other segment of the industry along with it, too",
       "url": "https://www.eurogamer.net/grand-theft-auto-6-biggest-launch-in-us-history-circana-november-report",
@@ -390,185 +571,6 @@
       "url": "https://www.pcgamer.com/games/grand-theft-auto/during-the-avengers-doomsday-press-tour-anthony-mackie-revealed-that-he-had-gta-6-months-before-it-came-out/",
       "source": "PC Gamer",
       "published_at": "2026-12-16T16:30:39Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Tinto Talks 136 - Building Orders",
-      "url": "https://store.steampowered.com/news/app/3450310/view/1852363463725301",
-      "source": "Steam \u00b7 EU5",
-      "published_at": "2026-12-16T16:24:05Z",
-      "games": [
-        "europa-universalis-v"
-      ],
-      "kind": "announcement",
-      "highlight": false
-    },
-    {
-      "title": "Nvidia's superb Android TV box, Nvidia Shield, could make a comeback if recently discovered codenames mean anything",
-      "url": "https://www.pcgamer.com/hardware/streaming/nvidias-superb-android-tv-box-nvidia-shield-could-make-a-comeback-if-recently-discovered-codenames-mean-anything/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-16T16:11:55Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Squadron 42, Star Citizen's singleplayer campaign, is finally set to launch in June 2027\u201415 years after it was announced",
-      "url": "https://www.pcgamer.com/games/sim/squadron-42-star-citizens-singleplayer-campaign-is-finally-set-to-launch-in-june-2027-15-years-after-it-was-announced/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-16T16:06:15Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Why The Witcher 4 is doubling down on schools even though author Andrzej Sapkowski calls them 'unworthy of development and narratively incorrect'",
-      "url": "https://www.pcgamer.com/games/the-witcher/why-the-witcher-4-is-doubling-down-on-schools-even-though-author-andrzej-sapkowski-calls-them-unworthy-of-development-and-narratively-incorrect/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-16T16:05:42Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Demi and the Fractured Dream's tightly woven mix of Zelda and Jak and Daxter makes its February release date all the more tantalising",
-      "url": "https://www.rockpapershotgun.com/demi-and-the-fractured-dreams-tightly-woven-mix-of-zelda-and-jak-and-daxter-makes-its-february-release-date-all-the-more-tantalising",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-12-16T16:04:10Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Matthew Mercer says his first role in Warframe was the result of a long 'social dance' between himself and creative director Rebecca Ford",
-      "url": "https://www.pcgamer.com/games/mmo/matthew-mercer-says-his-first-role-in-warframe-was-the-result-of-a-long-social-dance-between-himself-and-creative-director-rebecca-ford/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-16T15:33:18Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "EA is merging with Saudi Arabia's Savvy Games Group to create Savvy Entertainment",
-      "url": "https://www.pcgamer.com/gaming-industry/ea-is-merging-with-saudi-arabias-savvy-games-group-to-create-savvy-entertainment/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-16T15:30:34Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Saudi Arabia's Public Investment Fund confirms EA merger with Savvy Games Group",
-      "url": "https://www.eurogamer.net/saudi-arabia-public-investment-fund-savvy-games-group-ea-merger",
-      "source": "Eurogamer",
-      "published_at": "2026-12-16T15:01:40Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Total War Show & Tell \u2013 End of Year 2026 - Recap",
-      "url": "https://store.steampowered.com/news/app/1142710/view/1852363463724964",
-      "source": "Steam \u00b7 WARHAMMER III",
-      "published_at": "2026-12-16T15:00:32Z",
-      "games": [
-        "total-war-warhammer-3"
-      ],
-      "kind": "announcement",
-      "highlight": false
-    },
-    {
-      "title": "Path of Exile 2 dev details post launch fixes as players complain that its endgame is too hard: 'There were quite a few things in the endgame that didn't get enough balance attention before launch'",
-      "url": "https://www.pcgamer.com/games/rpg/path-of-exile-2-dev-details-post-launch-fixes-as-players-complain-that-its-endgame-is-too-hard-there-were-quite-a-few-things-in-the-endgame-that-didnt-get-enough-balance-attention-before-launch/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-16T14:06:53Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Cranky Watermelon removes Boomerang Fu from Xbox store in solidarity with BDS boycott, inspired by fellow indie studios House House and Maddy Makes Games",
-      "url": "https://www.rockpapershotgun.com/cranky-watermelon-removes-boomerang-fu-from-xbox-store-in-solidarity-with-bds-boycott-inspired-by-fellow-indie-studios-house-house-and-maddy-makes-games",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-12-16T14:00:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Vampire Survivors has announced what its final update will be because 'we're stupid enough to announce something like this'",
-      "url": "https://www.pcgamer.com/games/action/vampire-survivors-has-announced-what-its-final-update-will-be-because-were-stupid-enough-to-announce-something-like-this/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-16T13:49:23Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Tainted Grail: A King Foretold is the final entry in the Skyrim-esque RPG series, upping the Wyrdness by making its open world a more vertical climbing challenge",
-      "url": "https://www.rockpapershotgun.com/tainted-grail-a-king-foretold-is-the-final-entry-in-the-skyrim-esque-rpg-series-upping-the-wyrdness-by-making-its-open-world-a-more-vertical-climbing-challenge",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-12-16T13:30:00Z",
-      "games": [
-        "skyrim-se"
-      ],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "FINAL DEVLOG OF THE YEAR!",
-      "url": "https://store.steampowered.com/news/app/3241660/view/1852363463724606",
-      "source": "Steam \u00b7 R.E.P.O.",
-      "published_at": "2026-12-16T13:22:21Z",
-      "games": [
-        "repo"
-      ],
-      "kind": "announcement",
-      "highlight": false
-    },
-    {
-      "title": "Finally, the moment we've all been waiting for: Windows 11 gets a fresh new Run dialog box",
-      "url": "https://www.pcgamer.com/software/windows/finally-the-moment-weve-all-been-waiting-for-windows-11-gets-a-fresh-new-run-dialog-box/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-16T13:02:01Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Crusader Kings 3 update rewrites Silk & Silver events that the game's director used AI to slap together, but it'll take more than that to earn back my trust",
-      "url": "https://www.rockpapershotgun.com/crusader-kings-3-update-rewrites-silk-silver-events-that-the-games-director-used-ai-to-slap-together-but-itll-take-more-than-that-to-earn-back-my-trust",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-12-16T13:00:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Grand Theft Auto 6 is no mockery of \"weird Florida\" - it's a loving homage",
-      "url": "https://www.eurogamer.net/grand-theft-auto-6-weird-florida-loving-homage",
-      "source": "Eurogamer",
-      "published_at": "2026-12-16T12:55:30Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Following a big 1.0 launch, Grinding Gear are tweaking Path of Exile 2's flawed Shadow and Duelist classes and rebalancing the oddball Conqueror's League strategy mode",
-      "url": "https://www.rockpapershotgun.com/following-a-big-10-launch-grinding-gear-are-tweaking-path-of-exile-2s-flawed-shadow-and-duelist-classes-and-rebalancing-the-oddball-conquerors-league-strategy-mode",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-12-16T12:30:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "World of Warcraft: Forever will continue to nerf its 'prohibitively expensive' raids, as pricey consumables could also see further adjustments",
-      "url": "https://www.pcgamer.com/games/world-of-warcraft/world-of-warcraft-forever-will-continue-to-nerf-its-prohibitively-expensive-raids-as-pricey-consumables-could-also-see-further-adjustments/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-16T12:13:09Z",
       "games": [],
       "kind": "news",
       "highlight": false
