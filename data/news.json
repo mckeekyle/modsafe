@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T23:54:21Z",
+  "generated_at": "2026-12-17T03:01:05Z",
   "sources": [
     {
       "name": "PC Gamer",
@@ -21,6 +21,15 @@
     }
   ],
   "items": [
+    {
+      "title": "Everything we know about Exodus, the space RPG from former Mass Effect devs",
+      "url": "https://www.pcgamer.com/games/rpg/exodus-guide/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-17T01:59:34Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
     {
       "title": "WoW: Forever sleuth discovers 'Dwarf lips' hidden in elf hair texture, horrifying everyone",
       "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-sleuth-discovers-dwarf-lips-hidden-in-elf-hair-texture-horrifying-everyone/",
@@ -558,15 +567,6 @@
       "url": "https://www.pcgamer.com/games/third-person-shooter/marvel-rivals-has-a-throwing-epidemic-but-netease-has-acted-quickly-banning-several-accounts-found-guilty-of-intentional-deranking/",
       "source": "PC Gamer",
       "published_at": "2026-12-15T17:39:14Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Xbox Labs' first project is a faster PC app, which the company claims improves initial load times by up to 60%",
-      "url": "https://www.pcgamer.com/gaming-industry/game-development/xbox-labs-first-project-is-a-faster-pc-app-which-the-company-claims-improves-initial-load-times-by-up-to-60-percent/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-15T17:38:10Z",
       "games": [],
       "kind": "news",
       "highlight": false
