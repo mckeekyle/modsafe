@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T12:39:24Z",
+  "generated_at": "2026-12-17T14:39:29Z",
   "game": {
     "slug": "baldurs-gate-3",
     "name": "Baldur's Gate 3",
@@ -27,7 +27,7 @@
       }
     }
   },
-  "verdict": "Just patched, wait",
+  "verdict": "Likely safe",
   "disclaimer": "Statuses are inferred from public release data (Steam news, GitHub, Thunderstore, Mojang/Fabric/Forge/NeoForge/Modrinth APIs). They are not guarantees \u2014 verify on each project's page before updating.",
   "frameworks": [
     {
@@ -39,9 +39,9 @@
       "repo": "Norbyte/bg3se",
       "tracked": true,
       "sensitive": true,
-      "status": "Just patched, wait",
+      "status": "Likely safe",
       "base_status": "Likely OK",
-      "reason": "Latest release is newer than patch Update 4.1.1.7631656, but notes do not explicitly mention that version. Steam's public build changed on 2026-12-10 (build 27290467) with no announcement, and this tool hasn't released since; wait for confirmation.",
+      "reason": "Latest release is newer than patch Update 4.1.1.7631656, but notes do not explicitly mention that version. Note: Steam's public build changed on 2026-12-10 (build 27290467) without an announcement; this status reflects the last announced patch, so recheck if you hit problems.",
       "breakage_reports": [],
       "official": null,
       "release_tag": "v33",
@@ -678,6 +678,21 @@
         {
           "short": "BG3SE",
           "status": "Just patched, wait",
+          "release_tag": "v33"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-17T14:39:29Z",
+      "patch": "Update 4.1.1.7631656",
+      "patch_key": "4.1.1.7631656",
+      "patch_published_at": "2026-09-29T14:55:18Z",
+      "patch_url": "https://x.com/larianstudios/status/2104950573405704200",
+      "verdict": "Likely safe",
+      "frameworks": [
+        {
+          "short": "BG3SE",
+          "status": "Likely safe",
           "release_tag": "v33"
         }
       ]
