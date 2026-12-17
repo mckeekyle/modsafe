@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T16:57:59Z",
+  "generated_at": "2026-12-17T18:27:58Z",
   "game": {
     "slug": "palworld",
     "name": "Palworld",
@@ -523,6 +523,18 @@
   ],
   "news": [
     {
+      "title": "Palworld Is 30% OFF in the Steam Winter Sale!",
+      "url": "https://store.steampowered.com/news/app/1623730/view/1852363463732475",
+      "published_at": "2026-12-17T18:09:14Z",
+      "is_patch": false
+    },
+    {
+      "title": "Palworld Nominated for Two Steam Awards! Cast Your Votes!",
+      "url": "https://store.steampowered.com/news/app/1623730/view/1852363463731254",
+      "published_at": "2026-12-17T18:00:35Z",
+      "is_patch": false
+    },
+    {
       "title": "Palworld: Side by Side Is Out Now",
       "url": "https://store.steampowered.com/news/app/1623730/view/1851729137131696",
       "published_at": "2026-12-15T03:04:24Z",
@@ -569,18 +581,6 @@
       "url": "https://store.steampowered.com/news/app/1623730/view/1844751498224251",
       "published_at": "2026-09-25T11:41:18Z",
       "is_patch": false
-    },
-    {
-      "title": "v1.0.5: Bug fixes",
-      "url": "https://store.steampowered.com/news/app/1623730/view/1843481262703464",
-      "published_at": "2026-09-15T03:03:47Z",
-      "is_patch": true
-    },
-    {
-      "title": "v1.0.4: Balance Adjustments & Bug Fixes",
-      "url": "https://store.steampowered.com/news/app/1623730/view/1842846814452062",
-      "published_at": "2026-09-07T03:04:45Z",
-      "is_patch": true
     }
   ],
   "channels": [],

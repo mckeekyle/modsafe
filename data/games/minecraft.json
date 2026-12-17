@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T16:57:30Z",
+  "generated_at": "2026-12-17T18:27:30Z",
   "game": {
     "slug": "minecraft",
     "name": "Minecraft: Java Edition",
@@ -114,11 +114,11 @@
       "tracked": true,
       "sensitive": true,
       "release_url": "https://modrinth.com/mod/lithium",
-      "status": "Just patched, wait",
-      "reason": "No Lithium build found for Minecraft 26.4.1 yet.",
-      "release_tag": null,
-      "release_published_at": null,
-      "base_status": "Unknown / check"
+      "status": "Safe",
+      "reason": "Lithium publishes a stable build for Minecraft 26.4.1.",
+      "release_tag": "mc26.4-0.27.1-fabric",
+      "release_published_at": "2026-12-17T17:37:09.070141Z",
+      "base_status": "Updated for latest patch"
     }
   ],
   "history": [
@@ -187,10 +187,10 @@
           "id": "lithium",
           "short": "Lithium",
           "name": "Lithium",
-          "status": "Not ported",
-          "reason": "No Lithium build found for Minecraft 26.4.1 yet.",
-          "release_tag": null,
-          "release_published_at": null
+          "status": "Safe",
+          "reason": "Lithium publishes a stable build for Minecraft 26.4.1.",
+          "release_tag": "mc26.4-0.27.1-fabric",
+          "release_published_at": "2026-12-17T17:37:09.070141Z"
         }
       ]
     },
@@ -261,8 +261,8 @@
           "name": "Lithium",
           "status": "Safe",
           "reason": "Lithium publishes a stable build for Minecraft 26.4.",
-          "release_tag": "mc26.4-0.27.0-fabric",
-          "release_published_at": "2026-12-08T16:30:23.991630Z"
+          "release_tag": "mc26.4-0.27.1-fabric",
+          "release_published_at": "2026-12-17T17:37:09.070141Z"
         }
       ]
     },
@@ -1142,6 +1142,51 @@
           "short": "Lithium",
           "status": "Just patched, wait",
           "release_tag": null
+        }
+      ]
+    },
+    {
+      "at": "2026-12-17T18:27:30Z",
+      "patch": "26.4.1",
+      "patch_key": "26.4.1",
+      "patch_published_at": "2026-12-17T14:36:40Z",
+      "patch_url": "https://www.minecraft.net/en-us/article/minecraft-java-edition-26-4-1",
+      "verdict": "Just patched, wait",
+      "frameworks": [
+        {
+          "short": "Fabric",
+          "status": "Safe",
+          "release_tag": "0.20.1"
+        },
+        {
+          "short": "Fabric API",
+          "status": "Safe",
+          "release_tag": "0.169.5+26.4.1"
+        },
+        {
+          "short": "Forge",
+          "status": "Just patched, wait",
+          "release_tag": null
+        },
+        {
+          "short": "NeoForge",
+          "status": "Just patched, wait",
+          "release_tag": null
+        },
+        {
+          "short": "Sodium",
+          "status": "Just patched, wait",
+          "release_tag": null
+        },
+        {
+          "short": "Iris",
+          "status": "Just patched, wait",
+          "release_tag": null
+        },
+        {
+          "short": "Lithium",
+          "status": "Safe",
+          "release_tag": "mc26.4-0.27.1-fabric"
         }
       ]
     }
