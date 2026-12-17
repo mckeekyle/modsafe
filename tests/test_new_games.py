@@ -84,6 +84,9 @@ class TestSatisfactory(unittest.TestCase):
         self.assertEqual(detect_patch("1.2 Update Fixes v1.2.4.1", r)["version"], "1.2.4.1")
         self.assertEqual(detect_patch("Satisfactory 1.2 Update out now!", r)["version"], "1.2")
         self.assertEqual(detect_patch("1.1 Fixes v1.1.2.2", r)["version"], "1.1.2.2")
+        self.assertEqual(detect_patch("FICSMAS Hotfix v1.2.5.3", r)["version"], "1.2.5.3")
+        self.assertEqual(detect_patch("FICS*MAS Update v1.0.1.4", r)["version"], "1.0.1.4")
+        self.assertIsNone(detect_patch("FICS*MAS 2026 available now!", r))
         for t in ("1.2 Experimental Hotfix v1.2.2.2", "EXPERIMENTAL Update v1.1.1.6", "Update 1.2 is out now on Experimental!",
                   "Satisfactory: The board game – Campaign live now!", "Satisfactory 1.0 - 2nd Anniversary!",
                   "Satisfactory - September News", "Crossplay is now available in Satisfactory Experimental!"):
@@ -172,6 +175,14 @@ class TestPalworld(unittest.TestCase):
                   "Palworld 1.0 Official Launch Trailer is OUT!", "Important: About MODs and 1.0!",
                   "Palworld to exit early access and officially release (Ver 1.0) in 2026!"):
             self.assertIsNone(detect_patch(t, r), t)
+
+    def test_named_update_version_from_body(self):
+        r = self.g["patch_rule"]
+        body = "Pal Tamers! Today, we are excited to release Palworld v1.1: SIDE BY SIDE, our first major update"
+        self.assertEqual(detect_patch("Palworld: Side by Side Is Out Now", r, body)["version"], "1.1")
+        self.assertIsNone(detect_patch("Palworld: Side by Side Is Out Now", r, "Coming soon"))
+        self.assertIsNone(detect_patch("Palworld: Side by Side Arrives December 15!", r, body))
+        self.assertIsNone(detect_patch("Palworld \u00d7 Dune: Awakening Steam Bundle Is Out Now!", r, body))
 
     def test_experimental_tag_ignored(self):
         rels = [gh_rel("2281fa31", "2026-09-03T21:06:13Z"), gh_rel("experimental-palworld", "2025-02-20T15:16:34Z")]

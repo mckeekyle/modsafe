@@ -464,13 +464,14 @@ def determine_with_lineage(
 # Multi-game helpers
 # ---------------------------------------------------------------------------
 
-def detect_patch(title: str, rule: dict[str, Any]) -> Optional[dict[str, Any]]:
+def detect_patch(title: str, rule: dict[str, Any], body: str = "") -> Optional[dict[str, Any]]:
     """
     Generic Steam-announcement patch detector driven by a per-game rule:
       include: regex the title must match
       exclude: regex that disqualifies the title (teasers, betas, CK updates…)
       version: regex whose group(1) is the version (optional)
       label:   format string for display, using {v} (version) or {date}
+      version_body: regex for group(1) in the post body, used only when the title has no version
     Returns {"version": str|None, "label_hint": str} or None.
     """
     if not title:
@@ -483,6 +484,10 @@ def detect_patch(title: str, rule: dict[str, Any]) -> Optional[dict[str, Any]]:
     version = None
     if rule.get("version"):
         m = re.search(rule["version"], t, re.I)
+        if m:
+            version = m.group(1)
+    if not version and rule.get("version_body") and body:
+        m = re.search(rule["version_body"], body, re.I)
         if m:
             version = m.group(1)
     if rule.get("require_version") and not version:
@@ -530,7 +535,7 @@ def list_patches_generic(news_items: list[dict[str, Any]], rule: dict[str, Any],
     raw = []
     for item in news_items:
         title = item.get("title") or ""
-        d = detect_patch(title, rule)
+        d = detect_patch(title, rule, item.get("contents") or "")
         if not d or item.get("date") is None:
             continue
         published = datetime.fromtimestamp(int(item["date"]), tz=timezone.utc)

@@ -1,24 +1,17 @@
 {
-  "generated_at": "2026-12-17T05:11:26Z",
+  "generated_at": "2026-12-17T05:28:14Z",
   "game": {
     "slug": "satisfactory",
     "name": "Satisfactory",
     "steam_appid": 526870,
     "latest_patch": {
-      "version": "1.2.5.1",
-      "label": "1.2.5.1",
-      "title": "Satisfactory Update v1.2.5.1",
-      "published_at": "2026-11-18T16:26:17Z",
-      "published_unix": 1795019177,
-      "url": "https://store.steampowered.com/news/app/526870/view/1849827110424942",
-      "steam_build": "27395895",
-      "unannounced_update": {
-        "version": null,
-        "label": "Unannounced update 2026-12-15",
-        "published_at": "2026-12-15T17:21:27Z",
-        "buildid": "27395895",
-        "source": "Steam public branch (api.steamcmd.net / PICS)"
-      }
+      "version": "1.2.5.3",
+      "label": "1.2.5.3",
+      "title": "FICSMAS Hotfix v1.2.5.3",
+      "published_at": "2026-12-15T17:24:54Z",
+      "published_unix": 1797355494,
+      "url": "https://store.steampowered.com/news/app/526870/view/1851729137134510",
+      "steam_build": "27395895"
     }
   },
   "verdict": "Just patched, wait",
@@ -34,19 +27,17 @@
       "tracked": true,
       "sensitive": true,
       "status": "Just patched, wait",
-      "base_status": "Updated for latest patch",
-      "reason": "Latest release notes mention patch 1.2.5.1 and the release is on/after the patch date. ficsit.app lists SML as Works on the stable branch. SML requires game build CL 520140 or newer (a minimum, not a match: Steam doesn't publish the game's CL, so ModSafe can't compare builds directly). Steam's public build changed on 2026-12-15 (build 27395895) with no announcement, and this tool hasn't released since; wait for confirmation.",
+      "base_status": "Unknown / check",
+      "reason": "Latest release predates patch 1.2.5.3; compatibility is unverified \u2014 check the project page. ficsit.app lists SML as Works on the stable branch, but that flag is set by hand and may not reflect this patch yet. SML requires game build CL 520140 or newer (a minimum, not a match: Steam doesn't publish the game's CL, so ModSafe can't compare builds directly).",
       "breakage_reports": [],
       "official": null,
       "release_tag": "v3.12.1",
       "release_name": "SML 3.12.1",
       "release_published_at": "2026-11-21T04:40:25Z",
       "release_url": "https://ficsit.app/mod/SML/version/CzPqe1eeMDoBUw",
-      "mentions_patch": true,
-      "newer_than_patch": true,
-      "mention_releases": [
-        "v3.12.1"
-      ]
+      "mentions_patch": false,
+      "newer_than_patch": false,
+      "mention_releases": []
     },
     {
       "id": "smm",
@@ -73,20 +64,51 @@
   ],
   "history": [
     {
+      "version": "1.2.5.3",
+      "label": "1.2.5.3",
+      "title": "FICSMAS Hotfix v1.2.5.3",
+      "published_at": "2026-12-15T17:24:54Z",
+      "published_unix": 1797355494,
+      "url": "https://store.steampowered.com/news/app/526870/view/1851729137134510",
+      "steam_build": "27395895",
+      "frameworks": [
+        {
+          "id": "sml",
+          "short": "SML",
+          "name": "Satisfactory Mod Loader (SML)",
+          "status": "No post-patch release",
+          "release_tag": null,
+          "release_published_at": null,
+          "mentions_patch": false,
+          "first_release_tag": null,
+          "first_release_at": null,
+          "data_from": "2024-10-10T21:32:54Z",
+          "first_mention_tag": null,
+          "first_mention_at": null
+        },
+        {
+          "id": "smm",
+          "short": "SMM",
+          "name": "Satisfactory Mod Manager (SMM)",
+          "status": "Not affected by patches",
+          "release_tag": null,
+          "release_published_at": null,
+          "mentions_patch": false,
+          "first_release_tag": null,
+          "first_release_at": null,
+          "data_from": "2021-06-28T13:13:00Z",
+          "first_mention_tag": null,
+          "first_mention_at": null
+        }
+      ]
+    },
+    {
       "version": "1.2.5.1",
       "label": "1.2.5.1",
       "title": "Satisfactory Update v1.2.5.1",
       "published_at": "2026-11-18T16:26:17Z",
       "published_unix": 1795019177,
       "url": "https://store.steampowered.com/news/app/526870/view/1849827110424942",
-      "steam_build": "27395895",
-      "unannounced_update": {
-        "version": null,
-        "label": "Unannounced update 2026-12-15",
-        "published_at": "2026-12-15T17:21:27Z",
-        "buildid": "27395895",
-        "source": "Steam public branch (api.steamcmd.net / PICS)"
-      },
       "frameworks": [
         {
           "id": "sml",
@@ -497,44 +519,6 @@
           "first_mention_at": null
         }
       ]
-    },
-    {
-      "version": "1.1.1.3",
-      "label": "1.1.1.3",
-      "title": "1.1 Fixes v1.1.1.3",
-      "published_at": "2025-09-02T15:08:43Z",
-      "published_unix": 1756825723,
-      "url": "https://store.steampowered.com/news/app/526870/view/1809235871752204",
-      "frameworks": [
-        {
-          "id": "sml",
-          "short": "SML",
-          "name": "Satisfactory Mod Loader (SML)",
-          "status": "Likely safe",
-          "release_tag": "v3.12.0",
-          "release_published_at": "2026-06-06T17:02:02Z",
-          "mentions_patch": false,
-          "first_release_tag": "v3.12.0",
-          "first_release_at": "2026-06-06T17:02:02Z",
-          "data_from": "2024-10-10T21:32:54Z",
-          "first_mention_tag": null,
-          "first_mention_at": null
-        },
-        {
-          "id": "smm",
-          "short": "SMM",
-          "name": "Satisfactory Mod Manager (SMM)",
-          "status": "Not affected by patches",
-          "release_tag": "v3.0.4",
-          "release_published_at": "2026-01-06T18:41:38Z",
-          "mentions_patch": false,
-          "first_release_tag": "v3.0.4",
-          "first_release_at": "2026-01-06T18:41:38Z",
-          "data_from": "2021-06-28T13:13:00Z",
-          "first_mention_tag": null,
-          "first_mention_at": null
-        }
-      ]
     }
   ],
   "news": [
@@ -542,7 +526,7 @@
       "title": "FICSMAS Hotfix v1.2.5.3",
       "url": "https://store.steampowered.com/news/app/526870/view/1851729137134510",
       "published_at": "2026-12-15T17:24:54Z",
-      "is_patch": false
+      "is_patch": true
     },
     {
       "title": "FICS*MAS 2026 available now!",
@@ -745,6 +729,21 @@
       "patch_key": "1.2.5.1",
       "patch_published_at": "2026-11-18T16:26:17Z",
       "patch_url": "https://store.steampowered.com/news/app/526870/view/1849827110424942",
+      "verdict": "Just patched, wait",
+      "frameworks": [
+        {
+          "short": "SML",
+          "status": "Just patched, wait",
+          "release_tag": "v3.12.1"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-17T05:28:14Z",
+      "patch": "1.2.5.3",
+      "patch_key": "1.2.5.3",
+      "patch_published_at": "2026-12-15T17:24:54Z",
+      "patch_url": "https://store.steampowered.com/news/app/526870/view/1851729137134510",
       "verdict": "Just patched, wait",
       "frameworks": [
         {

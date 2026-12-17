@@ -635,7 +635,7 @@ GAMES = [
         # without a version in the title or notes ("Crossplay is now available in Satisfactory!", 2026-11-04);
         # those are labelled by date, like Fallout 4's.
         "patch_rule": {
-            "include": r"^\d+\.\d+\s+(?:update\s+)?fixes\s+v\d|^satisfactory\s+\d+\.\d+\s+(?:update\s+)?out now|^fics\*mas update v\d"
+            "include": r"^\d+\.\d+\s+(?:update\s+)?fixes\s+v\d|^satisfactory\s+\d+\.\d+\s+(?:update\s+)?out now|^fics\*?mas\s+(?:update|hotfix)\s+v\d"
                        r"|^satisfactory update v\d"
                        r"|\bis now available in satisfactory\b",
             "exclude": r"experimental|\bptb\b|board game|anniversary",
@@ -665,11 +665,15 @@ GAMES = [
         "genre": "Survival crafting",
         "steam_appid": 1623730,
         # Patch posts are titled "v1.0.5: Bug fixes", "Update v0.6.8: Halloween!..." or "Palworld v1.0 - Official
-        # Release Changelog". Polls, bundles and trailers are excluded.
+        # Release Changelog", or named updates "Palworld: Side by Side Is Out Now" (version from the body).
+        # Polls, bundles and trailers are excluded.
         "patch_rule": {
-            "include": r"^(?:update\s+)?v\d+\.\d+|^palworld\s+v\d+\.\d+",
+            "include": r"^(?:update\s+)?v\d+\.\d+|^palworld\s+v\d+\.\d+|^palworld:\s.+\bis out now\b",
             "exclude": r"popularity poll|bundle|trailer|sale",
             "version": r"v(\d+(?:\.\d+)+)",
+            # Named updates ("Palworld: Side by Side Is Out Now") give the version only in the body:
+            # "Today, we are excited to release Palworld v1.1: SIDE BY SIDE".
+            "version_body": r"\brelease palworld v(\d+(?:\.\d+)+)",
             "require_version": True,
             "label": "v{v}",
         },

@@ -1,24 +1,17 @@
 {
-  "generated_at": "2026-12-17T05:11:35Z",
+  "generated_at": "2026-12-17T05:28:26Z",
   "game": {
     "slug": "palworld",
     "name": "Palworld",
     "steam_appid": 1623730,
     "latest_patch": {
-      "version": "1.0.5",
-      "label": "v1.0.5",
-      "title": "v1.0.5: Bug fixes",
-      "published_at": "2026-09-15T03:03:47Z",
-      "published_unix": 1789441427,
-      "url": "https://store.steampowered.com/news/app/1623730/view/1843481262703464",
-      "steam_build": "27199634",
-      "unannounced_update": {
-        "version": null,
-        "label": "Unannounced update 2026-12-15",
-        "published_at": "2026-12-15T03:00:07Z",
-        "buildid": "27199634",
-        "source": "Steam public branch (api.steamcmd.net / PICS)"
-      }
+      "version": "1.1",
+      "label": "v1.1",
+      "title": "Palworld: Side by Side Is Out Now",
+      "published_at": "2026-12-15T03:04:24Z",
+      "published_unix": 1797303864,
+      "url": "https://store.steampowered.com/news/app/1623730/view/1851729137131696",
+      "steam_build": "27199634"
     }
   },
   "verdict": "Just patched, wait",
@@ -34,8 +27,8 @@
       "tracked": true,
       "sensitive": true,
       "status": "Just patched, wait",
-      "base_status": "Likely OK",
-      "reason": "Latest release is newer than patch v1.0.5, but notes do not explicitly mention that version. Steam's public build changed on 2026-12-15 (build 27199634) with no announcement, and this tool hasn't released since; wait for confirmation.",
+      "base_status": "Unknown / check",
+      "reason": "Latest release predates patch v1.1; compatibility is unverified \u2014 check the project page.",
       "breakage_reports": [],
       "official": null,
       "release_tag": "palworld-4.0.0",
@@ -43,7 +36,7 @@
       "release_published_at": "2026-12-03T15:40:03Z",
       "release_url": "https://github.com/Okaetsu/RE-UE4SS/releases/tag/palworld-4.0.0",
       "mentions_patch": false,
-      "newer_than_patch": true,
+      "newer_than_patch": false,
       "mention_releases": []
     },
     {
@@ -56,8 +49,8 @@
       "tracked": true,
       "sensitive": true,
       "status": "Just patched, wait",
-      "base_status": "Likely OK",
-      "reason": "Latest release is newer than patch v1.0.5, but notes do not explicitly mention that version. Steam's public build changed on 2026-12-15 (build 27199634) with no announcement, and this tool hasn't released since; wait for confirmation.",
+      "base_status": "Unknown / check",
+      "reason": "Latest release predates patch v1.1; compatibility is unverified \u2014 check the project page.",
       "breakage_reports": [],
       "official": null,
       "release_tag": "0.6.72",
@@ -65,11 +58,50 @@
       "release_published_at": "2026-12-03T19:26:02Z",
       "release_url": "https://github.com/Okaetsu/PalSchema/releases/tag/0.6.72",
       "mentions_patch": false,
-      "newer_than_patch": true,
+      "newer_than_patch": false,
       "mention_releases": []
     }
   ],
   "history": [
+    {
+      "version": "1.1",
+      "label": "v1.1",
+      "title": "Palworld: Side by Side Is Out Now",
+      "published_at": "2026-12-15T03:04:24Z",
+      "published_unix": 1797303864,
+      "url": "https://store.steampowered.com/news/app/1623730/view/1851729137131696",
+      "steam_build": "27199634",
+      "frameworks": [
+        {
+          "id": "ue4ss",
+          "short": "UE4SS",
+          "name": "UE4SS (Palworld build)",
+          "status": "No post-patch release",
+          "release_tag": null,
+          "release_published_at": null,
+          "mentions_patch": false,
+          "first_release_tag": null,
+          "first_release_at": null,
+          "data_from": "2026-09-03T21:06:13Z",
+          "first_mention_tag": null,
+          "first_mention_at": null
+        },
+        {
+          "id": "palschema",
+          "short": "PalSchema",
+          "name": "PalSchema",
+          "status": "Safe",
+          "release_tag": "0.1.1-beta",
+          "release_published_at": "2025-01-24T19:12:18Z",
+          "mentions_patch": true,
+          "first_release_tag": null,
+          "first_release_at": null,
+          "data_from": "2025-01-10T14:14:46Z",
+          "first_mention_tag": null,
+          "first_mention_at": null
+        }
+      ]
+    },
     {
       "version": "1.0.5",
       "label": "v1.0.5",
@@ -77,14 +109,6 @@
       "published_at": "2026-09-15T03:03:47Z",
       "published_unix": 1789441427,
       "url": "https://store.steampowered.com/news/app/1623730/view/1843481262703464",
-      "steam_build": "27199634",
-      "unannounced_update": {
-        "version": null,
-        "label": "Unannounced update 2026-12-15",
-        "published_at": "2026-12-15T03:00:07Z",
-        "buildid": "27199634",
-        "source": "Steam public branch (api.steamcmd.net / PICS)"
-      },
       "frameworks": [
         {
           "id": "ue4ss",
@@ -495,44 +519,6 @@
           "first_mention_at": "2025-12-28T03:08:28Z"
         }
       ]
-    },
-    {
-      "version": "0.6.9.82911",
-      "label": "v0.6.9.82911",
-      "title": "v0.6.9.82911: Multiplayer connectivity improvements",
-      "published_at": "2025-11-10T03:07:18Z",
-      "published_unix": 1762744038,
-      "url": "https://store.steampowered.com/news/app/1623730/view/1815580768377452",
-      "frameworks": [
-        {
-          "id": "ue4ss",
-          "short": "UE4SS",
-          "name": "UE4SS (Palworld build)",
-          "status": "Likely safe",
-          "release_tag": "2281fa31",
-          "release_published_at": "2026-09-03T21:06:13Z",
-          "mentions_patch": false,
-          "first_release_tag": "2281fa31",
-          "first_release_at": "2026-09-03T21:06:13Z",
-          "data_from": "2026-09-03T21:06:13Z",
-          "first_mention_tag": null,
-          "first_mention_at": null
-        },
-        {
-          "id": "palschema",
-          "short": "PalSchema",
-          "name": "PalSchema",
-          "status": "Likely safe",
-          "release_tag": "0.5.1",
-          "release_published_at": "2025-12-28T03:08:28Z",
-          "mentions_patch": false,
-          "first_release_tag": "0.5.1",
-          "first_release_at": "2025-12-28T03:08:28Z",
-          "data_from": "2025-01-10T14:14:46Z",
-          "first_mention_tag": null,
-          "first_mention_at": null
-        }
-      ]
     }
   ],
   "news": [
@@ -540,7 +526,7 @@
       "title": "Palworld: Side by Side Is Out Now",
       "url": "https://store.steampowered.com/news/app/1623730/view/1851729137131696",
       "published_at": "2026-12-15T03:04:24Z",
-      "is_patch": false
+      "is_patch": true
     },
     {
       "title": "Play Palworld for Free This Weekend on Steam!",
@@ -628,6 +614,26 @@
       "patch_key": "1.0.5",
       "patch_published_at": "2026-09-15T03:03:47Z",
       "patch_url": "https://store.steampowered.com/news/app/1623730/view/1843481262703464",
+      "verdict": "Just patched, wait",
+      "frameworks": [
+        {
+          "short": "UE4SS",
+          "status": "Just patched, wait",
+          "release_tag": "palworld-4.0.0"
+        },
+        {
+          "short": "PalSchema",
+          "status": "Just patched, wait",
+          "release_tag": "0.6.72"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-17T05:28:26Z",
+      "patch": "v1.1",
+      "patch_key": "1.1",
+      "patch_published_at": "2026-12-15T03:04:24Z",
+      "patch_url": "https://store.steampowered.com/news/app/1623730/view/1851729137131696",
       "verdict": "Just patched, wait",
       "frameworks": [
         {

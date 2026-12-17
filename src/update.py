@@ -242,9 +242,11 @@ def http_get_text(url: str, timeout: int = 30) -> str:
         return r.read().decode("utf-8", "replace")
 
 
-def official_support(fw: dict, rel: dict, patch_dt) -> dict | None:
+def official_support(fw: dict, rel: dict, patch_dt, fallback: dict | None = None) -> dict | None:
     """silverlock.org lists the current runtime/build. Counts as support when the listed build is the
-    latest tag and that tag isn't older than the patch minus a 3-day beta-branch window."""
+    latest tag and that tag isn't older than the patch minus a 3-day beta-branch window.
+    If the page can't be fetched or parsed, `fallback` (the last good reading for the same patch and release,
+    see last_official) is reused so one failed fetch doesn't flip the verdict."""
     if not fw.get("official_page"):
         return None
     try:
@@ -252,11 +254,12 @@ def official_support(fw: dict, rel: dict, patch_dt) -> dict | None:
         import re as _re
         text = _h.unescape(_re.sub(r"<[^>]+>", " ", http_get_text(fw["official_page"])))
     except Exception as e:  # noqa: BLE001
-        print(f"  official page failed for {fw['id']}: {e}", file=sys.stderr)
-        return None
+        print(f"  official page failed for {fw['id']}: {e}" + (" (reusing last good reading)" if fallback else ""),
+              file=sys.stderr)
+        return fallback
     info = parse_silverlock(text)
     if not info:
-        return None
+        return fallback
     tag = (rel.get("tag_name") or "").lstrip("v")
     rdt = parse_iso(rel.get("published_at"))
     from datetime import timedelta
@@ -463,7 +466,7 @@ def build_steam_game(game: dict) -> dict:
         reason = v["reason"]
         age = patch_age_days(latest["published_at"])
         sensitive = not fw.get("agnostic")
-        official = official_support(fw, rel, patch_dt) if sensitive else None
+        official = official_support(fw, rel, patch_dt, last_official(game["slug"], fw["id"], latest, rel)) if sensitive else None
         reports: list[dict] = []
         issues_repo = None if fw.get("no_issue_tracker") else (
             fw.get("issues_repo") or (fw.get("repo") if fw["source"] != "thunderstore" else None))
@@ -1072,6 +1075,20 @@ def previous_framework(slug: str, fw_id: str, latest: dict) -> Optional[dict]:
             return f
     return None
 
+
+def last_official(slug: str, fw_id: str, latest: dict, rel: dict) -> Optional[dict]:
+    """The committed official-page reading for this framework, if it was for the same patch and the same release tag."""
+    try:
+        prev = json.loads((DATA_DIR / f"{slug}.json").read_text(encoding="utf-8"))
+    except Exception:  # noqa: BLE001
+        return None
+    pp = (prev.get("game") or {}).get("latest_patch") or {}
+    if pp.get("label") != latest.get("label") or pp.get("published_at") != latest.get("published_at"):
+        return None
+    for f in prev.get("frameworks") or []:
+        if f.get("id") == fw_id and f.get("release_tag") == rel.get("tag_name") and f.get("official"):
+            return f["official"]
+    return None
 
 def previous_verdict_log(path: Path) -> list:
     """verdict_log from the previously committed data file (feeds /feed.xml); [] if missing or unreadable."""
