@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T12:17:37Z",
+  "generated_at": "2026-12-18T15:30:27Z",
   "sources": [
     {
       "name": "PC Gamer",
@@ -21,6 +21,60 @@
     }
   ],
   "items": [
+    {
+      "title": "Bond romp 007 First Light is getting a sequel, with IO promising a \"creative approach\" and yet more gadgets but presumably no Robert Pattinson",
+      "url": "https://www.rockpapershotgun.com/bond-romp-007-first-light-is-getting-a-sequel-with-io-promising-a-creative-approach-and-yet-more-gadgets-but-presumably-no-robert-pattinson",
+      "source": "Rock Paper Shotgun",
+      "published_at": "2026-12-18T15:27:50Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "007 First Light sequel confirmed with developer IOI to stay on, as Amazon praises studio as \"an outstanding partner\"",
+      "url": "https://www.eurogamer.net/007-first-light-sequel-confirmed-ioi-developer",
+      "source": "Eurogamer",
+      "published_at": "2026-12-18T15:03:10Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Every female Like A Dragon player ditching the series would be fine as long as plenty of blokes stick around, RGG studio head says for reasons I can't fathom",
+      "url": "https://www.rockpapershotgun.com/every-female-like-a-dragon-player-ditching-the-series-would-be-fine-as-long-as-plenty-of-blokes-stick-around-rgg-studio-head-says-for-reasons-i-cant-fathom",
+      "source": "Rock Paper Shotgun",
+      "published_at": "2026-12-18T14:00:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "PS1 classic RPG Alundra finally hits PC as a cynical cash-in mired in accusations of generative AI use and creative theft",
+      "url": "https://www.rockpapershotgun.com/ps1-classic-rpg-alundra-finally-hits-pc-as-a-cynical-cash-in-mired-in-accusations-of-generative-ai-use-and-creative-theft",
+      "source": "Rock Paper Shotgun",
+      "published_at": "2026-12-18T13:28:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Epic Games exec doubles down on an AI-generated GTA 6-tier game taking only a few months to make by early 2027: 'You want a small AI-pilled core team of people'",
+      "url": "https://www.pcgamer.com/software/ai/epic-games-exec-doubles-down-on-an-ai-generated-gta-6-tier-game-taking-only-a-few-months-to-make-by-early-2027-you-want-a-small-ai-pilled-core-team-of-people/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-18T13:27:54Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Destiny 2 restoration projects cease development after meeting with Bungie to discuss the game's future: 'This is something we have chosen to do out of our own volition'",
+      "url": "https://www.pcgamer.com/games/fps/destiny-2-restoration-projects-cease-development-after-meeting-with-bungie-to-discuss-the-games-future-this-is-something-we-have-chosen-to-do-out-of-our-own-volition/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-18T12:39:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
     {
       "title": "Paradox reportedly tell staff genAI use is a \"company direction\" rather than a \"personal choice\" in what sounds like the most boneheaded presentation ever given",
       "url": "https://www.rockpapershotgun.com/paradox-reportedly-tell-staff-genai-use-is-a-company-direction-rather-than-a-personal-choice-in-what-sounds-like-the-most-boneheaded-presentation-ever-given",
@@ -523,60 +577,6 @@
       "url": "https://www.pcgamer.com/games/rpg/exodus-guide/",
       "source": "PC Gamer",
       "published_at": "2026-12-17T01:59:34Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "WoW: Forever sleuth discovers 'Dwarf lips' hidden in elf hair texture, horrifying everyone",
-      "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-sleuth-discovers-dwarf-lips-hidden-in-elf-hair-texture-horrifying-everyone/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-16T22:36:48Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Activision's new Halo studio brings back an old Halo veteran to help 'shape the next Halo game'",
-      "url": "https://www.pcgamer.com/games/halo/activisions-new-halo-studio-brings-back-an-old-halo-veteran-to-help-shape-the-next-halo-game/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-16T22:24:36Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "After 92 hours of grinding, Path of Exile 2 player sacrifices level 100 character to become the first martyr of its 1.0 release",
-      "url": "https://www.pcgamer.com/games/rpg/after-92-hours-of-grinding-path-of-exile-2-player-sacrifices-level-100-character-to-become-the-first-martyr-of-its-1-0-release/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-16T21:05:07Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Marathon is getting a free 'Starter Edition' in early 2027",
-      "url": "https://www.pcgamer.com/games/fps/marathon-is-getting-a-free-starter-edition-in-early-2027/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-16T20:25:45Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Google reverses decision to disable search in schools that reject its AI tools after FTC hits it with a $1 billion fine",
-      "url": "https://www.pcgamer.com/software/ai/google-reverses-decision-to-disable-search-in-schools-that-reject-its-ai-tools-after-ftc-hits-it-with-a-usd1-billion-fine/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-16T19:40:48Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "The Playdate is being restocked, relaunched and, unlike most hardware, reducing its price, while getting eight new games in 'Season Zero'",
-      "url": "https://www.rockpapershotgun.com/the-playdate-is-being-restocked-relaunched-and-unlike-most-hardware-reducing-its-price-while-getting-eight-new-games-in-season-zero",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-12-16T19:00:00Z",
       "games": [],
       "kind": "news",
       "highlight": false

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T12:17:23Z",
+  "generated_at": "2026-12-18T15:30:13Z",
   "game": {
     "slug": "total-war-warhammer-3",
     "name": "Total War: WARHAMMER III",
@@ -16,13 +16,20 @@
       "series_url": "https://store.steampowered.com/news/app/1142710/view/1851095567590825",
       "series_label": "Patch 9.0.6",
       "is_major": true,
-      "steam_build": "27229048",
+      "steam_build": "27508074",
+      "unannounced_update": {
+        "version": null,
+        "label": "Unannounced update 2026-12-18",
+        "published_at": "2026-12-18T15:19:11Z",
+        "buildid": "27508074",
+        "source": "Steam public branch (api.steamcmd.net / PICS)"
+      },
       "rollback_branches": [],
       "rollback_branch": null,
       "rollback_branch_series": null
     }
   },
-  "verdict": "Likely safe",
+  "verdict": "Just patched, wait",
   "disclaimer": "Statuses are inferred from public release data (Steam news, GitHub, Thunderstore, Mojang/Fabric/Forge/NeoForge/Modrinth APIs). They are not guarantees \u2014 verify on each project's page before updating.",
   "frameworks": [
     {
@@ -34,9 +41,9 @@
       "workshop_id": "2927955021",
       "tracked": true,
       "sensitive": true,
-      "status": "Likely safe",
-      "base_status": "Likely safe",
-      "reason": "Last Workshop update 2026-07-19, before 9.0.6 went live on 2026-12-08. It doesn't use Workshop version tags. 9.0.6 has been out 10 days with no update needed so far; no breakage signal available.",
+      "status": "Just patched, wait",
+      "base_status": "Just patched, wait",
+      "reason": "Last Workshop update 2026-07-19, before 9.0.6 went live on 2026-12-08. It doesn't use Workshop version tags. 9.0.6 has been out 10 days with no update needed so far; no breakage signal available. Steam's public build changed on 2026-12-18 (build 27508074) with no announcement, and this tool hasn't released since; wait for confirmation.",
       "breakage_reports": [],
       "release_tag": null,
       "release_name": "Mod Configuration Tool - v0.9 Beta",
@@ -49,7 +56,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 819331,
+      "subscriptions": 819470,
       "mentions_patch": false,
       "newer_than_patch": false
     },
@@ -62,9 +69,9 @@
       "workshop_id": "2859968660",
       "tracked": true,
       "sensitive": true,
-      "status": "Likely safe",
-      "base_status": "Likely safe",
-      "reason": "Last Workshop update 2026-11-09, before 9.0.6 went live on 2026-12-08. It doesn't use Workshop version tags. 9.0.6 has been out 10 days with no update needed so far; no breakage signal available.",
+      "status": "Just patched, wait",
+      "base_status": "Just patched, wait",
+      "reason": "Last Workshop update 2026-11-09, before 9.0.6 went live on 2026-12-08. It doesn't use Workshop version tags. 9.0.6 has been out 10 days with no update needed so far; no breakage signal available. Steam's public build changed on 2026-12-18 (build 27508074) with no announcement, and this tool hasn't released since; wait for confirmation.",
       "breakage_reports": [],
       "release_tag": null,
       "release_name": "MIXER - Mixu's Unlocker",
@@ -77,7 +84,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 804422,
+      "subscriptions": 804474,
       "mentions_patch": false,
       "newer_than_patch": false
     },
@@ -90,9 +97,9 @@
       "workshop_id": "2792731173",
       "tracked": true,
       "sensitive": true,
-      "status": "Likely safe",
-      "base_status": "Likely safe",
-      "reason": "Updated on the Workshop on 2026-12-12, after 9.0.6 went live on 2026-12-08. It doesn't use Workshop version tags. Support is inferred from the update date.",
+      "status": "Just patched, wait",
+      "base_status": "Just patched, wait",
+      "reason": "Updated on the Workshop on 2026-12-12, after 9.0.6 went live on 2026-12-08. It doesn't use Workshop version tags. Support is inferred from the update date. Steam's public build changed on 2026-12-18 (build 27508074) with no announcement, and this tool hasn't released since; wait for confirmation.",
       "breakage_reports": [],
       "release_tag": null,
       "release_name": "SFO: Grimhammer III - REALM OF RENOWN",
@@ -105,7 +112,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 338566,
+      "subscriptions": 338584,
       "mentions_patch": false,
       "newer_than_patch": true
     },
@@ -118,9 +125,9 @@
       "workshop_id": "2791750313",
       "tracked": true,
       "sensitive": true,
-      "status": "Likely safe",
-      "base_status": "Likely safe",
-      "reason": "Updated on the Workshop on 2026-12-12, after 9.0.6 went live on 2026-12-08. It doesn't use Workshop version tags. Support is inferred from the update date.",
+      "status": "Just patched, wait",
+      "base_status": "Just patched, wait",
+      "reason": "Updated on the Workshop on 2026-12-12, after 9.0.6 went live on 2026-12-08. It doesn't use Workshop version tags. Support is inferred from the update date. Steam's public build changed on 2026-12-18 (build 27508074) with no announcement, and this tool hasn't released since; wait for confirmation.",
       "breakage_reports": [],
       "release_tag": null,
       "release_name": "Radious Total War Mod - Part 1",
@@ -133,7 +140,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 217330,
+      "subscriptions": 217333,
       "mentions_patch": false,
       "newer_than_patch": true
     },
@@ -146,9 +153,9 @@
       "workshop_id": "3007996493",
       "tracked": true,
       "sensitive": true,
-      "status": "Likely safe",
-      "base_status": "Likely safe",
-      "reason": "Last Workshop update 2026-12-03, before 9.0.6 went live on 2026-12-08. It doesn't use Workshop version tags. 9.0.6 has been out 10 days with no update needed so far; no breakage signal available.",
+      "status": "Just patched, wait",
+      "base_status": "Just patched, wait",
+      "reason": "Last Workshop update 2026-12-03, before 9.0.6 went live on 2026-12-08. It doesn't use Workshop version tags. 9.0.6 has been out 10 days with no update needed so far; no breakage signal available. Steam's public build changed on 2026-12-18 (build 27508074) with no announcement, and this tool hasn't released since; wait for confirmation.",
       "breakage_reports": [],
       "release_tag": null,
       "release_name": "Immortal Empires Expanded",
@@ -161,7 +168,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 252514,
+      "subscriptions": 252547,
       "mentions_patch": false,
       "newer_than_patch": false
     },
@@ -174,9 +181,9 @@
       "workshop_id": "2802810577",
       "tracked": true,
       "sensitive": true,
-      "status": "Likely safe",
-      "base_status": "Likely safe",
-      "reason": "Last Workshop update 2026-11-29, before 9.0.6 went live on 2026-12-08. It doesn't use Workshop version tags. 9.0.6 has been out 10 days with no update needed so far; no breakage signal available.",
+      "status": "Just patched, wait",
+      "base_status": "Just patched, wait",
+      "reason": "Last Workshop update 2026-11-29, before 9.0.6 went live on 2026-12-08. It doesn't use Workshop version tags. 9.0.6 has been out 10 days with no update needed so far; no breakage signal available. Steam's public build changed on 2026-12-18 (build 27508074) with no announcement, and this tool hasn't released since; wait for confirmation.",
       "breakage_reports": [],
       "release_tag": null,
       "release_name": "Mixu's Legendary Lords",
@@ -189,7 +196,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 259336,
+      "subscriptions": 259355,
       "mentions_patch": false,
       "newer_than_patch": false
     },
@@ -202,9 +209,9 @@
       "workshop_id": "2854819509",
       "tracked": true,
       "sensitive": true,
-      "status": "Likely safe",
-      "base_status": "Likely safe",
-      "reason": "Updated on the Workshop on 2026-12-09, after 9.0.6 went live on 2026-12-08. It doesn't use Workshop version tags. Support is inferred from the update date.",
+      "status": "Just patched, wait",
+      "base_status": "Just patched, wait",
+      "reason": "Updated on the Workshop on 2026-12-09, after 9.0.6 went live on 2026-12-08. It doesn't use Workshop version tags. Support is inferred from the update date. Steam's public build changed on 2026-12-18 (build 27508074) with no announcement, and this tool hasn't released since; wait for confirmation.",
       "breakage_reports": [],
       "release_tag": null,
       "release_name": "Recruit Defeated Legendary Lords",
@@ -217,7 +224,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 563817,
+      "subscriptions": 563838,
       "mentions_patch": false,
       "newer_than_patch": true
     },
@@ -230,9 +237,9 @@
       "workshop_id": "2789858755",
       "tracked": true,
       "sensitive": true,
-      "status": "Likely safe",
-      "base_status": "Likely safe",
-      "reason": "Last Workshop update 2026-09-24, before 9.0.6 went live on 2026-12-08. It doesn't use Workshop version tags. 9.0.6 has been out 10 days with no update needed so far; no breakage signal available.",
+      "status": "Just patched, wait",
+      "base_status": "Just patched, wait",
+      "reason": "Last Workshop update 2026-09-24, before 9.0.6 went live on 2026-12-08. It doesn't use Workshop version tags. 9.0.6 has been out 10 days with no update needed so far; no breakage signal available. Steam's public build changed on 2026-12-18 (build 27508074) with no announcement, and this tool hasn't released since; wait for confirmation.",
       "breakage_reports": [],
       "release_tag": null,
       "release_name": "Better Camera Mod",
@@ -245,7 +252,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 608087,
+      "subscriptions": 608119,
       "mentions_patch": false,
       "newer_than_patch": false
     }
@@ -263,7 +270,14 @@
       "series_url": "https://store.steampowered.com/news/app/1142710/view/1851095567590825",
       "series_label": "Patch 9.0.6",
       "is_major": true,
-      "steam_build": "27229048",
+      "steam_build": "27508074",
+      "unannounced_update": {
+        "version": null,
+        "label": "Unannounced update 2026-12-18",
+        "published_at": "2026-12-18T15:19:11Z",
+        "buildid": "27508074",
+        "source": "Steam public branch (api.steamcmd.net / PICS)"
+      },
       "rollback_branches": [],
       "rollback_branch": null,
       "rollback_branch_series": null,
@@ -272,7 +286,7 @@
           "id": "mct",
           "short": "MCT",
           "name": "Mod Configuration Tool (MCT)",
-          "status": "Likely safe",
+          "status": "Just patched, wait",
           "release_tag": null,
           "release_published_at": null,
           "mentions_patch": false,
@@ -286,7 +300,7 @@
           "id": "mixer",
           "short": "MIXER",
           "name": "MIXER - Mixu's Unlocker",
-          "status": "Likely safe",
+          "status": "Just patched, wait",
           "release_tag": null,
           "release_published_at": null,
           "mentions_patch": false,
@@ -300,7 +314,7 @@
           "id": "sfo",
           "short": "SFO",
           "name": "SFO: Grimhammer III",
-          "status": "Likely safe",
+          "status": "Just patched, wait",
           "release_tag": null,
           "release_published_at": "2026-12-12T19:26:45Z",
           "mentions_patch": false,
@@ -314,7 +328,7 @@
           "id": "radious",
           "short": "Radious",
           "name": "Radious Total War Mod (Part 1)",
-          "status": "Likely safe",
+          "status": "Just patched, wait",
           "release_tag": null,
           "release_published_at": "2026-12-12T18:06:40Z",
           "mentions_patch": false,
@@ -328,7 +342,7 @@
           "id": "iee",
           "short": "IEE",
           "name": "Immortal Empires Expanded",
-          "status": "Likely safe",
+          "status": "Just patched, wait",
           "release_tag": null,
           "release_published_at": null,
           "mentions_patch": false,
@@ -342,7 +356,7 @@
           "id": "mixu-ll",
           "short": "Mixu's LL",
           "name": "Mixu's Legendary Lords",
-          "status": "Likely safe",
+          "status": "Just patched, wait",
           "release_tag": null,
           "release_published_at": null,
           "mentions_patch": false,
@@ -356,7 +370,7 @@
           "id": "recruit-defeated-ll",
           "short": "Recruit Defeated LL",
           "name": "Recruit Defeated Legendary Lords",
-          "status": "Likely safe",
+          "status": "Just patched, wait",
           "release_tag": null,
           "release_published_at": "2026-12-09T16:52:31Z",
           "mentions_patch": false,
@@ -370,7 +384,7 @@
           "id": "better-camera",
           "short": "Better Camera",
           "name": "Better Camera Mod",
-          "status": "Likely safe",
+          "status": "Just patched, wait",
           "release_tag": null,
           "release_published_at": null,
           "mentions_patch": false,
@@ -2466,6 +2480,56 @@
         {
           "short": "Better Camera",
           "status": "Likely safe",
+          "release_tag": null
+        }
+      ]
+    },
+    {
+      "at": "2026-12-18T15:30:13Z",
+      "patch": "Patch 9.0.6",
+      "patch_key": "9.0.6",
+      "patch_published_at": "2026-12-08T11:03:35Z",
+      "patch_url": "https://store.steampowered.com/news/app/1142710/view/1851095567590825",
+      "verdict": "Just patched, wait",
+      "frameworks": [
+        {
+          "short": "MCT",
+          "status": "Just patched, wait",
+          "release_tag": null
+        },
+        {
+          "short": "MIXER",
+          "status": "Just patched, wait",
+          "release_tag": null
+        },
+        {
+          "short": "SFO",
+          "status": "Just patched, wait",
+          "release_tag": null
+        },
+        {
+          "short": "Radious",
+          "status": "Just patched, wait",
+          "release_tag": null
+        },
+        {
+          "short": "IEE",
+          "status": "Just patched, wait",
+          "release_tag": null
+        },
+        {
+          "short": "Mixu's LL",
+          "status": "Just patched, wait",
+          "release_tag": null
+        },
+        {
+          "short": "Recruit Defeated LL",
+          "status": "Just patched, wait",
+          "release_tag": null
+        },
+        {
+          "short": "Better Camera",
+          "status": "Just patched, wait",
           "release_tag": null
         }
       ]
