@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T04:39:37Z",
+  "generated_at": "2026-12-18T09:30:32Z",
   "sources": [
     {
       "name": "PC Gamer",
@@ -21,6 +21,24 @@
     }
   ],
   "items": [
+    {
+      "title": "Guild Wars 3's fourth and final playable species has been revealed, and it's an entirely new addition to the series",
+      "url": "https://www.eurogamer.net/guild-wars-3-fourth-species-revealed-vahti",
+      "source": "Eurogamer",
+      "published_at": "2026-12-18T09:17:10Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Dave the Diver is getting official mod support in 2027, though the chaser to that shot is the Like a Dragon and Godzilla DLCs being delisted this month",
+      "url": "https://www.rockpapershotgun.com/dave-the-diver-is-getting-official-mod-support-in-2027-though-the-chaser-to-that-shot-is-the-like-a-dragon-and-godzilla-dlcs-being-delisted-this-month",
+      "source": "Rock Paper Shotgun",
+      "published_at": "2026-12-18T08:01:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
     {
       "title": "SteamOS 3.10.3 Preview",
       "url": "https://store.steampowered.com/news/app/1675200/view/1852363463734590",
@@ -557,24 +575,6 @@
       "url": "https://www.eurogamer.net/game-awards-star-wars-knights-of-the-old-republic-remake-leak",
       "source": "Eurogamer",
       "published_at": "2026-12-16T17:34:30Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "The Witcher 4's game director was sad that Iorveth didn't appear in The Witcher 3, and brought him back for the sequel because 'he fits the moment'",
-      "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-game-director-was-sad-that-iorveth-didnt-appear-in-the-witcher-3-and-brought-him-back-for-the-sequel-because-he-fits-the-moment/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-16T17:33:09Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Star Citizen spinoff Squadron 42 and its budget-inflating cast of famous faces finally has a release date, almost a decade and a half after it was first announced",
-      "url": "https://www.rockpapershotgun.com/star-citizen-spinoff-squadron-42-and-its-budget-inflating-cast-of-famous-faces-finally-has-a-release-date-almost-a-decade-and-a-half-after-it-was-first-announced",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-12-16T17:30:00Z",
       "games": [],
       "kind": "news",
       "highlight": false
