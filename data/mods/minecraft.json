@@ -180,7 +180,7 @@
         "fabric-api"
       ],
       "modrinth_slug": "appleskin",
-      "last_updated": "2026-09-17"
+      "last_updated": "2026-12-18"
     },
     {
       "id": "jade",
@@ -194,7 +194,7 @@
         "fabric-api"
       ],
       "modrinth_slug": "jade",
-      "last_updated": "2026-12-17"
+      "last_updated": "2026-12-18"
     }
   ]
 }

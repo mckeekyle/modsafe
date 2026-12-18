@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T21:55:07Z",
+  "generated_at": "2026-12-18T03:00:42Z",
   "game": {
     "slug": "steam-deck",
     "name": "Steam Deck (SteamOS)",
@@ -931,6 +931,18 @@
   ],
   "news": [
     {
+      "title": "SteamOS 3.10.3 Preview",
+      "url": "https://store.steampowered.com/news/app/1675200/view/1852363463734590",
+      "published_at": "2026-12-18T01:14:15Z",
+      "is_patch": false
+    },
+    {
+      "title": "SteamOS 3.9.10 Beta",
+      "url": "https://store.steampowered.com/news/app/1675200/view/1852363463734441",
+      "published_at": "2026-12-18T00:27:35Z",
+      "is_patch": false
+    },
+    {
       "title": "SteamOS 3.9.9 Beta",
       "url": "https://store.steampowered.com/news/app/1675200/view/1851729137131913",
       "published_at": "2026-12-15T05:14:42Z",
@@ -977,32 +989,20 @@
       "url": "https://store.steampowered.com/news/app/1675200/view/1849192144185473",
       "published_at": "2026-11-13T02:05:23Z",
       "is_patch": false
-    },
-    {
-      "title": "SteamOS 3.9",
-      "url": "https://store.steampowered.com/news/app/1675200/view/1847286114038096",
-      "published_at": "2026-10-23T22:04:26Z",
-      "is_patch": true
-    },
-    {
-      "title": "SteamOS 3.9.5 Beta",
-      "url": "https://store.steampowered.com/news/app/1675200/view/1847286114038094",
-      "published_at": "2026-10-23T22:04:14Z",
-      "is_patch": false
     }
   ],
   "channels": [
     {
       "name": "Beta",
-      "title": "SteamOS 3.9.9 Beta",
-      "url": "https://store.steampowered.com/news/app/1675200/view/1851729137131913",
-      "published_at": "2026-12-15T05:14:42Z"
+      "title": "SteamOS 3.9.10 Beta",
+      "url": "https://store.steampowered.com/news/app/1675200/view/1852363463734441",
+      "published_at": "2026-12-18T00:27:35Z"
     },
     {
       "name": "Preview",
-      "title": "SteamOS 3.10.2 Preview",
-      "url": "https://store.steampowered.com/news/app/1675200/view/1851729137131239",
-      "published_at": "2026-12-14T22:57:57Z"
+      "title": "SteamOS 3.10.3 Preview",
+      "url": "https://store.steampowered.com/news/app/1675200/view/1852363463734590",
+      "published_at": "2026-12-18T01:14:15Z"
     }
   ],
   "sources": {

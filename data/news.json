@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T21:56:25Z",
+  "generated_at": "2026-12-18T03:02:50Z",
   "sources": [
     {
       "name": "PC Gamer",
@@ -21,6 +21,37 @@
     }
   ],
   "items": [
+    {
+      "title": "SteamOS 3.10.3 Preview",
+      "url": "https://store.steampowered.com/news/app/1675200/view/1852363463734590",
+      "source": "Steam \u00b7 Steam Deck",
+      "published_at": "2026-12-18T01:14:15Z",
+      "games": [
+        "steam-deck"
+      ],
+      "kind": "announcement",
+      "highlight": false
+    },
+    {
+      "title": "SteamOS 3.9.10 Beta",
+      "url": "https://store.steampowered.com/news/app/1675200/view/1852363463734441",
+      "source": "Steam \u00b7 Steam Deck",
+      "published_at": "2026-12-18T00:27:35Z",
+      "games": [
+        "steam-deck"
+      ],
+      "kind": "announcement",
+      "highlight": false
+    },
+    {
+      "title": "6 underappreciated games to buy in the Steam Winter Sale",
+      "url": "https://www.pcgamer.com/games/6-underappreciated-games-to-buy-in-the-steam-winter-sale/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-18T00:27:20Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
     {
       "title": "Paradox employees told to embrace AI or else: 'Be ready to show where AI is part of your work and to explain where it is not'",
       "url": "https://www.pcgamer.com/software/ai/paradox-employees-told-to-embrace-ai-or-else-be-ready-to-show-where-ai-is-part-of-your-work-and-to-explain-where-it-is-not/",
@@ -60,7 +91,7 @@
       "highlight": false
     },
     {
-      "title": "A notorious puzzle stumped this roguelike's community for seven years, then it was solved using AI: 'It's like running a marathon 90% of the way and then I pick you up with a golf cart'",
+      "title": "A notorious puzzle stumped this roguelike's community for 7 years, then it was solved using AI: 'It's like running a marathon 90% of the way and then I pick you up with a golf cart'",
       "url": "https://www.pcgamer.com/games/roguelike/a-notorious-puzzle-stumped-this-roguelikes-community-for-seven-years-then-it-was-solved-using-ai-its-like-running-a-marathon-90-percent-of-the-way-and-then-i-pick-you-up-with-a-golf-cart/",
       "source": "PC Gamer",
       "published_at": "2026-12-17T18:14:30Z",
@@ -544,33 +575,6 @@
       "url": "https://www.rockpapershotgun.com/star-citizen-spinoff-squadron-42-and-its-budget-inflating-cast-of-famous-faces-finally-has-a-release-date-almost-a-decade-and-a-half-after-it-was-first-announced",
       "source": "Rock Paper Shotgun",
       "published_at": "2026-12-16T17:30:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Over 50 million smartphones are forecast to get refurbished memory in 2027, and here's hoping us PC gamers benefit from the initiative",
-      "url": "https://www.pcgamer.com/hardware/memory/over-50-million-smartphones-are-forecast-to-get-refurbished-memory-in-2027-and-heres-hoping-us-pc-gamers-benefit-from-the-initiative/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-16T17:26:19Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "'Patching closes the door,' warns Bitdefender about MS server vulnerability: 'But it does not kick out attackers who already opened a window from inside the house'",
-      "url": "https://www.pcgamer.com/software/security/patching-closes-the-door-warns-bitdefender-about-ms-server-vulnerability-but-it-does-not-kick-out-attackers-who-already-opened-a-window-from-inside-the-house/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-16T16:56:55Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "11 years later, Star Citizen spin-off Squadron 42 gets a release date, but it's struggling to hide its age",
-      "url": "https://www.eurogamer.net/star-citizen-squadron-42-release-date-hollywood-actors",
-      "source": "Eurogamer",
-      "published_at": "2026-12-16T16:56:40Z",
       "games": [],
       "kind": "news",
       "highlight": false
