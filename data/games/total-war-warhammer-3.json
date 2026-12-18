@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T09:30:19Z",
+  "generated_at": "2026-12-18T12:17:23Z",
   "game": {
     "slug": "total-war-warhammer-3",
     "name": "Total War: WARHAMMER III",
@@ -36,7 +36,7 @@
       "sensitive": true,
       "status": "Likely safe",
       "base_status": "Likely safe",
-      "reason": "Last Workshop update 2026-07-19, before 9.0.6 went live on 2026-12-08. It doesn't use Workshop version tags. 9.0.6 has been out 9 days with no update needed so far; no breakage signal available.",
+      "reason": "Last Workshop update 2026-07-19, before 9.0.6 went live on 2026-12-08. It doesn't use Workshop version tags. 9.0.6 has been out 10 days with no update needed so far; no breakage signal available.",
       "breakage_reports": [],
       "release_tag": null,
       "release_name": "Mod Configuration Tool - v0.9 Beta",
@@ -49,7 +49,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 819250,
+      "subscriptions": 819331,
       "mentions_patch": false,
       "newer_than_patch": false
     },
@@ -64,7 +64,7 @@
       "sensitive": true,
       "status": "Likely safe",
       "base_status": "Likely safe",
-      "reason": "Last Workshop update 2026-11-09, before 9.0.6 went live on 2026-12-08. It doesn't use Workshop version tags. 9.0.6 has been out 9 days with no update needed so far; no breakage signal available.",
+      "reason": "Last Workshop update 2026-11-09, before 9.0.6 went live on 2026-12-08. It doesn't use Workshop version tags. 9.0.6 has been out 10 days with no update needed so far; no breakage signal available.",
       "breakage_reports": [],
       "release_tag": null,
       "release_name": "MIXER - Mixu's Unlocker",
@@ -77,7 +77,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 804384,
+      "subscriptions": 804422,
       "mentions_patch": false,
       "newer_than_patch": false
     },
@@ -105,7 +105,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 338556,
+      "subscriptions": 338566,
       "mentions_patch": false,
       "newer_than_patch": true
     },
@@ -133,7 +133,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 217325,
+      "subscriptions": 217330,
       "mentions_patch": false,
       "newer_than_patch": true
     },
@@ -148,7 +148,7 @@
       "sensitive": true,
       "status": "Likely safe",
       "base_status": "Likely safe",
-      "reason": "Last Workshop update 2026-12-03, before 9.0.6 went live on 2026-12-08. It doesn't use Workshop version tags. 9.0.6 has been out 9 days with no update needed so far; no breakage signal available.",
+      "reason": "Last Workshop update 2026-12-03, before 9.0.6 went live on 2026-12-08. It doesn't use Workshop version tags. 9.0.6 has been out 10 days with no update needed so far; no breakage signal available.",
       "breakage_reports": [],
       "release_tag": null,
       "release_name": "Immortal Empires Expanded",
@@ -161,7 +161,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 252467,
+      "subscriptions": 252514,
       "mentions_patch": false,
       "newer_than_patch": false
     },
@@ -176,7 +176,7 @@
       "sensitive": true,
       "status": "Likely safe",
       "base_status": "Likely safe",
-      "reason": "Last Workshop update 2026-11-29, before 9.0.6 went live on 2026-12-08. It doesn't use Workshop version tags. 9.0.6 has been out 9 days with no update needed so far; no breakage signal available.",
+      "reason": "Last Workshop update 2026-11-29, before 9.0.6 went live on 2026-12-08. It doesn't use Workshop version tags. 9.0.6 has been out 10 days with no update needed so far; no breakage signal available.",
       "breakage_reports": [],
       "release_tag": null,
       "release_name": "Mixu's Legendary Lords",
@@ -189,7 +189,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 259324,
+      "subscriptions": 259336,
       "mentions_patch": false,
       "newer_than_patch": false
     },
@@ -217,7 +217,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 563799,
+      "subscriptions": 563817,
       "mentions_patch": false,
       "newer_than_patch": true
     },
@@ -232,7 +232,7 @@
       "sensitive": true,
       "status": "Likely safe",
       "base_status": "Likely safe",
-      "reason": "Last Workshop update 2026-09-24, before 9.0.6 went live on 2026-12-08. It doesn't use Workshop version tags. 9.0.6 has been out 9 days with no update needed so far; no breakage signal available.",
+      "reason": "Last Workshop update 2026-09-24, before 9.0.6 went live on 2026-12-08. It doesn't use Workshop version tags. 9.0.6 has been out 10 days with no update needed so far; no breakage signal available.",
       "breakage_reports": [],
       "release_tag": null,
       "release_name": "Better Camera Mod",
@@ -245,7 +245,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 608066,
+      "subscriptions": 608087,
       "mentions_patch": false,
       "newer_than_patch": false
     }
@@ -1854,6 +1854,12 @@
   ],
   "news": [
     {
+      "title": "Winter Sale starts NOW!",
+      "url": "https://store.steampowered.com/news/app/1142710/view/1852363463736286",
+      "is_patch": false,
+      "published_at": "2026-12-18T09:59:34Z"
+    },
+    {
       "title": "Total War Show & Tell \u2013 End of Year 2026 - Recap",
       "url": "https://store.steampowered.com/news/app/1142710/view/1852363463724964",
       "is_patch": false,
@@ -1906,12 +1912,6 @@
       "url": "https://store.steampowered.com/news/app/1142710/view/1845383656382950",
       "is_patch": false,
       "published_at": "2026-10-01T17:07:45Z"
-    },
-    {
-      "title": "Hotfix 9.0.2",
-      "url": "https://store.steampowered.com/news/app/1142710/view/1845383656380619",
-      "is_patch": true,
-      "published_at": "2026-10-01T10:00:33Z"
     }
   ],
   "sources": {
