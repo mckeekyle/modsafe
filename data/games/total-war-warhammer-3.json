@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T04:32:57Z",
+  "generated_at": "2026-12-19T08:28:05Z",
   "game": {
     "slug": "total-war-warhammer-3",
     "name": "Total War: WARHAMMER III",
@@ -56,7 +56,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 819814,
+      "subscriptions": 819990,
       "mentions_patch": false,
       "newer_than_patch": false
     },
@@ -84,7 +84,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 804639,
+      "subscriptions": 804711,
       "mentions_patch": false,
       "newer_than_patch": false
     },
@@ -112,7 +112,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 338669,
+      "subscriptions": 338716,
       "mentions_patch": false,
       "newer_than_patch": true
     },
@@ -140,7 +140,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 217342,
+      "subscriptions": 217348,
       "mentions_patch": false,
       "newer_than_patch": true
     },
@@ -168,7 +168,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 252628,
+      "subscriptions": 252687,
       "mentions_patch": false,
       "newer_than_patch": false
     },
@@ -181,13 +181,13 @@
       "workshop_id": "2802810577",
       "tracked": true,
       "sensitive": true,
-      "status": "Just patched, wait",
-      "base_status": "Just patched, wait",
-      "reason": "Last Workshop update 2026-11-29, before 9.0.6 went live on 2026-12-08. It doesn't use Workshop version tags. 9.0.6 has been out 10 days with no update needed so far; no breakage signal available. Steam's public build changed on 2026-12-18 (build 27508074) with no announcement, and this tool hasn't released since; wait for confirmation.",
+      "status": "Likely safe",
+      "base_status": "Likely safe",
+      "reason": "Updated on the Workshop on 2026-12-19, after 9.0.6 went live on 2026-12-08. It doesn't use Workshop version tags. Support is inferred from the update date.",
       "breakage_reports": [],
       "release_tag": null,
       "release_name": "Mixu's Legendary Lords",
-      "release_published_at": "2026-11-29T13:48:00Z",
+      "release_published_at": "2026-12-19T08:15:55Z",
       "release_url": "https://steamcommunity.com/sharedfiles/filedetails/changelog/2802810577",
       "workshop_title": "Mixu's Legendary Lords",
       "workshop_tags": [
@@ -196,9 +196,9 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 259420,
+      "subscriptions": 259445,
       "mentions_patch": false,
-      "newer_than_patch": false
+      "newer_than_patch": true
     },
     {
       "id": "recruit-defeated-ll",
@@ -224,7 +224,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 563914,
+      "subscriptions": 563961,
       "mentions_patch": false,
       "newer_than_patch": true
     },
@@ -252,7 +252,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 608237,
+      "subscriptions": 608287,
       "mentions_patch": false,
       "newer_than_patch": false
     }
@@ -356,13 +356,13 @@
           "id": "mixu-ll",
           "short": "Mixu's LL",
           "name": "Mixu's Legendary Lords",
-          "status": "Just patched, wait",
+          "status": "Likely safe",
           "release_tag": null,
-          "release_published_at": null,
+          "release_published_at": "2026-12-19T08:15:55Z",
           "mentions_patch": false,
           "first_release_tag": null,
-          "first_release_at": null,
-          "data_from": "2026-11-29T13:48:00Z",
+          "first_release_at": "2026-12-19T08:15:55Z",
+          "data_from": "2026-12-19T08:15:55Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -480,11 +480,11 @@
           "name": "Mixu's Legendary Lords",
           "status": "Likely safe",
           "release_tag": null,
-          "release_published_at": "2026-11-29T13:48:00Z",
+          "release_published_at": "2026-12-19T08:15:55Z",
           "mentions_patch": false,
           "first_release_tag": null,
-          "first_release_at": "2026-11-29T13:48:00Z",
-          "data_from": "2026-11-29T13:48:00Z",
+          "first_release_at": "2026-12-19T08:15:55Z",
+          "data_from": "2026-12-19T08:15:55Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -602,11 +602,11 @@
           "name": "Mixu's Legendary Lords",
           "status": "Likely safe",
           "release_tag": null,
-          "release_published_at": "2026-11-29T13:48:00Z",
+          "release_published_at": "2026-12-19T08:15:55Z",
           "mentions_patch": false,
           "first_release_tag": null,
-          "first_release_at": "2026-11-29T13:48:00Z",
-          "data_from": "2026-11-29T13:48:00Z",
+          "first_release_at": "2026-12-19T08:15:55Z",
+          "data_from": "2026-12-19T08:15:55Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -724,11 +724,11 @@
           "name": "Mixu's Legendary Lords",
           "status": "Likely safe",
           "release_tag": null,
-          "release_published_at": "2026-11-29T13:48:00Z",
+          "release_published_at": "2026-12-19T08:15:55Z",
           "mentions_patch": false,
           "first_release_tag": null,
-          "first_release_at": "2026-11-29T13:48:00Z",
-          "data_from": "2026-11-29T13:48:00Z",
+          "first_release_at": "2026-12-19T08:15:55Z",
+          "data_from": "2026-12-19T08:15:55Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -846,11 +846,11 @@
           "name": "Mixu's Legendary Lords",
           "status": "Likely safe",
           "release_tag": null,
-          "release_published_at": "2026-11-29T13:48:00Z",
+          "release_published_at": "2026-12-19T08:15:55Z",
           "mentions_patch": false,
           "first_release_tag": null,
-          "first_release_at": "2026-11-29T13:48:00Z",
-          "data_from": "2026-11-29T13:48:00Z",
+          "first_release_at": "2026-12-19T08:15:55Z",
+          "data_from": "2026-12-19T08:15:55Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -968,11 +968,11 @@
           "name": "Mixu's Legendary Lords",
           "status": "Likely safe",
           "release_tag": null,
-          "release_published_at": "2026-11-29T13:48:00Z",
+          "release_published_at": "2026-12-19T08:15:55Z",
           "mentions_patch": false,
           "first_release_tag": null,
-          "first_release_at": "2026-11-29T13:48:00Z",
-          "data_from": "2026-11-29T13:48:00Z",
+          "first_release_at": "2026-12-19T08:15:55Z",
+          "data_from": "2026-12-19T08:15:55Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -1095,11 +1095,11 @@
           "name": "Mixu's Legendary Lords",
           "status": "Likely safe",
           "release_tag": null,
-          "release_published_at": "2026-11-29T13:48:00Z",
+          "release_published_at": "2026-12-19T08:15:55Z",
           "mentions_patch": false,
           "first_release_tag": null,
-          "first_release_at": "2026-11-29T13:48:00Z",
-          "data_from": "2026-11-29T13:48:00Z",
+          "first_release_at": "2026-12-19T08:15:55Z",
+          "data_from": "2026-12-19T08:15:55Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -1217,11 +1217,11 @@
           "name": "Mixu's Legendary Lords",
           "status": "Likely safe",
           "release_tag": null,
-          "release_published_at": "2026-11-29T13:48:00Z",
+          "release_published_at": "2026-12-19T08:15:55Z",
           "mentions_patch": false,
           "first_release_tag": null,
-          "first_release_at": "2026-11-29T13:48:00Z",
-          "data_from": "2026-11-29T13:48:00Z",
+          "first_release_at": "2026-12-19T08:15:55Z",
+          "data_from": "2026-12-19T08:15:55Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -1339,11 +1339,11 @@
           "name": "Mixu's Legendary Lords",
           "status": "Likely safe",
           "release_tag": null,
-          "release_published_at": "2026-11-29T13:48:00Z",
+          "release_published_at": "2026-12-19T08:15:55Z",
           "mentions_patch": false,
           "first_release_tag": null,
-          "first_release_at": "2026-11-29T13:48:00Z",
-          "data_from": "2026-11-29T13:48:00Z",
+          "first_release_at": "2026-12-19T08:15:55Z",
+          "data_from": "2026-12-19T08:15:55Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -1461,11 +1461,11 @@
           "name": "Mixu's Legendary Lords",
           "status": "Likely safe",
           "release_tag": null,
-          "release_published_at": "2026-11-29T13:48:00Z",
+          "release_published_at": "2026-12-19T08:15:55Z",
           "mentions_patch": false,
           "first_release_tag": null,
-          "first_release_at": "2026-11-29T13:48:00Z",
-          "data_from": "2026-11-29T13:48:00Z",
+          "first_release_at": "2026-12-19T08:15:55Z",
+          "data_from": "2026-12-19T08:15:55Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -1583,11 +1583,11 @@
           "name": "Mixu's Legendary Lords",
           "status": "Likely safe",
           "release_tag": null,
-          "release_published_at": "2026-11-29T13:48:00Z",
+          "release_published_at": "2026-12-19T08:15:55Z",
           "mentions_patch": false,
           "first_release_tag": null,
-          "first_release_at": "2026-11-29T13:48:00Z",
-          "data_from": "2026-11-29T13:48:00Z",
+          "first_release_at": "2026-12-19T08:15:55Z",
+          "data_from": "2026-12-19T08:15:55Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -1705,11 +1705,11 @@
           "name": "Mixu's Legendary Lords",
           "status": "Likely safe",
           "release_tag": null,
-          "release_published_at": "2026-11-29T13:48:00Z",
+          "release_published_at": "2026-12-19T08:15:55Z",
           "mentions_patch": false,
           "first_release_tag": null,
-          "first_release_at": "2026-11-29T13:48:00Z",
-          "data_from": "2026-11-29T13:48:00Z",
+          "first_release_at": "2026-12-19T08:15:55Z",
+          "data_from": "2026-12-19T08:15:55Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -1827,11 +1827,11 @@
           "name": "Mixu's Legendary Lords",
           "status": "Likely safe",
           "release_tag": null,
-          "release_published_at": "2026-11-29T13:48:00Z",
+          "release_published_at": "2026-12-19T08:15:55Z",
           "mentions_patch": false,
           "first_release_tag": null,
-          "first_release_at": "2026-11-29T13:48:00Z",
-          "data_from": "2026-11-29T13:48:00Z",
+          "first_release_at": "2026-12-19T08:15:55Z",
+          "data_from": "2026-12-19T08:15:55Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -2520,6 +2520,56 @@
         {
           "short": "Mixu's LL",
           "status": "Just patched, wait",
+          "release_tag": null
+        },
+        {
+          "short": "Recruit Defeated LL",
+          "status": "Just patched, wait",
+          "release_tag": null
+        },
+        {
+          "short": "Better Camera",
+          "status": "Just patched, wait",
+          "release_tag": null
+        }
+      ]
+    },
+    {
+      "at": "2026-12-19T08:28:05Z",
+      "patch": "Patch 9.0.6",
+      "patch_key": "9.0.6",
+      "patch_published_at": "2026-12-08T11:03:35Z",
+      "patch_url": "https://store.steampowered.com/news/app/1142710/view/1851095567590825",
+      "verdict": "Just patched, wait",
+      "frameworks": [
+        {
+          "short": "MCT",
+          "status": "Just patched, wait",
+          "release_tag": null
+        },
+        {
+          "short": "MIXER",
+          "status": "Just patched, wait",
+          "release_tag": null
+        },
+        {
+          "short": "SFO",
+          "status": "Just patched, wait",
+          "release_tag": null
+        },
+        {
+          "short": "Radious",
+          "status": "Just patched, wait",
+          "release_tag": null
+        },
+        {
+          "short": "IEE",
+          "status": "Just patched, wait",
+          "release_tag": null
+        },
+        {
+          "short": "Mixu's LL",
+          "status": "Likely safe",
           "release_tag": null
         },
         {
