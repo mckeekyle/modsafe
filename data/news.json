@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T11:44:31Z",
+  "generated_at": "2026-12-19T15:32:24Z",
   "sources": [
     {
       "name": "PC Gamer",
@@ -21,6 +21,60 @@
     }
   ],
   "items": [
+    {
+      "title": "Call of Duty: Modern Warfare 4 is free to play this weekend, including the full DMZ mode",
+      "url": "https://www.eurogamer.net/call-of-duty-modern-warfare-4-free-trial-weekend-dmz",
+      "source": "Eurogamer",
+      "published_at": "2026-12-19T15:20:50Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Doom's game director thinks there's still potential in the series' current design philosophy: 'There's definitely another one in there for sure, probably two or six'",
+      "url": "https://www.pcgamer.com/games/fps/dooms-game-director-thinks-theres-still-potential-in-the-series-current-design-philosophy-theres-definitely-another-one-in-there-for-sure-probably-two-or-six/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-19T13:52:23Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Halo is finally getting a movie, and Fallout's producers are making a Warcraft TV series, as Xbox expands its Skydance deal",
+      "url": "https://www.eurogamer.net/halo-movie-warcraft-tv-series-skydance-xbox",
+      "source": "Eurogamer",
+      "published_at": "2026-12-19T13:02:40Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Four years since it left early access, popular survival sim Raft is getting its first expansion",
+      "url": "https://www.pcgamer.com/games/survival-crafting/four-years-since-it-left-early-access-popular-survival-sim-raft-is-getting-its-first-expansion/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-19T12:16:41Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "An Outlast movie is once again in the works",
+      "url": "https://www.eurogamer.net/outlast-movie-neon-jt-petty",
+      "source": "Eurogamer",
+      "published_at": "2026-12-19T12:05:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Marathon's bold design and lore outshines even Bungie's legendary gunplay",
+      "url": "https://www.rockpapershotgun.com/marathons-bold-design-and-lore-outshines-even-bungies-legendary-gunplay",
+      "source": "Rock Paper Shotgun",
+      "published_at": "2026-12-19T12:00:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
     {
       "title": "RGG Studio boss says it would be \"fine\" if Like a Dragon's growing female fanbase disappeared",
       "url": "https://www.eurogamer.net/like-a-dragon-rgg-yokoyama-female-fans",
@@ -523,60 +577,6 @@
       "url": "https://www.rockpapershotgun.com/stranger-than-heaven-unusually-leaves-would-be-pc-players-in-purgatory-for-a-little-bit-longer-as-its-demo-wont-hit-our-game-boxes-until-launch",
       "source": "Rock Paper Shotgun",
       "published_at": "2026-12-17T17:09:10Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Matthew Mercer's 'very proud' of how Brennan Lee Mulligan has taken to Critical Role's dungeon master seat: 'He's killing it'",
-      "url": "https://www.pcgamer.com/movies-tv/matthew-mercers-very-proud-of-how-brennan-lee-mulligan-has-taken-to-critical-roles-dungeon-master-seat-hes-killing-it/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-17T17:08:16Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Clutch is a triple-threat: three racing games in one eccentric, story-led, open-world racing game - but is that enough to stand out from the pack?",
-      "url": "https://www.eurogamer.net/clutch-forza-horizon-devs-preview",
-      "source": "Eurogamer",
-      "published_at": "2026-12-17T17:00:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "The Witcher 4 won't ignore the The Witcher 3's multiple endings: 'we have a solution to that'",
-      "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4-wont-ignore-the-the-witcher-3s-multiple-endings-we-have-a-solution-to-that/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-17T16:40:06Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Over $200 million worth of stolen Nvidia chips recovered from the back of two trucks in California",
-      "url": "https://www.pcgamer.com/hardware/over-usd200-million-worth-of-stolen-nvidia-chips-recovered-from-the-back-of-two-trucks-in-california/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-17T16:02:45Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Undertale and Spelunky engine builders GameMaker lay off staff, citing need to \"change our business model\"",
-      "url": "https://www.rockpapershotgun.com/undertale-and-spelunky-engine-builders-gamemaker-lay-off-staff-citing-need-to-change-our-business-model",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-12-17T15:31:10Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Thief VR developer entered administration after making \u00a3100,000 instead of the \u00a32 million it expected",
-      "url": "https://www.pcgamer.com/games/vr/thief-vr-developer-entered-administration-after-making-gbp100-000-instead-of-the-gbp2-million-it-expected/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-17T15:29:46Z",
       "games": [],
       "kind": "news",
       "highlight": false
