@@ -35,7 +35,7 @@ class TestEu4Guide(unittest.TestCase):
         desc = re.search(r'<meta name="description" content="([^"]+)"', h).group(1)
         self.assertTrue(80 <= len(desc) <= 160, len(desc))
         self.assertIn(f'<link rel="canonical" href="{build.SITE_URL}{eu4.PATH}">', h)
-        self.assertIn("play-tested", h)
+        self.assertIn("Steam Workshop listing", h)
         for m in eu4.mods(self.d) + self.d["outdated"]:
             self.assertIn(eu4.workshop_url(m["id"]), h)
         ids = set(re.findall(r'id="([^"]+)"', h))

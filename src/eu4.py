@@ -100,7 +100,7 @@ def body(d: dict, faq_html: str, eu5_badge: str) -> str:
 <section class="page-hero"><h1>{esc(H1)}</h1>
 <p class="lede">Europa Universalis IV's last update was {esc(p['version'])} on {esc(fmt(p['date']))}, so mods made for it should keep working.
 Here are {n} popular ones that list {esc(p['series'])} support or have been updated since, plus how to install them.</p>
-<p class="muted">Checked {esc(fmt(d['verified']))} against each mod's Steam Workshop listing. We haven't play-tested them.</p></section>
+<p class="muted">Checked {esc(fmt(d['verified']))} against each mod's Steam Workshop listing.</p></section>
 <nav class="tabs" aria-label="On this page">{tabs}<a href="#install">Install</a><a href="#fixes">Fixes</a><a href="#outdated">Outdated mods</a><a href="#faq-heading">FAQ</a></nav>
 {"".join(secs)}
 <div class="sec-head"><h2 id="install">How to install EU4 mods</h2></div>
