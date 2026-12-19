@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T09:30:35Z",
+  "generated_at": "2026-12-19T11:44:31Z",
   "sources": [
     {
       "name": "PC Gamer",
@@ -21,6 +21,33 @@
     }
   ],
   "items": [
+    {
+      "title": "RGG Studio boss says it would be \"fine\" if Like a Dragon's growing female fanbase disappeared",
+      "url": "https://www.eurogamer.net/like-a-dragon-rgg-yokoyama-female-fans",
+      "source": "Eurogamer",
+      "published_at": "2026-12-19T11:33:50Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Vampire Survivors dev surprise launches a party game where you throw rocks as each other, and it's free until Sunday",
+      "url": "https://www.pcgamer.com/games/vampire-survivors-dev-surprise-launches-a-party-game-where-you-throw-rocks-as-each-other-and-its-free-until-sunday/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-19T11:00:27Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "What we've been playing - \"I liked the talking frogs\"",
+      "url": "https://www.eurogamer.net/what-weve-been-playing-i-liked-the-talking-frogs",
+      "source": "Eurogamer",
+      "published_at": "2026-12-19T10:39:10Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
     {
       "title": "What are we all playing this weekend?",
       "url": "https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-413",
@@ -550,35 +577,6 @@
       "url": "https://www.pcgamer.com/games/vr/thief-vr-developer-entered-administration-after-making-gbp100-000-instead-of-the-gbp2-million-it-expected/",
       "source": "PC Gamer",
       "published_at": "2026-12-17T15:29:46Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "RuneScape now has an official launcher for Linux, the best and coolest PC gaming operating system",
-      "url": "https://www.pcgamer.com/games/mmo/runescape-now-has-an-official-launcher-for-linux-the-best-and-coolest-pc-gaming-operating-system/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-17T15:14:58Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Minecraft Java Edition 26.4.1 released",
-      "url": "https://www.minecraft.net/en-us/article/minecraft-java-edition-26-4-1",
-      "source": "Steam \u00b7 Minecraft",
-      "published_at": "2026-12-17T14:36:40Z",
-      "games": [
-        "minecraft"
-      ],
-      "kind": "patch",
-      "highlight": true
-    },
-    {
-      "title": "Surprising no one, GTA 6 had the biggest video game launch in US history - and it lifted up every other segment of the industry along with it, too",
-      "url": "https://www.eurogamer.net/grand-theft-auto-6-biggest-launch-in-us-history-circana-november-report",
-      "source": "Eurogamer",
-      "published_at": "2026-12-17T14:00:00Z",
       "games": [],
       "kind": "news",
       "highlight": false
