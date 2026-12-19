@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T04:33:11Z",
+  "generated_at": "2026-12-19T09:30:35Z",
   "sources": [
     {
       "name": "PC Gamer",
@@ -22,7 +22,16 @@
   ],
   "items": [
     {
-      "title": "Dean Hall has a new submarine management game out, and a new games platform to launch it on",
+      "title": "What are we all playing this weekend?",
+      "url": "https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-413",
+      "source": "Rock Paper Shotgun",
+      "published_at": "2026-12-19T08:00:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Dean Hall has a new submarine management game out, and a new games store to launch it on",
       "url": "https://www.pcgamer.com/games/survival-crafting/dean-hall-has-a-new-submarine-management-game-out-and-a-new-games-platform-to-launch-it-on/",
       "source": "PC Gamer",
       "published_at": "2026-12-19T00:11:02Z",
@@ -570,15 +579,6 @@
       "url": "https://www.eurogamer.net/grand-theft-auto-6-biggest-launch-in-us-history-circana-november-report",
       "source": "Eurogamer",
       "published_at": "2026-12-17T14:00:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Overwatch's ranked 6v6 role queue is proving to be a popular addition, as Aaron Keller reveals that 'around 15% of all play hours in Overwatch are now within this mode'",
-      "url": "https://www.pcgamer.com/games/fps/overwatchs-ranked-6v6-role-queue-is-proving-to-be-a-popular-addition-as-aaron-keller-reveals-that-around-15-percent-of-all-play-hours-in-overwatch-are-now-within-this-mode/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-17T13:33:34Z",
       "games": [],
       "kind": "news",
       "highlight": false
