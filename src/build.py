@@ -21,6 +21,7 @@ import feeds  # noqa: E402
 import badges  # noqa: E402
 import guides as guides_mod  # noqa: E402
 import eu4 as eu4_mod  # noqa: E402
+import cp_fix as cp_fix_mod  # noqa: E402
 import gta6 as gta6_mod  # noqa: E402
 import history_stats as hstats  # noqa: E402
 GAMES_SLUGS = {g["slug"] for g in GAMES}
@@ -1082,6 +1083,7 @@ def build_game_page(game: dict, data: dict) -> str:
 </div>
 {explainer_html(game)}
 {rollback_callout(game, data)}
+{cp_fix_callout(slug)}
 <div class="sec-head"><h2 id="fw-heading">Frameworks &amp; loaders</h2></div>
 <section class="fw-grid" aria-labelledby="fw-heading">{framework_cards(data)}</section>
 {f'<ul>{extra}</ul>' if extra else ''}
@@ -1319,6 +1321,8 @@ def related_links(game: dict, data: dict, current: str, wiki: bool = False) -> s
         out.append(f'<a href="{esc(game["wiki"])}">🛠 Modding resources</a>')
     if game.get("hub") == "gta-v":
         out.append(f'<a href="{gta6_mod.PATH}">🆕 Does GTA 6 have mods?</a>')
+    if game["slug"] == cp_fix_mod.SLUG:
+        out.append(f'<a href="{cp_fix_mod.PATH}">🔧 {esc(cp_fix_mod.LINK_TEXT)}</a>')
     if game["slug"] == "europa-universalis-v":
         out.append(f'<a href="{eu4_mod.PATH}">📚 EU4 mods that work</a>')
     out.append('<a href="/games/">🎮 All games</a>')
@@ -1513,6 +1517,7 @@ def build_install_page(game: dict, data: dict, md: str) -> str:
 <section class="panel"><h2 class="panel-h">Before you start: {vbadge(data['verdict'])} for {esc(data['game']['latest_patch']['label'])}</h2>
 <ul class="hist-fw">{fw_li}</ul>
 <p class="muted">Live framework status, refreshed every few hours. <a href="/{slug}/">Full status →</a>{' · <a href="/' + slug + '/history/">How fast they update after patches →</a>' if has_history(data) else ''}</p></section>
+{cp_fix_callout(slug)}
 {install_order_html(game, data, mods)}
 <article class="panel guide">{mods_mod.md_to_html(g['body'].strip().split(chr(10) * 2, 1)[-1])}</article>
 {f'<p class="disclaimer">Keep a working setup by stopping Steam from patching the game before your mods catch up: <a href="{guides_mod.STEAM_GUIDE_PATH}">how to stop Steam auto-updates</a>.</p>' if game.get("steam_appid") else ''}
@@ -1937,11 +1942,43 @@ def build_eu4_guide(games_data) -> str:
                       og=guides_mod.GUIDES_OG)
 
 
+def build_cp_fix_guide(games_data) -> str:
+    """/guides/cyberpunk-2077-mods-not-working/: repair steps, with live tool versions."""
+    d, data = cp_fix_mod.load(), next(x for g, x in games_data if g["slug"] == cp_fix_mod.SLUG)
+    faq, path, title, desc = cp_fix_mod.faq(d, data), cp_fix_mod.PATH, cp_fix_mod.h1(d, data), cp_fix_mod.description(d, data)
+    article = {"@context": "https://schema.org", "@type": "TechArticle", "headline": title, "description": desc,
+               "url": f"{SITE_URL}{path}", "dateModified": cp_fix_day(), "image": f"{SITE_URL}/og/{guides_mod.GUIDES_OG}",
+               "author": {"@type": "Organization", "name": SITE_NAME},
+               "publisher": {"@type": "Organization", "name": SITE_NAME, "logo": {"@type": "ImageObject", "url": f"{SITE_URL}/img/logo.png"}}}
+    return page_shell(fit_title(f"{title} — ModSafe", title), desc, path, "guides",
+                      cp_fix_mod.body(d, data, "".join(faq_article(i) for i in faq), badge, display_tag,
+                                      guides_mod.load_branches()["games"][cp_fix_mod.SLUG]["rollback"]),
+                      extra_jsonld=[article, faq_ld(faq), breadcrumb_ld([("Home", "/"), ("Guides", "/guides/"), ("Fix Cyberpunk mods", path)])],
+                      og=guides_mod.GUIDES_OG)
+
+
+def cp_fix_day() -> str:
+    """When the fix guide last changed: the hand check, or a newer patch/verdict in its live table."""
+    return max(cp_fix_mod.load()["verified"], content_changed(_game_data(cp_fix_mod.SLUG)) or "")
+
+
+def cp_fix_callout(slug: str) -> str:
+    if slug != cp_fix_mod.SLUG:
+        return ""
+    return f"""<section class="panel rollback" aria-labelledby="fix-heading">
+<h2 id="fix-heading">🔧 Mods crashing or not loading?</h2>
+<p>Which tool versions to get, how to find the broken mod, and how to go back a patch.</p>
+<p class="rb-links"><a class="btn ghost" href="{cp_fix_mod.PATH}">Fix your Cyberpunk mods</a></p>
+</section>"""
+
+
 def build_guides_index() -> str:
+    fix, cp = cp_fix_mod.load(), _game_data(cp_fix_mod.SLUG)
     installs = [g for g in GAMES if mods_mod.load_guide(g["slug"])]
     return page_shell("Modding guides: hold Steam updates, roll back, install mods — ModSafe",
                       "Guides for modded PC games: stop Steam auto-updating a game, roll back a patch, and install mods step by step.",
-                      "/guides/", "guides", guides_mod.guides_index_body(installs, [(eu4_mod.PATH, eu4_mod.H1, eu4_mod.description(eu4_mod.load()))]),
+                      "/guides/", "guides", guides_mod.guides_index_body(installs, [(cp_fix_mod.PATH, cp_fix_mod.h1(fix, cp), cp_fix_mod.description(fix, cp)),
+                                                                                   (eu4_mod.PATH, eu4_mod.H1, eu4_mod.description(eu4_mod.load()))]),
                       extra_jsonld=[breadcrumb_ld([("Home", "/"), ("Guides", "/guides/")])], og=guides_mod.GUIDES_OG)
 
 
@@ -2188,6 +2225,8 @@ def build_llms_index(games_data) -> str:
     L += ["", "## Guides", "",
           f"- [{_md_link_text(guides_mod.STEAM_GUIDE_TITLE)}]({SITE_URL}{guides_mod.STEAM_GUIDE_PATH}): hold a Steam update, use "
           "Game Versions & Betas branches, roll back with download_depot.",
+          f"- [{_md_link_text(cp_fix_mod.h1(cp_fix_mod.load(), _game_data(cp_fix_mod.SLUG)))}]({SITE_URL}{cp_fix_mod.PATH}): tool versions, repair steps, "
+          "known problems and rollback.",
           f"- [{_md_link_text(eu4_mod.title(eu4_mod.load()))}]({SITE_URL}{eu4_mod.PATH}): one-time, hand-checked list (EU4 is not tracked).",
           f"- [All guides]({SITE_URL}/guides/): install guides for each game.",
           f"- [Patch timeline]({SITE_URL}/patches/): newest patches across all games, each with its verdict.",
@@ -2257,6 +2296,7 @@ def build_llms_txt(games_data) -> str:
               f"- FAQ: {SITE_URL}/faq/", f"- Guides: {SITE_URL}/guides/",
               f"- Guide: How to stop Steam auto-updating a game (Wait until I launch, Offline Mode, Steam Deck, Game Versions & Betas, "
               f"download_depot/DepotDownloader rollback, backups): {SITE_URL}{guides_mod.STEAM_GUIDE_PATH}",
+              f"- Guide: {cp_fix_mod.h1(cp_fix_mod.load(), _game_data(cp_fix_mod.SLUG))} (steps checked {cp_fix_mod.load()['verified']}): {SITE_URL}{cp_fix_mod.PATH}",
               f"- Guide: {eu4_mod.title(eu4_mod.load())} (one-time list, checked {eu4_mod.load()['verified']}): {SITE_URL}{eu4_mod.PATH}", "",
               "Statuses are inferred from public release data; not official developer guidance.", ""]
     return "\n".join(lines)
@@ -2303,7 +2343,7 @@ def sitemap_entries() -> list[tuple[str, str | None]]:
     g6_day = max([g6["last_verified"]] + [u["date"] for u in g6.get("title_updates") or []])
     out = [("/", newest), ("/games/", newest), ("/patches/", newest), ("/news/", max((d for d in news_days if d), default=None)),
            ("/faq/", None), ("/guides/", None), (guides_mod.STEAM_GUIDE_PATH, guides_mod.load_branches().get("verified")),
-           (eu4_mod.PATH, eu4_mod.load()["verified"])]
+           (cp_fix_mod.PATH, cp_fix_day()), (eu4_mod.PATH, eu4_mod.load()["verified"])]
     for h, eds in HUBS.items():
         out.append((f"/{h}/", max((game_day.get(e) or "" for e in eds), default="") or None))
     out.append((gta6_mod.PATH, g6_day))
@@ -2566,6 +2606,7 @@ def main() -> int:
     write(DIST / "faq" / "index.html", build_faq())
     write(DIST / "guides" / "index.html", build_guides_index())
     write(DIST / "guides" / "stop-steam-auto-updates" / "index.html", build_steam_updates_guide())
+    write(DIST / cp_fix_mod.PATH.strip("/") / "index.html", build_cp_fix_guide(games_data))
     write(DIST / eu4_mod.PATH.strip("/") / "index.html", build_eu4_guide(games_data))
     write(DIST / "404.html", build_404(games_data))
     import shutil

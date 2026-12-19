@@ -1,0 +1,37 @@
+{
+  "_comment": "Facts for /guides/cyberpunk-2077-mods-not-working/ (src/cp_fix.py). The tool versions and statuses on the page come from live data; this file holds what is checked by hand for one patch. When a newer patch lands, the page shows a notice and hides the patch-specific sections until this file is re-checked: update patch, patch_date, verified, first_support, last_for_previous and the known issues.",
+  "patch": "2.51",
+  "patch_date": "2026-12-08",
+  "previous": "2.5",
+  "verified": "2026-12-19",
+  "order": ["red4ext", "redscript", "cet", "archive-xl", "tweak-xl", "codeware"],
+  "first_support": {
+    "red4ext": "v1.32.0",
+    "cet": "v1.39.2",
+    "archive-xl": "v1.29.0",
+    "tweak-xl": "v1.13.0",
+    "codeware": "v1.22.0"
+  },
+  "last_for_previous": {
+    "red4ext": "v1.31.1",
+    "cet": "v1.38.1",
+    "archive-xl": "v1.28.13",
+    "tweak-xl": "v1.12.2",
+    "codeware": "v1.21.6"
+  },
+  "sources": {
+    "patch_notes": "https://store.steampowered.com/news/app/1091500/view/1851095567590846",
+    "after_update": "https://wiki.redmodding.org/cyberpunk-2077-modding/for-mod-users/user-guide-troubleshooting/users-troubleshooting-after-a-game-update",
+    "troubleshooting": "https://wiki.redmodding.org/cyberpunk-2077-modding/for-mod-users/user-guide-troubleshooting",
+    "logs": "https://wiki.redmodding.org/cyberpunk-2077-modding/for-mod-users/user-guide-troubleshooting/finding-and-reading-log-files",
+    "downgrade": "https://wiki.redmodding.org/cyberpunk-2077-modding/for-mod-users/users-modding-cyberpunk-2077/users-downgrading-preventing-auto-updates",
+    "red4ext_251": "https://github.com/WopsS/RED4ext/issues/171",
+    "red4ext_1320": "https://github.com/WopsS/RED4ext/releases/tag/v1.32.0",
+    "red4ext_1322": "https://github.com/WopsS/RED4ext/releases/tag/v1.32.2",
+    "red4ext_redmod": "https://github.com/WopsS/RED4ext/issues/176",
+    "red4ext_plugins": "https://github.com/WopsS/RED4ext/issues/178",
+    "cet_modio": "https://github.com/maximegmd/CyberEngineTweaks/issues/1098",
+    "cet_ibot": "https://github.com/maximegmd/CyberEngineTweaks/issues/1110",
+    "redscript_251": "https://github.com/jac3km4/redscript/issues/236"
+  }
+}
