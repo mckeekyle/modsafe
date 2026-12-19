@@ -224,9 +224,11 @@ def steam_guide_body(faq_html: str) -> str:
 """
 
 
-def guides_index_body(install_guides: list[dict]) -> str:
+def guides_index_body(install_guides: list[dict], extra: list[tuple[str, str, str]] = ()) -> str:
     items = [f'<article class="panel guide-card"><h2><a href="{STEAM_GUIDE_PATH}">How to stop Steam auto-updating a game</a></h2>'
              f'<p>{esc(STEAM_GUIDE_DESC)}</p></article>']
+    for path, title, desc in extra:
+        items.append(f'<article class="panel guide-card"><h2><a href="{esc(path)}">{esc(title)}</a></h2><p>{esc(desc)}</p></article>')
     for g in install_guides:
         items.append(f'<article class="panel guide-card"><h2><a href="/{esc(g["slug"])}/install/">How to install {esc(g["name"])} mods</a></h2>'
                      f'<p>Beginner step-by-step setup for {esc(g["name"])} mods, with common pitfalls and how to roll back.</p></article>')

@@ -20,6 +20,7 @@ import mods as mods_mod  # noqa: E402
 import feeds  # noqa: E402
 import badges  # noqa: E402
 import guides as guides_mod  # noqa: E402
+import eu4 as eu4_mod  # noqa: E402
 import gta6 as gta6_mod  # noqa: E402
 import history_stats as hstats  # noqa: E402
 GAMES_SLUGS = {g["slug"] for g in GAMES}
@@ -935,7 +936,8 @@ def game_faq(game: dict, data: dict) -> list[dict]:
                            "on it, though mods that replace interface files can still break."})
         items.append({"q": "Why does ModSafe track EU5 and not EU4?",
                       "a": "Europa Universalis IV is frozen at 1.37.5: Steam's public EU4 build hasn't changed since October 2024, so there "
-                           "are no new patches to break EU4 mods. ModSafe tracks Europa Universalis V, which still gets regular updates."})
+                           "are no new patches to break EU4 mods. ModSafe tracks Europa Universalis V, which still gets regular updates. "
+                           f"For EU4 there is a one-time guide to mods that work: modsafe.app{eu4_mod.PATH}"})
     if (steam_item := guides_mod.game_faq_item(game)):
         items.append(steam_item)
     return items
@@ -1317,6 +1319,8 @@ def related_links(game: dict, data: dict, current: str, wiki: bool = False) -> s
         out.append(f'<a href="{esc(game["wiki"])}">🛠 Modding resources</a>')
     if game.get("hub") == "gta-v":
         out.append(f'<a href="{gta6_mod.PATH}">🆕 Does GTA 6 have mods?</a>')
+    if game["slug"] == "europa-universalis-v":
+        out.append(f'<a href="{eu4_mod.PATH}">📚 EU4 mods that work</a>')
     out.append('<a href="/games/">🎮 All games</a>')
     return f'<section class="links" aria-label="Related pages">{" ".join(out)}</section>'
 
@@ -1918,11 +1922,26 @@ def build_steam_updates_guide() -> str:
                       og=guides_mod.STEAM_GUIDE_OG)
 
 
+def build_eu4_guide(games_data) -> str:
+    """/guides/eu4-mods/: one-time list of EU4 mods for its final patch (no verdict; EU4 isn't tracked)."""
+    d = eu4_mod.load()
+    faq, path, title, desc = eu4_mod.faq(d), eu4_mod.PATH, eu4_mod.title(d), eu4_mod.description(d)
+    eu5 = next(x for g, x in games_data if g["slug"] == "europa-universalis-v")
+    article = {"@context": "https://schema.org", "@type": "Article", "headline": title, "description": desc,
+               "url": f"{SITE_URL}{path}", "dateModified": d["verified"], "image": f"{SITE_URL}/og/{guides_mod.GUIDES_OG}",
+               "author": {"@type": "Organization", "name": SITE_NAME},
+               "publisher": {"@type": "Organization", "name": SITE_NAME, "logo": {"@type": "ImageObject", "url": f"{SITE_URL}/img/logo.png"}}}
+    return page_shell(fit_title(f"{title} — ModSafe", title), desc, path, "guides",
+                      eu4_mod.body(d, "".join(faq_article(i) for i in faq), badge(eu5["verdict"])),
+                      extra_jsonld=[article, faq_ld(faq), breadcrumb_ld([("Home", "/"), ("Guides", "/guides/"), ("EU4 mods", path)])],
+                      og=guides_mod.GUIDES_OG)
+
+
 def build_guides_index() -> str:
     installs = [g for g in GAMES if mods_mod.load_guide(g["slug"])]
     return page_shell("Modding guides: hold Steam updates, roll back, install mods — ModSafe",
                       "Guides for modded PC games: stop Steam auto-updating a game, roll back a patch, and install mods step by step.",
-                      "/guides/", "guides", guides_mod.guides_index_body(installs),
+                      "/guides/", "guides", guides_mod.guides_index_body(installs, [(eu4_mod.PATH, eu4_mod.H1, eu4_mod.description(eu4_mod.load()))]),
                       extra_jsonld=[breadcrumb_ld([("Home", "/"), ("Guides", "/guides/")])], og=guides_mod.GUIDES_OG)
 
 
@@ -2169,6 +2188,7 @@ def build_llms_index(games_data) -> str:
     L += ["", "## Guides", "",
           f"- [{_md_link_text(guides_mod.STEAM_GUIDE_TITLE)}]({SITE_URL}{guides_mod.STEAM_GUIDE_PATH}): hold a Steam update, use "
           "Game Versions & Betas branches, roll back with download_depot.",
+          f"- [{_md_link_text(eu4_mod.title(eu4_mod.load()))}]({SITE_URL}{eu4_mod.PATH}): one-time, hand-checked list (EU4 is not tracked).",
           f"- [All guides]({SITE_URL}/guides/): install guides for each game.",
           f"- [Patch timeline]({SITE_URL}/patches/): newest patches across all games, each with its verdict.",
           f"- [FAQ]({SITE_URL}/faq/): how verdicts are decided.", ""]
@@ -2236,7 +2256,8 @@ def build_llms_txt(games_data) -> str:
     lines += ["## Pages", f"- Patch timeline (newest game patches across all games, with verdicts and recent verdict changes): {SITE_URL}/patches/",
               f"- FAQ: {SITE_URL}/faq/", f"- Guides: {SITE_URL}/guides/",
               f"- Guide: How to stop Steam auto-updating a game (Wait until I launch, Offline Mode, Steam Deck, Game Versions & Betas, "
-              f"download_depot/DepotDownloader rollback, backups): {SITE_URL}{guides_mod.STEAM_GUIDE_PATH}", "",
+              f"download_depot/DepotDownloader rollback, backups): {SITE_URL}{guides_mod.STEAM_GUIDE_PATH}",
+              f"- Guide: {eu4_mod.title(eu4_mod.load())} (one-time list, checked {eu4_mod.load()['verified']}): {SITE_URL}{eu4_mod.PATH}", "",
               "Statuses are inferred from public release data; not official developer guidance.", ""]
     return "\n".join(lines)
 
@@ -2281,7 +2302,8 @@ def sitemap_entries() -> list[tuple[str, str | None]]:
     g6 = gta6_mod.load()
     g6_day = max([g6["last_verified"]] + [u["date"] for u in g6.get("title_updates") or []])
     out = [("/", newest), ("/games/", newest), ("/patches/", newest), ("/news/", max((d for d in news_days if d), default=None)),
-           ("/faq/", None), ("/guides/", None), (guides_mod.STEAM_GUIDE_PATH, guides_mod.load_branches().get("verified"))]
+           ("/faq/", None), ("/guides/", None), (guides_mod.STEAM_GUIDE_PATH, guides_mod.load_branches().get("verified")),
+           (eu4_mod.PATH, eu4_mod.load()["verified"])]
     for h, eds in HUBS.items():
         out.append((f"/{h}/", max((game_day.get(e) or "" for e in eds), default="") or None))
     out.append((gta6_mod.PATH, g6_day))
@@ -2544,6 +2566,7 @@ def main() -> int:
     write(DIST / "faq" / "index.html", build_faq())
     write(DIST / "guides" / "index.html", build_guides_index())
     write(DIST / "guides" / "stop-steam-auto-updates" / "index.html", build_steam_updates_guide())
+    write(DIST / eu4_mod.PATH.strip("/") / "index.html", build_eu4_guide(games_data))
     write(DIST / "404.html", build_404(games_data))
     import shutil
     shutil.copytree(STATIC, DIST, dirs_exist_ok=True)

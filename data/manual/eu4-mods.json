@@ -1,0 +1,249 @@
+{
+  "_comment": "Facts for /guides/eu4-mods/ (src/eu4.py). One-time guide: EU4's public Steam build hasn't changed since final_patch.date, so this needs a re-check only if Paradox ships a new EU4 build. claim: '1.37.5' or '1.37' = the author's Workshop text names that version; 'updated' = no version named, but the mod was updated after the final patch. updated/subscribers come from Steam's GetPublishedFileDetails. Nothing here was play-tested.",
+  "verified": "2026-12-19",
+  "steam_appid": 236850,
+  "final_patch": {
+    "version": "1.37.5",
+    "date": "2024-10-17",
+    "build": "15918133",
+    "series": "1.37",
+    "series_date": "2024-05-10",
+    "source": "https://api.steamcmd.net/v1/info/236850"
+  },
+  "oldest_branch": "1.27.2",
+  "sources": {
+    "launcher": "https://support.paradoxplaza.com/hc/en-us/articles/360020841079-My-Mods-or-Playsets-are-not-showing-up-in-the-Launcher",
+    "achievements": "https://forum.paradoxplaza.com/forum/threads/eu4-dev-diary-september-17th.882162/"
+  },
+  "groups": [
+    {
+      "id": "total-conversions",
+      "title": "Big overhauls and new worlds",
+      "intro": "Run one of these at a time, with only the add-ons its author lists.",
+      "mods": [
+        {
+          "id": "1385440355",
+          "name": "Anbennar",
+          "claim": "1.37.5",
+          "updated": "2026-05-17",
+          "subscribers": 222117,
+          "summary": "A full fantasy world with elves, dwarves, orcs, magic and its own mission trees.",
+          "note": "Its Workshop page lists required DLC. Check that before you start."
+        },
+        {
+          "id": "217416366",
+          "name": "Extended Timeline",
+          "claim": "1.37",
+          "updated": "2025-11-23",
+          "subscribers": 528091,
+          "summary": "Start anywhere from the year 2 to the modern day and play on to 9999.",
+          "note": "No DLC needed. The author says it clashes with most other mods."
+        },
+        {
+          "id": "2630437525",
+          "name": "MEIOU and Taxes 3.0",
+          "claim": "1.37",
+          "updated": "2026-12-11",
+          "subscribers": 62921,
+          "summary": "A deep historical simulation of population, estates and trade, with a redrawn map.",
+          "note": "The authors name Mandate of Heaven, Cradle of Civilization and Rule Britannia as the DLC that matter."
+        },
+        {
+          "id": "1449952810",
+          "name": "Elder Scrolls Universalis",
+          "claim": "1.37",
+          "updated": "2026-11-08",
+          "subscribers": 52772,
+          "summary": "Conquer Tamriel in the First Era of the Elder Scrolls world."
+        },
+        {
+          "id": "276456014",
+          "name": "Westeros Universalis",
+          "claim": "1.37",
+          "updated": "2026-09-05",
+          "subscribers": 113981,
+          "summary": "A Game of Thrones total conversion.",
+          "note": "No DLC needed. Its solo developer says bugs remain after the latest big update."
+        },
+        {
+          "id": "387726157",
+          "name": "Third Odyssey",
+          "claim": "1.37.5",
+          "updated": "2025-11-16",
+          "subscribers": 77176,
+          "summary": "Byzantium sails west and starts again in the New World.",
+          "note": "No DLC needed, not Ironman compatible, and clashes with most gameplay mods."
+        },
+        {
+          "id": "1908400374",
+          "name": "Ante Bellum",
+          "claim": "updated",
+          "updated": "2026-12-14",
+          "subscribers": 135158,
+          "summary": "An alternate history in which the Iberian Crusade failed and Europe is on the brink of war."
+        },
+        {
+          "id": "684459310",
+          "name": "Voltaire's Nightmare",
+          "claim": "updated",
+          "updated": "2025-11-14",
+          "subscribers": 109977,
+          "summary": "The Holy Roman Empire on a hugely detailed map."
+        }
+      ]
+    },
+    {
+      "id": "gameplay",
+      "title": "More depth for the normal game",
+      "intro": "These add to the standard 1444 campaign. Add them one at a time so you can spot a clash.",
+      "mods": [
+        {
+          "id": "2164202838",
+          "name": "Europa Expanded",
+          "claim": "updated",
+          "updated": "2024-12-25",
+          "subscribers": 169742,
+          "summary": "Hundreds of extra mission trees for nations Paradox left thin."
+        },
+        {
+          "id": "1596815683",
+          "name": "Governments Expanded",
+          "claim": "updated",
+          "updated": "2025-05-02",
+          "subscribers": 119101,
+          "summary": "Over 275 new government reforms, plus events."
+        },
+        {
+          "id": "1834079712",
+          "name": "Subjects Expanded",
+          "claim": "1.37",
+          "updated": "2026-02-23",
+          "subscribers": 98242,
+          "summary": "41 new subject types and matching diplomatic actions.",
+          "note": "Works with any DLC, and has a compatibility patch for Extended Timeline."
+        },
+        {
+          "id": "2469419235",
+          "name": "Great Monuments Expanded",
+          "claim": "updated",
+          "updated": "2025-05-02",
+          "subscribers": 93735,
+          "summary": "About 200 more monuments.",
+          "note": "The author says it doesn't edit any of the game's own files, which lowers the chance of clashes."
+        },
+        {
+          "id": "2185445645",
+          "name": "Flavour and Events Expanded",
+          "claim": "updated",
+          "updated": "2025-05-11",
+          "subscribers": 101582,
+          "summary": "Many more historical and random events."
+        },
+        {
+          "id": "2172666098",
+          "name": "Ages and Splendor Expanded",
+          "claim": "updated",
+          "updated": "2025-04-27",
+          "subscribers": 87511,
+          "summary": "New objectives, abilities and country bonuses for each age.",
+          "note": "Has a compatibility patch for Extended Timeline."
+        },
+        {
+          "id": "1592328478",
+          "name": "National Ideas Extended",
+          "claim": "1.37.5",
+          "updated": "2026-09-19",
+          "subscribers": 41163,
+          "summary": "Unique national ideas for nations that only have generic ones.",
+          "note": "Needs certain DLC. See its Workshop page."
+        },
+        {
+          "id": "2451296932",
+          "name": "Xorme AI",
+          "claim": "1.37",
+          "updated": "2025-03-19",
+          "subscribers": 54823,
+          "summary": "Makes AI nations manage their economy and wars better.",
+          "note": "AI nations also get bonuses, so expect a harder game."
+        }
+      ]
+    },
+    {
+      "id": "interface",
+      "title": "Interface, map and speed",
+      "intro": "Only run one mod that changes the same screen or the map.",
+      "mods": [
+        {
+          "id": "820151246",
+          "name": "Fast Universalis",
+          "claim": "1.37.5",
+          "updated": "2024-12-04",
+          "subscribers": 90779,
+          "summary": "Strips map detail for a faster game on slow PCs.",
+          "note": "The author says it works with Ironman."
+        },
+        {
+          "id": "788906833",
+          "name": "Bigger UI",
+          "claim": "1.37",
+          "updated": "2024-07-21",
+          "subscribers": 86612,
+          "summary": "Longer lists and larger windows, so you scroll less.",
+          "note": "The author says it works with Ironman and achievements. Last updated before the final hotfixes."
+        },
+        {
+          "id": "253263609",
+          "name": "Graphical Map Improvements",
+          "claim": "updated",
+          "updated": "2025-04-16",
+          "subscribers": 371760,
+          "summary": "Sharper terrain, clearer borders and richer water.",
+          "note": "The author says to ignore the launcher's \"unsupported version\" warning."
+        },
+        {
+          "id": "704256650",
+          "name": "Stellaris UI Font",
+          "claim": "1.37",
+          "updated": "2024-10-31",
+          "subscribers": 67555,
+          "summary": "Swaps in the cleaner Stellaris font.",
+          "note": "The author says it works with Ironman achievements, but probably not with other interface mods."
+        }
+      ]
+    }
+  ],
+  "outdated": [
+    {
+      "id": "679204773",
+      "name": "Imperium Universalis",
+      "updated": "2023-09-05"
+    },
+    {
+      "id": "169289951",
+      "name": "1356 - A Timeline Extension Mod",
+      "updated": "2023-07-04",
+      "title_version": "1.35.5"
+    },
+    {
+      "id": "1880075247",
+      "name": "Development Expanded",
+      "updated": "2023-05-06"
+    },
+    {
+      "id": "2128766791",
+      "name": "Idea Groups Expanded",
+      "updated": "2022-04-26",
+      "title_version": "1.33"
+    },
+    {
+      "id": "363370798",
+      "name": "Veritas et Fortitudo",
+      "updated": "2022-12-17"
+    },
+    {
+      "id": "329756290",
+      "name": "Better UI 2",
+      "updated": "2021-09-19"
+    }
+  ]
+}
