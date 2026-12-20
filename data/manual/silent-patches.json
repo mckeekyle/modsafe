@@ -1,6 +1,6 @@
 {
   "_comment": "Hand-maintained. Game updates shipped without their own Steam announcement (so the Steam-news patch detector can't see them). Each entry needs primary sources; published_at = when the build went live on Steam's public branch (api.steamcmd.net depots.branches.public.timeupdated).",
-  "last_verified": "2026-11-22",
+  "last_verified": "2026-12-20",
   "verified_by": "ModSafe ops (manual check)",
   "patches": {
     "lethal-company": [
@@ -18,6 +18,18 @@
       }
     ],
     "terraria": [
+      {
+        "version": "1.4.6.2",
+        "label": "1.4.6.2",
+        "title": "Terraria 1.4.6.2 hotfix (announced on the official forums, not on Steam)",
+        "published_at": "2026-12-01T15:50:01Z",
+        "url": "https://forums.terraria.org/index.php?threads/152563/",
+        "sources": [
+          "https://forums.terraria.org/index.php?threads/152563/ (official: 'TERRARIA 1.4.6.2', PC 12/1/2026)",
+          "https://terraria.wiki.gg/wiki/1.4.6.2",
+          "https://api.steamcmd.net/v1/info/105600 (public build 27049944, updated 2026-12-01T15:50:01Z)"
+        ]
+      },
       {
         "version": "1.4.5.8",
         "label": "1.4.5.8",
@@ -74,6 +86,17 @@
     ],
     "msfs-2020": [
       {
+        "version": "17",
+        "label": "Sim Update 17",
+        "title": "Release Notes - Microsoft Flight Simulator (2020) Sim Update 17 [1.40.4.0] (official forums; no Steam post)",
+        "published_at": "2026-12-07T21:44:23Z",
+        "url": "https://forums.flightsimulator.com/t/msfs-2020-release-notes-sim-update-17-1-40-4-0-now-available/782126",
+        "sources": [
+          "https://forums.flightsimulator.com/t/msfs-2020-release-notes-sim-update-17-1-40-4-0-now-available/782126 (official, 2026-12-07)",
+          "https://api.steamcmd.net/v1/info/1250410 (public build 26825002, updated 2026-12-07T21:44:23Z)"
+        ]
+      },
+      {
         "version": "16.1",
         "label": "Sim Update 16.1",
         "title": "Release Notes - Microsoft Flight Simulator (2020) Sim Update 16.1 [1.39.12.0] (official forums; no Steam post)",
@@ -123,6 +146,29 @@
           "https://store.steampowered.com/news/app/489830/view/1841579228665884 ('Additional Hotfix - August 27')",
           "https://skse.silverlock.org/ ('Current Anniversary Edition build 2.3.1 (game version 1.7.104)')",
           "https://api.steamcmd.net/v1/info/489830 (public build 24914197, updated 2026-08-27T14:00Z)"
+        ]
+      }
+    ],
+    "msfs-2024": [
+      {
+        "version": "7.4",
+        "label": "Sim Update 7.4",
+        "title": "Release Notes - Microsoft Flight Simulator 2024 Sim Update 7.4 [1.9.37.0] (official forums; no Steam post)",
+        "published_at": "2026-12-16T17:03:08Z",
+        "url": "https://forums.flightsimulator.com/t/release-notes-microsoft-flight-simulator-2024-sim-update-7-4-1-9-37-0/782920",
+        "sources": [
+          "https://forums.flightsimulator.com/t/release-notes-microsoft-flight-simulator-2024-sim-update-7-4-1-9-37-0/782920 (official)",
+          "https://api.steamcmd.net/v1/info/2537590 (public build 27379955, updated 2026-12-16T17:03:08Z)"
+        ]
+      },
+      {
+        "version": "7.3",
+        "label": "Sim Update 7.3",
+        "title": "Release Notes - Microsoft Flight Simulator 2024 Sim Update 7.3 [1.9.36.0] (official forums; no Steam post)",
+        "published_at": "2026-12-09T17:57:00Z",
+        "url": "https://forums.flightsimulator.com/t/release-notes-microsoft-flight-simulator-2024-sim-update-7-3-1-9-36-0/782559",
+        "sources": [
+          "https://forums.flightsimulator.com/t/release-notes-microsoft-flight-simulator-2024-sim-update-7-3-1-9-36-0/782559 (official, 2026-12-09T17:57Z)"
         ]
       }
     ]

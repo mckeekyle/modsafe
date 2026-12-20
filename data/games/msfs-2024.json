@@ -1,24 +1,22 @@
 {
-  "generated_at": "2026-12-20T17:02:23Z",
+  "generated_at": "2026-12-20T20:14:40Z",
   "game": {
     "slug": "msfs-2024",
     "name": "Microsoft Flight Simulator 2024",
     "steam_appid": 2537590,
     "latest_patch": {
-      "version": "7.2",
-      "label": "Sim Update 7.2",
-      "title": "Sim Update 7.2 Release Notes [1.9.24.0] - Available Now",
-      "published_at": "2026-11-05T23:46:06Z",
-      "published_unix": 1793922366,
-      "url": "https://store.steampowered.com/news/app/2537590/view/1848664643343555",
-      "steam_build": "27379955",
-      "unannounced_update": {
-        "version": null,
-        "label": "Unannounced update 2026-12-16",
-        "published_at": "2026-12-16T17:03:08Z",
-        "buildid": "27379955",
-        "source": "Steam public branch (api.steamcmd.net / PICS)"
-      }
+      "version": "7.4",
+      "label": "Sim Update 7.4",
+      "title": "Release Notes - Microsoft Flight Simulator 2024 Sim Update 7.4 [1.9.37.0] (official forums; no Steam post)",
+      "published_at": "2026-12-16T17:03:08Z",
+      "published_unix": 1797440588,
+      "url": "https://forums.flightsimulator.com/t/release-notes-microsoft-flight-simulator-2024-sim-update-7-4-1-9-37-0/782920",
+      "silent": true,
+      "sources": [
+        "https://forums.flightsimulator.com/t/release-notes-microsoft-flight-simulator-2024-sim-update-7-4-1-9-37-0/782920 (official)",
+        "https://api.steamcmd.net/v1/info/2537590 (public build 27379955, updated 2026-12-16T17:03:08Z)"
+      ],
+      "steam_build": "27379955"
     }
   },
   "verdict": "Just patched, wait",
@@ -35,7 +33,7 @@
       "sensitive": true,
       "status": "Just patched, wait",
       "base_status": "Unknown / check",
-      "reason": "Latest release predates patch Sim Update 7.2; compatibility is unverified \u2014 check the project page. No open breakage reports 44 days after the patch. Steam's public build changed on 2026-12-16 (build 27379955) with no announcement, and this tool hasn't released since; wait for confirmation.",
+      "reason": "Latest release predates patch Sim Update 7.4; compatibility is unverified \u2014 check the project page.",
       "breakage_reports": [],
       "official": null,
       "release_tag": "v2024.1.0",
@@ -56,8 +54,8 @@
       "tracked": true,
       "sensitive": true,
       "status": "Just patched, wait",
-      "base_status": "Likely OK",
-      "reason": "Latest release is newer than patch Sim Update 7.2, but notes do not explicitly mention that version. Steam's public build changed on 2026-12-16 (build 27379955) with no announcement, and this tool hasn't released since; wait for confirmation.",
+      "base_status": "Unknown / check",
+      "reason": "Latest release predates patch Sim Update 7.4; compatibility is unverified \u2014 check the project page.",
       "breakage_reports": [],
       "official": null,
       "release_tag": "7.5.10",
@@ -65,7 +63,7 @@
       "release_published_at": "2026-11-21T12:00:00Z",
       "release_url": "https://fsuipc.com/",
       "mentions_patch": false,
-      "newer_than_patch": true,
+      "newer_than_patch": false,
       "mention_releases": []
     },
     {
@@ -78,8 +76,8 @@
       "tracked": true,
       "sensitive": true,
       "status": "Just patched, wait",
-      "base_status": "Likely OK",
-      "reason": "Latest release is newer than patch Sim Update 7.2, but notes do not explicitly mention that version. Steam's public build changed on 2026-12-16 (build 27379955) with no announcement, and this tool hasn't released since; wait for confirmation.",
+      "base_status": "Unknown / check",
+      "reason": "Latest release predates patch Sim Update 7.4; compatibility is unverified \u2014 check the project page.",
       "breakage_reports": [],
       "official": null,
       "release_tag": "11.4.3",
@@ -87,7 +85,7 @@
       "release_published_at": "2026-12-11T17:02:02Z",
       "release_url": "https://github.com/MobiFlight/MobiFlight-Connector/releases/tag/11.4.3",
       "mentions_patch": false,
-      "newer_than_patch": true,
+      "newer_than_patch": false,
       "mention_releases": []
     },
     {
@@ -107,20 +105,126 @@
   ],
   "history": [
     {
+      "version": "7.4",
+      "label": "Sim Update 7.4",
+      "title": "Release Notes - Microsoft Flight Simulator 2024 Sim Update 7.4 [1.9.37.0] (official forums; no Steam post)",
+      "published_at": "2026-12-16T17:03:08Z",
+      "published_unix": 1797440588,
+      "url": "https://forums.flightsimulator.com/t/release-notes-microsoft-flight-simulator-2024-sim-update-7-4-1-9-37-0/782920",
+      "silent": true,
+      "sources": [
+        "https://forums.flightsimulator.com/t/release-notes-microsoft-flight-simulator-2024-sim-update-7-4-1-9-37-0/782920 (official)",
+        "https://api.steamcmd.net/v1/info/2537590 (public build 27379955, updated 2026-12-16T17:03:08Z)"
+      ],
+      "steam_build": "27379955",
+      "frameworks": [
+        {
+          "id": "fbw-a32nx",
+          "short": "FBW A32NX",
+          "name": "FlyByWire A32NX (freeware)",
+          "status": "No post-patch release",
+          "release_tag": null,
+          "release_published_at": null,
+          "mentions_patch": false,
+          "first_release_tag": null,
+          "first_release_at": null,
+          "data_from": "2026-06-07T03:26:42Z",
+          "first_mention_tag": null,
+          "first_mention_at": null
+        },
+        {
+          "id": "fsuipc7",
+          "short": "FSUIPC7",
+          "name": "FSUIPC7",
+          "status": "No post-patch release",
+          "release_tag": null,
+          "release_published_at": null,
+          "mentions_patch": false,
+          "first_release_tag": null,
+          "first_release_at": null,
+          "data_from": "2026-11-21T12:00:00Z",
+          "first_mention_tag": null,
+          "first_mention_at": null
+        },
+        {
+          "id": "mobiflight",
+          "short": "MobiFlight",
+          "name": "MobiFlight Connector (SimConnect/WASM)",
+          "status": "No post-patch release",
+          "release_tag": null,
+          "release_published_at": null,
+          "mentions_patch": false,
+          "first_release_tag": null,
+          "first_release_at": null,
+          "data_from": "2026-06-09T14:41:06Z",
+          "first_mention_tag": null,
+          "first_mention_at": null
+        }
+      ]
+    },
+    {
+      "version": "7.3",
+      "label": "Sim Update 7.3",
+      "title": "Release Notes - Microsoft Flight Simulator 2024 Sim Update 7.3 [1.9.36.0] (official forums; no Steam post)",
+      "published_at": "2026-12-09T17:57:00Z",
+      "published_unix": 1796839020,
+      "url": "https://forums.flightsimulator.com/t/release-notes-microsoft-flight-simulator-2024-sim-update-7-3-1-9-36-0/782559",
+      "silent": true,
+      "sources": [
+        "https://forums.flightsimulator.com/t/release-notes-microsoft-flight-simulator-2024-sim-update-7-3-1-9-36-0/782559 (official, 2026-12-09T17:57Z)"
+      ],
+      "frameworks": [
+        {
+          "id": "fbw-a32nx",
+          "short": "FBW A32NX",
+          "name": "FlyByWire A32NX (freeware)",
+          "status": "No post-patch release",
+          "release_tag": null,
+          "release_published_at": null,
+          "mentions_patch": false,
+          "first_release_tag": null,
+          "first_release_at": null,
+          "data_from": "2026-06-07T03:26:42Z",
+          "first_mention_tag": null,
+          "first_mention_at": null
+        },
+        {
+          "id": "fsuipc7",
+          "short": "FSUIPC7",
+          "name": "FSUIPC7",
+          "status": "No post-patch release",
+          "release_tag": null,
+          "release_published_at": null,
+          "mentions_patch": false,
+          "first_release_tag": null,
+          "first_release_at": null,
+          "data_from": "2026-11-21T12:00:00Z",
+          "first_mention_tag": null,
+          "first_mention_at": null
+        },
+        {
+          "id": "mobiflight",
+          "short": "MobiFlight",
+          "name": "MobiFlight Connector (SimConnect/WASM)",
+          "status": "Likely safe",
+          "release_tag": "11.4.3",
+          "release_published_at": "2026-12-11T17:02:02Z",
+          "mentions_patch": false,
+          "first_release_tag": "11.4.3",
+          "first_release_at": "2026-12-11T17:02:02Z",
+          "data_from": "2026-06-09T14:41:06Z",
+          "first_mention_tag": null,
+          "first_mention_at": null
+        }
+      ]
+    },
+    {
       "version": "7.2",
       "label": "Sim Update 7.2",
       "title": "Sim Update 7.2 Release Notes [1.9.24.0] - Available Now",
       "published_at": "2026-11-05T23:46:06Z",
       "published_unix": 1793922366,
       "url": "https://store.steampowered.com/news/app/2537590/view/1848664643343555",
-      "steam_build": "27379955",
-      "unannounced_update": {
-        "version": null,
-        "label": "Unannounced update 2026-12-16",
-        "published_at": "2026-12-16T17:03:08Z",
-        "buildid": "27379955",
-        "source": "Steam public branch (api.steamcmd.net / PICS)"
-      },
       "frameworks": [
         {
           "id": "fbw-a32nx",
@@ -879,6 +983,31 @@
       "patch_key": "7.2",
       "patch_published_at": "2026-11-05T23:46:06Z",
       "patch_url": "https://store.steampowered.com/news/app/2537590/view/1848664643343555",
+      "verdict": "Just patched, wait",
+      "frameworks": [
+        {
+          "short": "FBW A32NX",
+          "status": "Just patched, wait",
+          "release_tag": "v2024.1.0"
+        },
+        {
+          "short": "FSUIPC7",
+          "status": "Just patched, wait",
+          "release_tag": "7.5.10"
+        },
+        {
+          "short": "MobiFlight",
+          "status": "Just patched, wait",
+          "release_tag": "11.4.3"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-20T20:14:40Z",
+      "patch": "Sim Update 7.4",
+      "patch_key": "7.4",
+      "patch_published_at": "2026-12-16T17:03:08Z",
+      "patch_url": "https://forums.flightsimulator.com/t/release-notes-microsoft-flight-simulator-2024-sim-update-7-4-1-9-37-0/782920",
       "verdict": "Just patched, wait",
       "frameworks": [
         {

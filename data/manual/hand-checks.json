@@ -7,7 +7,7 @@
         "patch_label": "1.7.104",
         "status": "Not ported yet",
         "release_at_check": "2026-08-23T20:18:38Z",
-        "checked": "2026-12-13",
+        "checked": "2026-12-20",
         "text": "The newest official Engine Fixes release (7.0.21-beta5, Aug 23) predates 1.7.104. The author committed a \"1.7.104 build\" on Aug 29 but hasn't published a release; players asked for one (issues #103 and #105) and many use an unofficial fork (kxgcayh 7.0.23) instead. Mods that require Engine Fixes, such as Community Shaders, need that fork or a downgrade to 1.7.99 until an official release.",
         "sources": [
           "https://github.com/aers/EngineFixesSkyrim64/releases",
@@ -18,71 +18,66 @@
         ]
       }
     ],
-    "europa-universalis-v": [
-      {
-        "framework": "cmf",
-        "patch_series": "1.4",
-        "status": "Breakage reported",
-        "release_at_check": "2026-10-03T08:32:15Z",
-        "checked": "2026-12-13",
-        "text": "Since 1.4 went live, Workshop comments from many players report CMF crashing saves to desktop, hiding the laws tab and causing multiplayer checksum mismatches, and a Nov 18 comment says the Workshop download is still CMF 2.4.1 with metadata for EU5 1.3.*. On Dec 4 players reported it isn't fully compatible with 1.4.9: it reverts newer UI and country bonus pictures no longer show. It hasn't updated since Oct 3 and its GitHub shows no 1.4 work (last commit Aug 19). 1.4.10 (Dec 9) didn't change that: the Workshop item is still the Oct 3 build, and on Dec 12 a player posted an unofficial community fork they say works with 1.4.10 (not checked by ModSafe). Leave CMF, and mods that require it, off for 1.4 until it updates.",
-        "sources": [
-          "https://steamcommunity.com/sharedfiles/filedetails/comments/3692202776",
-          "https://github.com/Europa-Universalis-5-Modding-Co-op/community-mod-framework/commits"
-        ]
-      }
-    ],
     "rimworld": [
       {
         "framework": "hugslib",
         "patch_label": "1.7",
         "status": "Not ported yet",
         "release_at_check": "2025-07-13T19:17:00Z",
-        "checked": "2026-12-13",
-        "text": "HugsLib has no build for 1.7, the update that moved RimWorld to Ludeon's new Waylith engine. Its newest release (v12.0.0, July 2025) and its Workshop version list stop at 1.6. An open community pull request porting it to 1.7 (#118) says the existing build doesn't load on the new engine, players on the 1.7 test branch reported errors on game load, and since Dec 3 its Workshop page has filled with requests for a 1.7 version. Ludeon says most mods work on 1.7 unchanged, but mods that require HugsLib should wait for an official 1.7 release or stay on the version-1.6 branch.",
+        "checked": "2026-12-20",
+        "text": "HugsLib has no build for 1.7, the update that moved RimWorld to Ludeon's new Waylith engine. Its newest release (v12.0.0, July 2025) and its Workshop version list stop at 1.6. An open community pull request porting it to 1.7 (#118) says the existing build doesn't load on the new engine, players on the 1.7 test branch reported errors on game load, and since Dec 3 its Workshop page has filled with requests for a 1.7 version. An unofficial 1.7 version by another author is on the Workshop (about 21,000 subscribers); ModSafe hasn't tested it, and it shouldn't be used together with the original. Ludeon says most mods work on 1.7 unchanged, but mods that require HugsLib should wait for an official 1.7 release or stay on the version-1.6 branch.",
         "sources": [
           "https://github.com/UnlimitedHugs/RimworldHugsLib/releases",
           "https://github.com/UnlimitedHugs/RimworldHugsLib/pull/118",
           "https://steamcommunity.com/sharedfiles/filedetails/comments/818773962",
-          "https://store.steampowered.com/news/app/294100/view/1851095567575126"
+          "https://store.steampowered.com/news/app/294100/view/1851095567575126",
+          "https://steamcommunity.com/sharedfiles/filedetails/?id=3851066256"
         ]
       }
     ],
     "cyberpunk-2077": [
       {
-        "framework": "archive-xl",
+        "framework": "cet",
         "patch_label": "Patch 2.51",
-        "status": "Just patched, wait",
-        "release_at_check": "2026-11-25T20:44:30Z",
-        "checked": "2026-12-13",
-        "text": "Support for Patch 2.51 is so far only in a pre-release build (v1.29.0-beta.2, Dec 11); the newest stable release (v1.28.13, Nov 25) predates 2.51. The author's commits on Dec 10 and 11 are titled \"Support patch 2.51\". Wait for a stable release, or use the beta from the GitHub releases page at your own risk.",
+        "status": "Breakage reported",
+        "release_at_check": "2026-12-14T15:09:31Z",
+        "checked": "2026-12-20",
+        "text": "CET 1.39.2 supports Patch 2.51, and some players say it works, but three others report crashes at or just after the main menu on 2.51, when the game reloads its scripts (#1098, #1106, #1108). Two of them crash at the same address in 1.39.2. The developer thinks mixing mod.io mods with other mods is the most likely cause and hasn't released a fix. If it happens to you, turn off your mod.io mods in the game's Mods menu. A separate launch crash on newer Intel PCs goes away when Intel's Binary Optimization Tool is turned off for the game (#1110).",
         "sources": [
-          "https://github.com/psiberx/cp2077-archive-xl/releases",
-          "https://github.com/psiberx/cp2077-archive-xl/commits"
+          "https://github.com/maximegmd/CyberEngineTweaks/issues/1098",
+          "https://github.com/maximegmd/CyberEngineTweaks/issues/1106",
+          "https://github.com/maximegmd/CyberEngineTweaks/issues/1108",
+          "https://github.com/maximegmd/CyberEngineTweaks/issues/1110"
         ]
-      },
+      }
+    ],
+    "steam-deck": [
       {
-        "framework": "tweak-xl",
-        "patch_label": "Patch 2.51",
-        "status": "Just patched, wait",
-        "release_at_check": "2026-11-13T08:56:08Z",
-        "checked": "2026-12-13",
-        "text": "Support for Patch 2.51 is so far only in a pre-release build (v1.13.0-beta.2, Dec 11); the newest stable release (v1.12.2, Nov 13) predates 2.51. The author's commits on Dec 9 and 11 are titled \"Support patch 2.51\", and a community pull request on Dec 8 (#27) reported the older build shutting the game down on 2.51. Wait for a stable release, or use the beta from the GitHub releases page at your own risk.",
+        "framework": "decky-loader",
+        "patch_label": "SteamOS 3.9.8",
+        "status": "Breakage reported",
+        "release_at_check": "2026-12-16T23:48:52Z",
+        "checked": "2026-12-20",
+        "text": "A Steam client update on Dec 16 changed the Steam interface that Decky hooks into. Decky 4.0.0 was released for it, but several people on stable SteamOS 3.9.8 report that the Decky icon still doesn't appear in the Quick Access Menu, even after a clean install (#1024, labelled a bug and still open). The Decky team also says plugins will be broken until their authors update them: SteamGridDB 1.9.0 (Dec 19) has a fix, while CSS Loader themes may not apply (CSS Loader #137). If Decky is missing, install 4.0.0 from desktop mode and update the Steam client.",
         "sources": [
-          "https://github.com/psiberx/cp2077-tweak-xl/releases",
-          "https://github.com/psiberx/cp2077-tweak-xl/pull/27"
+          "https://github.com/SteamDeckHomebrew/decky-loader/issues/1024",
+          "https://github.com/SteamDeckHomebrew/decky-loader/issues/1032",
+          "https://github.com/SteamDeckHomebrew/decky-loader/releases/tag/v4.0.0",
+          "https://github.com/DeckThemes/SDH-CssLoader/issues/137",
+          "https://github.com/SteamGridDB/decky-steamgriddb/issues/190"
         ]
-      },
+      }
+    ],
+    "total-war-warhammer-3": [
       {
-        "framework": "codeware",
-        "patch_label": "Patch 2.51",
-        "status": "Just patched, wait",
-        "release_at_check": "2026-11-27T15:35:49Z",
-        "checked": "2026-12-13",
-        "text": "Support for Patch 2.51 is so far only in a pre-release build (v1.22.0-beta.1, Dec 11); the newest stable release (v1.21.6, Nov 27) predates 2.51. A player reported it incompatible with the new game version on Dec 8 (#77). Wait for a stable release, or use the beta from the GitHub releases page at your own risk.",
+        "framework": "mixer",
+        "patch_label": "Patch 9.0.6",
+        "status": "Breakage reported",
+        "release_at_check": "2026-12-19T17:58:26Z",
+        "checked": "2026-12-20",
+        "text": "Since MIXER's Dec 19 update, four players have reported crashes in its Workshop comments: while loading a campaign, after ending a turn, and together with SFO. Another player says it works with SFO plus a compatibility patch and about 25 other mods, so it doesn't affect everyone. Back up your campaign save before using the new version.",
         "sources": [
-          "https://github.com/psiberx/cp2077-codeware/releases",
-          "https://github.com/psiberx/cp2077-codeware/issues/77"
+          "https://steamcommunity.com/sharedfiles/filedetails/comments/2859968660"
         ]
       }
     ]

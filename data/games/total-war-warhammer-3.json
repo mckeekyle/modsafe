@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T17:03:09Z",
+  "generated_at": "2026-12-20T20:15:07Z",
   "game": {
     "slug": "total-war-warhammer-3",
     "name": "Total War: WARHAMMER III",
@@ -29,7 +29,7 @@
       "rollback_branch_series": null
     }
   },
-  "verdict": "Just patched, wait",
+  "verdict": "Breakage reported",
   "disclaimer": "Statuses are inferred from public release data (Steam news, GitHub, Thunderstore, Mojang/Fabric/Forge/NeoForge/Modrinth APIs). They are not guarantees \u2014 verify on each project's page before updating.",
   "frameworks": [
     {
@@ -56,7 +56,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 821252,
+      "subscriptions": 821342,
       "mentions_patch": false,
       "newer_than_patch": false
     },
@@ -69,9 +69,9 @@
       "workshop_id": "2859968660",
       "tracked": true,
       "sensitive": true,
-      "status": "Likely safe",
+      "status": "Breakage reported",
       "base_status": "Likely safe",
-      "reason": "Updated on the Workshop on 2026-12-19, after 9.0.6 went live on 2026-12-08. It doesn't use Workshop version tags. Support is inferred from the update date.",
+      "reason": "Updated on the Workshop on 2026-12-19, after 9.0.6 went live on 2026-12-08. It doesn't use Workshop version tags. Support is inferred from the update date. Hand-checked 2026-12-20: Since MIXER's Dec 19 update, four players have reported crashes in its Workshop comments: while loading a campaign, after ending a turn, and together with SFO. Another player says it works with SFO plus a compatibility patch and about 25 other mods, so it doesn't affect everyone. Back up your campaign save before using the new version.",
       "breakage_reports": [],
       "release_tag": null,
       "release_name": "MIXER - Mixu's Unlocker",
@@ -84,9 +84,17 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 805397,
+      "subscriptions": 805437,
       "mentions_patch": false,
-      "newer_than_patch": true
+      "newer_than_patch": true,
+      "hand_check": {
+        "status": "Breakage reported",
+        "checked": "2026-12-20",
+        "text": "Since MIXER's Dec 19 update, four players have reported crashes in its Workshop comments: while loading a campaign, after ending a turn, and together with SFO. Another player says it works with SFO plus a compatibility patch and about 25 other mods, so it doesn't affect everyone. Back up your campaign save before using the new version.",
+        "sources": [
+          "https://steamcommunity.com/sharedfiles/filedetails/comments/2859968660"
+        ]
+      }
     },
     {
       "id": "sfo",
@@ -112,7 +120,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 338926,
+      "subscriptions": 338942,
       "mentions_patch": false,
       "newer_than_patch": true
     },
@@ -140,7 +148,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 217418,
+      "subscriptions": 217425,
       "mentions_patch": false,
       "newer_than_patch": true
     },
@@ -168,7 +176,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 253100,
+      "subscriptions": 253129,
       "mentions_patch": false,
       "newer_than_patch": false
     },
@@ -196,7 +204,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 259664,
+      "subscriptions": 259684,
       "mentions_patch": false,
       "newer_than_patch": true
     },
@@ -224,7 +232,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 564204,
+      "subscriptions": 564234,
       "mentions_patch": false,
       "newer_than_patch": true
     },
@@ -252,7 +260,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 608739,
+      "subscriptions": 608767,
       "mentions_patch": false,
       "newer_than_patch": false
     }
@@ -2650,6 +2658,56 @@
         {
           "short": "MIXER",
           "status": "Likely safe",
+          "release_tag": null
+        },
+        {
+          "short": "SFO",
+          "status": "Just patched, wait",
+          "release_tag": null
+        },
+        {
+          "short": "Radious",
+          "status": "Likely safe",
+          "release_tag": null
+        },
+        {
+          "short": "IEE",
+          "status": "Just patched, wait",
+          "release_tag": null
+        },
+        {
+          "short": "Mixu's LL",
+          "status": "Likely safe",
+          "release_tag": null
+        },
+        {
+          "short": "Recruit Defeated LL",
+          "status": "Just patched, wait",
+          "release_tag": null
+        },
+        {
+          "short": "Better Camera",
+          "status": "Just patched, wait",
+          "release_tag": null
+        }
+      ]
+    },
+    {
+      "at": "2026-12-20T20:15:07Z",
+      "patch": "Patch 9.0.6",
+      "patch_key": "9.0.6",
+      "patch_published_at": "2026-12-08T11:03:35Z",
+      "patch_url": "https://store.steampowered.com/news/app/1142710/view/1851095567590825",
+      "verdict": "Breakage reported",
+      "frameworks": [
+        {
+          "short": "MCT",
+          "status": "Just patched, wait",
+          "release_tag": null
+        },
+        {
+          "short": "MIXER",
+          "status": "Breakage reported",
           "release_tag": null
         },
         {

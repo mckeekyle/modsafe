@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T17:02:13Z",
+  "generated_at": "2026-12-20T20:14:29Z",
   "game": {
     "slug": "steam-deck",
     "name": "Steam Deck (SteamOS)",
@@ -13,7 +13,7 @@
       "url": "https://store.steampowered.com/news/app/1675200/view/1851729137112839"
     }
   },
-  "verdict": "Likely safe",
+  "verdict": "Breakage reported",
   "disclaimer": "Statuses are inferred from public release data (Steam news, GitHub, Thunderstore, Mojang/Fabric/Forge/NeoForge/Modrinth APIs). They are not guarantees \u2014 verify on each project's page before updating.",
   "frameworks": [
     {
@@ -25,9 +25,9 @@
       "repo": "SteamDeckHomebrew/decky-loader",
       "tracked": true,
       "sensitive": true,
-      "status": "Likely safe",
+      "status": "Breakage reported",
       "base_status": "Likely OK",
-      "reason": "Latest release is newer than patch SteamOS 3.9.8, but notes do not explicitly mention that version.",
+      "reason": "Latest release is newer than patch SteamOS 3.9.8, but notes do not explicitly mention that version. Hand-checked 2026-12-20: A Steam client update on Dec 16 changed the Steam interface that Decky hooks into. Decky 4.0.0 was released for it, but several people on stable SteamOS 3.9.8 report that the Decky icon still doesn't appear in the Quick Access Menu, even after a clean install (#1024, labelled a bug and still open). The Decky team also says plugins will be broken until their authors update them: SteamGridDB 1.9.0 (Dec 19) has a fix, while CSS Loader themes may not apply (CSS Loader #137). If Decky is missing, install 4.0.0 from desktop mode and update the Steam client.",
       "breakage_reports": [],
       "official": null,
       "release_tag": "v4.0.0",
@@ -36,7 +36,19 @@
       "release_url": "https://github.com/SteamDeckHomebrew/decky-loader/releases/tag/v4.0.0",
       "mentions_patch": false,
       "newer_than_patch": true,
-      "mention_releases": []
+      "mention_releases": [],
+      "hand_check": {
+        "status": "Breakage reported",
+        "checked": "2026-12-20",
+        "text": "A Steam client update on Dec 16 changed the Steam interface that Decky hooks into. Decky 4.0.0 was released for it, but several people on stable SteamOS 3.9.8 report that the Decky icon still doesn't appear in the Quick Access Menu, even after a clean install (#1024, labelled a bug and still open). The Decky team also says plugins will be broken until their authors update them: SteamGridDB 1.9.0 (Dec 19) has a fix, while CSS Loader themes may not apply (CSS Loader #137). If Decky is missing, install 4.0.0 from desktop mode and update the Steam client.",
+        "sources": [
+          "https://github.com/SteamDeckHomebrew/decky-loader/issues/1024",
+          "https://github.com/SteamDeckHomebrew/decky-loader/issues/1032",
+          "https://github.com/SteamDeckHomebrew/decky-loader/releases/tag/v4.0.0",
+          "https://github.com/DeckThemes/SDH-CssLoader/issues/137",
+          "https://github.com/SteamGridDB/decky-steamgriddb/issues/190"
+        ]
+      }
     },
     {
       "id": "decky-steamgriddb",
@@ -1080,6 +1092,21 @@
         {
           "short": "Decky",
           "status": "Likely safe",
+          "release_tag": "v4.0.0"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-20T20:14:29Z",
+      "patch": "SteamOS 3.9.8",
+      "patch_key": "3.9.8",
+      "patch_published_at": "2026-12-10T03:30:09Z",
+      "patch_url": "https://store.steampowered.com/news/app/1675200/view/1851729137112839",
+      "verdict": "Breakage reported",
+      "frameworks": [
+        {
+          "short": "Decky",
+          "status": "Breakage reported",
           "release_tag": "v4.0.0"
         }
       ]

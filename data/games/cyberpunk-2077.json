@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T17:00:41Z",
+  "generated_at": "2026-12-20T20:15:55Z",
   "game": {
     "slug": "cyberpunk-2077",
     "name": "Cyberpunk 2077",
@@ -14,7 +14,7 @@
       "steam_build": "27201887"
     }
   },
-  "verdict": "Likely safe",
+  "verdict": "Breakage reported",
   "disclaimer": "Statuses are inferred from public release data (Steam news, GitHub, Thunderstore, Mojang/Fabric/Forge/NeoForge/Modrinth APIs). They are not guarantees \u2014 verify on each project's page before updating.",
   "frameworks": [
     {
@@ -26,9 +26,9 @@
       "repo": "maximegmd/CyberEngineTweaks",
       "tracked": true,
       "sensitive": true,
-      "status": "Safe",
+      "status": "Breakage reported",
       "base_status": "Updated for latest patch",
-      "reason": "Latest release notes mention patch Patch 2.51 and the release is on/after the patch date.",
+      "reason": "Latest release notes mention patch Patch 2.51 and the release is on/after the patch date. Hand-checked 2026-12-20: CET 1.39.2 supports Patch 2.51, and some players say it works, but three others report crashes at or just after the main menu on 2.51, when the game reloads its scripts (#1098, #1106, #1108). Two of them crash at the same address in 1.39.2. The developer thinks mixing mod.io mods with other mods is the most likely cause and hasn't released a fix. If it happens to you, turn off your mod.io mods in the game's Mods menu. A separate launch crash on newer Intel PCs goes away when Intel's Binary Optimization Tool is turned off for the game (#1110).",
       "breakage_reports": [],
       "official": null,
       "release_tag": "v1.39.2",
@@ -40,7 +40,18 @@
       "mention_releases": [
         "v1.39.2",
         "v1.39.0"
-      ]
+      ],
+      "hand_check": {
+        "status": "Breakage reported",
+        "checked": "2026-12-20",
+        "text": "CET 1.39.2 supports Patch 2.51, and some players say it works, but three others report crashes at or just after the main menu on 2.51, when the game reloads its scripts (#1098, #1106, #1108). Two of them crash at the same address in 1.39.2. The developer thinks mixing mod.io mods with other mods is the most likely cause and hasn't released a fix. If it happens to you, turn off your mod.io mods in the game's Mods menu. A separate launch crash on newer Intel PCs goes away when Intel's Binary Optimization Tool is turned off for the game (#1110).",
+        "sources": [
+          "https://github.com/maximegmd/CyberEngineTweaks/issues/1098",
+          "https://github.com/maximegmd/CyberEngineTweaks/issues/1106",
+          "https://github.com/maximegmd/CyberEngineTweaks/issues/1108",
+          "https://github.com/maximegmd/CyberEngineTweaks/issues/1110"
+        ]
+      }
     },
     {
       "id": "red4ext",
@@ -251,7 +262,7 @@
           "mentions_patch": true,
           "first_release_tag": "v1.22.0",
           "first_release_at": "2026-12-14T11:25:44Z",
-          "data_from": "2025-05-16T21:40:04Z",
+          "data_from": "2025-07-17T21:23:37Z",
           "first_mention_tag": "v1.22.0",
           "first_mention_at": "2026-12-14T11:25:44Z"
         }
@@ -345,7 +356,7 @@
           "mentions_patch": true,
           "first_release_tag": "v1.21.0",
           "first_release_at": "2026-10-25T08:07:31Z",
-          "data_from": "2025-05-16T21:40:04Z",
+          "data_from": "2025-07-17T21:23:37Z",
           "first_mention_tag": "v1.21.0",
           "first_mention_at": "2026-10-25T08:07:31Z"
         }
@@ -439,7 +450,7 @@
           "mentions_patch": true,
           "first_release_tag": "v1.18.0",
           "first_release_at": "2025-09-11T18:37:56Z",
-          "data_from": "2025-05-16T21:40:04Z",
+          "data_from": "2025-07-17T21:23:37Z",
           "first_mention_tag": "v1.18.0",
           "first_mention_at": "2025-09-11T18:37:56Z"
         }
@@ -533,7 +544,7 @@
           "mentions_patch": true,
           "first_release_tag": "v1.17.0",
           "first_release_at": "2025-07-17T21:23:37Z",
-          "data_from": "2025-05-16T21:40:04Z",
+          "data_from": "2025-07-17T21:23:37Z",
           "first_mention_tag": "v1.17.0",
           "first_mention_at": "2025-07-17T21:23:37Z"
         }
@@ -622,12 +633,12 @@
           "short": "Codeware",
           "name": "Codeware",
           "status": "Likely safe",
-          "release_tag": "1.16.0",
-          "release_published_at": "2025-05-16T21:40:04Z",
+          "release_tag": "v1.17.0",
+          "release_published_at": "2025-07-17T21:23:37Z",
           "mentions_patch": false,
-          "first_release_tag": "1.16.0",
-          "first_release_at": "2025-05-16T21:40:04Z",
-          "data_from": "2025-05-16T21:40:04Z",
+          "first_release_tag": "v1.17.0",
+          "first_release_at": "2025-07-17T21:23:37Z",
+          "data_from": "2025-07-17T21:23:37Z",
           "first_mention_tag": null,
           "first_mention_at": null
         }
@@ -716,12 +727,12 @@
           "short": "Codeware",
           "name": "Codeware",
           "status": "Likely safe",
-          "release_tag": "1.16.0",
-          "release_published_at": "2025-05-16T21:40:04Z",
+          "release_tag": "v1.17.0",
+          "release_published_at": "2025-07-17T21:23:37Z",
           "mentions_patch": false,
-          "first_release_tag": "1.16.0",
-          "first_release_at": "2025-05-16T21:40:04Z",
-          "data_from": "2025-05-16T21:40:04Z",
+          "first_release_tag": "v1.17.0",
+          "first_release_at": "2025-07-17T21:23:37Z",
+          "data_from": "2025-07-17T21:23:37Z",
           "first_mention_tag": null,
           "first_mention_at": null
         }
@@ -810,12 +821,12 @@
           "short": "Codeware",
           "name": "Codeware",
           "status": "Likely safe",
-          "release_tag": "1.16.0",
-          "release_published_at": "2025-05-16T21:40:04Z",
+          "release_tag": "v1.17.0",
+          "release_published_at": "2025-07-17T21:23:37Z",
           "mentions_patch": false,
-          "first_release_tag": "1.16.0",
-          "first_release_at": "2025-05-16T21:40:04Z",
-          "data_from": "2025-05-16T21:40:04Z",
+          "first_release_tag": "v1.17.0",
+          "first_release_at": "2025-07-17T21:23:37Z",
+          "data_from": "2025-07-17T21:23:37Z",
           "first_mention_tag": null,
           "first_mention_at": null
         }
@@ -904,12 +915,12 @@
           "short": "Codeware",
           "name": "Codeware",
           "status": "Likely safe",
-          "release_tag": "1.16.0",
-          "release_published_at": "2025-05-16T21:40:04Z",
+          "release_tag": "v1.17.0",
+          "release_published_at": "2025-07-17T21:23:37Z",
           "mentions_patch": false,
-          "first_release_tag": "1.16.0",
-          "first_release_at": "2025-05-16T21:40:04Z",
-          "data_from": "2025-05-16T21:40:04Z",
+          "first_release_tag": "v1.17.0",
+          "first_release_at": "2025-07-17T21:23:37Z",
+          "data_from": "2025-07-17T21:23:37Z",
           "first_mention_tag": null,
           "first_mention_at": null
         }
@@ -998,12 +1009,12 @@
           "short": "Codeware",
           "name": "Codeware",
           "status": "Likely safe",
-          "release_tag": "1.16.0",
-          "release_published_at": "2025-05-16T21:40:04Z",
+          "release_tag": "v1.17.0",
+          "release_published_at": "2025-07-17T21:23:37Z",
           "mentions_patch": false,
-          "first_release_tag": "1.16.0",
-          "first_release_at": "2025-05-16T21:40:04Z",
-          "data_from": "2025-05-16T21:40:04Z",
+          "first_release_tag": "v1.17.0",
+          "first_release_at": "2025-07-17T21:23:37Z",
+          "data_from": "2025-07-17T21:23:37Z",
           "first_mention_tag": null,
           "first_mention_at": null
         }
@@ -1092,12 +1103,12 @@
           "short": "Codeware",
           "name": "Codeware",
           "status": "Likely safe",
-          "release_tag": "1.16.0",
-          "release_published_at": "2025-05-16T21:40:04Z",
+          "release_tag": "v1.17.0",
+          "release_published_at": "2025-07-17T21:23:37Z",
           "mentions_patch": false,
-          "first_release_tag": "1.16.0",
-          "first_release_at": "2025-05-16T21:40:04Z",
-          "data_from": "2025-05-16T21:40:04Z",
+          "first_release_tag": "v1.17.0",
+          "first_release_at": "2025-07-17T21:23:37Z",
+          "data_from": "2025-07-17T21:23:37Z",
           "first_mention_tag": null,
           "first_mention_at": null
         }
@@ -1186,12 +1197,12 @@
           "short": "Codeware",
           "name": "Codeware",
           "status": "Likely safe",
-          "release_tag": "1.16.0",
-          "release_published_at": "2025-05-16T21:40:04Z",
+          "release_tag": "v1.17.0",
+          "release_published_at": "2025-07-17T21:23:37Z",
           "mentions_patch": false,
-          "first_release_tag": "1.16.0",
-          "first_release_at": "2025-05-16T21:40:04Z",
-          "data_from": "2025-05-16T21:40:04Z",
+          "first_release_tag": "v1.17.0",
+          "first_release_at": "2025-07-17T21:23:37Z",
+          "data_from": "2025-07-17T21:23:37Z",
           "first_mention_tag": null,
           "first_mention_at": null
         }
@@ -1280,12 +1291,12 @@
           "short": "Codeware",
           "name": "Codeware",
           "status": "Likely safe",
-          "release_tag": "1.16.0",
-          "release_published_at": "2025-05-16T21:40:04Z",
+          "release_tag": "v1.17.0",
+          "release_published_at": "2025-07-17T21:23:37Z",
           "mentions_patch": false,
-          "first_release_tag": "1.16.0",
-          "first_release_at": "2025-05-16T21:40:04Z",
-          "data_from": "2025-05-16T21:40:04Z",
+          "first_release_tag": "v1.17.0",
+          "first_release_at": "2025-07-17T21:23:37Z",
+          "data_from": "2025-07-17T21:23:37Z",
           "first_mention_tag": null,
           "first_mention_at": null
         }
@@ -1796,6 +1807,46 @@
           "short": "Codeware",
           "status": "Safe",
           "release_tag": "v1.22.1"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-20T20:13:48Z",
+      "patch": "Patch 2.51",
+      "patch_key": "2.51",
+      "patch_published_at": "2026-12-08T11:11:12Z",
+      "patch_url": "https://store.steampowered.com/news/app/1091500/view/1851095567590846",
+      "verdict": "Breakage reported",
+      "frameworks": [
+        {
+          "short": "CET",
+          "status": "Breakage reported",
+          "release_tag": "v1.39.2"
+        },
+        {
+          "short": "RED4ext",
+          "status": "Safe",
+          "release_tag": "v1.32.3"
+        },
+        {
+          "short": "redscript",
+          "status": "Likely safe",
+          "release_tag": "v1.0.5"
+        },
+        {
+          "short": "ArchiveXL",
+          "status": "Safe",
+          "release_tag": "v1.29.2"
+        },
+        {
+          "short": "TweakXL",
+          "status": "Safe",
+          "release_tag": "v1.13.1"
+        },
+        {
+          "short": "Codeware",
+          "status": "Safe",
+          "release_tag": "v1.22.3"
         }
       ]
     }

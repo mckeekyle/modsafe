@@ -3,7 +3,7 @@
   "patch": "2.51",
   "patch_date": "2026-12-08",
   "previous": "2.5",
-  "verified": "2026-12-19",
+  "verified": "2026-12-20",
   "order": ["red4ext", "redscript", "cet", "archive-xl", "tweak-xl", "codeware"],
   "first_support": {
     "red4ext": "v1.32.0",
@@ -31,7 +31,11 @@
     "red4ext_redmod": "https://github.com/WopsS/RED4ext/issues/176",
     "red4ext_plugins": "https://github.com/WopsS/RED4ext/issues/178",
     "cet_modio": "https://github.com/maximegmd/CyberEngineTweaks/issues/1098",
+    "cet_crash2": "https://github.com/maximegmd/CyberEngineTweaks/issues/1106",
+    "cet_crash3": "https://github.com/maximegmd/CyberEngineTweaks/issues/1108",
     "cet_ibot": "https://github.com/maximegmd/CyberEngineTweaks/issues/1110",
+    "cet_ibot2": "https://github.com/maximegmd/CyberEngineTweaks/issues/1112",
+    "red4ext_1323": "https://github.com/WopsS/RED4ext/releases/tag/v1.32.3",
     "redscript_251": "https://github.com/jac3km4/redscript/issues/236"
   }
 }
