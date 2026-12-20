@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T04:16:32Z",
+  "generated_at": "2026-12-20T10:01:14Z",
   "sources": [
     {
       "name": "PC Gamer",
@@ -21,6 +21,15 @@
     }
   ],
   "items": [
+    {
+      "title": "The Sunday Papers",
+      "url": "https://www.rockpapershotgun.com/the-sunday-papers-841",
+      "source": "Rock Paper Shotgun",
+      "published_at": "2026-12-20T10:00:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
     {
       "title": "Ken Levine says he's 'not meaningfully involved' with the BioShock remake, 'But I'm psyched to check it out'",
       "url": "https://www.pcgamer.com/games/fps/ken-levine-says-hes-not-meaningfully-involved-with-the-bioshock-remake-but-im-psyched-to-check-it-out/",
@@ -558,15 +567,6 @@
         "total-war-warhammer-3"
       ],
       "kind": "announcement",
-      "highlight": false
-    },
-    {
-      "title": "Guild Wars 3's fourth and final playable species has been revealed, and it's an entirely new addition to the series",
-      "url": "https://www.eurogamer.net/guild-wars-3-fourth-species-revealed-vahti",
-      "source": "Eurogamer",
-      "published_at": "2026-12-18T09:17:10Z",
-      "games": [],
-      "kind": "news",
       "highlight": false
     }
   ]
