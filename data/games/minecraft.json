@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T17:02:07Z",
+  "generated_at": "2026-12-20T21:18:12Z",
   "game": {
     "slug": "minecraft",
     "name": "Minecraft: Java Edition",
@@ -71,7 +71,7 @@
       "release_url": "https://neoforged.net/",
       "status": "Likely safe",
       "reason": "NeoForge has only beta/latest (not recommended/stable) builds for Minecraft 26.4.1.",
-      "release_tag": "26.4.1.3-beta",
+      "release_tag": "26.4.1.4-beta",
       "release_published_at": null,
       "base_status": "Likely OK"
     },
@@ -162,7 +162,7 @@
           "name": "NeoForge",
           "status": "Likely safe",
           "reason": "NeoForge has only beta/latest (not recommended/stable) builds for Minecraft 26.4.1.",
-          "release_tag": "26.4.1.3-beta",
+          "release_tag": "26.4.1.4-beta",
           "release_published_at": null
         },
         {
