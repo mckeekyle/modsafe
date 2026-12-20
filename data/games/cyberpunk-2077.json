@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T04:13:44Z",
+  "generated_at": "2026-12-20T08:57:46Z",
   "game": {
     "slug": "cyberpunk-2077",
     "name": "Cyberpunk 2077",
@@ -102,10 +102,10 @@
       "reason": "Latest release is on/after patch Patch 2.51; an earlier post-patch release (v1.29.0) explicitly mentioned that version.",
       "breakage_reports": [],
       "official": null,
-      "release_tag": "v1.29.1",
-      "release_name": "ArchiveXL 1.29.1",
-      "release_published_at": "2026-12-14T20:50:44Z",
-      "release_url": "https://github.com/psiberx/cp2077-archive-xl/releases/tag/v1.29.1",
+      "release_tag": "v1.29.2",
+      "release_name": "ArchiveXL 1.29.2",
+      "release_published_at": "2026-12-20T08:51:11Z",
+      "release_url": "https://github.com/psiberx/cp2077-archive-xl/releases/tag/v1.29.2",
       "mentions_patch": true,
       "newer_than_patch": true,
       "mention_releases": [
@@ -223,7 +223,7 @@
           "mentions_patch": true,
           "first_release_tag": "v1.29.0",
           "first_release_at": "2026-12-14T11:24:42Z",
-          "data_from": "2026-07-11T16:07:23Z",
+          "data_from": "2026-07-23T16:26:18Z",
           "first_mention_tag": "v1.29.0",
           "first_mention_at": "2026-12-14T11:24:42Z"
         },
@@ -317,7 +317,7 @@
           "mentions_patch": true,
           "first_release_tag": "v1.28.0",
           "first_release_at": "2026-10-25T08:07:26Z",
-          "data_from": "2026-07-11T16:07:23Z",
+          "data_from": "2026-07-23T16:26:18Z",
           "first_mention_tag": "v1.28.0",
           "first_mention_at": "2026-10-25T08:07:26Z"
         },
@@ -411,7 +411,7 @@
           "mentions_patch": false,
           "first_release_tag": "v1.27.0",
           "first_release_at": "2026-07-23T16:26:18Z",
-          "data_from": "2026-07-11T16:07:23Z",
+          "data_from": "2026-07-23T16:26:18Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -505,7 +505,7 @@
           "mentions_patch": false,
           "first_release_tag": "v1.27.0",
           "first_release_at": "2026-07-23T16:26:18Z",
-          "data_from": "2026-07-11T16:07:23Z",
+          "data_from": "2026-07-23T16:26:18Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -599,7 +599,7 @@
           "mentions_patch": false,
           "first_release_tag": "v1.27.0",
           "first_release_at": "2026-07-23T16:26:18Z",
-          "data_from": "2026-07-11T16:07:23Z",
+          "data_from": "2026-07-23T16:26:18Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -693,7 +693,7 @@
           "mentions_patch": false,
           "first_release_tag": "v1.27.0",
           "first_release_at": "2026-07-23T16:26:18Z",
-          "data_from": "2026-07-11T16:07:23Z",
+          "data_from": "2026-07-23T16:26:18Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -787,7 +787,7 @@
           "mentions_patch": false,
           "first_release_tag": "v1.27.0",
           "first_release_at": "2026-07-23T16:26:18Z",
-          "data_from": "2026-07-11T16:07:23Z",
+          "data_from": "2026-07-23T16:26:18Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -881,7 +881,7 @@
           "mentions_patch": false,
           "first_release_tag": "v1.27.0",
           "first_release_at": "2026-07-23T16:26:18Z",
-          "data_from": "2026-07-11T16:07:23Z",
+          "data_from": "2026-07-23T16:26:18Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -975,7 +975,7 @@
           "mentions_patch": false,
           "first_release_tag": "v1.27.0",
           "first_release_at": "2026-07-23T16:26:18Z",
-          "data_from": "2026-07-11T16:07:23Z",
+          "data_from": "2026-07-23T16:26:18Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -1069,7 +1069,7 @@
           "mentions_patch": false,
           "first_release_tag": "v1.27.0",
           "first_release_at": "2026-07-23T16:26:18Z",
-          "data_from": "2026-07-11T16:07:23Z",
+          "data_from": "2026-07-23T16:26:18Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -1163,7 +1163,7 @@
           "mentions_patch": false,
           "first_release_tag": "v1.27.0",
           "first_release_at": "2026-07-23T16:26:18Z",
-          "data_from": "2026-07-11T16:07:23Z",
+          "data_from": "2026-07-23T16:26:18Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -1257,7 +1257,7 @@
           "mentions_patch": false,
           "first_release_tag": "v1.27.0",
           "first_release_at": "2026-07-23T16:26:18Z",
-          "data_from": "2026-07-11T16:07:23Z",
+          "data_from": "2026-07-23T16:26:18Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
