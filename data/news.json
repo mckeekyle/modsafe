@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T11:51:46Z",
+  "generated_at": "2026-12-20T16:00:12Z",
   "sources": [
     {
       "name": "PC Gamer",
@@ -21,6 +21,78 @@
     }
   ],
   "items": [
+    {
+      "title": "Megabonk developer Vedinad was YouTuber Dani all along, and he made the viral hit to prove he could do it without his audience",
+      "url": "https://www.eurogamer.net/megabonk-developer-vedinad-danidev-reveal",
+      "source": "Eurogamer",
+      "published_at": "2026-12-20T15:22:40Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Dang, League of Legends players sure do love ARAM Mayehm",
+      "url": "https://www.pcgamer.com/games/moba/dang-league-of-legends-players-sure-do-love-aram-mayehm/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-20T15:00:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "The creators of Command & Conquer: Renegade X just released a free follow up inspired by Tiberian Sun, and it looks spectacularly ambitious",
+      "url": "https://www.pcgamer.com/games/fps/the-creators-of-command-and-conquer-renegade-x-just-released-a-free-follow-up-inspired-by-tiberian-sun-and-it-looks-spectacularly-ambitious/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-20T14:19:48Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Tim Sweeney says Kotaku's AI advice will lead developers to \"ruin\", after former Epic exec calls critics \"the low IQ crowd\"",
+      "url": "https://www.eurogamer.net/tim-sweeney-kotaku-ai-joe-kreiner-low-iq",
+      "source": "Eurogamer",
+      "published_at": "2026-12-20T13:56:10Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Megabonk's secretive creator revealed to be YouTuber DaniDev, who made the action roguelike to prove that his games aren't popular because he is",
+      "url": "https://www.pcgamer.com/games/roguelike/megabonks-secretive-creator-revealed-to-be-youtuber-danidev-who-made-the-action-roguelike-to-prove-that-his-games-arent-popular-because-he-is/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-20T12:41:58Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Two-person indie hit Queen's Domain sells 500,000 copies in less than two months",
+      "url": "https://www.eurogamer.net/queens-domain-500000-copies-sold",
+      "source": "Eurogamer",
+      "published_at": "2026-12-20T12:31:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "The Hitman influences helped, but 007 First Light was a spy story all of Bond's own",
+      "url": "https://www.rockpapershotgun.com/the-hitman-influences-helped-but-007-first-light-was-a-spy-story-all-of-bonds-own",
+      "source": "Rock Paper Shotgun",
+      "published_at": "2026-12-20T12:00:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Like a Dragon boss says he's \"truly sorry\" for upsetting fans, but the series will keep making games for \"grown men\"",
+      "url": "https://www.eurogamer.net/like-a-dragon-yokoyama-apology-female-fans",
+      "source": "Eurogamer",
+      "published_at": "2026-12-20T11:57:30Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
     {
       "title": "Arrowhead Games is finally addressing Helldivers 2's most annoying pair of problems: 'these systems were starting to crumble under their own weight'",
       "url": "https://www.pcgamer.com/games/third-person-shooter/arrowhead-games-is-finally-addressing-helldivers-2s-most-annoying-pair-of-problems-these-systems-were-starting-to-crumble-under-their-own-weight/",
@@ -121,15 +193,6 @@
       "highlight": false
     },
     {
-      "title": "How one of the world's first internet gaming services came to own one of Japan's most famous developers",
-      "url": "https://www.pcgamer.com/gaming-industry/how-one-of-the-worlds-first-internet-gaming-services-came-to-own-one-of-japans-most-famous-developers/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-19T18:00:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
       "title": "Metal Gear Solid 1 gets 60fps rendering as heroic fans hit a new mod milestone",
       "url": "https://www.pcgamer.com/games/action/metal-gear-solid-1-gets-60fps-rendering-as-heroic-fans-hit-a-new-mod-milestone/",
       "source": "PC Gamer",
@@ -141,6 +204,15 @@
     {
       "title": "The best game I played all year was a puzzling horror fever dream full of clowns, musicals, and legally-distinct Animal Crossing characters",
       "url": "https://www.pcgamer.com/games/horror/the-best-game-i-played-all-year-was-a-puzzling-horror-fever-dream-full-of-clowns-musicals-and-legally-distinct-animal-crossing-characters/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-19T18:00:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "How one of the world's first internet gaming services came to own one of Japan's most famous developers",
+      "url": "https://www.pcgamer.com/gaming-industry/how-one-of-the-worlds-first-internet-gaming-services-came-to-own-one-of-japans-most-famous-developers/",
       "source": "PC Gamer",
       "published_at": "2026-12-19T18:00:00Z",
       "games": [],
@@ -490,80 +562,6 @@
       "source": "Rock Paper Shotgun",
       "published_at": "2026-12-18T13:28:00Z",
       "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Epic Games exec doubles down on an AI-generated GTA 6-tier game taking only a few months to make by early 2027: 'You want a small AI-pilled core team of people'",
-      "url": "https://www.pcgamer.com/software/ai/epic-games-exec-doubles-down-on-an-ai-generated-gta-6-tier-game-taking-only-a-few-months-to-make-by-early-2027-you-want-a-small-ai-pilled-core-team-of-people/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-18T13:27:54Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Destiny 2 restoration projects cease development after meeting with Bungie to discuss the game's future: 'This is something we have chosen to do out of our own volition'",
-      "url": "https://www.pcgamer.com/games/fps/destiny-2-restoration-projects-cease-development-after-meeting-with-bungie-to-discuss-the-games-future-this-is-something-we-have-chosen-to-do-out-of-our-own-volition/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-18T12:39:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Paradox reportedly tell staff genAI use is a \"company direction\" rather than a \"personal choice\" in what sounds like the most boneheaded presentation ever given",
-      "url": "https://www.rockpapershotgun.com/paradox-reportedly-tell-staff-genai-use-is-a-company-direction-rather-than-a-personal-choice-in-what-sounds-like-the-most-boneheaded-presentation-ever-given",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-12-18T12:15:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Star Wars: Galactic Racer let me finally live my dream of driving intergalactic junk heaps",
-      "url": "https://www.rockpapershotgun.com/star-wars-galactic-racer-let-me-finally-live-my-dream-of-driving-intergalactic-junk-heaps",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-12-18T12:00:20Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Holy crap, that Intel chip is mostly cache now. I guess someone finally told them we like AMD's X3D processors",
-      "url": "https://www.pcgamer.com/hardware/processors/holy-crap-that-intel-chip-is-mostly-cache-now-i-guess-someone-finally-told-them-we-like-amds-x3d-processors/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-18T11:45:34Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Rand Miller, creator of Myst, is retiring from Cyan Worlds",
-      "url": "https://www.pcgamer.com/gaming-industry/rand-miller-creator-of-myst-is-retiring-from-cyan-worlds/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-18T11:33:20Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Denshattack's biggest update in months adds Rhythm Showdown mode, a musical note-matcher based on the campaign's Guitar Hero tribute level",
-      "url": "https://www.rockpapershotgun.com/denshattacks-biggest-update-in-months-adds-rhythm-showdown-mode-a-musical-note-matcher-based-on-the-campaigns-guitar-hero-tribute-level",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-12-18T11:31:10Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "A Redditor is building a browser for the Steam Deck on their Steam Deck, and it allows for picture-in-picture while you play",
-      "url": "https://www.pcgamer.com/hardware/handheld-gaming-pcs/a-redditor-is-building-a-browser-for-the-steam-deck-on-their-steam-deck-and-it-allows-for-picture-in-picture-while-you-play/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-18T11:08:45Z",
-      "games": [
-        "steam-deck"
-      ],
       "kind": "news",
       "highlight": false
     }
