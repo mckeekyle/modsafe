@@ -32,7 +32,7 @@
       ],
       "framework_id": "palschema",
       "note": "Each PalSchema release must be used with the UE4SS build its release notes name.",
-      "last_updated": "2026-12-03"
+      "last_updated": "2026-12-20"
     },
     {
       "id": "pal-analyzer",
@@ -171,7 +171,7 @@
       "url": "https://www.nexusmods.com/palworld/mods/1651",
       "requires": [],
       "note": "A separate Windows program; the author posts the newest builds on GitHub first.",
-      "last_updated": "2026-11-28"
+      "last_updated": "2026-12-20"
     },
     {
       "id": "pal-editor",
