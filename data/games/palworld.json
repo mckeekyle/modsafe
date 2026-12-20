@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T15:59:38Z",
+  "generated_at": "2026-12-20T16:44:44Z",
   "game": {
     "slug": "palworld",
     "name": "Palworld",
@@ -48,18 +48,20 @@
       "repo": "Okaetsu/PalSchema",
       "tracked": true,
       "sensitive": true,
-      "status": "Just patched, wait",
-      "base_status": "Unknown / check",
-      "reason": "Latest release predates patch v1.1; compatibility is unverified \u2014 check the project page.",
+      "status": "Safe",
+      "base_status": "Updated for latest patch",
+      "reason": "Latest release notes mention patch v1.1 and the release is on/after the patch date.",
       "breakage_reports": [],
       "official": null,
-      "release_tag": "0.6.72",
-      "release_name": "0.6.72",
-      "release_published_at": "2026-12-03T19:26:02Z",
-      "release_url": "https://github.com/Okaetsu/PalSchema/releases/tag/0.6.72",
-      "mentions_patch": false,
-      "newer_than_patch": false,
-      "mention_releases": []
+      "release_tag": "0.6.73",
+      "release_name": "0.6.73",
+      "release_published_at": "2026-12-20T16:26:12Z",
+      "release_url": "https://github.com/Okaetsu/PalSchema/releases/tag/0.6.73",
+      "mentions_patch": true,
+      "newer_than_patch": true,
+      "mention_releases": [
+        "0.6.73"
+      ]
     }
   ],
   "history": [
@@ -91,14 +93,14 @@
           "short": "PalSchema",
           "name": "PalSchema",
           "status": "Safe",
-          "release_tag": "0.1.1-beta",
-          "release_published_at": "2025-01-24T19:12:18Z",
+          "release_tag": "0.6.73",
+          "release_published_at": "2026-12-20T16:26:12Z",
           "mentions_patch": true,
-          "first_release_tag": null,
-          "first_release_at": null,
+          "first_release_tag": "0.6.73",
+          "first_release_at": "2026-12-20T16:26:12Z",
           "data_from": "2025-01-10T14:14:46Z",
-          "first_mention_tag": null,
-          "first_mention_at": null
+          "first_mention_tag": "0.6.73",
+          "first_mention_at": "2026-12-20T16:26:12Z"
         }
       ]
     },
@@ -509,8 +511,8 @@
           "short": "PalSchema",
           "name": "PalSchema",
           "status": "Safe",
-          "release_tag": "0.6.72",
-          "release_published_at": "2026-12-03T19:26:02Z",
+          "release_tag": "0.6.73",
+          "release_published_at": "2026-12-20T16:26:12Z",
           "mentions_patch": true,
           "first_release_tag": "0.5.1",
           "first_release_at": "2025-12-28T03:08:28Z",
@@ -645,6 +647,26 @@
           "short": "PalSchema",
           "status": "Just patched, wait",
           "release_tag": "0.6.72"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-20T16:44:44Z",
+      "patch": "v1.1",
+      "patch_key": "1.1",
+      "patch_published_at": "2026-12-15T03:04:24Z",
+      "patch_url": "https://store.steampowered.com/news/app/1623730/view/1851729137131696",
+      "verdict": "Just patched, wait",
+      "frameworks": [
+        {
+          "short": "UE4SS",
+          "status": "Just patched, wait",
+          "release_tag": "palworld-4.0.0"
+        },
+        {
+          "short": "PalSchema",
+          "status": "Safe",
+          "release_tag": "0.6.73"
         }
       ]
     }
