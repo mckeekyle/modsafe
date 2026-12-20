@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T10:01:14Z",
+  "generated_at": "2026-12-20T11:51:46Z",
   "sources": [
     {
       "name": "PC Gamer",
@@ -21,6 +21,15 @@
     }
   ],
   "items": [
+    {
+      "title": "Arrowhead Games is finally addressing Helldivers 2's most annoying pair of problems: 'these systems were starting to crumble under their own weight'",
+      "url": "https://www.pcgamer.com/games/third-person-shooter/arrowhead-games-is-finally-addressing-helldivers-2s-most-annoying-pair-of-problems-these-systems-were-starting-to-crumble-under-their-own-weight/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-20T11:09:28Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
     {
       "title": "The Sunday Papers",
       "url": "https://www.rockpapershotgun.com/the-sunday-papers-841",
@@ -556,17 +565,6 @@
         "steam-deck"
       ],
       "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Winter Sale starts NOW!",
-      "url": "https://store.steampowered.com/news/app/1142710/view/1852363463736286",
-      "source": "Steam \u00b7 WARHAMMER III",
-      "published_at": "2026-12-18T09:59:34Z",
-      "games": [
-        "total-war-warhammer-3"
-      ],
-      "kind": "announcement",
       "highlight": false
     }
   ]
