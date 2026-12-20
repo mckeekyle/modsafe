@@ -33,7 +33,7 @@ class TestPatchNames(unittest.TestCase):
 class TestSeoText(unittest.TestCase):
     def test_games_with_overrides(self):
         self.assertEqual(sorted(g["slug"] for g in GAMES if g.get("seo")),
-                         ["cyberpunk-2077", "gta-v-enhanced", "gta-v-legacy", "skyrim-se"])
+                         ["cyberpunk-2077", "gta-v-enhanced", "gta-v-legacy", "minecraft", "skyrim-se"])
 
     def test_game_specific_patch_names(self):
         cp, sk = GAMES_BY_SLUG["cyberpunk-2077"], GAMES_BY_SLUG["skyrim-se"]

@@ -66,6 +66,23 @@ CYBERPUNK_SEO = {
     "guide_desc": "How to mod Cyberpunk 2077 with {fw}: {steps} steps, install order, {errors} common errors with sourced fixes, "
                   "and what to do when an update breaks your mods.",
 }
+# Minecraft (owner asked 2026-12-20). Players search by version number ("minecraft 26.4 mods", "fabric 26.4").
+# Baseline: modsafe_ops/traffic/minecraft-seo-baseline-2026-12-20.json.
+MINECRAFT_SEO = {
+    "patch_short": "{version}",
+    "patch_full": "Java Edition {version}",
+    "status_title": "Is it safe to update Minecraft? Fabric, Forge & mods on {patch}",
+    "status_h1": "Is it safe to update Minecraft? Mod loader status for the latest version",
+    "status_desc": "Minecraft {patch_full}: {verdict}. Do Fabric, Forge, NeoForge and Sodium support the latest version yet? "
+                   "{checked}.",
+    "mods_title": "Minecraft mods that work on {patch}: {n} essentials",
+    "mods_h1": "Minecraft mods: what works on the latest version",
+    "mods_desc": "{n} essential Minecraft mods, which loader each needs, and whether they support {patch_full}. Install order: {top}…",
+    "guide_title": "How to install Minecraft mods on {patch} (Java Edition)",
+    "guide_h1": "How to install Minecraft mods on the latest version",
+    "guide_desc": "How to mod Minecraft Java with {fw}: {steps} steps, install order, {errors} common errors with sourced fixes, "
+                  "and what to do when a new version breaks your mods.",
+}
 SKYRIM_SEO = {
     "patch_short": "{version}",
     "patch_full": "version {version}",
@@ -478,6 +495,7 @@ GAMES = [
         "genre": "Sandbox",
         "name": "Minecraft: Java Edition",
         "short": "Minecraft",
+        "seo": MINECRAFT_SEO,
         "developer": "Mojang Studios",
         "kind": "minecraft",
         "frameworks": [
