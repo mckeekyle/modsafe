@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T04:46:45Z",
+  "generated_at": "2026-12-21T10:30:15Z",
   "sources": [
     {
       "name": "PC Gamer",
@@ -21,6 +21,53 @@
     }
   ],
   "items": [
+    {
+      "title": "\"The Legend Will Never Die\" - Soul Calibur 30th anniversary message sends fans in a spin as hopes erupt for a series revival",
+      "url": "https://www.eurogamer.net/soul-calibur-30th-anniversary-fans-want-new-game",
+      "source": "Eurogamer",
+      "published_at": "2026-12-21T10:18:30Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Turns out 'StarCraft with words' is so good I've played it for 109 hours in one month",
+      "url": "https://www.pcgamer.com/games/towers-of-babble-impressions-2026/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-21T10:00:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Teamwork and joyful determination conquered a seemingly impossible challenge in Big Walk, and it's the most fun I've had all year",
+      "url": "https://www.eurogamer.net/big-walk-best-of-2026",
+      "source": "Eurogamer",
+      "published_at": "2026-12-21T10:00:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Judge says consumers aren't owed US tariff refunds, dismissing lawsuit and ruling in Sony's favour",
+      "url": "https://www.eurogamer.net/sony-playstation-us-tariff-refunds-case-judge-ruling",
+      "source": "Eurogamer",
+      "published_at": "2026-12-21T09:29:10Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "v1.1.1: Bug fixes",
+      "url": "https://store.steampowered.com/news/app/1623730/view/1852363463746461",
+      "source": "Steam \u00b7 Palworld",
+      "published_at": "2026-12-21T06:05:45Z",
+      "games": [
+        "palworld"
+      ],
+      "kind": "patch",
+      "highlight": true
+    },
     {
       "title": "PS1 classics show up on Steam without mention of their original creators, players accuse them of being 'low effort vibe coded' ports",
       "url": "https://www.pcgamer.com/software/ai/ps1-classics-show-up-on-steam-without-mention-of-their-original-creators-players-accuse-them-of-being-low-effort-vibe-coded-ports/",
@@ -292,15 +339,6 @@
       "highlight": false
     },
     {
-      "title": "How one of the world's first internet gaming services came to own one of Japan's most famous developers",
-      "url": "https://www.pcgamer.com/gaming-industry/how-one-of-the-worlds-first-internet-gaming-services-came-to-own-one-of-japans-most-famous-developers/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-19T18:00:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
       "title": "Metal Gear Solid 1 gets 60fps rendering as heroic fans hit a new mod milestone",
       "url": "https://www.pcgamer.com/games/action/metal-gear-solid-1-gets-60fps-rendering-as-heroic-fans-hit-a-new-mod-milestone/",
       "source": "PC Gamer",
@@ -312,6 +350,15 @@
     {
       "title": "The best game I played all year was a puzzling horror fever dream full of clowns, musicals, and legally-distinct Animal Crossing characters",
       "url": "https://www.pcgamer.com/games/horror/the-best-game-i-played-all-year-was-a-puzzling-horror-fever-dream-full-of-clowns-musicals-and-legally-distinct-animal-crossing-characters/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-19T18:00:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "How one of the world's first internet gaming services came to own one of Japan's most famous developers",
+      "url": "https://www.pcgamer.com/gaming-industry/how-one-of-the-worlds-first-internet-gaming-services-came-to-own-one-of-japans-most-famous-developers/",
       "source": "PC Gamer",
       "published_at": "2026-12-19T18:00:00Z",
       "games": [],
@@ -514,51 +561,6 @@
       "url": "https://www.pcgamer.com/games/adventure/the-spirit-of-90s-fmv-games-is-alive-and-well-in-china/",
       "source": "PC Gamer",
       "published_at": "2026-12-18T18:00:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "PlayStation's in no rush to release a PS6 and \"push a generational transition aggressively\" as PS5 sales remain strong, Sony CEO says",
-      "url": "https://www.eurogamer.net/playstation-no-rush-ps6-ps5-sales-strong",
-      "source": "Eurogamer",
-      "published_at": "2026-12-18T17:55:10Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Hipfire is the best-fire: How 'aim-down-sights' made shooters boring",
-      "url": "https://www.pcgamer.com/games/fps/hipfire-is-the-best-fire-how-aim-down-sights-made-shooters-boring/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-18T17:51:53Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Rand Miller is leaving Cyan Worlds, after 40 years - he will be Myst",
-      "url": "https://www.rockpapershotgun.com/rand-miller-is-leaving-cyan-worlds-after-40-years-he-will-be-myst",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-12-18T17:47:40Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "CD Projekt will introduce whole new monsters in The Witcher 4 and is redesigning the old ones: 'We've made the entire beauty pass over them'",
-      "url": "https://www.pcgamer.com/games/the-witcher/cd-projekt-will-introduce-whole-new-monsters-in-the-witcher-4-and-is-redesigning-the-old-ones-weve-made-the-entire-beauty-pass-over-them/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-18T17:20:22Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "The producer behind Cregger's Resident Evil film and the distributor of Exit 8 are joining forces with Red Barrels for an Outlast film",
-      "url": "https://www.pcgamer.com/movies-tv/the-producer-behind-creggers-resident-evil-film-and-the-distributor-of-exit-8-are-joining-forces-with-red-barrels-for-an-outlast-film/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-18T17:01:25Z",
       "games": [],
       "kind": "news",
       "highlight": false
