@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T04:46:11Z",
+  "generated_at": "2026-12-21T05:57:56Z",
   "game": {
     "slug": "palworld",
     "name": "Palworld",
@@ -11,7 +11,14 @@
       "published_at": "2026-12-15T03:04:24Z",
       "published_unix": 1797303864,
       "url": "https://store.steampowered.com/news/app/1623730/view/1851729137131696",
-      "steam_build": "27199634"
+      "steam_build": "27405241",
+      "unannounced_update": {
+        "version": null,
+        "label": "Unannounced update 2026-12-21",
+        "published_at": "2026-12-21T05:50:53Z",
+        "buildid": "27405241",
+        "source": "Steam public branch (api.steamcmd.net / PICS)"
+      }
     }
   },
   "verdict": "Just patched, wait",
@@ -28,7 +35,7 @@
       "sensitive": true,
       "status": "Just patched, wait",
       "base_status": "Unknown / check",
-      "reason": "Latest release predates patch v1.1; compatibility is unverified \u2014 check the project page.",
+      "reason": "Latest release predates patch v1.1; compatibility is unverified \u2014 check the project page. Steam's public build changed on 2026-12-21 (build 27405241) with no announcement, and this tool hasn't released since; wait for confirmation.",
       "breakage_reports": [],
       "official": null,
       "release_tag": "palworld-4.0.0",
@@ -48,9 +55,9 @@
       "repo": "Okaetsu/PalSchema",
       "tracked": true,
       "sensitive": true,
-      "status": "Safe",
+      "status": "Just patched, wait",
       "base_status": "Updated for latest patch",
-      "reason": "Latest release notes mention patch v1.1 and the release is on/after the patch date.",
+      "reason": "Latest release notes mention patch v1.1 and the release is on/after the patch date. Steam's public build changed on 2026-12-21 (build 27405241) with no announcement, and this tool hasn't released since; wait for confirmation.",
       "breakage_reports": [],
       "official": null,
       "release_tag": "0.6.73",
@@ -72,7 +79,14 @@
       "published_at": "2026-12-15T03:04:24Z",
       "published_unix": 1797303864,
       "url": "https://store.steampowered.com/news/app/1623730/view/1851729137131696",
-      "steam_build": "27199634",
+      "steam_build": "27405241",
+      "unannounced_update": {
+        "version": null,
+        "label": "Unannounced update 2026-12-21",
+        "published_at": "2026-12-21T05:50:53Z",
+        "buildid": "27405241",
+        "source": "Steam public branch (api.steamcmd.net / PICS)"
+      },
       "frameworks": [
         {
           "id": "ue4ss",
@@ -666,6 +680,26 @@
         {
           "short": "PalSchema",
           "status": "Safe",
+          "release_tag": "0.6.73"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-21T05:57:56Z",
+      "patch": "v1.1",
+      "patch_key": "1.1",
+      "patch_published_at": "2026-12-15T03:04:24Z",
+      "patch_url": "https://store.steampowered.com/news/app/1623730/view/1851729137131696",
+      "verdict": "Just patched, wait",
+      "frameworks": [
+        {
+          "short": "UE4SS",
+          "status": "Just patched, wait",
+          "release_tag": "palworld-4.0.0"
+        },
+        {
+          "short": "PalSchema",
+          "status": "Just patched, wait",
           "release_tag": "0.6.73"
         }
       ]
