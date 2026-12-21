@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T16:30:32Z",
+  "generated_at": "2026-12-21T22:30:49Z",
   "sources": [
     {
       "name": "PC Gamer",
@@ -21,6 +21,145 @@
     }
   ],
   "items": [
+    {
+      "title": "'Next year begins the journey to bring Destiny's future into reality,' Bungie head of product says, and he's pretty upbeat about Marathon too",
+      "url": "https://www.pcgamer.com/games/fps/next-year-begins-the-journey-to-bring-destinys-future-into-reality-bungie-head-of-product-says-and-hes-pretty-upbeat-about-marathon-too/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-21T22:16:23Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "SteamOS 3.9.10",
+      "url": "https://store.steampowered.com/news/app/1675200/view/1852363463749329",
+      "source": "Steam \u00b7 Steam Deck",
+      "published_at": "2026-12-21T21:57:49Z",
+      "games": [
+        "steam-deck"
+      ],
+      "kind": "patch",
+      "highlight": true
+    },
+    {
+      "title": "SteamOS 3.10.3 Beta",
+      "url": "https://store.steampowered.com/news/app/1675200/view/1852363463749327",
+      "source": "Steam \u00b7 Steam Deck",
+      "published_at": "2026-12-21T21:57:33Z",
+      "games": [
+        "steam-deck"
+      ],
+      "kind": "announcement",
+      "highlight": false
+    },
+    {
+      "title": "Sony beats lawsuit seeking tariff refunds on PlayStation price increases",
+      "url": "https://www.pcgamer.com/games/sony-beats-lawsuit-seeking-tariff-refunds-on-playstation-price-increases/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-21T20:37:14Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Doom studio head shoots down talk of a Fallout FPS, but confirms id Software once toyed with ideas for a new Perfect Dark game",
+      "url": "https://www.eurogamer.net/doom-studio-head-fallout-fps-perfect-dark",
+      "source": "Eurogamer",
+      "published_at": "2026-12-21T20:04:30Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Following Destiny 2's final update, the MMO FPS' mobile spin-off is shutting down next year",
+      "url": "https://www.eurogamer.net/destiny-mobile-spin-off-shutting-down",
+      "source": "Eurogamer",
+      "published_at": "2026-12-21T19:00:20Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "The Destiny 2 mobile game that was nominated at The Game Awards last year is being shut down next year",
+      "url": "https://www.pcgamer.com/games/third-person-shooter/the-destiny-2-mobile-game-that-was-nominated-at-the-game-awards-last-year-is-being-shut-down-next-year/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-21T18:59:40Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Mass Effect Universe gameplay continues to trickle out, two months after developer BioWare's demise",
+      "url": "https://www.eurogamer.net/mass-effect-universe-gameplay-leak",
+      "source": "Eurogamer",
+      "published_at": "2026-12-21T18:10:20Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "After being laid off by Xbox in 2024, Portal designer Kim Swift has founded a new studio",
+      "url": "https://www.pcgamer.com/gaming-industry/after-being-laid-off-by-xbox-in-2024-portal-designer-kim-swift-has-founded-a-new-studio/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-21T17:49:40Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Oh, so THIS is how Dune: Awakening will lure me back in 2027: It's adding companions",
+      "url": "https://www.pcgamer.com/games/survival-crafting/oh-so-this-is-how-dune-awakening-will-lure-me-back-in-2027-its-adding-companions/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-21T17:45:38Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "'You goddamn cockroach computer': A YouTuber left their Mac Classic on a roof for two years to brave the Canadian weather",
+      "url": "https://www.pcgamer.com/hardware/you-goddamn-cockroach-computer-a-youtuber-left-their-mac-classic-on-a-roof-for-two-years-to-brave-the-canadian-weather/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-21T17:35:59Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Lo-fi train simulator Retro Rail: Japan! looks cosy, but really it's like playing curling with a 100-tonne rock",
+      "url": "https://www.rockpapershotgun.com/lo-fi-train-simulator-retro-rail-japan-looks-cosy-but-really-its-like-playing-curling-with-100-tonne-rock",
+      "source": "Rock Paper Shotgun",
+      "published_at": "2026-12-21T17:20:50Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Hatsune Miku's 'husband' receives a medal of honor from the Emperor of Japan for a generous donation to Miku's hometown",
+      "url": "https://www.pcgamer.com/software/ai/hatsune-mikus-husband-receives-a-medal-of-honor-from-the-emperor-of-japan-for-a-generous-donation-to-mikus-hometown/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-21T17:00:46Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Mass Effect: Universe prototype footage shows off a planned biotic ability and a 'more cinematic camera'",
+      "url": "https://www.pcgamer.com/games/mass-effect/mass-effect-universe-prototype-footage-shows-off-a-planned-biotic-ability-and-a-more-cinematic-camera/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-21T16:40:47Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Logitech G Pro X3 Superstrike review",
+      "url": "https://www.pcgamer.com/hardware/gaming-mice/logitech-g-pro-x3-superstrike-review/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-21T16:37:30Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
     {
       "title": "Lucky GameStop shopper gets 16 GB of PNY RAM for just 'five dollars and some change'",
       "url": "https://www.pcgamer.com/hardware/memory/lucky-gamestop-shopper-gets-16-gb-of-pny-ram-for-just-five-dollars-and-some-change/",
@@ -424,141 +563,6 @@
       "url": "https://www.rockpapershotgun.com/vampire-party-is-the-latest-vampire-survivors-spin-off-that-is-seemingly-of-all-things-an-homage-to-a-ps1-party-game-from-konami-you-probably-havent-heard-of",
       "source": "Rock Paper Shotgun",
       "published_at": "2026-12-19T22:55:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "The Halo show and Warcraft movie went nowhere, so Xbox announces a Halo movie and Warcraft show instead",
-      "url": "https://www.pcgamer.com/movies-tv/the-halo-show-and-warcraft-movie-went-nowhere-so-xbox-announces-a-halo-movie-and-warcraft-show-instead/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-19T22:50:57Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Persona 4 Revival's new graphics come with some beefy recommended hardware",
-      "url": "https://www.pcgamer.com/games/rpg/persona-4-revivals-new-graphics-come-with-some-beefy-recommended-hardware/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-19T22:41:42Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "The Witcher 4's game director is still grieving the death of BioWare: 'It's a big loss to me and to the industry'",
-      "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-game-director-is-still-grieving-the-death-of-bioware-its-a-big-loss-to-me-and-to-the-industry/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-19T22:41:17Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Your life is literally your money in Coinflict, a competitive Pokemon influenced roguelite RPG about betting it all on the contents of your wallet",
-      "url": "https://www.rockpapershotgun.com/your-life-is-literally-your-money-in-coinflict-a-competitive-pokemon-influenced-roguelite-rpg-about-betting-it-all-on-the-contents-of-your-wallet",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-12-19T21:33:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Guild Wars 3 reveals final playable race: glowing elves with a 'sorrowful' history that ended 'well before the age of Guild Wars 1 and 2'",
-      "url": "https://www.pcgamer.com/games/mmo/guild-wars-3-reveals-final-playable-race-glowing-elves-with-a-sorrowful-history-that-ended-well-before-the-age-of-guild-wars-1-and-2/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-19T20:09:16Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Moonblade: The Goddess of the Abyss is a 3DS-looking metroidvania set in a hollowed out earth hidden behind a door that's been closed for 20,000 years",
-      "url": "https://www.rockpapershotgun.com/moonblade-the-goddess-of-the-abyss-is-a-3ds-looking-metroidvania-set-in-a-hollowed-out-earth-hidden-behind-a-door-thats-been-closed-for-20000-years",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-12-19T18:54:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "The Witcher 4 is still all about cool sidequests: 'This is something that people really like in our games'",
-      "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4-is-still-all-about-cool-sidequests-this-is-something-that-people-really-like-in-our-games/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-19T18:43:29Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Metal Gear Solid 1 gets 60fps rendering as heroic fans hit a new mod milestone",
-      "url": "https://www.pcgamer.com/games/action/metal-gear-solid-1-gets-60fps-rendering-as-heroic-fans-hit-a-new-mod-milestone/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-19T18:00:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "The best game I played all year was a puzzling horror fever dream full of clowns, musicals, and legally-distinct Animal Crossing characters",
-      "url": "https://www.pcgamer.com/games/horror/the-best-game-i-played-all-year-was-a-puzzling-horror-fever-dream-full-of-clowns-musicals-and-legally-distinct-animal-crossing-characters/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-19T18:00:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "How one of the world's first internet gaming services came to own one of Japan's most famous developers",
-      "url": "https://www.pcgamer.com/gaming-industry/how-one-of-the-worlds-first-internet-gaming-services-came-to-own-one-of-japans-most-famous-developers/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-19T18:00:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Raft's first expansion The Deep looks like a thalassophobic nightmare and perfect for those with a penchant for sunken cities",
-      "url": "https://www.rockpapershotgun.com/rafts-first-expansion-the-deep-looks-like-a-thalassophobic-nightmare-and-perfect-for-those-with-a-penchant-for-sunken-cities",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-12-19T17:55:10Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Of course The Blood of Dawnwalker won Best RPG at The Game Awards\u2014it's the conventional pick",
-      "url": "https://www.pcgamer.com/games/rpg/of-course-the-blood-of-dawnwalker-won-best-rpg-at-the-game-awards-its-the-conventional-pick/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-19T17:00:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Valve say no to devs wanting to set up their own Steam Next Fest style events citing their ongoing backlog problem they won't say is probably due to AI still",
-      "url": "https://www.rockpapershotgun.com/valve-say-no-to-devs-wanting-to-set-up-their-own-steam-next-fest-style-events-citing-their-ongoing-backlog-problem-they-wont-say-is-probably-due-to-ai-still",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-12-19T16:52:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "BioShock remake passes 1 million wishlists less than a week after its Game Awards reveal",
-      "url": "https://www.eurogamer.net/bioshock-remake-1-million-wishlists",
-      "source": "Eurogamer",
-      "published_at": "2026-12-19T16:31:10Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "My Christmas list of dream MMOs that'll probably never happen",
-      "url": "https://www.pcgamer.com/games/mmo/my-christmas-list-of-dream-mmos-thatll-probably-never-happen/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-19T16:00:00Z",
       "games": [],
       "kind": "news",
       "highlight": false
