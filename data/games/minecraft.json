@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T13:43:56Z",
+  "generated_at": "2026-12-22T16:58:57Z",
   "game": {
     "slug": "minecraft",
     "name": "Minecraft: Java Edition",
@@ -41,8 +41,8 @@
       "release_url": "https://modrinth.com/mod/fabric-api",
       "status": "Safe",
       "reason": "Fabric API publishes a stable build for Minecraft 26.4.1.",
-      "release_tag": "0.170.0+26.4.1",
-      "release_published_at": "2026-12-18T10:57:32.702029Z",
+      "release_tag": "0.170.1+26.4.1",
+      "release_published_at": "2026-12-22T14:27:32.620610Z",
       "base_status": "Updated for latest patch"
     },
     {
@@ -144,8 +144,8 @@
           "name": "Fabric API",
           "status": "Safe",
           "reason": "Fabric API publishes a stable build for Minecraft 26.4.1.",
-          "release_tag": "0.170.0+26.4.1",
-          "release_published_at": "2026-12-18T10:57:32.702029Z"
+          "release_tag": "0.170.1+26.4.1",
+          "release_published_at": "2026-12-22T14:27:32.620610Z"
         },
         {
           "id": "forge",
@@ -216,8 +216,8 @@
           "name": "Fabric API",
           "status": "Safe",
           "reason": "Fabric API publishes a stable build for Minecraft 26.4.",
-          "release_tag": "0.170.0+26.4.1",
-          "release_published_at": "2026-12-18T10:57:32.702029Z"
+          "release_tag": "0.170.1+26.4.1",
+          "release_published_at": "2026-12-22T14:27:32.620610Z"
         },
         {
           "id": "forge",
