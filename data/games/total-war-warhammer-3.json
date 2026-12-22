@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T17:00:16Z",
+  "generated_at": "2026-12-22T19:58:10Z",
   "game": {
     "slug": "total-war-warhammer-3",
     "name": "Total War: WARHAMMER III",
@@ -29,7 +29,7 @@
       "rollback_branch_series": null
     }
   },
-  "verdict": "Breakage reported",
+  "verdict": "Just patched, wait",
   "disclaimer": "Statuses are inferred from public release data (Steam news, GitHub, Thunderstore, Mojang/Fabric/Forge/NeoForge/Modrinth APIs). They are not guarantees \u2014 verify on each project's page before updating.",
   "frameworks": [
     {
@@ -56,7 +56,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 822714,
+      "subscriptions": 822793,
       "mentions_patch": false,
       "newer_than_patch": false
     },
@@ -69,13 +69,13 @@
       "workshop_id": "2859968660",
       "tracked": true,
       "sensitive": true,
-      "status": "Breakage reported",
+      "status": "Likely safe",
       "base_status": "Likely safe",
-      "reason": "Updated on the Workshop on 2026-12-19, after 9.0.6 went live on 2026-12-08. It doesn't use Workshop version tags. Support is inferred from the update date. Hand-checked 2026-12-20: Since MIXER's Dec 19 update, four players have reported crashes in its Workshop comments: while loading a campaign, after ending a turn, and together with SFO. Another player says it works with SFO plus a compatibility patch and about 25 other mods, so it doesn't affect everyone. Back up your campaign save before using the new version.",
+      "reason": "Updated on the Workshop on 2026-12-22, after 9.0.6 went live on 2026-12-08. It doesn't use Workshop version tags. Support is inferred from the update date.",
       "breakage_reports": [],
       "release_tag": null,
       "release_name": "MIXER - Mixu's Unlocker",
-      "release_published_at": "2026-12-19T17:58:26Z",
+      "release_published_at": "2026-12-22T19:44:47Z",
       "release_url": "https://steamcommunity.com/sharedfiles/filedetails/changelog/2859968660",
       "workshop_title": "MIXER - Mixu's Unlocker",
       "workshop_tags": [
@@ -84,17 +84,9 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 806229,
+      "subscriptions": 806257,
       "mentions_patch": false,
-      "newer_than_patch": true,
-      "hand_check": {
-        "status": "Breakage reported",
-        "checked": "2026-12-20",
-        "text": "Since MIXER's Dec 19 update, four players have reported crashes in its Workshop comments: while loading a campaign, after ending a turn, and together with SFO. Another player says it works with SFO plus a compatibility patch and about 25 other mods, so it doesn't affect everyone. Back up your campaign save before using the new version.",
-        "sources": [
-          "https://steamcommunity.com/sharedfiles/filedetails/comments/2859968660"
-        ]
-      }
+      "newer_than_patch": true
     },
     {
       "id": "sfo",
@@ -120,7 +112,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 339149,
+      "subscriptions": 339153,
       "mentions_patch": false,
       "newer_than_patch": true
     },
@@ -148,7 +140,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 217538,
+      "subscriptions": 217547,
       "mentions_patch": false,
       "newer_than_patch": true
     },
@@ -176,7 +168,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 253727,
+      "subscriptions": 253766,
       "mentions_patch": false,
       "newer_than_patch": false
     },
@@ -204,7 +196,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 259883,
+      "subscriptions": 259887,
       "mentions_patch": false,
       "newer_than_patch": true
     },
@@ -232,7 +224,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 564497,
+      "subscriptions": 564502,
       "mentions_patch": false,
       "newer_than_patch": true
     },
@@ -260,7 +252,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 609207,
+      "subscriptions": 609241,
       "mentions_patch": false,
       "newer_than_patch": false
     }
@@ -310,11 +302,11 @@
           "name": "MIXER - Mixu's Unlocker",
           "status": "Likely safe",
           "release_tag": null,
-          "release_published_at": "2026-12-19T17:58:26Z",
+          "release_published_at": "2026-12-22T19:44:47Z",
           "mentions_patch": false,
           "first_release_tag": null,
-          "first_release_at": "2026-12-19T17:58:26Z",
-          "data_from": "2026-12-19T17:58:26Z",
+          "first_release_at": "2026-12-22T19:44:47Z",
+          "data_from": "2026-12-22T19:44:47Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -432,11 +424,11 @@
           "name": "MIXER - Mixu's Unlocker",
           "status": "Likely safe",
           "release_tag": null,
-          "release_published_at": "2026-12-19T17:58:26Z",
+          "release_published_at": "2026-12-22T19:44:47Z",
           "mentions_patch": false,
           "first_release_tag": null,
-          "first_release_at": "2026-12-19T17:58:26Z",
-          "data_from": "2026-12-19T17:58:26Z",
+          "first_release_at": "2026-12-22T19:44:47Z",
+          "data_from": "2026-12-22T19:44:47Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -554,11 +546,11 @@
           "name": "MIXER - Mixu's Unlocker",
           "status": "Likely safe",
           "release_tag": null,
-          "release_published_at": "2026-12-19T17:58:26Z",
+          "release_published_at": "2026-12-22T19:44:47Z",
           "mentions_patch": false,
           "first_release_tag": null,
-          "first_release_at": "2026-12-19T17:58:26Z",
-          "data_from": "2026-12-19T17:58:26Z",
+          "first_release_at": "2026-12-22T19:44:47Z",
+          "data_from": "2026-12-22T19:44:47Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -676,11 +668,11 @@
           "name": "MIXER - Mixu's Unlocker",
           "status": "Likely safe",
           "release_tag": null,
-          "release_published_at": "2026-12-19T17:58:26Z",
+          "release_published_at": "2026-12-22T19:44:47Z",
           "mentions_patch": false,
           "first_release_tag": null,
-          "first_release_at": "2026-12-19T17:58:26Z",
-          "data_from": "2026-12-19T17:58:26Z",
+          "first_release_at": "2026-12-22T19:44:47Z",
+          "data_from": "2026-12-22T19:44:47Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -798,11 +790,11 @@
           "name": "MIXER - Mixu's Unlocker",
           "status": "Likely safe",
           "release_tag": null,
-          "release_published_at": "2026-12-19T17:58:26Z",
+          "release_published_at": "2026-12-22T19:44:47Z",
           "mentions_patch": false,
           "first_release_tag": null,
-          "first_release_at": "2026-12-19T17:58:26Z",
-          "data_from": "2026-12-19T17:58:26Z",
+          "first_release_at": "2026-12-22T19:44:47Z",
+          "data_from": "2026-12-22T19:44:47Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -920,11 +912,11 @@
           "name": "MIXER - Mixu's Unlocker",
           "status": "Likely safe",
           "release_tag": null,
-          "release_published_at": "2026-12-19T17:58:26Z",
+          "release_published_at": "2026-12-22T19:44:47Z",
           "mentions_patch": false,
           "first_release_tag": null,
-          "first_release_at": "2026-12-19T17:58:26Z",
-          "data_from": "2026-12-19T17:58:26Z",
+          "first_release_at": "2026-12-22T19:44:47Z",
+          "data_from": "2026-12-22T19:44:47Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -1047,11 +1039,11 @@
           "name": "MIXER - Mixu's Unlocker",
           "status": "Likely safe",
           "release_tag": null,
-          "release_published_at": "2026-12-19T17:58:26Z",
+          "release_published_at": "2026-12-22T19:44:47Z",
           "mentions_patch": false,
           "first_release_tag": null,
-          "first_release_at": "2026-12-19T17:58:26Z",
-          "data_from": "2026-12-19T17:58:26Z",
+          "first_release_at": "2026-12-22T19:44:47Z",
+          "data_from": "2026-12-22T19:44:47Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -1169,11 +1161,11 @@
           "name": "MIXER - Mixu's Unlocker",
           "status": "Likely safe",
           "release_tag": null,
-          "release_published_at": "2026-12-19T17:58:26Z",
+          "release_published_at": "2026-12-22T19:44:47Z",
           "mentions_patch": false,
           "first_release_tag": null,
-          "first_release_at": "2026-12-19T17:58:26Z",
-          "data_from": "2026-12-19T17:58:26Z",
+          "first_release_at": "2026-12-22T19:44:47Z",
+          "data_from": "2026-12-22T19:44:47Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -1291,11 +1283,11 @@
           "name": "MIXER - Mixu's Unlocker",
           "status": "Likely safe",
           "release_tag": null,
-          "release_published_at": "2026-12-19T17:58:26Z",
+          "release_published_at": "2026-12-22T19:44:47Z",
           "mentions_patch": false,
           "first_release_tag": null,
-          "first_release_at": "2026-12-19T17:58:26Z",
-          "data_from": "2026-12-19T17:58:26Z",
+          "first_release_at": "2026-12-22T19:44:47Z",
+          "data_from": "2026-12-22T19:44:47Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -1413,11 +1405,11 @@
           "name": "MIXER - Mixu's Unlocker",
           "status": "Likely safe",
           "release_tag": null,
-          "release_published_at": "2026-12-19T17:58:26Z",
+          "release_published_at": "2026-12-22T19:44:47Z",
           "mentions_patch": false,
           "first_release_tag": null,
-          "first_release_at": "2026-12-19T17:58:26Z",
-          "data_from": "2026-12-19T17:58:26Z",
+          "first_release_at": "2026-12-22T19:44:47Z",
+          "data_from": "2026-12-22T19:44:47Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -1535,11 +1527,11 @@
           "name": "MIXER - Mixu's Unlocker",
           "status": "Likely safe",
           "release_tag": null,
-          "release_published_at": "2026-12-19T17:58:26Z",
+          "release_published_at": "2026-12-22T19:44:47Z",
           "mentions_patch": false,
           "first_release_tag": null,
-          "first_release_at": "2026-12-19T17:58:26Z",
-          "data_from": "2026-12-19T17:58:26Z",
+          "first_release_at": "2026-12-22T19:44:47Z",
+          "data_from": "2026-12-22T19:44:47Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -1657,11 +1649,11 @@
           "name": "MIXER - Mixu's Unlocker",
           "status": "Likely safe",
           "release_tag": null,
-          "release_published_at": "2026-12-19T17:58:26Z",
+          "release_published_at": "2026-12-22T19:44:47Z",
           "mentions_patch": false,
           "first_release_tag": null,
-          "first_release_at": "2026-12-19T17:58:26Z",
-          "data_from": "2026-12-19T17:58:26Z",
+          "first_release_at": "2026-12-22T19:44:47Z",
+          "data_from": "2026-12-22T19:44:47Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -1779,11 +1771,11 @@
           "name": "MIXER - Mixu's Unlocker",
           "status": "Likely safe",
           "release_tag": null,
-          "release_published_at": "2026-12-19T17:58:26Z",
+          "release_published_at": "2026-12-22T19:44:47Z",
           "mentions_patch": false,
           "first_release_tag": null,
-          "first_release_at": "2026-12-19T17:58:26Z",
-          "data_from": "2026-12-19T17:58:26Z",
+          "first_release_at": "2026-12-22T19:44:47Z",
+          "data_from": "2026-12-22T19:44:47Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -2708,6 +2700,56 @@
         {
           "short": "MIXER",
           "status": "Breakage reported",
+          "release_tag": null
+        },
+        {
+          "short": "SFO",
+          "status": "Just patched, wait",
+          "release_tag": null
+        },
+        {
+          "short": "Radious",
+          "status": "Likely safe",
+          "release_tag": null
+        },
+        {
+          "short": "IEE",
+          "status": "Just patched, wait",
+          "release_tag": null
+        },
+        {
+          "short": "Mixu's LL",
+          "status": "Likely safe",
+          "release_tag": null
+        },
+        {
+          "short": "Recruit Defeated LL",
+          "status": "Just patched, wait",
+          "release_tag": null
+        },
+        {
+          "short": "Better Camera",
+          "status": "Just patched, wait",
+          "release_tag": null
+        }
+      ]
+    },
+    {
+      "at": "2026-12-22T19:58:10Z",
+      "patch": "Patch 9.0.6",
+      "patch_key": "9.0.6",
+      "patch_published_at": "2026-12-08T11:03:35Z",
+      "patch_url": "https://store.steampowered.com/news/app/1142710/view/1851095567590825",
+      "verdict": "Just patched, wait",
+      "frameworks": [
+        {
+          "short": "MCT",
+          "status": "Just patched, wait",
+          "release_tag": null
+        },
+        {
+          "short": "MIXER",
+          "status": "Likely safe",
           "release_tag": null
         },
         {
