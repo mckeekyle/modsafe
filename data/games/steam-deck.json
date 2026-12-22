@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T00:14:02Z",
+  "generated_at": "2026-12-22T04:29:00Z",
   "game": {
     "slug": "steam-deck",
     "name": "Steam Deck (SteamOS)",
@@ -146,7 +146,7 @@
           "mentions_patch": false,
           "first_release_tag": null,
           "first_release_at": null,
-          "data_from": "2025-07-29T01:03:50Z",
+          "data_from": "2025-08-20T19:49:02Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -226,7 +226,7 @@
           "mentions_patch": false,
           "first_release_tag": "v4.0.0",
           "first_release_at": "2026-12-16T23:48:52Z",
-          "data_from": "2025-07-29T01:03:50Z",
+          "data_from": "2025-08-20T19:49:02Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -306,7 +306,7 @@
           "mentions_patch": false,
           "first_release_tag": "v4.0.0",
           "first_release_at": "2026-12-16T23:48:52Z",
-          "data_from": "2025-07-29T01:03:50Z",
+          "data_from": "2025-08-20T19:49:02Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -386,7 +386,7 @@
           "mentions_patch": false,
           "first_release_tag": "v4.0.0",
           "first_release_at": "2026-12-16T23:48:52Z",
-          "data_from": "2025-07-29T01:03:50Z",
+          "data_from": "2025-08-20T19:49:02Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -466,7 +466,7 @@
           "mentions_patch": false,
           "first_release_tag": "v4.0.0",
           "first_release_at": "2026-12-16T23:48:52Z",
-          "data_from": "2025-07-29T01:03:50Z",
+          "data_from": "2025-08-20T19:49:02Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -546,7 +546,7 @@
           "mentions_patch": false,
           "first_release_tag": "v4.0.0",
           "first_release_at": "2026-12-16T23:48:52Z",
-          "data_from": "2025-07-29T01:03:50Z",
+          "data_from": "2025-08-20T19:49:02Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -626,7 +626,7 @@
           "mentions_patch": false,
           "first_release_tag": "v4.0.0",
           "first_release_at": "2026-12-16T23:48:52Z",
-          "data_from": "2025-07-29T01:03:50Z",
+          "data_from": "2025-08-20T19:49:02Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -706,7 +706,7 @@
           "mentions_patch": false,
           "first_release_tag": "v4.0.0",
           "first_release_at": "2026-12-16T23:48:52Z",
-          "data_from": "2025-07-29T01:03:50Z",
+          "data_from": "2025-08-20T19:49:02Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -786,7 +786,7 @@
           "mentions_patch": false,
           "first_release_tag": "v4.0.0",
           "first_release_at": "2026-12-16T23:48:52Z",
-          "data_from": "2025-07-29T01:03:50Z",
+          "data_from": "2025-08-20T19:49:02Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -866,7 +866,7 @@
           "mentions_patch": false,
           "first_release_tag": "v4.0.0",
           "first_release_at": "2026-12-16T23:48:52Z",
-          "data_from": "2025-07-29T01:03:50Z",
+          "data_from": "2025-08-20T19:49:02Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -946,7 +946,7 @@
           "mentions_patch": false,
           "first_release_tag": "v4.0.0",
           "first_release_at": "2026-12-16T23:48:52Z",
-          "data_from": "2025-07-29T01:03:50Z",
+          "data_from": "2025-08-20T19:49:02Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -1083,6 +1083,12 @@
       "title": "SteamOS 3.10.3 Preview",
       "url": "https://store.steampowered.com/news/app/1675200/view/1852363463734590",
       "published_at": "2026-12-18T01:14:15Z"
+    },
+    {
+      "name": "Decky pre-release",
+      "title": "v4.0.1-pre1",
+      "url": "https://github.com/SteamDeckHomebrew/decky-loader/releases/tag/v4.0.1-pre1",
+      "published_at": "2026-12-22T00:21:53Z"
     }
   ],
   "sources": {
