@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T16:59:25Z",
+  "generated_at": "2026-12-22T22:52:39Z",
   "game": {
     "slug": "msfs-2020",
     "name": "Microsoft Flight Simulator (2020)",
@@ -33,7 +33,7 @@
       "sensitive": true,
       "status": "Likely safe",
       "base_status": "Unknown / check",
-      "reason": "Latest release predates patch Sim Update 17; compatibility is unverified \u2014 check the project page. No open breakage reports 14 days after the patch.",
+      "reason": "Latest release predates patch Sim Update 17; compatibility is unverified \u2014 check the project page. No open breakage reports 15 days after the patch.",
       "breakage_reports": [],
       "official": null,
       "release_tag": "v2020.15.0",
@@ -55,7 +55,7 @@
       "sensitive": true,
       "status": "Likely safe",
       "base_status": "Unknown / check",
-      "reason": "Latest release predates patch Sim Update 17; compatibility is unverified \u2014 check the project page. Patch is 14 days old; no breakage signal available.",
+      "reason": "Latest release predates patch Sim Update 17; compatibility is unverified \u2014 check the project page. Patch is 15 days old; no breakage signal available.",
       "breakage_reports": [],
       "official": null,
       "release_tag": "7.5.10",

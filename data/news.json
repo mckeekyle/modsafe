@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T17:00:28Z",
+  "generated_at": "2026-12-22T22:53:34Z",
   "sources": [
     {
       "name": "PC Gamer",
@@ -21,6 +21,96 @@
     }
   ],
   "items": [
+    {
+      "title": "Ryn: And the Thread of Life is a metroidvania wearing the skin of a PS2 platformer, and once some loose ends are tied up, it might be a good combo of the two",
+      "url": "https://www.rockpapershotgun.com/ryn-and-the-thread-of-life-is-a-metroidvania-wearing-the-skin-of-a-ps2-platformer-and-once-some-loose-ends-are-tied-up-it-might-be-a-good-combo-of-the-two",
+      "source": "Rock Paper Shotgun",
+      "published_at": "2026-12-22T22:51:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Schnudergoof is a beautifully incomprehensible collage of Y2K notebook drawings and the early internet viewed through the lens of a phone with demonic secrets",
+      "url": "https://www.rockpapershotgun.com/schnudergoof-is-a-beautifully-incomprehensible-collage-of-y2k-notebook-drawings-and-the-early-internet-viewed-through-the-lens-of-a-phone-with-demonic-secrets",
+      "source": "Rock Paper Shotgun",
+      "published_at": "2026-12-22T21:29:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Lost Ark players, it's time to get ready for the big handover in January",
+      "url": "https://www.pcgamer.com/games/mmo/lost-ark-players-its-time-to-get-ready-for-the-big-handover-in-january/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-22T21:10:20Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "FTC sues Roblox over 'empty promises' about child safety",
+      "url": "https://www.pcgamer.com/software/platforms/ftc-sues-roblox-over-empty-promises-about-child-safety/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-22T19:57:44Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "xQc streams himself cloning someone else's game with AI, demonstrating why some indies no longer release demos",
+      "url": "https://www.pcgamer.com/software/ai/xqc-streams-himself-cloning-someone-elses-game-with-ai-demonstrating-why-some-indies-no-longer-release-demos/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-22T18:40:04Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Star Citizen's Alpha 5.0 update is here just in time to suck up time you could be spending with friends and family over the holiday season",
+      "url": "https://www.rockpapershotgun.com/star-citizens-alpha-50-update-is-here-just-in-time-to-suck-up-time-you-could-be-spending-with-friends-and-family-over-the-holiday-season",
+      "source": "Rock Paper Shotgun",
+      "published_at": "2026-12-22T18:39:50Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "You're all being too nice in Exodus' demo",
+      "url": "https://www.pcgamer.com/games/rpg/youre-all-being-too-nice-in-exodus-demo/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-22T18:15:51Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "After cancelling its planned demo over AI cloning fears, Drunken Goddess Reflux sells more than 3 million copies in just 2 weeks",
+      "url": "https://www.pcgamer.com/games/strategy/after-cancelling-its-planned-demo-over-ai-cloning-fears-drunken-goddess-reflux-sells-more-than-3-million-copies-in-just-2-weeks/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-22T17:32:35Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Nonlinearity is a big priority for the The Witcher 4's Kovir and Cintra arcs: 'Most of the things you won't have to do in [a] super special order'",
+      "url": "https://www.pcgamer.com/games/the-witcher/nonlinearity-is-a-big-priority-for-the-the-witcher-4s-kovir-and-cintra-arcs-most-of-the-things-you-wont-have-to-do-in-a-super-special-order/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-22T17:24:08Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "After a mission gone wrong, you must escape from an increasingly burning woods in the magical, crunchy roguelike Dez Mil (10,000)",
+      "url": "https://www.rockpapershotgun.com/after-a-mission-gone-wrong-you-must-escape-from-an-increasingly-burning-woods-in-the-magical-crunchy-roguelike-dez-mil-10000",
+      "source": "Rock Paper Shotgun",
+      "published_at": "2026-12-22T17:14:20Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
     {
       "title": "Microsoft has dropped two new Bliss-inspired wallpapers to thank Windows 11 Insiders, but you can download them as themes, too",
       "url": "https://www.pcgamer.com/software/windows/microsoft-has-dropped-two-new-bliss-inspired-wallpapers-to-thank-windows-11-insiders-but-you-can-download-them-as-themes-too/",
@@ -476,98 +566,6 @@
       "games": [],
       "kind": "news",
       "highlight": false
-    },
-    {
-      "title": "Zero Parades is this year's best videogame bazaar",
-      "url": "https://www.rockpapershotgun.com/zero-parades-is-this-years-best-videogame-bazaar",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-12-21T12:00:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Lance Henriksen, actor in Aliens, The Terminator and Mass Effect, has died",
-      "url": "https://www.pcgamer.com/movies-tv/lance-henriksen-actor-in-aliens-the-terminator-and-mass-effect-has-died/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-21T11:52:37Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Two of PlayStation's most pre-ordered 2027 games come from Xbox",
-      "url": "https://www.eurogamer.net/playstation-ps5-2027-most-pre-ordered-games-xbox",
-      "source": "Eurogamer",
-      "published_at": "2026-12-21T11:45:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "TIL: My Christmas tree may have been vulnerable to cyberattack, as security flaw affecting 37 million Govee smart devices exposed",
-      "url": "https://www.pcgamer.com/hardware/lighting/til-my-christmas-tree-may-have-been-vulnerable-to-cyberattack-as-security-flaw-affecting-37-million-govee-smart-devices-exposed/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-21T11:30:39Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Strategy game Terror: Endless Night asks the age-old maritime question: when is it okay to start eating your crew?",
-      "url": "https://www.rockpapershotgun.com/strategy-game-terror-endless-night-asks-the-age-old-maritime-question-when-is-it-okay-to-start-eating-your-crew",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-12-21T10:31:50Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "\"The Legend Will Never Die\" - Soul Calibur 30th anniversary message sends fans in a spin as hopes erupt for a series revival",
-      "url": "https://www.eurogamer.net/soul-calibur-30th-anniversary-fans-want-new-game",
-      "source": "Eurogamer",
-      "published_at": "2026-12-21T10:18:30Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Turns out 'StarCraft with words' is so good I've played it for 109 hours in one month",
-      "url": "https://www.pcgamer.com/games/towers-of-babble-impressions-2026/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-21T10:00:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Teamwork and joyful determination conquered a seemingly impossible challenge in Big Walk, and it's the most fun I've had all year",
-      "url": "https://www.eurogamer.net/big-walk-best-of-2026",
-      "source": "Eurogamer",
-      "published_at": "2026-12-21T10:00:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Judge says consumers aren't owed US tariff refunds, dismissing lawsuit and ruling in Sony's favour",
-      "url": "https://www.eurogamer.net/sony-playstation-us-tariff-refunds-case-judge-ruling",
-      "source": "Eurogamer",
-      "published_at": "2026-12-21T09:29:10Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "v1.1.1: Bug fixes",
-      "url": "https://store.steampowered.com/news/app/1623730/view/1852363463746461",
-      "source": "Steam \u00b7 Palworld",
-      "published_at": "2026-12-21T06:05:45Z",
-      "games": [
-        "palworld"
-      ],
-      "kind": "patch",
-      "highlight": true
     }
   ]
 }
