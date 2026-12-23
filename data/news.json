@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T23:00:28Z",
+  "generated_at": "2026-12-23T05:27:51Z",
   "sources": [
     {
       "name": "PC Gamer",
@@ -21,6 +21,33 @@
     }
   ],
   "items": [
+    {
+      "title": "My favorite game this year is a timely reminder about the importance of human connection",
+      "url": "https://www.pcgamer.com/games/visual-novel/my-favorite-game-this-year-is-a-timely-reminder-about-the-importance-of-human-connection/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-23T03:49:40Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Steam mini-hit Standard Procedures is a hostage negotiation FPS with floppy ragdolls",
+      "url": "https://www.pcgamer.com/games/fps/steam-mini-hit-standard-procedures-is-a-hostage-negotiation-fps-with-floppy-ragdolls/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-23T00:27:32Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "The 6 things we want most from GTA 6 Online",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-online/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-23T00:18:56Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
     {
       "title": "Ryn: And the Thread of Life is a metroidvania wearing the skin of a PS2 platformer, and once some loose ends are tied up, it might be a good combo of the two",
       "url": "https://www.rockpapershotgun.com/ryn-and-the-thread-of-life-is-a-metroidvania-wearing-the-skin-of-a-ps2-platformer-and-once-some-loose-ends-are-tied-up-it-might-be-a-good-combo-of-the-two",
@@ -536,33 +563,6 @@
       "url": "https://www.eurogamer.net/lance-henriksen-actor-dies-mass-effect-bishop-alien",
       "source": "Eurogamer",
       "published_at": "2026-12-21T13:04:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "What have you bought in the Steam Winter Sale? (And why?)",
-      "url": "https://www.rockpapershotgun.com/what-have-you-bought-in-the-steam-winter-sale-and-why",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-12-21T13:00:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "New 3D printer remote controlled to produce Christmas tat, Santa\u2019s elves sought for questioning",
-      "url": "https://www.pcgamer.com/software/security/new-3d-printer-remote-controlled-to-produce-christmas-tat-santas-elves-sought-for-questioning/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-21T12:27:40Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "New 007 First Light game won't be linked to the new Robert Pattinson Bond films, IOI says",
-      "url": "https://www.eurogamer.net/007-first-light-sequel-not-related-to-robert-pattinson-movies",
-      "source": "Eurogamer",
-      "published_at": "2026-12-21T12:01:50Z",
       "games": [],
       "kind": "news",
       "highlight": false
