@@ -26,7 +26,11 @@ jobs:
   update:
     runs-on: ubuntu-latest
     steps:
+      # Check out the branch tip, not the commit the run was triggered on: a run that waited in the
+      # modsafe-update queue must start from whatever the run before it pushed (2026-12-23 05:34 failure).
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
 
       - uses: actions/setup-python@v5
         with:
@@ -81,11 +85,13 @@ jobs:
           else
             git commit -m "chore: refresh modsafe status $(date -u +%Y-%m-%dT%H:%MZ)"
             # Someone else may have pushed while this run was fetching (e.g. the daily GTA V date bump):
-            # rebase onto it and retry instead of failing the run.
+            # rebase onto it and retry instead of failing the run. This commit only holds generated data
+            # that this run just fetched, so on a conflicting hunk keep this run's version
+            # (-X theirs = the commit being replayed during a rebase).
             for attempt in 1 2 3; do
               if git push; then break; fi
               if [ "$attempt" = 3 ]; then echo "Push failed after 3 attempts."; exit 1; fi
-              git pull --rebase
+              git pull --rebase -X theirs
             done
             echo "pushed=1" >> "$GITHUB_OUTPUT"
           fi
