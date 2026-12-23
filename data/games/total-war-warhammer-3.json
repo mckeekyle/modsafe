@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T22:44:08Z",
+  "generated_at": "2026-12-23T23:30:00Z",
   "game": {
     "slug": "total-war-warhammer-3",
     "name": "Total War: WARHAMMER III",
@@ -56,7 +56,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 823516,
+      "subscriptions": 823528,
       "mentions_patch": false,
       "newer_than_patch": false
     },
@@ -84,7 +84,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 806671,
+      "subscriptions": 806687,
       "mentions_patch": false,
       "newer_than_patch": true
     },
@@ -112,7 +112,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 339302,
+      "subscriptions": 339303,
       "mentions_patch": false,
       "newer_than_patch": true
     },
@@ -140,7 +140,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 217610,
+      "subscriptions": 217612,
       "mentions_patch": false,
       "newer_than_patch": true
     },
@@ -168,7 +168,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 254035,
+      "subscriptions": 254042,
       "mentions_patch": false,
       "newer_than_patch": false
     },
@@ -196,7 +196,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 259996,
+      "subscriptions": 259999,
       "mentions_patch": false,
       "newer_than_patch": true
     },
@@ -224,7 +224,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 564677,
+      "subscriptions": 564679,
       "mentions_patch": false,
       "newer_than_patch": true
     },
@@ -252,7 +252,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 609548,
+      "subscriptions": 609555,
       "mentions_patch": false,
       "newer_than_patch": false
     }

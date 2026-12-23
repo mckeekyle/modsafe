@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T22:44:07Z",
+  "generated_at": "2026-12-23T23:29:59Z",
   "game": {
     "slug": "europa-universalis-v",
     "name": "Europa Universalis V",
@@ -63,7 +63,7 @@
         "1.4"
       ],
       "tagged_for_series": true,
-      "subscriptions": 52892,
+      "subscriptions": 52895,
       "mentions_patch": false,
       "newer_than_patch": true
     },
@@ -125,7 +125,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 61534,
+      "subscriptions": 61535,
       "mentions_patch": false,
       "newer_than_patch": false
     },
@@ -211,7 +211,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 23853,
+      "subscriptions": 23854,
       "mentions_patch": false,
       "newer_than_patch": false
     },
@@ -269,7 +269,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 12189,
+      "subscriptions": 12190,
       "mentions_patch": false,
       "newer_than_patch": false
     },
@@ -311,7 +311,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 8767,
+      "subscriptions": 8768,
       "mentions_patch": false,
       "newer_than_patch": false
     },
@@ -338,7 +338,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 7435,
+      "subscriptions": 7437,
       "mentions_patch": false,
       "newer_than_patch": true
     }
