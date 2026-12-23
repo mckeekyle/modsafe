@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T17:30:13Z",
+  "generated_at": "2026-12-23T22:44:22Z",
   "sources": [
     {
       "name": "PC Gamer",
@@ -21,6 +21,60 @@
     }
   ],
   "items": [
+    {
+      "title": "After suffering through two RPGs worth of Chadley, Final Fantasy 7 Revelation is finally letting players choose \"how frequently they receive guidance\"",
+      "url": "https://www.eurogamer.net/final-fantasy-7-revelation-chadley-how-frequently-they-receive-guidance",
+      "source": "Eurogamer",
+      "published_at": "2026-12-23T20:58:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Brotato suspends Steam Workshop support because of malicious mods being made with AI: 'We feared for the safety of Brotato modded players'",
+      "url": "https://www.pcgamer.com/software/ai/brotato-suspends-steam-workshop-support-because-of-malicious-mods-being-made-with-ai-we-feared-for-the-safety-of-brotato-modded-players/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-23T19:48:39Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Hollow Knight: Silksong's second free expansion, Steelslayer, is coming next year with \"new lethal boss fights, new tools,\" and much more",
+      "url": "https://www.eurogamer.net/hollow-knight-silksong-second-expansion-steelslayer",
+      "source": "Eurogamer",
+      "published_at": "2026-12-23T18:53:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Team Cherry delivers for the holidays: A new Silksong expansion is coming next year",
+      "url": "https://www.pcgamer.com/games/action/team-cherry-delivers-for-the-holidays-a-new-silksong-expansion-is-coming-next-year/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-23T18:29:09Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "After waiting years for one KOTOR remake, Saber CEO says a Star Wars: Knights of the Old Republic 2 revival is \"much more likely than not\"",
+      "url": "https://www.eurogamer.net/saber-star-wars-kotor-2-remake-more-likely",
+      "source": "Eurogamer",
+      "published_at": "2026-12-23T18:09:30Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Elon Musk said he'd produce a 'great AI-generated game' by the end of this year. Where's it at?",
+      "url": "https://www.pcgamer.com/software/ai/elon-musk-said-hed-produce-a-great-ai-generated-game-by-the-end-of-this-year-wheres-it-at/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-23T17:42:30Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
     {
       "title": "PlatinumGames finally gives an official update on Hideki Kamiya's Project GG, and it's not good",
       "url": "https://www.pcgamer.com/games/action/platinumgames-finally-gives-an-official-update-on-hideki-kamiyas-project-gg-and-its-not-good/",
@@ -505,64 +559,6 @@
       "url": "https://www.pcgamer.com/games/fps/the-half-life-3-subreddit-has-gone-feral/",
       "source": "PC Gamer",
       "published_at": "2026-12-21T23:55:03Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "'Next year begins the journey to bring Destiny's future into reality,' Bungie head of product says, and he's pretty upbeat about Marathon too",
-      "url": "https://www.pcgamer.com/games/fps/next-year-begins-the-journey-to-bring-destinys-future-into-reality-bungie-head-of-product-says-and-hes-pretty-upbeat-about-marathon-too/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-21T22:16:23Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "SteamOS 3.9.10",
-      "url": "https://store.steampowered.com/news/app/1675200/view/1852363463749329",
-      "source": "Steam \u00b7 Steam Deck",
-      "published_at": "2026-12-21T21:57:49Z",
-      "games": [
-        "steam-deck"
-      ],
-      "kind": "patch",
-      "highlight": true
-    },
-    {
-      "title": "SteamOS 3.10.3 Beta",
-      "url": "https://store.steampowered.com/news/app/1675200/view/1852363463749327",
-      "source": "Steam \u00b7 Steam Deck",
-      "published_at": "2026-12-21T21:57:33Z",
-      "games": [
-        "steam-deck"
-      ],
-      "kind": "announcement",
-      "highlight": false
-    },
-    {
-      "title": "Sony beats lawsuit seeking tariff refunds on PlayStation price increases",
-      "url": "https://www.pcgamer.com/games/sony-beats-lawsuit-seeking-tariff-refunds-on-playstation-price-increases/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-21T20:37:14Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Doom studio head shoots down talk of a Fallout FPS, but confirms id Software once toyed with ideas for a new Perfect Dark game",
-      "url": "https://www.eurogamer.net/doom-studio-head-fallout-fps-perfect-dark",
-      "source": "Eurogamer",
-      "published_at": "2026-12-21T20:04:30Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Following Destiny 2's final update, the MMO FPS' mobile spin-off is shutting down next year",
-      "url": "https://www.eurogamer.net/destiny-mobile-spin-off-shutting-down",
-      "source": "Eurogamer",
-      "published_at": "2026-12-21T19:00:20Z",
       "games": [],
       "kind": "news",
       "highlight": false
