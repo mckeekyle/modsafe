@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T16:28:50Z",
+  "generated_at": "2026-12-23T17:29:06Z",
   "game": {
     "slug": "msfs-2024",
     "name": "Microsoft Flight Simulator 2024",
@@ -19,7 +19,7 @@
       "steam_build": "27379955"
     }
   },
-  "verdict": "Just patched, wait",
+  "verdict": "Likely safe",
   "disclaimer": "Statuses are inferred from public release data (Steam news, GitHub, Thunderstore, Mojang/Fabric/Forge/NeoForge/Modrinth APIs). They are not guarantees \u2014 verify on each project's page before updating.",
   "frameworks": [
     {
@@ -31,9 +31,9 @@
       "repo": "flybywiresim/aircraft",
       "tracked": true,
       "sensitive": true,
-      "status": "Just patched, wait",
+      "status": "Likely safe",
       "base_status": "Unknown / check",
-      "reason": "Latest release predates patch Sim Update 7.4; compatibility is unverified \u2014 check the project page.",
+      "reason": "Latest release predates patch Sim Update 7.4; compatibility is unverified \u2014 check the project page. No open breakage reports 7 days after the patch.",
       "breakage_reports": [],
       "official": null,
       "release_tag": "v2024.1.0",
@@ -53,9 +53,9 @@
       "repo": null,
       "tracked": true,
       "sensitive": true,
-      "status": "Just patched, wait",
+      "status": "Likely safe",
       "base_status": "Unknown / check",
-      "reason": "Latest release predates patch Sim Update 7.4; compatibility is unverified \u2014 check the project page.",
+      "reason": "Latest release predates patch Sim Update 7.4; compatibility is unverified \u2014 check the project page. Patch is 7 days old; no breakage signal available.",
       "breakage_reports": [],
       "official": null,
       "release_tag": "7.5.10",
@@ -75,9 +75,9 @@
       "repo": "MobiFlight/MobiFlight-Connector",
       "tracked": true,
       "sensitive": true,
-      "status": "Just patched, wait",
+      "status": "Likely safe",
       "base_status": "Unknown / check",
-      "reason": "Latest release predates patch Sim Update 7.4; compatibility is unverified \u2014 check the project page.",
+      "reason": "Latest release predates patch Sim Update 7.4; compatibility is unverified \u2014 check the project page. No open breakage reports 7 days after the patch.",
       "breakage_reports": [],
       "official": null,
       "release_tag": "11.4.3",
@@ -1023,6 +1023,31 @@
         {
           "short": "MobiFlight",
           "status": "Just patched, wait",
+          "release_tag": "11.4.3"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-23T17:29:06Z",
+      "patch": "Sim Update 7.4",
+      "patch_key": "7.4",
+      "patch_published_at": "2026-12-16T17:03:08Z",
+      "patch_url": "https://forums.flightsimulator.com/t/release-notes-microsoft-flight-simulator-2024-sim-update-7-4-1-9-37-0/782920",
+      "verdict": "Likely safe",
+      "frameworks": [
+        {
+          "short": "FBW A32NX",
+          "status": "Likely safe",
+          "release_tag": "v2024.1.0"
+        },
+        {
+          "short": "FSUIPC7",
+          "status": "Likely safe",
+          "release_tag": "7.5.10"
+        },
+        {
+          "short": "MobiFlight",
+          "status": "Likely safe",
           "release_tag": "11.4.3"
         }
       ]

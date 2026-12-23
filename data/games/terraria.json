@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T13:24:35Z",
+  "generated_at": "2026-12-23T17:28:41Z",
   "game": {
     "slug": "terraria",
     "name": "Terraria",
@@ -34,7 +34,7 @@
       "sensitive": true,
       "status": "Likely safe",
       "base_status": "Unknown / check",
-      "reason": "Latest release predates patch 1.4.6.2; compatibility is unverified \u2014 check the project page. No open breakage reports 21 days after the patch.",
+      "reason": "Latest release predates patch 1.4.6.2; compatibility is unverified \u2014 check the project page. No open breakage reports 22 days after the patch.",
       "breakage_reports": [],
       "official": null,
       "release_tag": "v2026.10.3.1",

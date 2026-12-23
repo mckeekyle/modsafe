@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T13:28:00Z",
+  "generated_at": "2026-12-23T17:30:13Z",
   "sources": [
     {
       "name": "PC Gamer",
@@ -21,6 +21,60 @@
     }
   ],
   "items": [
+    {
+      "title": "PlatinumGames finally gives an official update on Hideki Kamiya's Project GG, and it's not good",
+      "url": "https://www.pcgamer.com/games/action/platinumgames-finally-gives-an-official-update-on-hideki-kamiyas-project-gg-and-its-not-good/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-23T17:23:59Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Now-deleted monster that became an accidental Final Fantasy 14 hero memorialized with new merch",
+      "url": "https://www.pcgamer.com/games/final-fantasy/now-deleted-monster-that-became-an-accidental-final-fantasy-14-hero-memorialized-with-new-merch/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-23T17:14:57Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Nvidia's political melodrama makes more sense when you look at how it's sold graphics cards for the past 20 years",
+      "url": "https://www.rockpapershotgun.com/nvidias-political-melodrama-makes-more-sense-when-you-look-at-how-its-sold-graphics-cards-for-the-past-20-years",
+      "source": "Rock Paper Shotgun",
+      "published_at": "2026-12-23T16:58:10Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "AI is to videogames what Ozempic is to Hollywood celebs, says Cliff Bleszinski: 'Everyone's doing it, no one is admitting it'",
+      "url": "https://www.pcgamer.com/gaming-industry/ai-is-to-videogames-what-ozempic-is-to-hollywood-celebs-says-cliff-bleszinski-everyones-doing-it-no-one-is-admitting-it/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-23T15:57:53Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Steam is a strip mall now",
+      "url": "https://www.pcgamer.com/software/platforms/steam-is-a-strip-mall-now/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-23T15:00:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Backlash erupts as popular streamer xQc AI-clones indie game live on camera",
+      "url": "https://www.eurogamer.net/xqc-generative-ai-clone-basement-to-the-sky",
+      "source": "Eurogamer",
+      "published_at": "2026-12-23T14:10:20Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
     {
       "title": "US Federal Trade Commission sues Roblox for putting children at risk of online sexual predation",
       "url": "https://www.eurogamer.net/ftc-sues-roblox-for-putting-children-at-risk-of-online-predators",
@@ -509,60 +563,6 @@
       "url": "https://www.eurogamer.net/destiny-mobile-spin-off-shutting-down",
       "source": "Eurogamer",
       "published_at": "2026-12-21T19:00:20Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "The Destiny 2 mobile game that was nominated at The Game Awards last year is being shut down next year",
-      "url": "https://www.pcgamer.com/games/third-person-shooter/the-destiny-2-mobile-game-that-was-nominated-at-the-game-awards-last-year-is-being-shut-down-next-year/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-21T18:59:40Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Mass Effect Universe gameplay continues to trickle out, two months after developer BioWare's demise",
-      "url": "https://www.eurogamer.net/mass-effect-universe-gameplay-leak",
-      "source": "Eurogamer",
-      "published_at": "2026-12-21T18:10:20Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "After being laid off by Xbox in 2024, Portal designer Kim Swift has founded a new studio",
-      "url": "https://www.pcgamer.com/gaming-industry/after-being-laid-off-by-xbox-in-2024-portal-designer-kim-swift-has-founded-a-new-studio/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-21T17:49:40Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Oh, so THIS is how Dune: Awakening will lure me back in 2027: It's adding companions",
-      "url": "https://www.pcgamer.com/games/survival-crafting/oh-so-this-is-how-dune-awakening-will-lure-me-back-in-2027-its-adding-companions/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-21T17:45:38Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "'You goddamn cockroach computer': A YouTuber left their Mac Classic on a roof for two years to brave the Canadian weather",
-      "url": "https://www.pcgamer.com/hardware/you-goddamn-cockroach-computer-a-youtuber-left-their-mac-classic-on-a-roof-for-two-years-to-brave-the-canadian-weather/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-21T17:35:59Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Lo-fi train simulator Retro Rail: Japan! looks cosy, but really it's like playing curling with a 100-tonne rock",
-      "url": "https://www.rockpapershotgun.com/lo-fi-train-simulator-retro-rail-japan-looks-cosy-but-really-its-like-playing-curling-with-100-tonne-rock",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-12-21T17:20:50Z",
       "games": [],
       "kind": "news",
       "highlight": false
