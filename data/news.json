@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T11:30:32Z",
+  "generated_at": "2026-12-23T13:28:00Z",
   "sources": [
     {
       "name": "PC Gamer",
@@ -21,6 +21,33 @@
     }
   ],
   "items": [
+    {
+      "title": "US Federal Trade Commission sues Roblox for putting children at risk of online sexual predation",
+      "url": "https://www.eurogamer.net/ftc-sues-roblox-for-putting-children-at-risk-of-online-predators",
+      "source": "Eurogamer",
+      "published_at": "2026-12-23T12:21:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "The Blood of Dawnwalker's volatile, intricate vampire realm helped make it one of 2026's most malleable RPGs",
+      "url": "https://www.rockpapershotgun.com/the-blood-of-dawnwalkers-volatile-intricate-vampire-realm-helped-make-it-one-of-2026s-most-malleable-rpgs",
+      "source": "Rock Paper Shotgun",
+      "published_at": "2026-12-23T12:00:30Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Mortal Shell 2, one of the most brutal Soulslikes, reaches an \"incredibly rewarding\" sales milestone",
+      "url": "https://www.eurogamer.net/mortal-shell-2-one-million-sales-major-update-2027",
+      "source": "Eurogamer",
+      "published_at": "2026-12-23T11:36:40Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
     {
       "title": "Best cheap PC controller deals",
       "url": "https://www.pcgamer.com/hardware/controllers/best-cheap-pc-controller-deals/",
@@ -536,33 +563,6 @@
       "url": "https://www.rockpapershotgun.com/lo-fi-train-simulator-retro-rail-japan-looks-cosy-but-really-its-like-playing-curling-with-100-tonne-rock",
       "source": "Rock Paper Shotgun",
       "published_at": "2026-12-21T17:20:50Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Hatsune Miku's 'husband' receives a medal of honor from the Emperor of Japan for a generous donation to Miku's hometown",
-      "url": "https://www.pcgamer.com/software/ai/hatsune-mikus-husband-receives-a-medal-of-honor-from-the-emperor-of-japan-for-a-generous-donation-to-mikus-hometown/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-21T17:00:46Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Mass Effect: Universe prototype footage shows off a planned biotic ability and a 'more cinematic camera'",
-      "url": "https://www.pcgamer.com/games/mass-effect/mass-effect-universe-prototype-footage-shows-off-a-planned-biotic-ability-and-a-more-cinematic-camera/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-21T16:40:47Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Logitech G Pro X3 Superstrike review",
-      "url": "https://www.pcgamer.com/hardware/gaming-mice/logitech-g-pro-x3-superstrike-review/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-21T16:37:30Z",
       "games": [],
       "kind": "news",
       "highlight": false
