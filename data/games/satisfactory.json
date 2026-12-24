@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T13:32:18Z",
+  "generated_at": "2026-12-24T18:01:08Z",
   "game": {
     "slug": "satisfactory",
     "name": "Satisfactory",
@@ -28,7 +28,7 @@
       "sensitive": true,
       "status": "Likely safe",
       "base_status": "Unknown / check",
-      "reason": "Latest release predates patch 1.2.5.3; compatibility is unverified \u2014 check the project page. No open breakage reports 8 days after the patch. ficsit.app lists SML as Works on the stable branch. SML requires game build CL 520140 or newer (a minimum, not a match: Steam doesn't publish the game's CL, so ModSafe can't compare builds directly).",
+      "reason": "Latest release predates patch 1.2.5.3; compatibility is unverified \u2014 check the project page. No open breakage reports 9 days after the patch. ficsit.app lists SML as Works on the stable branch. SML requires game build CL 520140 or newer (a minimum, not a match: Steam doesn't publish the game's CL, so ModSafe can't compare builds directly).",
       "breakage_reports": [],
       "official": null,
       "release_tag": "v3.12.1",

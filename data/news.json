@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T13:33:12Z",
+  "generated_at": "2026-12-24T18:02:02Z",
   "sources": [
     {
       "name": "PC Gamer",
@@ -21,6 +21,42 @@
     }
   ],
   "items": [
+    {
+      "title": "Court bans sale of Meta smart glasses in the Netherlands over 'large-scale and structural' privacy concerns",
+      "url": "https://www.pcgamer.com/hardware/court-bans-sale-of-meta-smart-glasses-in-the-netherlands-over-large-scale-and-structural-privacy-concerns/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-24T17:36:37Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "2026 was the year I got into MOBAs, but only one managed to stick",
+      "url": "https://www.pcgamer.com/games/moba/2026-was-the-year-i-got-into-mobas-but-only-one-managed-to-stick/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-24T17:00:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Our GOTY 2026 list is the best one because we included 3 whole strategy games",
+      "url": "https://www.pcgamer.com/games/strategy/our-goty-2026-list-is-the-best-one-because-we-included-3-whole-strategy-games/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-24T16:00:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "I foolishly thought Valve's full ecosystem might just complete PC gaming this year",
+      "url": "https://www.pcgamer.com/hardware/i-foolishly-thought-valves-full-ecosystem-might-just-complete-pc-gaming-this-year/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-24T14:00:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
     {
       "title": "What's the secret of Capcom's recent success? Good QA, company says - it's \"a huge factor enabling Capcom to do what it's been able to do\"",
       "url": "https://www.eurogamer.net/capcom-producer-praises-qa-team-secret-to-success",
@@ -525,42 +561,6 @@
       "url": "https://www.pcgamer.com/hardware/controllers/redditor-builds-usd5-board-that-wakes-their-pc-and-tv-with-just-the-steam-controller-and-you-can-build-it-too/",
       "source": "PC Gamer",
       "published_at": "2026-12-22T13:44:09Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Relaxing gem cutting game Abyssal Lapidary reminds me of Hardspace Shipbreaker, another game where you become expert in skills you'll never need in real life",
-      "url": "https://www.rockpapershotgun.com/relaxing-gem-cutting-game-abyssal-lapidary-reminds-me-of-hardspace-shipbreaker-another-game-where-you-become-expert-in-skills-youll-never-need-in-real-life",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-12-22T13:19:40Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "BioShock creator Ken Levine briefly consulted on the new remake, but says, \"There's always the risk of 'is it going to work?'\"",
-      "url": "https://www.eurogamer.net/ken-levine-bioshock-remake-consulted-2k",
-      "source": "Eurogamer",
-      "published_at": "2026-12-22T12:25:40Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Resident Evil Requiem unleashes the spookiest stalker I faced this year, and she's proof Capcom's still got it",
-      "url": "https://www.rockpapershotgun.com/resident-evil-requiem-unleashes-the-spookiest-stalker-i-faced-this-year-and-shes-proof-capcoms-still-got-it",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-12-22T12:00:20Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "World of Warcraft: Forever review",
-      "url": "https://www.eurogamer.net/world-of-warcraft-forever-review",
-      "source": "Eurogamer",
-      "published_at": "2026-12-22T12:00:20Z",
       "games": [],
       "kind": "news",
       "highlight": false
