@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-24T06:00:16Z",
+  "generated_at": "2026-12-24T09:59:41Z",
   "game": {
     "slug": "schedule-i",
     "name": "Schedule I",
     "steam_appid": 3164500,
     "latest_patch": {
-      "version": "0.4.7",
-      "label": "v0.4.7",
-      "title": "v0.4.7: Special Customers",
-      "published_at": "2026-10-09T07:45:33Z",
-      "published_unix": 1791531933,
-      "url": "https://store.steampowered.com/news/app/3164500/view/1846018067932462",
-      "steam_build": "25796331"
+      "version": "0.4.8",
+      "label": "v0.4.8",
+      "title": "v0.4.8: Localization",
+      "published_at": "2026-12-24T09:52:25Z",
+      "published_unix": 1798105945,
+      "url": "https://store.steampowered.com/news/app/3164500/view/1852363463758740",
+      "steam_build": "27464112"
     }
   },
-  "verdict": "Likely safe",
+  "verdict": "Just patched, wait",
   "disclaimer": "Statuses are inferred from public release data (Steam news, GitHub, Thunderstore, Mojang/Fabric/Forge/NeoForge/Modrinth APIs). They are not guarantees \u2014 verify on each project's page before updating.",
   "frameworks": [
     {
@@ -27,7 +27,7 @@
       "tracked": true,
       "sensitive": false,
       "status": "Not affected by patches",
-      "base_status": "Likely OK",
+      "base_status": "Unknown / check",
       "reason": "Generic Unity mod loader; it rebuilds its IL2CPP assemblies for each new game build itself, so it isn't tied to a Schedule I version. Latest release: 0.7.5 (2026-12-21).",
       "breakage_reports": [],
       "official": null,
@@ -36,7 +36,7 @@
       "release_published_at": "2026-12-21T08:18:46Z",
       "release_url": "https://thunderstore.io/c/schedule-i/p/LavaGang/MelonLoader/",
       "mentions_patch": false,
-      "newer_than_patch": true,
+      "newer_than_patch": false,
       "mention_releases": []
     },
     {
@@ -48,19 +48,19 @@
       "repo": "ifBars/S1API",
       "tracked": true,
       "sensitive": true,
-      "status": "Safe",
-      "base_status": "Updated for latest patch",
-      "reason": "Latest release is on/after patch v0.4.7; an earlier post-patch release (v3.2.1) explicitly mentioned that version.",
+      "status": "Just patched, wait",
+      "base_status": "Unknown / check",
+      "reason": "Latest release predates patch v0.4.8; compatibility is unverified \u2014 check the project page.",
       "breakage_reports": [],
       "official": null,
       "release_tag": "v3.2.5",
       "release_name": "S1API 3.2.5",
       "release_published_at": "2026-12-04T02:06:05Z",
       "release_url": "https://github.com/ifBars/S1API/releases/tag/v3.2.5",
-      "mentions_patch": true,
-      "newer_than_patch": true,
+      "mentions_patch": false,
+      "newer_than_patch": false,
       "mention_releases": [
-        "v3.2.1"
+        "v3.3.0-beta.3"
       ]
     },
     {
@@ -72,9 +72,9 @@
       "repo": "XO_WithSauce/Cartel_Enforcer_IL2CPP",
       "tracked": true,
       "sensitive": true,
-      "status": "Likely safe",
-      "base_status": "Likely OK",
-      "reason": "Latest release is newer than patch v0.4.7, but notes do not explicitly mention that version.",
+      "status": "Just patched, wait",
+      "base_status": "Unknown / check",
+      "reason": "Latest release predates patch v0.4.8; compatibility is unverified \u2014 check the project page.",
       "breakage_reports": [],
       "official": null,
       "release_tag": "2.1.0",
@@ -82,7 +82,7 @@
       "release_published_at": "2026-10-25T01:51:52Z",
       "release_url": "https://thunderstore.io/c/schedule-i/p/XO_WithSauce/Cartel_Enforcer_IL2CPP/",
       "mentions_patch": false,
-      "newer_than_patch": true,
+      "newer_than_patch": false,
       "mention_releases": []
     },
     {
@@ -94,9 +94,9 @@
       "repo": "XO_WithSauce/NACops_IL2CPP",
       "tracked": true,
       "sensitive": true,
-      "status": "Likely safe",
-      "base_status": "Likely OK",
-      "reason": "Latest release is newer than patch v0.4.7, but notes do not explicitly mention that version.",
+      "status": "Just patched, wait",
+      "base_status": "Unknown / check",
+      "reason": "Latest release predates patch v0.4.8; compatibility is unverified \u2014 check the project page.",
       "breakage_reports": [],
       "official": null,
       "release_tag": "2.1.5",
@@ -104,11 +104,78 @@
       "release_published_at": "2026-11-08T10:14:39Z",
       "release_url": "https://thunderstore.io/c/schedule-i/p/XO_WithSauce/NACops_IL2CPP/",
       "mentions_patch": false,
-      "newer_than_patch": true,
+      "newer_than_patch": false,
       "mention_releases": []
     }
   ],
   "history": [
+    {
+      "version": "0.4.8",
+      "label": "v0.4.8",
+      "title": "v0.4.8: Localization",
+      "published_at": "2026-12-24T09:52:25Z",
+      "published_unix": 1798105945,
+      "url": "https://store.steampowered.com/news/app/3164500/view/1852363463758740",
+      "steam_build": "27464112",
+      "frameworks": [
+        {
+          "id": "melonloader-s1",
+          "short": "MelonLoader",
+          "name": "MelonLoader",
+          "status": "Not affected by patches",
+          "release_tag": null,
+          "release_published_at": null,
+          "mentions_patch": false,
+          "first_release_tag": null,
+          "first_release_at": null,
+          "data_from": "2026-12-21T08:18:46Z",
+          "first_mention_tag": null,
+          "first_mention_at": null
+        },
+        {
+          "id": "s1api",
+          "short": "S1API",
+          "name": "S1API",
+          "status": "Safe",
+          "release_tag": "v3.3.0-beta.3",
+          "release_published_at": "2026-12-22T07:32:18Z",
+          "mentions_patch": true,
+          "first_release_tag": null,
+          "first_release_at": null,
+          "data_from": "2026-08-02T11:28:21Z",
+          "first_mention_tag": null,
+          "first_mention_at": null
+        },
+        {
+          "id": "cartel-enforcer",
+          "short": "Cartel Enforcer",
+          "name": "Cartel Enforcer",
+          "status": "No post-patch release",
+          "release_tag": null,
+          "release_published_at": null,
+          "mentions_patch": false,
+          "first_release_tag": null,
+          "first_release_at": null,
+          "data_from": "2026-10-25T01:51:52Z",
+          "first_mention_tag": null,
+          "first_mention_at": null
+        },
+        {
+          "id": "nacops",
+          "short": "NACops",
+          "name": "NACops",
+          "status": "No post-patch release",
+          "release_tag": null,
+          "release_published_at": null,
+          "mentions_patch": false,
+          "first_release_tag": null,
+          "first_release_at": null,
+          "data_from": "2026-11-08T10:14:39Z",
+          "first_mention_tag": null,
+          "first_mention_at": null
+        }
+      ]
+    },
     {
       "version": "0.4.7",
       "label": "v0.4.7",
@@ -116,7 +183,6 @@
       "published_at": "2026-10-09T07:45:33Z",
       "published_unix": 1791531933,
       "url": "https://store.steampowered.com/news/app/3164500/view/1846018067932462",
-      "steam_build": "25796331",
       "frameworks": [
         {
           "id": "melonloader-s1",
@@ -835,75 +901,15 @@
           "first_mention_at": null
         }
       ]
-    },
-    {
-      "version": "0.4.0f8",
-      "label": "v0.4.0f8",
-      "title": "Patch v0.4.0f8",
-      "published_at": "2025-09-27T10:05:03Z",
-      "published_unix": 1758967503,
-      "url": "https://store.steampowered.com/news/app/3164500/view/1811772772305948",
-      "frameworks": [
-        {
-          "id": "melonloader-s1",
-          "short": "MelonLoader",
-          "name": "MelonLoader",
-          "status": "Not affected by patches",
-          "release_tag": "0.7.5",
-          "release_published_at": "2026-12-21T08:18:46Z",
-          "mentions_patch": false,
-          "first_release_tag": "0.7.5",
-          "first_release_at": "2026-12-21T08:18:46Z",
-          "data_from": "2026-12-21T08:18:46Z",
-          "first_mention_tag": null,
-          "first_mention_at": null
-        },
-        {
-          "id": "s1api",
-          "short": "S1API",
-          "name": "S1API",
-          "status": "Likely safe",
-          "release_tag": "v3.1.4",
-          "release_published_at": "2026-08-02T11:28:21Z",
-          "mentions_patch": false,
-          "first_release_tag": "v3.1.4",
-          "first_release_at": "2026-08-02T11:28:21Z",
-          "data_from": "2026-08-02T11:28:21Z",
-          "first_mention_tag": null,
-          "first_mention_at": null
-        },
-        {
-          "id": "cartel-enforcer",
-          "short": "Cartel Enforcer",
-          "name": "Cartel Enforcer",
-          "status": "Likely safe",
-          "release_tag": "2.1.0",
-          "release_published_at": "2026-10-25T01:51:52Z",
-          "mentions_patch": false,
-          "first_release_tag": "2.1.0",
-          "first_release_at": "2026-10-25T01:51:52Z",
-          "data_from": "2026-10-25T01:51:52Z",
-          "first_mention_tag": null,
-          "first_mention_at": null
-        },
-        {
-          "id": "nacops",
-          "short": "NACops",
-          "name": "NACops",
-          "status": "Likely safe",
-          "release_tag": "2.1.5",
-          "release_published_at": "2026-11-08T10:14:39Z",
-          "mentions_patch": false,
-          "first_release_tag": "2.1.5",
-          "first_release_at": "2026-11-08T10:14:39Z",
-          "data_from": "2026-11-08T10:14:39Z",
-          "first_mention_tag": null,
-          "first_mention_at": null
-        }
-      ]
     }
   ],
   "news": [
+    {
+      "title": "v0.4.8: Localization",
+      "url": "https://store.steampowered.com/news/app/3164500/view/1852363463758740",
+      "published_at": "2026-12-24T09:52:25Z",
+      "is_patch": true
+    },
     {
       "title": "v0.4.8 Open Beta",
       "url": "https://store.steampowered.com/news/app/3164500/view/1851095567581356",
@@ -957,12 +963,6 @@
       "url": "https://store.steampowered.com/news/app/3164500/view/1836506165582327",
       "published_at": "2026-07-09T05:36:36Z",
       "is_patch": false
-    },
-    {
-      "title": "'Special customers' wins community vote #3",
-      "url": "https://store.steampowered.com/news/app/3164500/view/1830797770239647",
-      "published_at": "2026-04-26T04:25:35Z",
-      "is_patch": false
     }
   ],
   "channels": [],
@@ -991,6 +991,31 @@
         {
           "short": "NACops",
           "status": "Likely safe",
+          "release_tag": "2.1.5"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-24T09:59:41Z",
+      "patch": "v0.4.8",
+      "patch_key": "0.4.8",
+      "patch_published_at": "2026-12-24T09:52:25Z",
+      "patch_url": "https://store.steampowered.com/news/app/3164500/view/1852363463758740",
+      "verdict": "Just patched, wait",
+      "frameworks": [
+        {
+          "short": "S1API",
+          "status": "Just patched, wait",
+          "release_tag": "v3.2.5"
+        },
+        {
+          "short": "Cartel Enforcer",
+          "status": "Just patched, wait",
+          "release_tag": "2.1.0"
+        },
+        {
+          "short": "NACops",
+          "status": "Just patched, wait",
           "release_tag": "2.1.5"
         }
       ]
