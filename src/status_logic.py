@@ -730,6 +730,8 @@ def apply_hand_checks(frameworks: list[dict[str, Any]], latest: dict[str, Any], 
             fw["status"] = c["status"]
         fw["reason"] = (fw.get("reason") or "") + f" Hand-checked {c['checked']}: {c['text']}"
         fw["hand_check"] = {k: c.get(k) for k in ("status", "checked", "text", "sources")}
+        if c.get("summary"):  # one line for the top of the page when "X broke after <patch>" would be inaccurate
+            fw["hand_check"]["summary"] = c["summary"]
         out.append(fw)
     return out
 

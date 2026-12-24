@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T18:00:38Z",
+  "generated_at": "2026-12-24T19:41:02Z",
   "game": {
     "slug": "steam-deck",
     "name": "Steam Deck (SteamOS)",
@@ -13,7 +13,7 @@
       "url": "https://store.steampowered.com/news/app/1675200/view/1852363463749329"
     }
   },
-  "verdict": "Just patched, wait",
+  "verdict": "Breakage reported",
   "disclaimer": "Statuses are inferred from public release data (Steam news, GitHub, Thunderstore, Mojang/Fabric/Forge/NeoForge/Modrinth APIs). They are not guarantees \u2014 verify on each project's page before updating.",
   "frameworks": [
     {
@@ -25,9 +25,9 @@
       "repo": "SteamDeckHomebrew/decky-loader",
       "tracked": true,
       "sensitive": true,
-      "status": "Just patched, wait",
+      "status": "Breakage reported",
       "base_status": "Unknown / check",
-      "reason": "Latest release predates patch SteamOS 3.9.10; compatibility is unverified \u2014 check the project page.",
+      "reason": "Latest release predates patch SteamOS 3.9.10; compatibility is unverified \u2014 check the project page. Hand-checked 2026-12-24: A Steam client update on Dec 16 changed the Steam interface that Decky hooks into. Decky 4.0.0 was released for it, but several people on stable SteamOS 3.9.8 report that the Decky icon still doesn't appear in the Quick Access Menu, two of them after a clean install with no plugins (#1024, labelled a bug and still open). SteamOS 3.9.10 (Dec 21) lists no change to the Steam interface, and we found no report either way from anyone on that version. It doesn't affect everyone: the Decky team says 4.0.0 works with the newest Steam client, and one person fixed it by unblocking Steam client updates. Some plugins also need their own update: SteamGridDB 1.9.0 (Dec 19) has a fix, while CSS Loader themes may not apply (CSS Loader #137). If Decky is missing, install 4.0.0 from desktop mode and update the Steam client.",
       "breakage_reports": [],
       "official": null,
       "release_tag": "v4.0.0",
@@ -36,7 +36,20 @@
       "release_url": "https://github.com/SteamDeckHomebrew/decky-loader/releases/tag/v4.0.0",
       "mentions_patch": false,
       "newer_than_patch": false,
-      "mention_releases": []
+      "mention_releases": [],
+      "hand_check": {
+        "status": "Breakage reported",
+        "checked": "2026-12-24",
+        "text": "A Steam client update on Dec 16 changed the Steam interface that Decky hooks into. Decky 4.0.0 was released for it, but several people on stable SteamOS 3.9.8 report that the Decky icon still doesn't appear in the Quick Access Menu, two of them after a clean install with no plugins (#1024, labelled a bug and still open). SteamOS 3.9.10 (Dec 21) lists no change to the Steam interface, and we found no report either way from anyone on that version. It doesn't affect everyone: the Decky team says 4.0.0 works with the newest Steam client, and one person fixed it by unblocking Steam client updates. Some plugins also need their own update: SteamGridDB 1.9.0 (Dec 19) has a fix, while CSS Loader themes may not apply (CSS Loader #137). If Decky is missing, install 4.0.0 from desktop mode and update the Steam client.",
+        "sources": [
+          "https://github.com/SteamDeckHomebrew/decky-loader/issues/1024",
+          "https://github.com/SteamDeckHomebrew/decky-loader/issues/1032",
+          "https://github.com/SteamDeckHomebrew/decky-loader/releases/tag/v4.0.0",
+          "https://github.com/DeckThemes/SDH-CssLoader/issues/137",
+          "https://github.com/SteamGridDB/decky-steamgriddb/issues/190"
+        ],
+        "summary": "Since a Steam update on Dec 16, some players say Decky Loader no longer appears in the menu. We found no word yet on whether SteamOS 3.9.10 helps. Hold off if you use it."
+      }
     },
     {
       "id": "decky-steamgriddb",
@@ -1196,6 +1209,21 @@
         {
           "short": "Decky",
           "status": "Just patched, wait",
+          "release_tag": "v4.0.0"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-24T19:40:06Z",
+      "patch": "SteamOS 3.9.10",
+      "patch_key": "3.9.10",
+      "patch_published_at": "2026-12-21T21:57:49Z",
+      "patch_url": "https://store.steampowered.com/news/app/1675200/view/1852363463749329",
+      "verdict": "Breakage reported",
+      "frameworks": [
+        {
+          "short": "Decky",
+          "status": "Breakage reported",
           "release_tag": "v4.0.0"
         }
       ]

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T17:57:34Z",
+  "generated_at": "2026-12-24T19:40:00Z",
   "game": {
     "slug": "cyberpunk-2077",
     "name": "Cyberpunk 2077",
@@ -28,7 +28,7 @@
       "sensitive": true,
       "status": "Breakage reported",
       "base_status": "Updated for latest patch",
-      "reason": "Latest release notes mention patch Patch 2.51 and the release is on/after the patch date. Hand-checked 2026-12-20: CET 1.39.2 supports Patch 2.51, and some players say it works, but three others report crashes at or just after the main menu on 2.51, when the game reloads its scripts (#1098, #1106, #1108). Two of them crash at the same address in 1.39.2. The developer thinks mixing mod.io mods with other mods is the most likely cause and hasn't released a fix. If it happens to you, turn off your mod.io mods in the game's Mods menu. A separate launch crash on newer Intel PCs goes away when Intel's Binary Optimization Tool is turned off for the game (#1110).",
+      "reason": "Latest release notes mention patch Patch 2.51 and the release is on/after the patch date. Hand-checked 2026-12-24: CET 1.39.2 supports Patch 2.51, and some players say it works, but three others report crashes at or just after the main menu on 2.51, when the game reloads its scripts (#1098, #1106, #1108). Two of them crash at the same address in 1.39.2. The developer thinks mixing mod.io mods with other mods is the most likely cause. A change that improves mod.io compatibility was merged on Dec 24 (#1116) but isn't in a release yet. If it happens to you, turn off your mod.io mods in the game's Mods menu; one player says they crash without any. A separate launch crash on newer Intel PCs goes away when Intel's Binary Optimization Tool is turned off for the game (#1110).",
       "breakage_reports": [],
       "official": null,
       "release_tag": "v1.39.2",
@@ -43,10 +43,11 @@
       ],
       "hand_check": {
         "status": "Breakage reported",
-        "checked": "2026-12-20",
-        "text": "CET 1.39.2 supports Patch 2.51, and some players say it works, but three others report crashes at or just after the main menu on 2.51, when the game reloads its scripts (#1098, #1106, #1108). Two of them crash at the same address in 1.39.2. The developer thinks mixing mod.io mods with other mods is the most likely cause and hasn't released a fix. If it happens to you, turn off your mod.io mods in the game's Mods menu. A separate launch crash on newer Intel PCs goes away when Intel's Binary Optimization Tool is turned off for the game (#1110).",
+        "checked": "2026-12-24",
+        "text": "CET 1.39.2 supports Patch 2.51, and some players say it works, but three others report crashes at or just after the main menu on 2.51, when the game reloads its scripts (#1098, #1106, #1108). Two of them crash at the same address in 1.39.2. The developer thinks mixing mod.io mods with other mods is the most likely cause. A change that improves mod.io compatibility was merged on Dec 24 (#1116) but isn't in a release yet. If it happens to you, turn off your mod.io mods in the game's Mods menu; one player says they crash without any. A separate launch crash on newer Intel PCs goes away when Intel's Binary Optimization Tool is turned off for the game (#1110).",
         "sources": [
           "https://github.com/maximegmd/CyberEngineTweaks/issues/1098",
+          "https://github.com/maximegmd/CyberEngineTweaks/pull/1116",
           "https://github.com/maximegmd/CyberEngineTweaks/issues/1106",
           "https://github.com/maximegmd/CyberEngineTweaks/issues/1108",
           "https://github.com/maximegmd/CyberEngineTweaks/issues/1110"

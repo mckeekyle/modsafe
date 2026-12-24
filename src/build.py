@@ -744,6 +744,14 @@ def checked_phrase(data: dict) -> str:
         return f"Hand-checked, last verified {short_date(data['last_verified'])}"
     return f"Last checked {short_date(data.get('generated_at'))}"
 
+def breakage_summary(data: dict) -> str | None:
+    """The hand-check's own one-line summary, when the "Breakage reported" verdict rests on that one framework."""
+    if data["verdict"] != "Breakage reported":
+        return None
+    bad = [f for f in data["frameworks"] if f.get("tracked", True) and f.get("sensitive", True) and f["status"] == data["verdict"]]
+    return (bad[0].get("hand_check") or {}).get("summary") if len(bad) == 1 else None
+
+
 def quick_answer(game: dict, data: dict) -> str:
     """One plain sentence a player can act on, for the top of the status page (and search snippets)."""
     v = data["verdict"]
@@ -763,6 +771,8 @@ def quick_answer(game: dict, data: dict) -> str:
         return f"{p} is new and {worst} {'hasn’t' if one else 'haven’t'} confirmed support yet. If you use mods, wait a few days before updating."
     if v == "Not ported yet":
         return f"{worst} {'doesn’t' if one else 'don’t'} support {p} yet, so don’t update if you use mods that need {'it' if one else 'them'}."
+    if breakage_summary(data):
+        return breakage_summary(data)
     if v == "Breakage reported":
         return f"Players report {worst} broke after {p}. Don’t update yet if you use {'it' if one else 'them'}."
     return "Some data couldn’t be fetched, so check the frameworks below before updating."
@@ -792,6 +802,8 @@ def verdict_sentence(game: dict, data: dict) -> str:
                f"manual record yet, and {and_join(worst)} support for it is unconfirmed. Hold the update until it’s checked.")
     elif v == "Just patched, wait":
         msg = f"{p} is under a week old and {and_join(worst)} {'has' if len(worst) == 1 else 'have'} not updated yet. Hold the update a few days."
+    elif breakage_summary(data):
+        msg = breakage_summary(data)
     elif v == "Breakage reported":
         msg = f"Open issues report breakage after {p} for {and_join(worst)}. Hold the update or check the linked reports."
     elif v == "Not ported yet" and game.get("kind") == "manual":
