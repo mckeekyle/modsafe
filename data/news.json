@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T06:00:18Z",
+  "generated_at": "2026-12-24T12:00:40Z",
   "sources": [
     {
       "name": "PC Gamer",
@@ -21,6 +21,62 @@
     }
   ],
   "items": [
+    {
+      "title": "Mortal Shell 2 is a crushing action-RPG triumph, and our favourite game of 2026",
+      "url": "https://www.rockpapershotgun.com/mortal-shell-2-is-a-crushing-action-rpg-triumph-and-our-favourite-game-of-2026",
+      "source": "Rock Paper Shotgun",
+      "published_at": "2026-12-24T12:00:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Valve is terrorising its own MOBA with game-breaking items",
+      "url": "https://www.pcgamer.com/games/moba/valve-is-terrorising-its-own-moba-with-game-breaking-items/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-24T10:39:11Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Crimson Desert is coming to Switch 2, and studio Pearl Abyss is making a brand new \"Desert MMO\"",
+      "url": "https://www.eurogamer.net/crimson-desert-switch-2-pearl-abyss-new-mmo",
+      "source": "Eurogamer",
+      "published_at": "2026-12-24T10:00:50Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "With a single line of dialogue, Fire Emblem Fortune's Weave has changed the way I play games for good",
+      "url": "https://www.eurogamer.net/fire-emblem-fortunes-weave-best-of-2026",
+      "source": "Eurogamer",
+      "published_at": "2026-12-24T10:00:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Some Fortnite players are waking up to V-Buck refunds as Epic faces consequences of old FTC legal battle",
+      "url": "https://www.eurogamer.net/fortnite-ftc-settlement-refunds-v-bucks-dark-patterns",
+      "source": "Eurogamer",
+      "published_at": "2026-12-24T09:55:40Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "v0.4.8: Localization",
+      "url": "https://store.steampowered.com/news/app/3164500/view/1852363463758740",
+      "source": "Steam \u00b7 Schedule I",
+      "published_at": "2026-12-24T09:52:25Z",
+      "games": [
+        "schedule-i"
+      ],
+      "kind": "patch",
+      "highlight": true
+    },
     {
       "title": "System Shock 2's NPCs had such unusual shooting animations because the developers forgot to record mocap for enemies with guns",
       "url": "https://www.pcgamer.com/games/fps/system-shock-2s-npcs-had-such-unusual-shooting-animations-because-the-developers-forgot-to-record-mocap-for-enemies-with-guns/",
@@ -505,60 +561,6 @@
       "url": "https://www.pcgamer.com/hardware/steam-fan-turns-actual-valve-into-gift-card-for-their-brothers-christmas-present-it-quickly-escalated/",
       "source": "PC Gamer",
       "published_at": "2026-12-22T11:47:35Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "World of Warcraft: Forever's rapid-fire balance changes 'will not be the norm' going forward, say devs",
-      "url": "https://www.pcgamer.com/games/world-of-warcraft/world-of-warcraft-forevers-rapid-fire-balance-changes-will-not-be-the-norm-going-forward-say-devs/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-22T11:43:27Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Doom developer confirms that it looked into making a Perfect Dark reboot: 'There was some exploration happening'",
-      "url": "https://www.pcgamer.com/games/fps/doom-developer-confirms-that-it-looked-into-making-a-perfect-dark-reboot-there-was-some-exploration-happening/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-22T11:37:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Organisers of Parallels indie game event apologise to Unpacking developer after investigation found Zionism allegations were \"baseless\"",
-      "url": "https://www.rockpapershotgun.com/organisers-of-parallels-indie-game-event-apologise-to-unpacking-developer-after-investigation-found-zionism-allegations-were-baseless",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-12-22T11:30:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "\"You're reading more into this than is there\" - Epic prohibits gen-AI being trained on Fortnite, despite being all-in on the tech itself",
-      "url": "https://www.eurogamer.net/epic-games-update-terms-of-service-no-ai-training",
-      "source": "Eurogamer",
-      "published_at": "2026-12-22T11:07:10Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Alundra devs Matrix Corporation warn of \"firm action\" against the RPG's dodgy-looking Steam remaster, while confirming they weren't involved",
-      "url": "https://www.rockpapershotgun.com/alundra-devs-matrix-corporation-warn-of-firm-action-against-the-rpgs-dodgy-looking-steam-remaster-while-confirming-they-werent-involved",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-12-22T10:35:20Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "A stranger showing unexpected mercy in Marathon felt like a moment of brilliant rebellion in Bungie's otherwise brutal world",
-      "url": "https://www.eurogamer.net/marathon-best-of-2026",
-      "source": "Eurogamer",
-      "published_at": "2026-12-22T10:00:00Z",
       "games": [],
       "kind": "news",
       "highlight": false
