@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T23:30:21Z",
+  "generated_at": "2026-12-24T05:30:21Z",
   "sources": [
     {
       "name": "PC Gamer",
@@ -21,6 +21,24 @@
     }
   ],
   "items": [
+    {
+      "title": "System Shock 2's NPCs had such unusual shooting animations because the developers forgot to record mocap for enemies with guns",
+      "url": "https://www.pcgamer.com/games/fps/system-shock-2s-npcs-had-such-unusual-shooting-animations-because-the-developers-forgot-to-record-mocap-for-enemies-with-guns/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-24T01:58:48Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Lego Incredibles game delisted from Steam in the middle of a 95% off sale",
+      "url": "https://www.pcgamer.com/software/platforms/lego-incredibles-game-delisted-from-steam-in-the-middle-of-a-95-percent-off-sale/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-23T23:59:30Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
     {
       "title": "After suffering through two RPGs worth of Chadley, Final Fantasy 7 Revelation is finally letting players choose \"how frequently they receive guidance\"",
       "url": "https://www.eurogamer.net/final-fantasy-7-revelation-chadley-how-frequently-they-receive-guidance",
@@ -541,24 +559,6 @@
       "url": "https://www.eurogamer.net/marathon-best-of-2026",
       "source": "Eurogamer",
       "published_at": "2026-12-22T10:00:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Where are you in GTA 6? Only a fraction of players have managed to finish the game, and most are apparently in Chapter 3",
-      "url": "https://www.eurogamer.net/grand-theft-auto-6-gta-6-completion-rate-main-story-achievements-trophies",
-      "source": "Eurogamer",
-      "published_at": "2026-12-22T09:55:40Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "The Half-Life 3 subreddit has gone feral",
-      "url": "https://www.pcgamer.com/games/fps/the-half-life-3-subreddit-has-gone-feral/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-21T23:55:03Z",
       "games": [],
       "kind": "news",
       "highlight": false
