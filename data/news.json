@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T12:00:40Z",
+  "generated_at": "2026-12-24T13:33:12Z",
   "sources": [
     {
       "name": "PC Gamer",
@@ -21,6 +21,24 @@
     }
   ],
   "items": [
+    {
+      "title": "What's the secret of Capcom's recent success? Good QA, company says - it's \"a huge factor enabling Capcom to do what it's been able to do\"",
+      "url": "https://www.eurogamer.net/capcom-producer-praises-qa-team-secret-to-success",
+      "source": "Eurogamer",
+      "published_at": "2026-12-24T12:41:10Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Gen-AI malware attacks claim two more victims as 2026 draws to a close, including popular ROM website and indie game's Steam Workshop page",
+      "url": "https://www.eurogamer.net/ai-malware-attacks-vimms-lair-brotato-steam-workshop-mods",
+      "source": "Eurogamer",
+      "published_at": "2026-12-24T12:40:10Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
     {
       "title": "Mortal Shell 2 is a crushing action-RPG triumph, and our favourite game of 2026",
       "url": "https://www.rockpapershotgun.com/mortal-shell-2-is-a-crushing-action-rpg-triumph-and-our-favourite-game-of-2026",
@@ -543,24 +561,6 @@
       "url": "https://www.eurogamer.net/world-of-warcraft-forever-review",
       "source": "Eurogamer",
       "published_at": "2026-12-22T12:00:20Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "PlayStation dunked on after asking players which games they remember unwrapping at Christmas, apparently forgetting it's ending production of discs",
-      "url": "https://www.eurogamer.net/playstation-germany-x-post-deleted-christmas-tree-disc-memories",
-      "source": "Eurogamer",
-      "published_at": "2026-12-22T11:58:30Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Steam fan turns actual valve into gift card for their brother's Christmas present: 'it quickly escalated'",
-      "url": "https://www.pcgamer.com/hardware/steam-fan-turns-actual-valve-into-gift-card-for-their-brothers-christmas-present-it-quickly-escalated/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-22T11:47:35Z",
       "games": [],
       "kind": "news",
       "highlight": false
