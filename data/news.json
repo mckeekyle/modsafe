@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T06:30:12Z",
+  "generated_at": "2026-12-25T12:30:32Z",
   "sources": [
     {
       "name": "PC Gamer",
@@ -21,6 +21,33 @@
     }
   ],
   "items": [
+    {
+      "title": "PC Gamer Hardware Awards: The best gaming laptop of 2026 is\u2026 the Razer Blade 16",
+      "url": "https://www.pcgamer.com/hardware/gaming-laptops/pc-gamer-hardware-awards-the-best-gaming-laptop-of-2026-is-the-razer-blade-16/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-25T12:00:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "The first RPS Christmas Cracker 2026",
+      "url": "https://www.rockpapershotgun.com/the-first-rps-christmas-cracker-2026",
+      "source": "Rock Paper Shotgun",
+      "published_at": "2026-12-25T10:00:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "What we'll be playing this festive period - \"It is simply too interesting to ignore\"",
+      "url": "https://www.eurogamer.net/what-well-be-playing-this-festive-period-2026",
+      "source": "Eurogamer",
+      "published_at": "2026-12-25T08:00:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
     {
       "title": "v0.4.9 Open Beta",
       "url": "https://store.steampowered.com/news/app/3164500/view/1852363463761178",
@@ -534,33 +561,6 @@
       "url": "https://www.pcgamer.com/games/the-witcher/nonlinearity-is-a-big-priority-for-the-the-witcher-4s-kovir-and-cintra-arcs-most-of-the-things-you-wont-have-to-do-in-a-super-special-order/",
       "source": "PC Gamer",
       "published_at": "2026-12-22T17:24:08Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "After a mission gone wrong, you must escape from an increasingly burning woods in the magical, crunchy roguelike Dez Mil (10,000)",
-      "url": "https://www.rockpapershotgun.com/after-a-mission-gone-wrong-you-must-escape-from-an-increasingly-burning-woods-in-the-magical-crunchy-roguelike-dez-mil-10000",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-12-22T17:14:20Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Microsoft has dropped two new Bliss-inspired wallpapers to thank Windows 11 Insiders, but you can download them as themes, too",
-      "url": "https://www.pcgamer.com/software/windows/microsoft-has-dropped-two-new-bliss-inspired-wallpapers-to-thank-windows-11-insiders-but-you-can-download-them-as-themes-too/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-22T16:07:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Long-running MMORPG Aion is shutting down in North America next year",
-      "url": "https://www.pcgamer.com/games/mmo/long-running-mmorpg-aion-is-shutting-down-in-north-america-next-year/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-22T16:04:34Z",
       "games": [],
       "kind": "news",
       "highlight": false
