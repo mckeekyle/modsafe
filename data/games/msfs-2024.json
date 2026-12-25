@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T13:24:12Z",
+  "generated_at": "2026-12-25T18:29:07Z",
   "game": {
     "slug": "msfs-2024",
     "name": "Microsoft Flight Simulator 2024",
@@ -33,7 +33,7 @@
       "sensitive": true,
       "status": "Likely safe",
       "base_status": "Unknown / check",
-      "reason": "Latest release predates patch Sim Update 7.4; compatibility is unverified \u2014 check the project page. No open breakage reports 8 days after the patch.",
+      "reason": "Latest release predates patch Sim Update 7.4; compatibility is unverified \u2014 check the project page. No open breakage reports 9 days after the patch.",
       "breakage_reports": [],
       "official": null,
       "release_tag": "v2024.1.0",
@@ -55,7 +55,7 @@
       "sensitive": true,
       "status": "Likely safe",
       "base_status": "Unknown / check",
-      "reason": "Latest release predates patch Sim Update 7.4; compatibility is unverified \u2014 check the project page. Patch is 8 days old; no breakage signal available.",
+      "reason": "Latest release predates patch Sim Update 7.4; compatibility is unverified \u2014 check the project page. Patch is 9 days old; no breakage signal available.",
       "breakage_reports": [],
       "official": null,
       "release_tag": "7.5.10",
@@ -77,7 +77,7 @@
       "sensitive": true,
       "status": "Likely safe",
       "base_status": "Unknown / check",
-      "reason": "Latest release predates patch Sim Update 7.4; compatibility is unverified \u2014 check the project page. No open breakage reports 8 days after the patch.",
+      "reason": "Latest release predates patch Sim Update 7.4; compatibility is unverified \u2014 check the project page. No open breakage reports 9 days after the patch.",
       "breakage_reports": [],
       "official": null,
       "release_tag": "11.4.3",
@@ -133,6 +133,20 @@
           "first_mention_at": null
         },
         {
+          "id": "fsuipc7",
+          "short": "FSUIPC7",
+          "name": "FSUIPC7",
+          "status": "No post-patch release",
+          "release_tag": null,
+          "release_published_at": null,
+          "mentions_patch": false,
+          "first_release_tag": null,
+          "first_release_at": null,
+          "data_from": "2026-11-21T12:00:00Z",
+          "first_mention_tag": null,
+          "first_mention_at": null
+        },
+        {
           "id": "mobiflight",
           "short": "MobiFlight",
           "name": "MobiFlight Connector (SimConnect/WASM)",
@@ -175,6 +189,20 @@
           "first_mention_at": null
         },
         {
+          "id": "fsuipc7",
+          "short": "FSUIPC7",
+          "name": "FSUIPC7",
+          "status": "No post-patch release",
+          "release_tag": null,
+          "release_published_at": null,
+          "mentions_patch": false,
+          "first_release_tag": null,
+          "first_release_at": null,
+          "data_from": "2026-11-21T12:00:00Z",
+          "first_mention_tag": null,
+          "first_mention_at": null
+        },
+        {
           "id": "mobiflight",
           "short": "MobiFlight",
           "name": "MobiFlight Connector (SimConnect/WASM)",
@@ -209,6 +237,20 @@
           "first_release_tag": null,
           "first_release_at": null,
           "data_from": "2026-06-07T03:26:42Z",
+          "first_mention_tag": null,
+          "first_mention_at": null
+        },
+        {
+          "id": "fsuipc7",
+          "short": "FSUIPC7",
+          "name": "FSUIPC7",
+          "status": "Likely safe",
+          "release_tag": "7.5.10",
+          "release_published_at": "2026-11-21T12:00:00Z",
+          "mentions_patch": false,
+          "first_release_tag": "7.5.10",
+          "first_release_at": "2026-11-21T12:00:00Z",
+          "data_from": "2026-11-21T12:00:00Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -251,6 +293,20 @@
           "first_mention_at": null
         },
         {
+          "id": "fsuipc7",
+          "short": "FSUIPC7",
+          "name": "FSUIPC7",
+          "status": "Likely safe",
+          "release_tag": "7.5.10",
+          "release_published_at": "2026-11-21T12:00:00Z",
+          "mentions_patch": false,
+          "first_release_tag": "7.5.10",
+          "first_release_at": "2026-11-21T12:00:00Z",
+          "data_from": "2026-11-21T12:00:00Z",
+          "first_mention_tag": null,
+          "first_mention_at": null
+        },
+        {
           "id": "mobiflight",
           "short": "MobiFlight",
           "name": "MobiFlight Connector (SimConnect/WASM)",
@@ -285,6 +341,20 @@
           "first_release_tag": null,
           "first_release_at": null,
           "data_from": "2026-06-07T03:26:42Z",
+          "first_mention_tag": null,
+          "first_mention_at": null
+        },
+        {
+          "id": "fsuipc7",
+          "short": "FSUIPC7",
+          "name": "FSUIPC7",
+          "status": "Likely safe",
+          "release_tag": "7.5.10",
+          "release_published_at": "2026-11-21T12:00:00Z",
+          "mentions_patch": false,
+          "first_release_tag": "7.5.10",
+          "first_release_at": "2026-11-21T12:00:00Z",
+          "data_from": "2026-11-21T12:00:00Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -327,6 +397,20 @@
           "first_mention_at": null
         },
         {
+          "id": "fsuipc7",
+          "short": "FSUIPC7",
+          "name": "FSUIPC7",
+          "status": "Likely safe",
+          "release_tag": "7.5.10",
+          "release_published_at": "2026-11-21T12:00:00Z",
+          "mentions_patch": false,
+          "first_release_tag": "7.5.10",
+          "first_release_at": "2026-11-21T12:00:00Z",
+          "data_from": "2026-11-21T12:00:00Z",
+          "first_mention_tag": null,
+          "first_mention_at": null
+        },
+        {
           "id": "mobiflight",
           "short": "MobiFlight",
           "name": "MobiFlight Connector (SimConnect/WASM)",
@@ -361,6 +445,20 @@
           "first_release_tag": "v2024.1.0",
           "first_release_at": "2026-08-22T18:22:33Z",
           "data_from": "2026-06-07T03:26:42Z",
+          "first_mention_tag": null,
+          "first_mention_at": null
+        },
+        {
+          "id": "fsuipc7",
+          "short": "FSUIPC7",
+          "name": "FSUIPC7",
+          "status": "Likely safe",
+          "release_tag": "7.5.10",
+          "release_published_at": "2026-11-21T12:00:00Z",
+          "mentions_patch": false,
+          "first_release_tag": "7.5.10",
+          "first_release_at": "2026-11-21T12:00:00Z",
+          "data_from": "2026-11-21T12:00:00Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -403,6 +501,20 @@
           "first_mention_at": null
         },
         {
+          "id": "fsuipc7",
+          "short": "FSUIPC7",
+          "name": "FSUIPC7",
+          "status": "Likely safe",
+          "release_tag": "7.5.10",
+          "release_published_at": "2026-11-21T12:00:00Z",
+          "mentions_patch": false,
+          "first_release_tag": "7.5.10",
+          "first_release_at": "2026-11-21T12:00:00Z",
+          "data_from": "2026-11-21T12:00:00Z",
+          "first_mention_tag": null,
+          "first_mention_at": null
+        },
+        {
           "id": "mobiflight",
           "short": "MobiFlight",
           "name": "MobiFlight Connector (SimConnect/WASM)",
@@ -441,6 +553,20 @@
           "first_mention_at": null
         },
         {
+          "id": "fsuipc7",
+          "short": "FSUIPC7",
+          "name": "FSUIPC7",
+          "status": "Likely safe",
+          "release_tag": "7.5.10",
+          "release_published_at": "2026-11-21T12:00:00Z",
+          "mentions_patch": false,
+          "first_release_tag": "7.5.10",
+          "first_release_at": "2026-11-21T12:00:00Z",
+          "data_from": "2026-11-21T12:00:00Z",
+          "first_mention_tag": null,
+          "first_mention_at": null
+        },
+        {
           "id": "mobiflight",
           "short": "MobiFlight",
           "name": "MobiFlight Connector (SimConnect/WASM)",
@@ -475,6 +601,20 @@
           "first_release_tag": "v2024.1.0",
           "first_release_at": "2026-08-22T18:22:33Z",
           "data_from": "2026-06-07T03:26:42Z",
+          "first_mention_tag": null,
+          "first_mention_at": null
+        },
+        {
+          "id": "fsuipc7",
+          "short": "FSUIPC7",
+          "name": "FSUIPC7",
+          "status": "Likely safe",
+          "release_tag": "7.5.10",
+          "release_published_at": "2026-11-21T12:00:00Z",
+          "mentions_patch": false,
+          "first_release_tag": "7.5.10",
+          "first_release_at": "2026-11-21T12:00:00Z",
+          "data_from": "2026-11-21T12:00:00Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
