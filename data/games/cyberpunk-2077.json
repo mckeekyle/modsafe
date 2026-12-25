@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T18:27:22Z",
+  "generated_at": "2026-12-25T19:27:52Z",
   "game": {
     "slug": "cyberpunk-2077",
     "name": "Cyberpunk 2077",
@@ -114,10 +114,10 @@
       "reason": "Latest release is on/after patch Patch 2.51; an earlier post-patch release (v1.29.0) explicitly mentioned that version.",
       "breakage_reports": [],
       "official": null,
-      "release_tag": "v1.29.3",
-      "release_name": "ArchiveXL 1.29.3",
-      "release_published_at": "2026-12-20T21:08:19Z",
-      "release_url": "https://github.com/psiberx/cp2077-archive-xl/releases/tag/v1.29.3",
+      "release_tag": "v1.29.4",
+      "release_name": "ArchiveXL 1.29.4",
+      "release_published_at": "2026-12-24T13:38:27Z",
+      "release_url": "https://github.com/psiberx/cp2077-archive-xl/releases/tag/v1.29.4",
       "mentions_patch": true,
       "newer_than_patch": true,
       "mention_releases": [
@@ -138,10 +138,10 @@
       "reason": "Latest release is on/after patch Patch 2.51; an earlier post-patch release (v1.13.0) explicitly mentioned that version.",
       "breakage_reports": [],
       "official": null,
-      "release_tag": "v1.13.1",
-      "release_name": "TweakXL 1.13.1",
-      "release_published_at": "2026-12-14T17:30:39Z",
-      "release_url": "https://github.com/psiberx/cp2077-tweak-xl/releases/tag/v1.13.1",
+      "release_tag": "v1.13.2",
+      "release_name": "TweakXL 1.13.2",
+      "release_published_at": "2026-12-24T13:49:01Z",
+      "release_url": "https://github.com/psiberx/cp2077-tweak-xl/releases/tag/v1.13.2",
       "mentions_patch": true,
       "newer_than_patch": true,
       "mention_releases": [
@@ -162,10 +162,10 @@
       "reason": "Latest release is on/after patch Patch 2.51; an earlier post-patch release (v1.22.0) explicitly mentioned that version.",
       "breakage_reports": [],
       "official": null,
-      "release_tag": "v1.22.4",
-      "release_name": "Codeware 1.22.4",
-      "release_published_at": "2026-12-20T18:15:05Z",
-      "release_url": "https://github.com/psiberx/cp2077-codeware/releases/tag/v1.22.4",
+      "release_tag": "v1.23.0",
+      "release_name": "Codeware 1.23.0",
+      "release_published_at": "2026-12-25T19:03:59Z",
+      "release_url": "https://github.com/psiberx/cp2077-codeware/releases/tag/v1.23.0",
       "mentions_patch": true,
       "newer_than_patch": true,
       "mention_releases": [
@@ -263,7 +263,7 @@
           "mentions_patch": true,
           "first_release_tag": "v1.22.0",
           "first_release_at": "2026-12-14T11:25:44Z",
-          "data_from": "2025-01-04T23:15:01Z",
+          "data_from": "2025-01-07T23:06:14Z",
           "first_mention_tag": "v1.22.0",
           "first_mention_at": "2026-12-14T11:25:44Z"
         }
@@ -357,7 +357,7 @@
           "mentions_patch": true,
           "first_release_tag": "v1.21.0",
           "first_release_at": "2026-10-25T08:07:31Z",
-          "data_from": "2025-01-04T23:15:01Z",
+          "data_from": "2025-01-07T23:06:14Z",
           "first_mention_tag": "v1.21.0",
           "first_mention_at": "2026-10-25T08:07:31Z"
         }
@@ -451,7 +451,7 @@
           "mentions_patch": true,
           "first_release_tag": "v1.18.0",
           "first_release_at": "2025-09-11T18:37:56Z",
-          "data_from": "2025-01-04T23:15:01Z",
+          "data_from": "2025-01-07T23:06:14Z",
           "first_mention_tag": "v1.18.0",
           "first_mention_at": "2025-09-11T18:37:56Z"
         }
@@ -545,7 +545,7 @@
           "mentions_patch": true,
           "first_release_tag": "v1.17.0",
           "first_release_at": "2025-07-17T21:23:37Z",
-          "data_from": "2025-01-04T23:15:01Z",
+          "data_from": "2025-01-07T23:06:14Z",
           "first_mention_tag": "v1.17.0",
           "first_mention_at": "2025-07-17T21:23:37Z"
         }
@@ -639,7 +639,7 @@
           "mentions_patch": true,
           "first_release_tag": "v1.15.0",
           "first_release_at": "2025-01-23T17:02:14Z",
-          "data_from": "2025-01-04T23:15:01Z",
+          "data_from": "2025-01-07T23:06:14Z",
           "first_mention_tag": "v1.15.0",
           "first_mention_at": "2025-01-23T17:02:14Z"
         }
@@ -728,12 +728,12 @@
           "short": "Codeware",
           "name": "Codeware",
           "status": "Likely safe",
-          "release_tag": "v1.14.0",
-          "release_published_at": "2025-01-04T23:15:01Z",
+          "release_tag": "v1.14.1",
+          "release_published_at": "2025-01-07T23:06:14Z",
           "mentions_patch": false,
-          "first_release_tag": "v1.14.0",
-          "first_release_at": "2025-01-04T23:15:01Z",
-          "data_from": "2025-01-04T23:15:01Z",
+          "first_release_tag": "v1.14.1",
+          "first_release_at": "2025-01-07T23:06:14Z",
+          "data_from": "2025-01-07T23:06:14Z",
           "first_mention_tag": null,
           "first_mention_at": null
         }
@@ -822,12 +822,12 @@
           "short": "Codeware",
           "name": "Codeware",
           "status": "Likely safe",
-          "release_tag": "v1.14.0",
-          "release_published_at": "2025-01-04T23:15:01Z",
+          "release_tag": "v1.14.1",
+          "release_published_at": "2025-01-07T23:06:14Z",
           "mentions_patch": false,
-          "first_release_tag": "v1.14.0",
-          "first_release_at": "2025-01-04T23:15:01Z",
-          "data_from": "2025-01-04T23:15:01Z",
+          "first_release_tag": "v1.14.1",
+          "first_release_at": "2025-01-07T23:06:14Z",
+          "data_from": "2025-01-07T23:06:14Z",
           "first_mention_tag": null,
           "first_mention_at": null
         }
@@ -916,12 +916,12 @@
           "short": "Codeware",
           "name": "Codeware",
           "status": "Likely safe",
-          "release_tag": "v1.14.0",
-          "release_published_at": "2025-01-04T23:15:01Z",
+          "release_tag": "v1.14.1",
+          "release_published_at": "2025-01-07T23:06:14Z",
           "mentions_patch": false,
-          "first_release_tag": "v1.14.0",
-          "first_release_at": "2025-01-04T23:15:01Z",
-          "data_from": "2025-01-04T23:15:01Z",
+          "first_release_tag": "v1.14.1",
+          "first_release_at": "2025-01-07T23:06:14Z",
+          "data_from": "2025-01-07T23:06:14Z",
           "first_mention_tag": null,
           "first_mention_at": null
         }
@@ -1010,12 +1010,12 @@
           "short": "Codeware",
           "name": "Codeware",
           "status": "Likely safe",
-          "release_tag": "v1.14.0",
-          "release_published_at": "2025-01-04T23:15:01Z",
+          "release_tag": "v1.14.1",
+          "release_published_at": "2025-01-07T23:06:14Z",
           "mentions_patch": false,
-          "first_release_tag": "v1.14.0",
-          "first_release_at": "2025-01-04T23:15:01Z",
-          "data_from": "2025-01-04T23:15:01Z",
+          "first_release_tag": "v1.14.1",
+          "first_release_at": "2025-01-07T23:06:14Z",
+          "data_from": "2025-01-07T23:06:14Z",
           "first_mention_tag": null,
           "first_mention_at": null
         }
@@ -1104,12 +1104,12 @@
           "short": "Codeware",
           "name": "Codeware",
           "status": "Likely safe",
-          "release_tag": "v1.14.0",
-          "release_published_at": "2025-01-04T23:15:01Z",
+          "release_tag": "v1.14.1",
+          "release_published_at": "2025-01-07T23:06:14Z",
           "mentions_patch": false,
-          "first_release_tag": "v1.14.0",
-          "first_release_at": "2025-01-04T23:15:01Z",
-          "data_from": "2025-01-04T23:15:01Z",
+          "first_release_tag": "v1.14.1",
+          "first_release_at": "2025-01-07T23:06:14Z",
+          "data_from": "2025-01-07T23:06:14Z",
           "first_mention_tag": null,
           "first_mention_at": null
         }
@@ -1198,12 +1198,12 @@
           "short": "Codeware",
           "name": "Codeware",
           "status": "Likely safe",
-          "release_tag": "v1.14.0",
-          "release_published_at": "2025-01-04T23:15:01Z",
+          "release_tag": "v1.14.1",
+          "release_published_at": "2025-01-07T23:06:14Z",
           "mentions_patch": false,
-          "first_release_tag": "v1.14.0",
-          "first_release_at": "2025-01-04T23:15:01Z",
-          "data_from": "2025-01-04T23:15:01Z",
+          "first_release_tag": "v1.14.1",
+          "first_release_at": "2025-01-07T23:06:14Z",
+          "data_from": "2025-01-07T23:06:14Z",
           "first_mention_tag": null,
           "first_mention_at": null
         }
@@ -1292,12 +1292,12 @@
           "short": "Codeware",
           "name": "Codeware",
           "status": "Likely safe",
-          "release_tag": "v1.14.0",
-          "release_published_at": "2025-01-04T23:15:01Z",
+          "release_tag": "v1.14.1",
+          "release_published_at": "2025-01-07T23:06:14Z",
           "mentions_patch": false,
-          "first_release_tag": "v1.14.0",
-          "first_release_at": "2025-01-04T23:15:01Z",
-          "data_from": "2025-01-04T23:15:01Z",
+          "first_release_tag": "v1.14.1",
+          "first_release_at": "2025-01-07T23:06:14Z",
+          "data_from": "2025-01-07T23:06:14Z",
           "first_mention_tag": null,
           "first_mention_at": null
         }
