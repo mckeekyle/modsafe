@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T00:03:42Z",
+  "generated_at": "2026-12-25T05:15:16Z",
   "game": {
     "slug": "schedule-i",
     "name": "Schedule I",
@@ -906,6 +906,12 @@
   ],
   "news": [
     {
+      "title": "v0.4.9 Open Beta",
+      "url": "https://store.steampowered.com/news/app/3164500/view/1852363463761178",
+      "published_at": "2026-12-25T00:27:21Z",
+      "is_patch": false
+    },
+    {
       "title": "v0.4.8: Localization",
       "url": "https://store.steampowered.com/news/app/3164500/view/1852363463758740",
       "published_at": "2026-12-24T09:52:25Z",
@@ -958,12 +964,6 @@
       "url": "https://store.steampowered.com/news/app/3164500/view/1839676055889605",
       "published_at": "2026-08-01T00:08:26Z",
       "is_patch": true
-    },
-    {
-      "title": "v0.4.6 Open Beta",
-      "url": "https://store.steampowered.com/news/app/3164500/view/1836506165582327",
-      "published_at": "2026-07-09T05:36:36Z",
-      "is_patch": false
     }
   ],
   "channels": [],

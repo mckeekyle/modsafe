@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T00:03:44Z",
+  "generated_at": "2026-12-25T05:15:19Z",
   "sources": [
     {
       "name": "PC Gamer",
@@ -21,6 +21,17 @@
     }
   ],
   "items": [
+    {
+      "title": "v0.4.9 Open Beta",
+      "url": "https://store.steampowered.com/news/app/3164500/view/1852363463761178",
+      "source": "Steam \u00b7 Schedule I",
+      "published_at": "2026-12-25T00:27:21Z",
+      "games": [
+        "schedule-i"
+      ],
+      "kind": "announcement",
+      "highlight": false
+    },
     {
       "title": "On Saturday, Path of Exile 2's Karui faction is set to unleash a 'weapon of mass corruption' on its foes",
       "url": "https://www.pcgamer.com/games/rpg/on-saturday-path-of-exile-2s-karui-faction-is-set-to-unleash-a-weapon-of-mass-corruption-on-its-foes/",
@@ -550,15 +561,6 @@
       "url": "https://www.pcgamer.com/games/mmo/long-running-mmorpg-aion-is-shutting-down-in-north-america-next-year/",
       "source": "PC Gamer",
       "published_at": "2026-12-22T16:04:34Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Modders making Crusader Kings 3's The Elder Scrolls total conversion mod announce split from series in protest of Paradox's gen AI use",
-      "url": "https://www.rockpapershotgun.com/modders-making-crusader-kings-3s-the-elder-scrolls-total-conversion-mod-announce-split-from-series-in-protest-of-paradoxs-gen-ai-use",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-12-22T15:43:30Z",
       "games": [],
       "kind": "news",
       "highlight": false
