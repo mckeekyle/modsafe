@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T18:28:47Z",
+  "generated_at": "2026-12-25T22:39:46Z",
   "game": {
     "slug": "rimworld",
     "name": "RimWorld",
@@ -57,7 +57,7 @@
       "sensitive": true,
       "status": "Not ported yet",
       "base_status": "Unknown / check",
-      "reason": "Latest release predates patch 1.7; compatibility is unverified \u2014 check the project page. No open breakage reports 21 days after the patch. Note: Steam's public build changed on 2026-12-16 (build 27448281) without an announcement; this status reflects the last announced patch, so recheck if you hit problems. Hand-checked 2026-12-20: HugsLib has no build for 1.7, the update that moved RimWorld to Ludeon's new Waylith engine. Its newest release (v12.0.0, July 2025) and its Workshop version list stop at 1.6. An open community pull request porting it to 1.7 (#118) says the existing build doesn't load on the new engine, players on the 1.7 test branch reported errors on game load, and since Dec 3 its Workshop page has filled with requests for a 1.7 version. An unofficial 1.7 version by another author is on the Workshop (about 21,000 subscribers); ModSafe hasn't tested it, and it shouldn't be used together with the original. Ludeon says most mods work on 1.7 unchanged, but mods that require HugsLib should wait for an official 1.7 release or stay on the version-1.6 branch.",
+      "reason": "Latest release predates patch 1.7; compatibility is unverified \u2014 check the project page. No open breakage reports 22 days after the patch. Note: Steam's public build changed on 2026-12-16 (build 27448281) without an announcement; this status reflects the last announced patch, so recheck if you hit problems. Hand-checked 2026-12-20: HugsLib has no build for 1.7, the update that moved RimWorld to Ludeon's new Waylith engine. Its newest release (v12.0.0, July 2025) and its Workshop version list stop at 1.6. An open community pull request porting it to 1.7 (#118) says the existing build doesn't load on the new engine, players on the 1.7 test branch reported errors on game load, and since Dec 3 its Workshop page has filled with requests for a 1.7 version. An unofficial 1.7 version by another author is on the Workshop (about 21,000 subscribers); ModSafe hasn't tested it, and it shouldn't be used together with the original. Ludeon says most mods work on 1.7 unchanged, but mods that require HugsLib should wait for an official 1.7 release or stay on the version-1.6 branch.",
       "breakage_reports": [],
       "official": null,
       "release_tag": "v12.0.0",

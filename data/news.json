@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T18:30:30Z",
+  "generated_at": "2026-12-25T22:43:02Z",
   "sources": [
     {
       "name": "PC Gamer",
@@ -21,6 +21,15 @@
     }
   ],
   "items": [
+    {
+      "title": "Boxing Day PC gaming deals 2026",
+      "url": "https://www.pcgamer.com/hardware/boxing-day-pc-gaming-deals-2026-the-best-end-of-year-discounts-on-the-gaming-gear-we-love/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-25T20:00:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
     {
       "title": "Genuine question: does anyone really care about DLSS 5 now?",
       "url": "https://www.pcgamer.com/hardware/graphics-cards/genuine-question-does-anyone-really-care-about-dlss-5-now/",
@@ -58,8 +67,8 @@
       "highlight": false
     },
     {
-      "title": "I've learned it's never too late to get weirdly into a NAS and spend your evenings and weekends installing Docker containers",
-      "url": "https://www.pcgamer.com/hardware/storage/ive-learned-its-never-too-late-to-get-weirdly-into-a-nas-and-spend-your-evenings-and-weekends-installing-docker-containers/",
+      "title": "In 2026 AI reached its no ethical consumption under capitalism moment",
+      "url": "https://www.pcgamer.com/gaming-industry/in-2026-ai-reached-its-no-ethical-consumption-under-capitalism-moment/",
       "source": "PC Gamer",
       "published_at": "2026-12-25T16:00:00Z",
       "games": [],
@@ -67,8 +76,8 @@
       "highlight": false
     },
     {
-      "title": "In 2026 AI reached its no ethical consumption under capitalism moment",
-      "url": "https://www.pcgamer.com/gaming-industry/in-2026-ai-reached-its-no-ethical-consumption-under-capitalism-moment/",
+      "title": "I've learned it's never too late to get weirdly into a NAS and spend your evenings and weekends installing Docker containers",
+      "url": "https://www.pcgamer.com/hardware/storage/ive-learned-its-never-too-late-to-get-weirdly-into-a-nas-and-spend-your-evenings-and-weekends-installing-docker-containers/",
       "source": "PC Gamer",
       "published_at": "2026-12-25T16:00:00Z",
       "games": [],
@@ -552,15 +561,6 @@
       "url": "https://www.pcgamer.com/games/fps/steam-mini-hit-standard-procedures-is-a-hostage-negotiation-fps-with-floppy-ragdolls/",
       "source": "PC Gamer",
       "published_at": "2026-12-23T00:27:32Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "The 6 things we want most from GTA 6 Online",
-      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-online/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-23T00:18:56Z",
       "games": [],
       "kind": "news",
       "highlight": false

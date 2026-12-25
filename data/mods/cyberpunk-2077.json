@@ -63,7 +63,7 @@
         "red4ext"
       ],
       "framework_id": "archive-xl",
-      "last_updated": "2026-12-20"
+      "last_updated": "2026-12-25"
     },
     {
       "id": "tweak-xl",
@@ -78,7 +78,7 @@
         "red4ext"
       ],
       "framework_id": "tweak-xl",
-      "last_updated": "2026-12-21"
+      "last_updated": "2026-12-25"
     },
     {
       "id": "codeware",
@@ -93,7 +93,7 @@
         "red4ext"
       ],
       "framework_id": "codeware",
-      "last_updated": "2026-12-20"
+      "last_updated": "2026-12-25"
     },
     {
       "id": "native-settings-ui",
