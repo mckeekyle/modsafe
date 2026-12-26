@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T12:42:33Z",
+  "generated_at": "2026-12-26T13:00:15Z",
   "sources": [
     {
       "name": "PC Gamer",
@@ -21,6 +21,15 @@
     }
   ],
   "items": [
+    {
+      "title": "The 50 best games of 2026, ranked: 50-41",
+      "url": "https://www.eurogamer.net/the-50-best-games-of-2026-ranked",
+      "source": "Eurogamer",
+      "published_at": "2026-12-26T13:00:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
     {
       "title": "Best deals on gaming laptops",
       "url": "https://www.pcgamer.com/gaming-laptop-deals/",
@@ -121,8 +130,8 @@
       "highlight": false
     },
     {
-      "title": "I've learned it's never too late to get weirdly into a NAS and spend your evenings and weekends installing Docker containers",
-      "url": "https://www.pcgamer.com/hardware/storage/ive-learned-its-never-too-late-to-get-weirdly-into-a-nas-and-spend-your-evenings-and-weekends-installing-docker-containers/",
+      "title": "In 2026 AI reached its no ethical consumption under capitalism moment",
+      "url": "https://www.pcgamer.com/gaming-industry/in-2026-ai-reached-its-no-ethical-consumption-under-capitalism-moment/",
       "source": "PC Gamer",
       "published_at": "2026-12-25T16:00:00Z",
       "games": [],
@@ -130,8 +139,8 @@
       "highlight": false
     },
     {
-      "title": "In 2026 AI reached its no ethical consumption under capitalism moment",
-      "url": "https://www.pcgamer.com/gaming-industry/in-2026-ai-reached-its-no-ethical-consumption-under-capitalism-moment/",
+      "title": "I've learned it's never too late to get weirdly into a NAS and spend your evenings and weekends installing Docker containers",
+      "url": "https://www.pcgamer.com/hardware/storage/ive-learned-its-never-too-late-to-get-weirdly-into-a-nas-and-spend-your-evenings-and-weekends-installing-docker-containers/",
       "source": "PC Gamer",
       "published_at": "2026-12-25T16:00:00Z",
       "games": [],
@@ -552,15 +561,6 @@
       "url": "https://www.pcgamer.com/hardware/gaming-headsets/the-best-gaming-headset-deals-today-the-biggest-discounts-at-amazon-newegg-best-buy-and-beyond/",
       "source": "PC Gamer",
       "published_at": "2026-12-23T11:00:59Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "After Ace Combat 8, all I want is more time in the cockpit",
-      "url": "https://www.pcgamer.com/games/action/after-ace-combat-8-all-i-want-is-more-time-in-the-cockpit/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-23T11:00:00Z",
       "games": [],
       "kind": "news",
       "highlight": false
