@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T13:00:15Z",
+  "generated_at": "2026-12-26T19:00:16Z",
   "sources": [
     {
       "name": "PC Gamer",
@@ -21,6 +21,98 @@
     }
   ],
   "items": [
+    {
+      "title": "Spike Chunsoft says it will take 'firm action' against leaked Danganrona 2x2 footage and 'pursue further legal action' in the most serious cases",
+      "url": "https://www.pcgamer.com/games/visual-novel/spike-chunsoft-says-it-will-take-firm-action-against-leaked-danganrona-2x2-footage-and-pursue-further-legal-action-in-the-most-serious-cases/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-26T18:29:55Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Thief: The Tarnished Mirror is the best official addition to Thief in 26 years, but we owe it all to the fan missions",
+      "url": "https://www.pcgamer.com/games/sim/thief-the-tarnished-mirror-is-the-best-official-addition-to-thief-in-26-years-but-we-owe-it-all-to-the-fan-missions/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-26T18:00:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Insect brains playing Doom, binocular overlap and dancing Amazon speakers were just some of our hardware highlights of 2026",
+      "url": "https://www.pcgamer.com/hardware/insect-brains-playing-doom-binocular-overlap-and-dancing-amazon-speakers-were-just-some-of-our-hardware-highlights-of-2026/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-26T18:00:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "PC Gamer FPS expert Morgan Park's top 10 games of the year",
+      "url": "https://www.pcgamer.com/games/pc-gamer-fps-expert-morgan-parks-top-10-games-of-the-year/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-26T17:00:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Stardew Valley is still king of cozy gaming and that's healthy, actually",
+      "url": "https://www.pcgamer.com/games/life-sim/stardew-valley-is-still-king-of-cozy-gaming-and-thats-healthy-actually/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-26T16:00:00Z",
+      "games": [
+        "stardew-valley"
+      ],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "The Razer Wolverine V4 Pro is the best thing I've tested in 2026, improving on the old model while adding a hefty sprinkle of customisation to the pot",
+      "url": "https://www.pcgamer.com/hardware/controllers/the-razer-wolverine-v4-pro-is-the-best-thing-ive-tested-in-2026-improving-on-the-old-model-while-adding-a-hefty-sprinkle-of-customisation-to-the-pot/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-26T16:00:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "The RPS Selection Box: Callum's bonus games of the year 2026",
+      "url": "https://www.rockpapershotgun.com/the-rps-selection-box-callum-bonus-games-of-the-year-2026",
+      "source": "Rock Paper Shotgun",
+      "published_at": "2026-12-26T16:00:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Remember when copy protection was fun?",
+      "url": "https://www.pcgamer.com/gaming-industry/remember-when-copy-protection-was-fun/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-26T15:00:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "PC Gamer Hardware Awards: The best gaming CPU of 2026 is\u2026 the Intel Core Ultra 7 270K Plus",
+      "url": "https://www.pcgamer.com/hardware/processors/pc-gamer-hardware-awards-the-best-gaming-cpu-of-2026-is-the-intel-core-ultra-7-270k-plus/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-26T14:00:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "I bloody love my Steam Machine no matter what the internet says, and I hope Valve sticks to its guns",
+      "url": "https://www.pcgamer.com/hardware/steam-machines/i-bloody-love-my-steam-machine-no-matter-what-the-internet-says-and-i-hope-valve-sticks-to-its-guns/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-26T14:00:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
     {
       "title": "The 50 best games of 2026, ranked: 50-41",
       "url": "https://www.eurogamer.net/the-50-best-games-of-2026-ranked",
@@ -49,7 +141,7 @@
       "highlight": false
     },
     {
-      "title": "The RPS 100: Reader Edition (2025) - your favourite games of all time",
+      "title": "The RPS 100: Reader Edition (2026) - your favourite games of all time",
       "url": "https://www.rockpapershotgun.com/the-rps-100-reader-edition-2025-your-favourite-games-of-all-time-1",
       "source": "Rock Paper Shotgun",
       "published_at": "2026-12-26T12:00:00Z",
@@ -471,96 +563,6 @@
       "url": "https://www.rockpapershotgun.com/nvidias-political-melodrama-makes-more-sense-when-you-look-at-how-its-sold-graphics-cards-for-the-past-20-years",
       "source": "Rock Paper Shotgun",
       "published_at": "2026-12-23T16:58:10Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "AI is to videogames what Ozempic is to Hollywood celebs, says Cliff Bleszinski: 'Everyone's doing it, no one is admitting it'",
-      "url": "https://www.pcgamer.com/gaming-industry/ai-is-to-videogames-what-ozempic-is-to-hollywood-celebs-says-cliff-bleszinski-everyones-doing-it-no-one-is-admitting-it/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-23T15:57:53Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Steam is a strip mall now",
-      "url": "https://www.pcgamer.com/software/platforms/steam-is-a-strip-mall-now/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-23T15:00:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Backlash erupts as popular streamer xQc AI-clones indie game live on camera",
-      "url": "https://www.eurogamer.net/xqc-generative-ai-clone-basement-to-the-sky",
-      "source": "Eurogamer",
-      "published_at": "2026-12-23T14:10:20Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "US Federal Trade Commission sues Roblox for putting children at risk of online sexual predation",
-      "url": "https://www.eurogamer.net/ftc-sues-roblox-for-putting-children-at-risk-of-online-predators",
-      "source": "Eurogamer",
-      "published_at": "2026-12-23T12:21:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "The Blood of Dawnwalker's volatile, intricate vampire realm helped make it one of 2026's most malleable RPGs",
-      "url": "https://www.rockpapershotgun.com/the-blood-of-dawnwalkers-volatile-intricate-vampire-realm-helped-make-it-one-of-2026s-most-malleable-rpgs",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-12-23T12:00:30Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Mortal Shell 2, one of the most brutal Soulslikes, reaches an \"incredibly rewarding\" sales milestone",
-      "url": "https://www.eurogamer.net/mortal-shell-2-one-million-sales-major-update-2027",
-      "source": "Eurogamer",
-      "published_at": "2026-12-23T11:36:40Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Best cheap PC controller deals",
-      "url": "https://www.pcgamer.com/hardware/controllers/best-cheap-pc-controller-deals/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-23T11:23:38Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Gaming keyboard deals",
-      "url": "https://www.pcgamer.com/hardware/gaming-keyboards/best-gaming-keyboard-deals-your-choice-of-thocky-chocky-or-clicky/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-23T11:22:47Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Hollow Knight: Silksong's next expansion Steelslayer sees Hornet hunted by mysterious assassins",
-      "url": "https://www.rockpapershotgun.com/hollow-knight-silksongs-next-expansion-steelslayer-sees-hornet-hunted-by-mysterious-assassins",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-12-23T11:17:20Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "The best gaming headset deals today - the biggest discounts at Amazon, Newegg, Best Buy and beyond",
-      "url": "https://www.pcgamer.com/hardware/gaming-headsets/the-best-gaming-headset-deals-today-the-biggest-discounts-at-amazon-newegg-best-buy-and-beyond/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-23T11:00:59Z",
       "games": [],
       "kind": "news",
       "highlight": false
