@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T07:00:13Z",
+  "generated_at": "2026-12-26T12:42:33Z",
   "sources": [
     {
       "name": "PC Gamer",
@@ -21,6 +21,60 @@
     }
   ],
   "items": [
+    {
+      "title": "Best deals on gaming laptops",
+      "url": "https://www.pcgamer.com/gaming-laptop-deals/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-26T12:15:06Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "PC Gamer Hardware Awards: The best gaming handheld of 2026 is... the Acer Predator Atlas 8",
+      "url": "https://www.pcgamer.com/hardware/handheld-gaming-pcs/pc-gamer-hardware-awards-the-best-gaming-handheld-of-2026-is-the-acer-predator-atlas-8/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-26T12:00:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "The RPS 100: Reader Edition (2025) - your favourite games of all time",
+      "url": "https://www.rockpapershotgun.com/the-rps-100-reader-edition-2025-your-favourite-games-of-all-time-1",
+      "source": "Rock Paper Shotgun",
+      "published_at": "2026-12-26T12:00:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "The second RPS Christmas Cracker 2026",
+      "url": "https://www.rockpapershotgun.com/the-second-rps-christmas-cracker-2026",
+      "source": "Rock Paper Shotgun",
+      "published_at": "2026-12-26T10:00:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Hearing The Legend of Zelda: Ocarina of Time's Saria's Song for the very first time made me want to live in Kokiri Forest",
+      "url": "https://www.eurogamer.net/the-legend-of-zelda-ocarina-of-time-best-of-2026",
+      "source": "Eurogamer",
+      "published_at": "2026-12-26T10:00:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "What are we all playing this weekend?",
+      "url": "https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-414",
+      "source": "Rock Paper Shotgun",
+      "published_at": "2026-12-26T08:00:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
     {
       "title": "Boxing Day PC gaming deals 2026",
       "url": "https://www.pcgamer.com/hardware/boxing-day-pc-gaming-deals-2026-the-best-end-of-year-discounts-on-the-gaming-gear-we-love/",
@@ -67,8 +121,8 @@
       "highlight": false
     },
     {
-      "title": "In 2026 AI reached its no ethical consumption under capitalism moment",
-      "url": "https://www.pcgamer.com/gaming-industry/in-2026-ai-reached-its-no-ethical-consumption-under-capitalism-moment/",
+      "title": "I've learned it's never too late to get weirdly into a NAS and spend your evenings and weekends installing Docker containers",
+      "url": "https://www.pcgamer.com/hardware/storage/ive-learned-its-never-too-late-to-get-weirdly-into-a-nas-and-spend-your-evenings-and-weekends-installing-docker-containers/",
       "source": "PC Gamer",
       "published_at": "2026-12-25T16:00:00Z",
       "games": [],
@@ -76,8 +130,8 @@
       "highlight": false
     },
     {
-      "title": "I've learned it's never too late to get weirdly into a NAS and spend your evenings and weekends installing Docker containers",
-      "url": "https://www.pcgamer.com/hardware/storage/ive-learned-its-never-too-late-to-get-weirdly-into-a-nas-and-spend-your-evenings-and-weekends-installing-docker-containers/",
+      "title": "In 2026 AI reached its no ethical consumption under capitalism moment",
+      "url": "https://www.pcgamer.com/gaming-industry/in-2026-ai-reached-its-no-ethical-consumption-under-capitalism-moment/",
       "source": "PC Gamer",
       "published_at": "2026-12-25T16:00:00Z",
       "games": [],
@@ -507,60 +561,6 @@
       "url": "https://www.pcgamer.com/games/action/after-ace-combat-8-all-i-want-is-more-time-in-the-cockpit/",
       "source": "PC Gamer",
       "published_at": "2026-12-23T11:00:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Gaming mouse deals 2026",
-      "url": "https://www.pcgamer.com/hardware/gaming-mice/gaming-mouse-deals-the-biggest-discounts-on-logitech-razer-and-corsair-gaming-mice/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-23T10:56:07Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "A midnight knock at the door turned Village in the Shade's idyllic farming into an unexpectedly thrilling nighttime horror adventure",
-      "url": "https://www.eurogamer.net/village-in-the-shade-best-of-2026",
-      "source": "Eurogamer",
-      "published_at": "2026-12-23T10:00:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "PlatinumGames suspends MIA superhero game Project G.G, after a \"fundamental rethink\" about how the studio makes games",
-      "url": "https://www.eurogamer.net/platinum-games-project-gg-suspended-development",
-      "source": "Eurogamer",
-      "published_at": "2026-12-23T09:57:10Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Star Wars KOTOR Remake won't be a day one Game Pass game - Saber has \"no idea\" why the logo appeared on a leaked Xbox trailer",
-      "url": "https://www.eurogamer.net/star-wars-knights-of-the-old-republic-remake-no-xbox-game-pass-day-one",
-      "source": "Eurogamer",
-      "published_at": "2026-12-23T09:37:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "My favorite game this year is a timely reminder about the importance of human connection",
-      "url": "https://www.pcgamer.com/games/visual-novel/my-favorite-game-this-year-is-a-timely-reminder-about-the-importance-of-human-connection/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-23T03:49:40Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Steam mini-hit Standard Procedures is a hostage negotiation FPS with floppy ragdolls",
-      "url": "https://www.pcgamer.com/games/fps/steam-mini-hit-standard-procedures-is-a-hostage-negotiation-fps-with-floppy-ragdolls/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-23T00:27:32Z",
       "games": [],
       "kind": "news",
       "highlight": false
