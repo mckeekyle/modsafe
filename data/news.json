@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T01:00:11Z",
+  "generated_at": "2026-12-27T04:58:41Z",
   "sources": [
     {
       "name": "PC Gamer",
@@ -21,6 +21,17 @@
     }
   ],
   "items": [
+    {
+      "title": "v0.4.9: Visual Upgrade",
+      "url": "https://store.steampowered.com/news/app/3164500/view/1852363463766965",
+      "source": "Steam \u00b7 Schedule I",
+      "published_at": "2026-12-27T02:54:51Z",
+      "games": [
+        "schedule-i"
+      ],
+      "kind": "patch",
+      "highlight": true
+    },
     {
       "title": "The criminally overlooked Jak & Daxter racing game has joined the original trio on PC with an unofficial port",
       "url": "https://www.pcgamer.com/games/racing/the-criminally-overlooked-jak-and-daxter-racing-game-has-joined-the-original-trio-on-pc-with-an-unofficial-port/",
@@ -554,15 +565,6 @@
       "url": "https://www.pcgamer.com/games/action/platinumgames-finally-gives-an-official-update-on-hideki-kamiyas-project-gg-and-its-not-good/",
       "source": "PC Gamer",
       "published_at": "2026-12-23T17:23:59Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Now-deleted monster that became an accidental Final Fantasy 14 hero memorialized with new merch",
-      "url": "https://www.pcgamer.com/games/final-fantasy/now-deleted-monster-that-became-an-accidental-final-fantasy-14-hero-memorialized-with-new-merch/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-23T17:14:57Z",
       "games": [],
       "kind": "news",
       "highlight": false
