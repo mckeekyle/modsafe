@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T01:00:09Z",
+  "generated_at": "2026-12-27T02:57:59Z",
   "game": {
     "slug": "schedule-i",
     "name": "Schedule I",
@@ -11,7 +11,14 @@
       "published_at": "2026-12-24T09:52:25Z",
       "published_unix": 1798105945,
       "url": "https://store.steampowered.com/news/app/3164500/view/1852363463758740",
-      "steam_build": "27464112"
+      "steam_build": "27661134",
+      "unannounced_update": {
+        "version": null,
+        "label": "Unannounced update 2026-12-27",
+        "published_at": "2026-12-27T02:53:31Z",
+        "buildid": "27661134",
+        "source": "Steam public branch (api.steamcmd.net / PICS)"
+      }
     }
   },
   "verdict": "Just patched, wait",
@@ -48,9 +55,9 @@
       "repo": "ifBars/S1API",
       "tracked": true,
       "sensitive": true,
-      "status": "Safe",
+      "status": "Just patched, wait",
       "base_status": "Updated for latest patch",
-      "reason": "Latest release notes mention patch v0.4.8 and the release is on/after the patch date.",
+      "reason": "Latest release notes mention patch v0.4.8 and the release is on/after the patch date. Steam's public build changed on 2026-12-27 (build 27661134) with no announcement, and this tool hasn't released since; wait for confirmation.",
       "breakage_reports": [],
       "official": null,
       "release_tag": "v3.3.0",
@@ -75,7 +82,7 @@
       "sensitive": true,
       "status": "Just patched, wait",
       "base_status": "Unknown / check",
-      "reason": "Latest release predates patch v0.4.8; compatibility is unverified \u2014 check the project page.",
+      "reason": "Latest release predates patch v0.4.8; compatibility is unverified \u2014 check the project page. Steam's public build changed on 2026-12-27 (build 27661134) with no announcement, and this tool hasn't released since; wait for confirmation.",
       "breakage_reports": [],
       "official": null,
       "release_tag": "2.1.0",
@@ -97,7 +104,7 @@
       "sensitive": true,
       "status": "Just patched, wait",
       "base_status": "Unknown / check",
-      "reason": "Latest release predates patch v0.4.8; compatibility is unverified \u2014 check the project page.",
+      "reason": "Latest release predates patch v0.4.8; compatibility is unverified \u2014 check the project page. Steam's public build changed on 2026-12-27 (build 27661134) with no announcement, and this tool hasn't released since; wait for confirmation.",
       "breakage_reports": [],
       "official": null,
       "release_tag": "2.1.5",
@@ -117,7 +124,14 @@
       "published_at": "2026-12-24T09:52:25Z",
       "published_unix": 1798105945,
       "url": "https://store.steampowered.com/news/app/3164500/view/1852363463758740",
-      "steam_build": "27464112",
+      "steam_build": "27661134",
+      "unannounced_update": {
+        "version": null,
+        "label": "Unannounced update 2026-12-27",
+        "published_at": "2026-12-27T02:53:31Z",
+        "buildid": "27661134",
+        "source": "Steam public branch (api.steamcmd.net / PICS)"
+      },
       "frameworks": [
         {
           "id": "melonloader-s1",
@@ -1032,6 +1046,31 @@
         {
           "short": "S1API",
           "status": "Safe",
+          "release_tag": "v3.3.0"
+        },
+        {
+          "short": "Cartel Enforcer",
+          "status": "Just patched, wait",
+          "release_tag": "2.1.0"
+        },
+        {
+          "short": "NACops",
+          "status": "Just patched, wait",
+          "release_tag": "2.1.5"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-27T02:57:59Z",
+      "patch": "v0.4.8",
+      "patch_key": "0.4.8",
+      "patch_published_at": "2026-12-24T09:52:25Z",
+      "patch_url": "https://store.steampowered.com/news/app/3164500/view/1852363463758740",
+      "verdict": "Just patched, wait",
+      "frameworks": [
+        {
+          "short": "S1API",
+          "status": "Just patched, wait",
           "release_tag": "v3.3.0"
         },
         {
