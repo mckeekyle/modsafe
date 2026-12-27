@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T07:00:20Z",
+  "generated_at": "2026-12-27T12:55:00Z",
   "sources": [
     {
       "name": "PC Gamer",
@@ -21,6 +21,33 @@
     }
   ],
   "items": [
+    {
+      "title": "PC Gamer Hardware Awards: The best gaming keyboard of 2026 is... the Wooting 60HE v2",
+      "url": "https://www.pcgamer.com/hardware/gaming-keyboards/pc-gamer-hardware-awards-the-best-gaming-keyboard-of-2026-is-the-wooting-60he-v2/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-27T12:00:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "The third RPS Christmas Cracker 2026",
+      "url": "https://www.rockpapershotgun.com/the-third-rps-christmas-cracker-2026",
+      "source": "Rock Paper Shotgun",
+      "published_at": "2026-12-27T10:00:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "I always thought Sekiro would keep the crown, but Onimusha: Way of the Sword's perfect final boss fight will stay with me forever",
+      "url": "https://www.eurogamer.net/onimusha-way-of-the-sword-best-of-2026",
+      "source": "Eurogamer",
+      "published_at": "2026-12-27T10:00:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
     {
       "title": "v0.4.9: Visual Upgrade",
       "url": "https://store.steampowered.com/news/app/3164500/view/1852363463766965",
@@ -116,8 +143,8 @@
       "highlight": false
     },
     {
-      "title": "PC Gamer Hardware Awards: The best gaming CPU of 2026 is\u2026 the Intel Core Ultra 7 270K Plus",
-      "url": "https://www.pcgamer.com/hardware/processors/pc-gamer-hardware-awards-the-best-gaming-cpu-of-2026-is-the-intel-core-ultra-7-270k-plus/",
+      "title": "I bloody love my Steam Machine no matter what the internet says, and I hope Valve sticks to its guns",
+      "url": "https://www.pcgamer.com/hardware/steam-machines/i-bloody-love-my-steam-machine-no-matter-what-the-internet-says-and-i-hope-valve-sticks-to-its-guns/",
       "source": "PC Gamer",
       "published_at": "2026-12-26T14:00:00Z",
       "games": [],
@@ -125,8 +152,8 @@
       "highlight": false
     },
     {
-      "title": "I bloody love my Steam Machine no matter what the internet says, and I hope Valve sticks to its guns",
-      "url": "https://www.pcgamer.com/hardware/steam-machines/i-bloody-love-my-steam-machine-no-matter-what-the-internet-says-and-i-hope-valve-sticks-to-its-guns/",
+      "title": "PC Gamer Hardware Awards: The best gaming CPU of 2026 is\u2026 the Intel Core Ultra 7 270K Plus",
+      "url": "https://www.pcgamer.com/hardware/processors/pc-gamer-hardware-awards-the-best-gaming-cpu-of-2026-is-the-intel-core-ultra-7-270k-plus/",
       "source": "PC Gamer",
       "published_at": "2026-12-26T14:00:00Z",
       "games": [],
@@ -538,33 +565,6 @@
       "url": "https://www.pcgamer.com/games/action/team-cherry-delivers-for-the-holidays-a-new-silksong-expansion-is-coming-next-year/",
       "source": "PC Gamer",
       "published_at": "2026-12-23T18:29:09Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "After waiting years for one KOTOR remake, Saber CEO says a Star Wars: Knights of the Old Republic 2 revival is \"much more likely than not\"",
-      "url": "https://www.eurogamer.net/saber-star-wars-kotor-2-remake-more-likely",
-      "source": "Eurogamer",
-      "published_at": "2026-12-23T18:09:30Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Elon Musk said he'd produce a 'great AI-generated game' by the end of this year. Where's it at?",
-      "url": "https://www.pcgamer.com/software/ai/elon-musk-said-hed-produce-a-great-ai-generated-game-by-the-end-of-this-year-wheres-it-at/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-23T17:42:30Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "PlatinumGames finally gives an official update on Hideki Kamiya's Project GG, and it's not good",
-      "url": "https://www.pcgamer.com/games/action/platinumgames-finally-gives-an-official-update-on-hideki-kamiyas-project-gg-and-its-not-good/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-23T17:23:59Z",
       "games": [],
       "kind": "news",
       "highlight": false
