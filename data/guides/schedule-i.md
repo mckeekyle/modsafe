@@ -15,7 +15,7 @@ Schedule I mods run on **MelonLoader** and come mostly from **Thunderstore** and
 ## Common pitfalls
 
 - **Wrong build of a mod.** An IL2CPP mod won't load on the Mono (alternate) version, and the other way round.
-- **Mods after a game update.** Updates such as v0.4.6 or v0.4.7 change the game code mods hook into, so many mods break until their authors ship a rebuild. Check update dates on Thunderstore and ModSafe's status.
+- **Mods after a game update.** Updates such as v0.4.7 or v0.4.8 change the game code mods hook into, so many mods break until their authors ship a rebuild. Check update dates on Thunderstore and ModSafe's status.
 - **Launching from Steam.** That starts the game without mods. Use Start modded.
 - **Mismatched co-op mods.** Different mod lists in a lobby cause desyncs. Share one profile code.
 
@@ -29,5 +29,6 @@ Schedule I mods run on **MelonLoader** and come mostly from **Thunderstore** and
 
 - Steam keeps the previous major version as a branch. Right-click Schedule I › **Properties** › **Game Versions & Betas** and pick **default-previous** (or **alternate-previous** for the Mono build).
 - Use it to keep playing with mods that haven't updated yet, then switch back to **None** once they have.
+- Match S1API to the game version: S1API 3.3.0 needs v0.4.8, and its author says to stay on S1API 3.2.5 if your game is still on v0.4.7. Source: [S1API 3.3.0 release notes](https://github.com/ifBars/S1API/releases/tag/v3.3.0).
 - Back up your save folder first: saves from a newer version may not load in an older one.
 - More options: [how to stop Steam auto-updates](/guides/stop-steam-auto-updates/).

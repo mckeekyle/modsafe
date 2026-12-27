@@ -896,7 +896,7 @@ GAMES = [
         "wiki": "https://thunderstore.io/c/schedule-i/",
         "note": ("Tracks the default (IL2CPP) public branch. Mods are built for IL2CPP, Mono (Steam's 'alternate' branch) "
                  "or both: pick the matching build of each mod."),
-        "blurb": ("Each Schedule I update (v0.4.6, v0.4.7…) changes the game code MelonLoader mods hook into, so many mods "
+        "blurb": ("Each Schedule I update (v0.4.7, v0.4.8…) changes the game code MelonLoader mods hook into, so many mods "
                   "break until their authors ship a rebuild; Steam keeps a default-previous branch for rollbacks."),
     },
 ]

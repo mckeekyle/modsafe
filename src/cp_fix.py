@@ -104,8 +104,8 @@ def _known(d: dict) -> str:
 <p>Two players traced this to Intel's Binary Optimization Tool. Turning it off for Cyberpunk in the Intel Application Optimization app (Advanced Mode) fixed it for both. Sources: {_src(d, "cet_ibot", "CET issue #1110")}, {_src(d, "cet_ibot2", "#1112")}.</p>
 <h3>The tools are current, but one mod still says it's incompatible</h3>
 <p>Mods that include their own RED4ext plugin have to be updated by their author for {p}. Reinstalling RED4ext won't help. Update that mod, or remove it until its author does. Source: {_src(d, "red4ext_plugins", "RED4ext issue #178")}.</p>
-<h3>Is redscript 1.0.5 a problem?</h3>
-<p>We don't know. It came out two days before {p} and its notes don't mention the patch. One player says 1.0.5 fails on {p} and 1.0.4 works, but the developer hasn't confirmed it. Try 1.0.4 only if scripts still won't compile after step 4. Source: {_src(d, "redscript_251", "redscript issue #236")}.</p>
+<h3>Which redscript version should I use?</h3>
+<p>Start with the newest, 1.0.6 (Dec 25). It fixes several script-compiling bugs, but its notes don't mention {p}. One player said the version before it, 1.0.5, fails on {p} while 1.0.4 works. The developer hasn't confirmed that, and we found no report yet on whether 1.0.6 changes it. Try 1.0.4 only if scripts still won't compile after step 4. Sources: {_src(d, "redscript_106", "redscript 1.0.6 release notes")}, {_src(d, "redscript_251", "issue #236")}.</p>
 </article>"""
 
 
