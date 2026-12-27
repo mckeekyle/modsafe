@@ -1,24 +1,17 @@
 {
-  "generated_at": "2026-12-27T02:57:59Z",
+  "generated_at": "2026-12-27T03:28:05Z",
   "game": {
     "slug": "schedule-i",
     "name": "Schedule I",
     "steam_appid": 3164500,
     "latest_patch": {
-      "version": "0.4.8",
-      "label": "v0.4.8",
-      "title": "v0.4.8: Localization",
-      "published_at": "2026-12-24T09:52:25Z",
-      "published_unix": 1798105945,
-      "url": "https://store.steampowered.com/news/app/3164500/view/1852363463758740",
-      "steam_build": "27661134",
-      "unannounced_update": {
-        "version": null,
-        "label": "Unannounced update 2026-12-27",
-        "published_at": "2026-12-27T02:53:31Z",
-        "buildid": "27661134",
-        "source": "Steam public branch (api.steamcmd.net / PICS)"
-      }
+      "version": "0.4.9",
+      "label": "v0.4.9",
+      "title": "v0.4.9: Visual Upgrade",
+      "published_at": "2026-12-27T02:54:51Z",
+      "published_unix": 1798340091,
+      "url": "https://store.steampowered.com/news/app/3164500/view/1852363463766965",
+      "steam_build": "27661134"
     }
   },
   "verdict": "Just patched, wait",
@@ -56,20 +49,17 @@
       "tracked": true,
       "sensitive": true,
       "status": "Just patched, wait",
-      "base_status": "Updated for latest patch",
-      "reason": "Latest release notes mention patch v0.4.8 and the release is on/after the patch date. Steam's public build changed on 2026-12-27 (build 27661134) with no announcement, and this tool hasn't released since; wait for confirmation.",
+      "base_status": "Unknown / check",
+      "reason": "Latest release predates patch v0.4.9; compatibility is unverified \u2014 check the project page.",
       "breakage_reports": [],
       "official": null,
       "release_tag": "v3.3.0",
       "release_name": "S1API 3.3.0",
       "release_published_at": "2026-12-24T22:13:29Z",
       "release_url": "https://github.com/ifBars/S1API/releases/tag/v3.3.0",
-      "mentions_patch": true,
-      "newer_than_patch": true,
-      "mention_releases": [
-        "v3.3.0",
-        "v3.3.0-beta.3"
-      ]
+      "mentions_patch": false,
+      "newer_than_patch": false,
+      "mention_releases": []
     },
     {
       "id": "cartel-enforcer",
@@ -82,7 +72,7 @@
       "sensitive": true,
       "status": "Just patched, wait",
       "base_status": "Unknown / check",
-      "reason": "Latest release predates patch v0.4.8; compatibility is unverified \u2014 check the project page. Steam's public build changed on 2026-12-27 (build 27661134) with no announcement, and this tool hasn't released since; wait for confirmation.",
+      "reason": "Latest release predates patch v0.4.9; compatibility is unverified \u2014 check the project page.",
       "breakage_reports": [],
       "official": null,
       "release_tag": "2.1.0",
@@ -104,7 +94,7 @@
       "sensitive": true,
       "status": "Just patched, wait",
       "base_status": "Unknown / check",
-      "reason": "Latest release predates patch v0.4.8; compatibility is unverified \u2014 check the project page. Steam's public build changed on 2026-12-27 (build 27661134) with no announcement, and this tool hasn't released since; wait for confirmation.",
+      "reason": "Latest release predates patch v0.4.9; compatibility is unverified \u2014 check the project page.",
       "breakage_reports": [],
       "official": null,
       "release_tag": "2.1.5",
@@ -118,20 +108,79 @@
   ],
   "history": [
     {
+      "version": "0.4.9",
+      "label": "v0.4.9",
+      "title": "v0.4.9: Visual Upgrade",
+      "published_at": "2026-12-27T02:54:51Z",
+      "published_unix": 1798340091,
+      "url": "https://store.steampowered.com/news/app/3164500/view/1852363463766965",
+      "steam_build": "27661134",
+      "frameworks": [
+        {
+          "id": "melonloader-s1",
+          "short": "MelonLoader",
+          "name": "MelonLoader",
+          "status": "Not affected by patches",
+          "release_tag": null,
+          "release_published_at": null,
+          "mentions_patch": false,
+          "first_release_tag": null,
+          "first_release_at": null,
+          "data_from": "2026-12-21T08:18:46Z",
+          "first_mention_tag": null,
+          "first_mention_at": null
+        },
+        {
+          "id": "s1api",
+          "short": "S1API",
+          "name": "S1API",
+          "status": "No post-patch release",
+          "release_tag": null,
+          "release_published_at": null,
+          "mentions_patch": false,
+          "first_release_tag": null,
+          "first_release_at": null,
+          "data_from": "2026-08-03T01:30:54Z",
+          "first_mention_tag": null,
+          "first_mention_at": null
+        },
+        {
+          "id": "cartel-enforcer",
+          "short": "Cartel Enforcer",
+          "name": "Cartel Enforcer",
+          "status": "No post-patch release",
+          "release_tag": null,
+          "release_published_at": null,
+          "mentions_patch": false,
+          "first_release_tag": null,
+          "first_release_at": null,
+          "data_from": "2026-10-25T01:51:52Z",
+          "first_mention_tag": null,
+          "first_mention_at": null
+        },
+        {
+          "id": "nacops",
+          "short": "NACops",
+          "name": "NACops",
+          "status": "No post-patch release",
+          "release_tag": null,
+          "release_published_at": null,
+          "mentions_patch": false,
+          "first_release_tag": null,
+          "first_release_at": null,
+          "data_from": "2026-11-08T10:14:39Z",
+          "first_mention_tag": null,
+          "first_mention_at": null
+        }
+      ]
+    },
+    {
       "version": "0.4.8",
       "label": "v0.4.8",
       "title": "v0.4.8: Localization",
       "published_at": "2026-12-24T09:52:25Z",
       "published_unix": 1798105945,
       "url": "https://store.steampowered.com/news/app/3164500/view/1852363463758740",
-      "steam_build": "27661134",
-      "unannounced_update": {
-        "version": null,
-        "label": "Unannounced update 2026-12-27",
-        "published_at": "2026-12-27T02:53:31Z",
-        "buildid": "27661134",
-        "source": "Steam public branch (api.steamcmd.net / PICS)"
-      },
       "frameworks": [
         {
           "id": "melonloader-s1",
@@ -850,75 +899,15 @@
           "first_mention_at": null
         }
       ]
-    },
-    {
-      "version": "0.4.1",
-      "label": "v0.4.1",
-      "title": "v0.4.1: Halloween Update",
-      "published_at": "2025-11-02T21:39:57Z",
-      "published_unix": 1762119597,
-      "url": "https://store.steampowered.com/news/app/3164500/view/1815034432980586",
-      "frameworks": [
-        {
-          "id": "melonloader-s1",
-          "short": "MelonLoader",
-          "name": "MelonLoader",
-          "status": "Not affected by patches",
-          "release_tag": "0.7.5",
-          "release_published_at": "2026-12-21T08:18:46Z",
-          "mentions_patch": false,
-          "first_release_tag": "0.7.5",
-          "first_release_at": "2026-12-21T08:18:46Z",
-          "data_from": "2026-12-21T08:18:46Z",
-          "first_mention_tag": null,
-          "first_mention_at": null
-        },
-        {
-          "id": "s1api",
-          "short": "S1API",
-          "name": "S1API",
-          "status": "Likely safe",
-          "release_tag": "v3.1.5",
-          "release_published_at": "2026-08-03T01:30:54Z",
-          "mentions_patch": false,
-          "first_release_tag": "v3.1.5",
-          "first_release_at": "2026-08-03T01:30:54Z",
-          "data_from": "2026-08-03T01:30:54Z",
-          "first_mention_tag": null,
-          "first_mention_at": null
-        },
-        {
-          "id": "cartel-enforcer",
-          "short": "Cartel Enforcer",
-          "name": "Cartel Enforcer",
-          "status": "Likely safe",
-          "release_tag": "2.1.0",
-          "release_published_at": "2026-10-25T01:51:52Z",
-          "mentions_patch": false,
-          "first_release_tag": "2.1.0",
-          "first_release_at": "2026-10-25T01:51:52Z",
-          "data_from": "2026-10-25T01:51:52Z",
-          "first_mention_tag": null,
-          "first_mention_at": null
-        },
-        {
-          "id": "nacops",
-          "short": "NACops",
-          "name": "NACops",
-          "status": "Likely safe",
-          "release_tag": "2.1.5",
-          "release_published_at": "2026-11-08T10:14:39Z",
-          "mentions_patch": false,
-          "first_release_tag": "2.1.5",
-          "first_release_at": "2026-11-08T10:14:39Z",
-          "data_from": "2026-11-08T10:14:39Z",
-          "first_mention_tag": null,
-          "first_mention_at": null
-        }
-      ]
     }
   ],
   "news": [
+    {
+      "title": "v0.4.9: Visual Upgrade",
+      "url": "https://store.steampowered.com/news/app/3164500/view/1852363463766965",
+      "published_at": "2026-12-27T02:54:51Z",
+      "is_patch": true
+    },
     {
       "title": "v0.4.9 Open Beta",
       "url": "https://store.steampowered.com/news/app/3164500/view/1852363463761178",
@@ -972,12 +961,6 @@
       "url": "https://store.steampowered.com/news/app/3164500/view/1840310314340934",
       "published_at": "2026-08-06T06:06:33Z",
       "is_patch": false
-    },
-    {
-      "title": "v0.4.6: Gamepad Support + Optimization",
-      "url": "https://store.steampowered.com/news/app/3164500/view/1839676055889605",
-      "published_at": "2026-08-01T00:08:26Z",
-      "is_patch": true
     }
   ],
   "channels": [],
@@ -1066,6 +1049,31 @@
       "patch_key": "0.4.8",
       "patch_published_at": "2026-12-24T09:52:25Z",
       "patch_url": "https://store.steampowered.com/news/app/3164500/view/1852363463758740",
+      "verdict": "Just patched, wait",
+      "frameworks": [
+        {
+          "short": "S1API",
+          "status": "Just patched, wait",
+          "release_tag": "v3.3.0"
+        },
+        {
+          "short": "Cartel Enforcer",
+          "status": "Just patched, wait",
+          "release_tag": "2.1.0"
+        },
+        {
+          "short": "NACops",
+          "status": "Just patched, wait",
+          "release_tag": "2.1.5"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-27T03:28:05Z",
+      "patch": "v0.4.9",
+      "patch_key": "0.4.9",
+      "patch_published_at": "2026-12-27T02:54:51Z",
+      "patch_url": "https://store.steampowered.com/news/app/3164500/view/1852363463766965",
       "verdict": "Just patched, wait",
       "frameworks": [
         {
