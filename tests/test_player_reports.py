@@ -51,14 +51,14 @@ class TestEnhancedModsPage(unittest.TestCase):
             self.assertIn(h, html)
         for m in self.mods["mods"]:
             self.assertEqual(html.count(f'id="mod-{m["id"]}"'), 1)
-        self.assertIn("GTA V Enhanced mods that work on", html)
+        self.assertIn("GTA V Enhanced mods on build 1.0.1158.16: which ones work?", html)
 
     def test_lapses_on_a_new_build(self):
         d = copy.deepcopy(self.d)
         d["game"]["latest_patch"].update(version="1.0.9999.1", label="Build 1.0.9999.1")
         html = build.build_mods_page(self.g, d, self.mods)
         self.assertNotIn("Reported working", html)
-        self.assertNotIn("mods that work on", html.split("</title>")[0])
+        self.assertNotIn("which ones work?", html.split("</title>")[0])
         self.assertIsNone(mods_mod.build_check(self.mods["mods"][0], d))
 
     def test_partly_checked_lists_are_not_grouped(self):
