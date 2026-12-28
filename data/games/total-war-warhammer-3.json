@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T15:58:51Z",
+  "generated_at": "2026-12-28T17:27:43Z",
   "game": {
     "slug": "total-war-warhammer-3",
     "name": "Total War: WARHAMMER III",
@@ -56,7 +56,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 827086,
+      "subscriptions": 827132,
       "mentions_patch": false,
       "newer_than_patch": false
     },
@@ -84,7 +84,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 809189,
+      "subscriptions": 809215,
       "mentions_patch": false,
       "newer_than_patch": true,
       "hand_check": {
@@ -120,7 +120,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 339999,
+      "subscriptions": 340007,
       "mentions_patch": false,
       "newer_than_patch": true
     },
@@ -133,13 +133,13 @@
       "workshop_id": "2791750313",
       "tracked": true,
       "sensitive": true,
-      "status": "Just patched, wait",
-      "base_status": "Just patched, wait",
-      "reason": "Updated on the Workshop on 2026-12-19, after 9.0.6 went live on 2026-12-08. It doesn't use Workshop version tags. Support is inferred from the update date. Steam's public build changed on 2026-12-23 (build 27628699) with no announcement, and this tool hasn't released since; wait for confirmation.",
+      "status": "Likely safe",
+      "base_status": "Likely safe",
+      "reason": "Updated on the Workshop on 2026-12-28, after 9.0.6 went live on 2026-12-08. It doesn't use Workshop version tags. Support is inferred from the update date.",
       "breakage_reports": [],
       "release_tag": null,
       "release_name": "Radious Total War Mod - Part 1",
-      "release_published_at": "2026-12-19T21:18:17Z",
+      "release_published_at": "2026-12-28T17:20:34Z",
       "release_url": "https://steamcommunity.com/sharedfiles/filedetails/changelog/2791750313",
       "workshop_title": "Radious Total War Mod - Part 1",
       "workshop_tags": [
@@ -148,7 +148,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 217815,
+      "subscriptions": 217829,
       "mentions_patch": false,
       "newer_than_patch": true
     },
@@ -176,7 +176,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 255731,
+      "subscriptions": 255748,
       "mentions_patch": false,
       "newer_than_patch": false
     },
@@ -204,7 +204,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 260677,
+      "subscriptions": 260679,
       "mentions_patch": false,
       "newer_than_patch": true
     },
@@ -232,7 +232,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 565551,
+      "subscriptions": 565563,
       "mentions_patch": false,
       "newer_than_patch": true
     },
@@ -260,7 +260,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 611066,
+      "subscriptions": 611082,
       "mentions_patch": false,
       "newer_than_patch": false
     }
@@ -336,13 +336,13 @@
           "id": "radious",
           "short": "Radious",
           "name": "Radious Total War Mod (Part 1)",
-          "status": "Just patched, wait",
+          "status": "Likely safe",
           "release_tag": null,
-          "release_published_at": "2026-12-19T21:18:17Z",
+          "release_published_at": "2026-12-28T17:20:34Z",
           "mentions_patch": false,
           "first_release_tag": null,
-          "first_release_at": "2026-12-19T21:18:17Z",
-          "data_from": "2026-12-19T21:18:17Z",
+          "first_release_at": "2026-12-28T17:20:34Z",
+          "data_from": "2026-12-28T17:20:34Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -460,11 +460,11 @@
           "name": "Radious Total War Mod (Part 1)",
           "status": "Likely safe",
           "release_tag": null,
-          "release_published_at": "2026-12-19T21:18:17Z",
+          "release_published_at": "2026-12-28T17:20:34Z",
           "mentions_patch": false,
           "first_release_tag": null,
-          "first_release_at": "2026-12-19T21:18:17Z",
-          "data_from": "2026-12-19T21:18:17Z",
+          "first_release_at": "2026-12-28T17:20:34Z",
+          "data_from": "2026-12-28T17:20:34Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -582,11 +582,11 @@
           "name": "Radious Total War Mod (Part 1)",
           "status": "Likely safe",
           "release_tag": null,
-          "release_published_at": "2026-12-19T21:18:17Z",
+          "release_published_at": "2026-12-28T17:20:34Z",
           "mentions_patch": false,
           "first_release_tag": null,
-          "first_release_at": "2026-12-19T21:18:17Z",
-          "data_from": "2026-12-19T21:18:17Z",
+          "first_release_at": "2026-12-28T17:20:34Z",
+          "data_from": "2026-12-28T17:20:34Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -704,11 +704,11 @@
           "name": "Radious Total War Mod (Part 1)",
           "status": "Likely safe",
           "release_tag": null,
-          "release_published_at": "2026-12-19T21:18:17Z",
+          "release_published_at": "2026-12-28T17:20:34Z",
           "mentions_patch": false,
           "first_release_tag": null,
-          "first_release_at": "2026-12-19T21:18:17Z",
-          "data_from": "2026-12-19T21:18:17Z",
+          "first_release_at": "2026-12-28T17:20:34Z",
+          "data_from": "2026-12-28T17:20:34Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -826,11 +826,11 @@
           "name": "Radious Total War Mod (Part 1)",
           "status": "Likely safe",
           "release_tag": null,
-          "release_published_at": "2026-12-19T21:18:17Z",
+          "release_published_at": "2026-12-28T17:20:34Z",
           "mentions_patch": false,
           "first_release_tag": null,
-          "first_release_at": "2026-12-19T21:18:17Z",
-          "data_from": "2026-12-19T21:18:17Z",
+          "first_release_at": "2026-12-28T17:20:34Z",
+          "data_from": "2026-12-28T17:20:34Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -948,11 +948,11 @@
           "name": "Radious Total War Mod (Part 1)",
           "status": "Likely safe",
           "release_tag": null,
-          "release_published_at": "2026-12-19T21:18:17Z",
+          "release_published_at": "2026-12-28T17:20:34Z",
           "mentions_patch": false,
           "first_release_tag": null,
-          "first_release_at": "2026-12-19T21:18:17Z",
-          "data_from": "2026-12-19T21:18:17Z",
+          "first_release_at": "2026-12-28T17:20:34Z",
+          "data_from": "2026-12-28T17:20:34Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -1075,11 +1075,11 @@
           "name": "Radious Total War Mod (Part 1)",
           "status": "Likely safe",
           "release_tag": null,
-          "release_published_at": "2026-12-19T21:18:17Z",
+          "release_published_at": "2026-12-28T17:20:34Z",
           "mentions_patch": false,
           "first_release_tag": null,
-          "first_release_at": "2026-12-19T21:18:17Z",
-          "data_from": "2026-12-19T21:18:17Z",
+          "first_release_at": "2026-12-28T17:20:34Z",
+          "data_from": "2026-12-28T17:20:34Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -1197,11 +1197,11 @@
           "name": "Radious Total War Mod (Part 1)",
           "status": "Likely safe",
           "release_tag": null,
-          "release_published_at": "2026-12-19T21:18:17Z",
+          "release_published_at": "2026-12-28T17:20:34Z",
           "mentions_patch": false,
           "first_release_tag": null,
-          "first_release_at": "2026-12-19T21:18:17Z",
-          "data_from": "2026-12-19T21:18:17Z",
+          "first_release_at": "2026-12-28T17:20:34Z",
+          "data_from": "2026-12-28T17:20:34Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -1319,11 +1319,11 @@
           "name": "Radious Total War Mod (Part 1)",
           "status": "Likely safe",
           "release_tag": null,
-          "release_published_at": "2026-12-19T21:18:17Z",
+          "release_published_at": "2026-12-28T17:20:34Z",
           "mentions_patch": false,
           "first_release_tag": null,
-          "first_release_at": "2026-12-19T21:18:17Z",
-          "data_from": "2026-12-19T21:18:17Z",
+          "first_release_at": "2026-12-28T17:20:34Z",
+          "data_from": "2026-12-28T17:20:34Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -1441,11 +1441,11 @@
           "name": "Radious Total War Mod (Part 1)",
           "status": "Likely safe",
           "release_tag": null,
-          "release_published_at": "2026-12-19T21:18:17Z",
+          "release_published_at": "2026-12-28T17:20:34Z",
           "mentions_patch": false,
           "first_release_tag": null,
-          "first_release_at": "2026-12-19T21:18:17Z",
-          "data_from": "2026-12-19T21:18:17Z",
+          "first_release_at": "2026-12-28T17:20:34Z",
+          "data_from": "2026-12-28T17:20:34Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -1563,11 +1563,11 @@
           "name": "Radious Total War Mod (Part 1)",
           "status": "Likely safe",
           "release_tag": null,
-          "release_published_at": "2026-12-19T21:18:17Z",
+          "release_published_at": "2026-12-28T17:20:34Z",
           "mentions_patch": false,
           "first_release_tag": null,
-          "first_release_at": "2026-12-19T21:18:17Z",
-          "data_from": "2026-12-19T21:18:17Z",
+          "first_release_at": "2026-12-28T17:20:34Z",
+          "data_from": "2026-12-28T17:20:34Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -1685,11 +1685,11 @@
           "name": "Radious Total War Mod (Part 1)",
           "status": "Likely safe",
           "release_tag": null,
-          "release_published_at": "2026-12-19T21:18:17Z",
+          "release_published_at": "2026-12-28T17:20:34Z",
           "mentions_patch": false,
           "first_release_tag": null,
-          "first_release_at": "2026-12-19T21:18:17Z",
-          "data_from": "2026-12-19T21:18:17Z",
+          "first_release_at": "2026-12-28T17:20:34Z",
+          "data_from": "2026-12-28T17:20:34Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -1807,11 +1807,11 @@
           "name": "Radious Total War Mod (Part 1)",
           "status": "Likely safe",
           "release_tag": null,
-          "release_published_at": "2026-12-19T21:18:17Z",
+          "release_published_at": "2026-12-28T17:20:34Z",
           "mentions_patch": false,
           "first_release_tag": null,
-          "first_release_at": "2026-12-19T21:18:17Z",
-          "data_from": "2026-12-19T21:18:17Z",
+          "first_release_at": "2026-12-28T17:20:34Z",
+          "data_from": "2026-12-28T17:20:34Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -2868,6 +2868,56 @@
         {
           "short": "Radious",
           "status": "Just patched, wait",
+          "release_tag": null
+        },
+        {
+          "short": "IEE",
+          "status": "Just patched, wait",
+          "release_tag": null
+        },
+        {
+          "short": "Mixu's LL",
+          "status": "Just patched, wait",
+          "release_tag": null
+        },
+        {
+          "short": "Recruit Defeated LL",
+          "status": "Just patched, wait",
+          "release_tag": null
+        },
+        {
+          "short": "Better Camera",
+          "status": "Just patched, wait",
+          "release_tag": null
+        }
+      ]
+    },
+    {
+      "at": "2026-12-28T17:27:43Z",
+      "patch": "Patch 9.0.6",
+      "patch_key": "9.0.6",
+      "patch_published_at": "2026-12-08T11:03:35Z",
+      "patch_url": "https://store.steampowered.com/news/app/1142710/view/1851095567590825",
+      "verdict": "Breakage reported",
+      "frameworks": [
+        {
+          "short": "MCT",
+          "status": "Just patched, wait",
+          "release_tag": null
+        },
+        {
+          "short": "MIXER",
+          "status": "Breakage reported",
+          "release_tag": null
+        },
+        {
+          "short": "SFO",
+          "status": "Just patched, wait",
+          "release_tag": null
+        },
+        {
+          "short": "Radious",
+          "status": "Likely safe",
           "release_tag": null
         },
         {
