@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T07:30:39Z",
+  "generated_at": "2026-12-28T13:30:37Z",
   "sources": [
     {
       "name": "PC Gamer",
@@ -21,6 +21,60 @@
     }
   ],
   "items": [
+    {
+      "title": "PlayStation UK tells fans to throw away their PS5 boxes and gets corrected by its own returns policy",
+      "url": "https://www.eurogamer.net/playstation-uk-ps5-box-throw-away-returns-policy",
+      "source": "Eurogamer",
+      "published_at": "2026-12-28T12:51:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Game Freak says Pok\u00e9mon Winds and Waves development is \"going strong\" as gameplay leaks over Christmas",
+      "url": "https://www.eurogamer.net/pokemon-winds-waves-development-going-strong-gameplay-leak",
+      "source": "Eurogamer",
+      "published_at": "2026-12-28T12:20:10Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "PC Gamer Hardware Awards: The best GPU of 2026 is... the AMD Radeon RX 9070 GRE",
+      "url": "https://www.pcgamer.com/hardware/graphics-cards/pc-gamer-hardware-awards-the-best-gpu-of-2026-is-the-amd-radeon-rx-9070-gre/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-28T12:00:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Kingdom Hearts 4 will finish development and launch in 2027, says co-director",
+      "url": "https://www.eurogamer.net/kingdom-hearts-4-2027-gold-master-yasue",
+      "source": "Eurogamer",
+      "published_at": "2026-12-28T10:59:30Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "The fourth RPS Christmas Cracker 2026",
+      "url": "https://www.rockpapershotgun.com/the-fourth-rps-christmas-cracker-2026",
+      "source": "Rock Paper Shotgun",
+      "published_at": "2026-12-28T10:00:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "My best gaming moment in 2026 was bullying a sweet old man in his home, via Zero Parades: For Dead Spies",
+      "url": "https://www.eurogamer.net/zero-parades-for-dead-spies-best-of-2026",
+      "source": "Eurogamer",
+      "published_at": "2026-12-28T10:00:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
     {
       "title": "Doja Cat has spoken: 'Square Enix your website is so garbage'",
       "url": "https://www.pcgamer.com/games/final-fantasy/doja-cat-has-spoken-square-enix-your-website-is-so-garbage/",
@@ -67,8 +121,8 @@
       "highlight": false
     },
     {
-      "title": "It may not be the most powerful gaming handheld I used this year, but the Asus ROG Ally X20 is the prettiest and the best feeling",
-      "url": "https://www.pcgamer.com/hardware/handheld-gaming-pcs/it-may-not-be-the-most-powerful-gaming-handheld-i-used-this-year-but-the-asus-rog-ally-x20-is-the-prettiest-and-the-best-feeling/",
+      "title": "Games are better when they don't worry whether you'll see everything",
+      "url": "https://www.pcgamer.com/games/games-are-better-when-they-dont-worry-whether-youll-see-everything/",
       "source": "PC Gamer",
       "published_at": "2026-12-27T16:00:00Z",
       "games": [],
@@ -76,8 +130,8 @@
       "highlight": false
     },
     {
-      "title": "Games are better when they don't worry whether you'll see everything",
-      "url": "https://www.pcgamer.com/games/games-are-better-when-they-dont-worry-whether-youll-see-everything/",
+      "title": "It may not be the most powerful gaming handheld I used this year, but the Asus ROG Ally X20 is the prettiest and the best feeling",
+      "url": "https://www.pcgamer.com/hardware/handheld-gaming-pcs/it-may-not-be-the-most-powerful-gaming-handheld-i-used-this-year-but-the-asus-rog-ally-x20-is-the-prettiest-and-the-best-feeling/",
       "source": "PC Gamer",
       "published_at": "2026-12-27T16:00:00Z",
       "games": [],
@@ -242,15 +296,6 @@
       "highlight": false
     },
     {
-      "title": "I bloody love my Steam Machine no matter what the internet says, and I hope Valve sticks to its guns",
-      "url": "https://www.pcgamer.com/hardware/steam-machines/i-bloody-love-my-steam-machine-no-matter-what-the-internet-says-and-i-hope-valve-sticks-to-its-guns/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-26T14:00:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
       "title": "PC Gamer Hardware Awards: The best gaming CPU of 2026 is\u2026 the Intel Core Ultra 7 270K Plus",
       "url": "https://www.pcgamer.com/hardware/processors/pc-gamer-hardware-awards-the-best-gaming-cpu-of-2026-is-the-intel-core-ultra-7-270k-plus/",
       "source": "PC Gamer",
@@ -260,7 +305,16 @@
       "highlight": false
     },
     {
-      "title": "The 50 best games of 2026, ranked: 40-31",
+      "title": "I bloody love my Steam Machine no matter what the internet says, and I hope Valve sticks to its guns",
+      "url": "https://www.pcgamer.com/hardware/steam-machines/i-bloody-love-my-steam-machine-no-matter-what-the-internet-says-and-i-hope-valve-sticks-to-its-guns/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-26T14:00:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "The 50 best games of 2026, ranked: 30-21",
       "url": "https://www.eurogamer.net/the-50-best-games-of-2026-ranked",
       "source": "Eurogamer",
       "published_at": "2026-12-26T13:00:00Z",
@@ -509,60 +563,6 @@
       "url": "https://www.pcgamer.com/hardware/court-bans-sale-of-meta-smart-glasses-in-the-netherlands-over-large-scale-and-structural-privacy-concerns/",
       "source": "PC Gamer",
       "published_at": "2026-12-24T17:36:37Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "2026 was the year I got into MOBAs, but only one managed to stick",
-      "url": "https://www.pcgamer.com/games/moba/2026-was-the-year-i-got-into-mobas-but-only-one-managed-to-stick/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-24T17:00:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Our GOTY 2026 list is the best one because we included 3 whole strategy games",
-      "url": "https://www.pcgamer.com/games/strategy/our-goty-2026-list-is-the-best-one-because-we-included-3-whole-strategy-games/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-24T16:00:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "I foolishly thought Valve's full ecosystem might just complete PC gaming this year",
-      "url": "https://www.pcgamer.com/hardware/i-foolishly-thought-valves-full-ecosystem-might-just-complete-pc-gaming-this-year/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-24T14:00:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "What's the secret of Capcom's recent success? Good QA, company says - it's \"a huge factor enabling Capcom to do what it's been able to do\"",
-      "url": "https://www.eurogamer.net/capcom-producer-praises-qa-team-secret-to-success",
-      "source": "Eurogamer",
-      "published_at": "2026-12-24T12:41:10Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Gen-AI malware attacks claim two more victims as 2026 draws to a close, including popular ROM website and indie game's Steam Workshop page",
-      "url": "https://www.eurogamer.net/ai-malware-attacks-vimms-lair-brotato-steam-workshop-mods",
-      "source": "Eurogamer",
-      "published_at": "2026-12-24T12:40:10Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Mortal Shell 2 is a crushing action-RPG triumph, and our favourite game of 2026",
-      "url": "https://www.rockpapershotgun.com/mortal-shell-2-is-a-crushing-action-rpg-triumph-and-our-favourite-game-of-2026",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-12-24T12:00:00Z",
       "games": [],
       "kind": "news",
       "highlight": false
