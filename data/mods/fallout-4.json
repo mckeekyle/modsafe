@@ -52,7 +52,7 @@
         "f4se"
       ],
       "framework_id": "addictol",
-      "last_updated": "2026-12-14",
+      "last_updated": "2026-12-15",
       "summary": "Engine fixes in one plugin: combines Buffout, X-Cell and Mentats to stop common crashes.",
       "note": "Its page lists support for old-gen, next-gen and Anniversary Edition. Don't run it alongside Buffout 4, which its author says doesn't support Anniversary Edition. Also needs the Visual C++ 2022 redistributable."
     },
