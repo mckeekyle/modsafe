@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T05:27:52Z",
+  "generated_at": "2026-12-28T06:27:49Z",
   "game": {
     "slug": "palworld",
     "name": "Palworld",
@@ -14,7 +14,7 @@
       "steam_build": "27405241"
     }
   },
-  "verdict": "Just patched, wait",
+  "verdict": "Likely safe",
   "disclaimer": "Statuses are inferred from public release data (Steam news, GitHub, Thunderstore, Mojang/Fabric/Forge/NeoForge/Modrinth APIs). They are not guarantees \u2014 verify on each project's page before updating.",
   "frameworks": [
     {
@@ -26,9 +26,9 @@
       "repo": "Okaetsu/RE-UE4SS",
       "tracked": true,
       "sensitive": true,
-      "status": "Just patched, wait",
+      "status": "Likely safe",
       "base_status": "Unknown / check",
-      "reason": "Latest release predates patch v1.1.1; compatibility is unverified \u2014 check the project page.",
+      "reason": "Latest release predates patch v1.1.1; compatibility is unverified \u2014 check the project page. No open breakage reports 7 days after the patch. (Searched the PalSchema tracker; this UE4SS fork has no issue tracker of its own.)",
       "breakage_reports": [],
       "official": null,
       "release_tag": "palworld-4.0.0",
@@ -48,9 +48,9 @@
       "repo": "Okaetsu/PalSchema",
       "tracked": true,
       "sensitive": true,
-      "status": "Just patched, wait",
+      "status": "Likely safe",
       "base_status": "Unknown / check",
-      "reason": "Latest release predates patch v1.1.1; compatibility is unverified \u2014 check the project page.",
+      "reason": "Latest release predates patch v1.1.1; compatibility is unverified \u2014 check the project page. No open breakage reports 7 days after the patch.",
       "breakage_reports": [],
       "official": null,
       "release_tag": "0.6.73",
@@ -704,6 +704,26 @@
         {
           "short": "PalSchema",
           "status": "Just patched, wait",
+          "release_tag": "0.6.73"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-28T06:27:49Z",
+      "patch": "v1.1.1",
+      "patch_key": "1.1.1",
+      "patch_published_at": "2026-12-21T06:05:45Z",
+      "patch_url": "https://store.steampowered.com/news/app/1623730/view/1852363463746461",
+      "verdict": "Likely safe",
+      "frameworks": [
+        {
+          "short": "UE4SS",
+          "status": "Likely safe",
+          "release_tag": "palworld-4.0.0"
+        },
+        {
+          "short": "PalSchema",
+          "status": "Likely safe",
           "release_tag": "0.6.73"
         }
       ]
