@@ -105,7 +105,8 @@ LOG_MIN_DAYS = 3
 
 
 def unsafe_stretches(verdict_log: list[dict], now: datetime | None = None) -> list[dict]:
-    """Contiguous runs of unsafe verdicts in the verdict log, with start, end (None if ongoing) and length."""
+    """Contiguous runs of unsafe verdicts in the verdict log, with start, end (None if ongoing) and length.
+    A log entry marked "withdrawn" was our mistake, corrected later: the run it belongs to isn't counted as unsafe time."""
     now = now or datetime.now(timezone.utc)
     runs, cur = [], None
     for e in sorted(verdict_log or [], key=lambda e: e.get("at", "")):
@@ -117,6 +118,7 @@ def unsafe_stretches(verdict_log: list[dict], now: datetime | None = None) -> li
                 cur = {"start": at, "patch": e.get("patch"), "verdicts": []}
             if e["verdict"] not in cur["verdicts"]:
                 cur["verdicts"].append(e["verdict"])
+            cur["withdrawn"] = cur.get("withdrawn", False) or bool(e.get("withdrawn"))
         elif cur is not None:
             cur.update(end=at, end_verdict=e.get("verdict"), days=_days(cur["start"], at))
             runs.append(cur)
@@ -124,7 +126,7 @@ def unsafe_stretches(verdict_log: list[dict], now: datetime | None = None) -> li
     if cur is not None:
         cur.update(end=None, end_verdict=None, days=_days(cur["start"], now))
         runs.append(cur)
-    return runs
+    return [r for r in runs if not r.pop("withdrawn", False)]
 
 
 def game_summary(data: dict, now: datetime | None = None) -> dict:
@@ -168,6 +170,7 @@ def game_summary(data: dict, now: datetime | None = None) -> dict:
         "stretches": runs,
         "longest_stretch": max(runs, key=lambda r: r["days"]) if runs and not log_young else None,
         "log_start": log_start,
+        "withdrawn": next((e["withdrawn"] for e in data.get("verdict_log") or [] if e.get("withdrawn")), None),
         "log_young": log_young,
     }
 

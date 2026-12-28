@@ -325,7 +325,13 @@ GAMES = [
     },
     {
         "slug": "gta-v-enhanced",
-        "seo": gta_seo("Enhanced"),
+        # The mods list is hand-checked per build (data/mods build_check); "that work" is only claimed while that holds.
+        "seo": {**gta_seo("Enhanced"),
+                "mods_title": "GTA V Enhanced mods after {patch}: what still works?",
+                "mods_title_checked": "GTA V Enhanced mods that work on {patch}: {n} checked",
+                "mods_h1": "GTA V Enhanced mods: what works after the latest update",
+                "mods_desc": "{n} GTA 5 Enhanced mods checked against {patch_full}: which work, which are hit and miss, and which are "
+                             "broken, with player reports as sources."},
         "genre": "Action",
         "name": "Grand Theft Auto V Enhanced",
         "short": "GTA V Enhanced",

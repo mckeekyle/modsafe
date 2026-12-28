@@ -37,7 +37,8 @@ def _inline(s: str) -> str:
     s = html.escape(s, quote=False)
     s = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", s)
     s = re.sub(r"`(.+?)`", r"<code>\1</code>", s)
-    return re.sub(r"\[(.+?)\]\((https?://[^)\s]+)\)", r'<a href="\2">\1</a>', s)
+    s = re.sub(r"\[(.+?)\]\(((?:https?://|/)[^)\s]+)\)", r'<a href="\2">\1</a>', s)
+    return re.sub(r"(?<![\w*])\*([^\s*][^*<>]*?)\*(?![\w*])", r"<em>\1</em>", s)
 
 
 def md_to_html(md: str) -> str:
@@ -67,7 +68,7 @@ def md_to_html(md: str) -> str:
 
 def md_plain(t: str) -> str:
     """Markdown inline -> plain text (for JSON-LD and meta text): keep link text, drop **, ` and URLs."""
-    return re.sub(r"\*\*|`", "", re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", t))
+    return re.sub(r"\*\*|`|(?<![\w*])\*(?=[^\s*])|(?<=[^\s*])\*(?![\w*])", "", re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", t))
 
 
 def guide_parts(md: str) -> dict:
@@ -84,10 +85,24 @@ def guide_parts(md: str) -> dict:
     return {"title": title, "body": body, "steps": steps, "intro": md_plain(intro)}
 
 
+# Hand-checked player reports for one exact game version (mods JSON "build_check"), and the badge each one gets.
+CHECK_STATUS = {"works": "Likely safe", "mixed": "Check manually", "broken": "Breakage reported"}
+
+
+def build_check(mod: dict, game_data: dict) -> dict | None:
+    """The mod's hand-check, only while the game is still on the version it was made for."""
+    c = mod.get("build_check")
+    version = ((game_data.get("game") or {}).get("latest_patch") or {}).get("version")
+    return c if c and version and c.get("build") == version and c.get("status") in CHECK_STATUS else None
+
+
 def compat(mod: dict, game_data: dict) -> tuple[str, str]:
     """(status, explanation) from our framework data: the mod's own status if it is a tracked framework,
     else the worst status among the frameworks it requires (untracked ones count as 'Check manually'),
     else 'Check manually'."""
+    c = build_check(mod, game_data)
+    if c:
+        return CHECK_STATUS[c["status"]], c["text"]
     fws = {f["id"]: f for f in game_data.get("frameworks", [])}
     if mod.get("framework_id") in fws:
         f = fws[mod["framework_id"]]

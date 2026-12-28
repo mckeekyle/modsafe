@@ -809,6 +809,19 @@ def manual_hook_verdict(*, supported: list[str], current, patch_age: float, veri
     return {"status": V_NOT_PORTED, "reason": prefix + "No build yet for " + ", ".join(lbl(e, b) for e, b in missing) + "."}
 
 
+def apply_unlisted_reports(v: dict[str, Any], *, supported: list[str], current: dict[str, str],
+                           reports: Optional[dict[str, dict]]) -> dict[str, Any]:
+    """"Not listed by the author" isn't "doesn't run". When every unsupported build has sourced player reports of the
+    hook running on it, "Not ported yet" becomes "Likely safe" with a note. Tied to exact builds, so it lapses alone."""
+    missing = [b for b in current.values() if b not in supported]
+    if v["status"] != V_NOT_PORTED or not missing or any(b not in (reports or {}) for b in missing):
+        return v
+    reps = [reports[b] for b in missing]
+    return {"status": V_LIKELY, "reason": " ".join(r["reason"] for r in reps),
+            "player_reports": {"note": " ".join(r["note"] for r in reps), "checked": max(r["checked"] for r in reps),
+                               "sources": [u for r in reps for u in r.get("sources", [])]}}
+
+
 def manual_build_drift(recorded: Optional[dict[str, str]], public: dict[str, Optional[dict]]) -> list[dict[str, Any]]:
     """Editions whose Steam public build (PICS) differs from the buildid recorded at the last manual check.
     Unknown/failed lookups and editions with no recorded buildid are ignored (never invent a change)."""

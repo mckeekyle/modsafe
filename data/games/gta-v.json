@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T15:59:11Z",
+  "generated_at": "2026-12-28T17:20:21Z",
   "game": {
     "slug": "gta-v",
     "name": "Grand Theft Auto V",
@@ -33,7 +33,7 @@
       "notes": "Title Update 1.73 shipped Jul 14 (Legacy 1.0.3889.0, Enhanced 1.0.1158.13). On Sep 15, 2026 Rockstar pushed a PC Enhanced-only update ('General fixes') that moved Enhanced to 1.0.1158.16; Legacy is unchanged. Script Hook V (dev-c.com, checked by hand 2026-10-18) still lists only 1.0.3889.0 / 1.0.1158.13, so it does not support current Enhanced. Corrected in the 2026-10-18 audit; earlier checks had treated the Sep 15 item as an event update. On Oct 27, 2026 Rockstar shipped another Enhanced-only build (Steam 25971420; notes: 'Fixed an issue that resulted in the game crashing upon launch'). It did not change the game version: the LSPDFR Japanese wiki (checked 2026-12-13, page dated 2026-12-09) still lists Enhanced's latest version as v1158.16, and Rockstar published no new Title Update. So the current Enhanced build is 1.0.1158.16, and Script Hook V (dev-c.com, checked 2026-12-13: v3889.0 / 1158.13) still doesn't support it. Recorded 2026-12-13."
     }
   },
-  "verdict": "Not ported yet",
+  "verdict": "Likely safe",
   "disclaimer": "Statuses are inferred from public release data (Steam news, GitHub, Thunderstore, Mojang/Fabric/Forge/NeoForge/Modrinth APIs). They are not guarantees \u2014 verify on each project's page before updating.",
   "frameworks": [
     {
@@ -45,8 +45,20 @@
       "tracked": true,
       "sensitive": true,
       "release_url": "https://www.dev-c.com/gtav/scripthookv/",
-      "status": "Not ported yet",
-      "reason": "Supports Legacy 1.0.3889.0. No build yet for Enhanced 1.0.1158.16. (Manually verified 2026-12-27.)",
+      "status": "Likely safe",
+      "reason": "Not on the author's supported list for Enhanced 1.0.1158.16, but several players report Script Hook V 1158.13 loading and running there. (Manually verified 2026-12-28.)",
+      "player_reports": {
+        "note": "Script Hook V\u2019s July release runs on build 1.0.1158.16 for several players, though its author hasn\u2019t listed that build. C# script mods are less certain: Script Hook V .NET Enhanced has two open bug reports on it.",
+        "checked": "2026-12-28",
+        "sources": [
+          "https://github.com/Geckomacabre/GTA-VI-Inspired-HUD/blob/main/INSTALL-ENHANCED.md",
+          "https://github.com/itsjustcurtis/MenyooSP/issues/664",
+          "https://github.com/Nochala/Sell_Vehicles_at_LSC/issues/1",
+          "https://github.com/scripthookvdotnet/scripthookvdotnet/issues/1844",
+          "https://github.com/Chiheb-Bacha/ScriptHookVDotNetEnhanced/issues/22",
+          "https://github.com/Chiheb-Bacha/ScriptHookVDotNetEnhanced/issues/23"
+        ]
+      },
       "release_tag": "v3889.0 / 1158.13",
       "release_published_at": "2026-07-15T00:00:00Z",
       "manual_data": true
@@ -129,7 +141,7 @@
       "published_at": "2026-07-03T13:44:14Z"
     }
   ],
-  "last_verified": "2026-12-27",
+  "last_verified": "2026-12-28",
   "sources": {
     "manual": "data/manual/gta-v.json",
     "patch_sources": [
@@ -163,7 +175,8 @@
           "status": "Not ported yet",
           "release_tag": "v3889.0 / 1158.13"
         }
-      ]
+      ],
+      "withdrawn": "We don't have a reliable figure. From Nov 8 to Dec 28, 2026 this page said Script Hook V wasn't ported to build 1.0.1158.16, because its author hadn't listed that build. Player reports showed it was running there, so we withdrew that verdict and don't count those days."
     },
     {
       "at": "2026-10-28T00:41:34Z",
@@ -191,6 +204,22 @@
         {
           "short": "ScriptHookV",
           "status": "Not ported yet",
+          "release_tag": "v3889.0 / 1158.13"
+        }
+      ],
+      "withdrawn": "We don't have a reliable figure. From Nov 8 to Dec 28, 2026 this page said Script Hook V wasn't ported to build 1.0.1158.16, because its author hadn't listed that build. Player reports showed it was running there, so we withdrew that verdict and don't count those days."
+    },
+    {
+      "at": "2026-12-28T17:17:48Z",
+      "patch": "Title Update 1.73",
+      "patch_key": "1.73",
+      "patch_published_at": "2026-07-14T09:00:00Z",
+      "patch_url": "https://support.rockstargames.com/articles/4vRqEDvjUs9h7nqRUgc8YO/gtav-title-update-1-73-notes-ps5-ps4-xbox-series-x-or-s-xbox-one-pc-enhanced-legacy",
+      "verdict": "Likely safe",
+      "frameworks": [
+        {
+          "short": "ScriptHookV",
+          "status": "Likely safe",
           "release_tag": "v3889.0 / 1158.13"
         }
       ]

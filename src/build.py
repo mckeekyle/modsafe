@@ -759,6 +759,13 @@ def unconfirmed_fix_note(data: dict) -> str | None:
     return " ".join(f["unconfirmed_fix"]["note"] for f in data["frameworks"] if f.get("unconfirmed_fix")) or None
 
 
+def player_reports_note(data: dict) -> str | None:
+    """Set when a "Likely safe" verdict rests on player reports for a build the tool's author hasn't listed (GTA V)."""
+    if data["verdict"] != "Likely safe":
+        return None
+    return " ".join(f["player_reports"]["note"] for f in data["frameworks"] if f.get("player_reports")) or None
+
+
 def quick_answer(game: dict, data: dict) -> str:
     """One plain sentence a player can act on, for the top of the status page (and search snippets)."""
     v = data["verdict"]
@@ -768,6 +775,8 @@ def quick_answer(game: dict, data: dict) -> str:
     one = sum(1 for f in fws if f["status"] == v) == 1
     if v == "Safe":
         return f"Every mod framework ModSafe tracks supports {p}, so it’s safe to update."
+    if player_reports_note(data):
+        return player_reports_note(data)
     if unconfirmed_fix_note(data):
         return unconfirmed_fix_note(data) + " If your mods work now, back up before you update."
     if v == "Likely safe":
@@ -796,6 +805,8 @@ def verdict_sentence(game: dict, data: dict) -> str:
     tail = f" Also check {and_join(manual)} manually (no public release feed, not counted)." if manual else ""
     if v == "Safe":
         msg = f"Every patch-sensitive framework has explicit support for {p}."
+    elif player_reports_note(data):
+        msg = player_reports_note(data) + " Add mods one at a time, so you can tell which one causes a crash."
     elif unconfirmed_fix_note(data):
         msg = unconfirmed_fix_note(data) + " If your mods work now, back up before you update."
     elif v == "Likely safe":
@@ -1074,7 +1085,7 @@ def build_game_page(game: dict, data: dict) -> str:
 <section class="game-hero v-{vc}" style="--hero:url('{busted(game_img(slug, "hero"))}')">
 <div>
 <h1>{esc(seo_text(game, "status_h1", f"Is it safe to update {game['name']}?"))}</h1>
-<p>{vbadge(data['verdict'])}<span class="micro">{esc('Probably fine, with one open question.' if unconfirmed_fix_note(data) else MICROCOPY.get(data['verdict'], ''))}</span></p>
+<p>{vbadge(data['verdict'])}<span class="micro">{esc('Working for many players, with a catch.' if player_reports_note(data) else 'Probably fine, with one open question.' if unconfirmed_fix_note(data) else MICROCOPY.get(data['verdict'], ''))}</span></p>
 <p class="answer"><strong>As of {esc(answer_date(data))}:</strong> {esc(quick_answer(game, data))}</p>
 <p class="lede">{esc(game['blurb'])}</p>
 {f'<p class="note" role="note"><strong>⚠ {esc(game["note"])}</strong></p>' if game.get("note") else ''}
@@ -1195,20 +1206,24 @@ def host_label(url: str) -> str:
             "steamcommunity.com": "the Steam Workshop"}.get(h, h)
 
 
-def mod_cards(game: dict, data: dict, mods: dict, limit: int | None = None) -> str:
+def mod_cards(game: dict, data: dict, mods: dict, limit: int | None = None, only: set | None = None) -> str:
     names = {m["id"]: m["name"] for m in mods["mods"]}
     names.update({f["id"]: f["short"] for f in data.get("frameworks", [])})
     out = []
     for n, m in enumerate(mods["mods"][:limit] if limit else mods["mods"], 1):
+        if only is not None and m["id"] not in only:
+            continue
         st, why = mods_mod.compat(m, data)
+        chk = mods_mod.build_check(m, data)
+        srcs = (" Source: " + ", ".join(f'<a href="{esc(x["url"])}" rel="noopener external">{esc(x["name"])}</a>' for x in chk["sources"]) + ".") if chk else ""
         req = ", ".join(esc(names.get(r, r)) for r in m.get("requires", []))
         out.append(f"""<article class="mod-card" id="mod-{esc(m['id'])}">
 <div class="mod-top"><span class="mod-n">{n}</span><div><h3>{esc(m['name'])}</h3><p class="mod-cat">{esc(m['category'])}</p></div></div>
 <p>{esc(m['summary'])}</p>
 {f'<p class="mod-note">{esc(m["note"])}</p>' if m.get('note') else ''}
-<p class="mod-req">{('Requires: ' + req) if req else 'No requirements listed by the author'}{('. Also needs: ' + ', '.join(esc(a) for a in m['also_requires'])) if m.get('also_requires') else ''}</p>
+<p class="mod-req">{('Requires: ' + req) if req else '' if m.get('also_requires') else 'No requirements listed by the author'}{(('. Also needs: ' if req else 'Needs: ') + ', '.join(esc(a) for a in m['also_requires'])) if m.get('also_requires') else ''}</p>
 <div class="mod-foot">{badge(st)}<a class="dl" href="{esc(m['url'])}" rel="noopener external">Get it on {esc(host_label(m['url']))} ↗</a></div>
-<p class="mod-why muted">{esc(why)}{(" Last updated on its download page: " + esc(m["last_updated"]) + ".") if m.get("last_updated") else ""}</p>
+<p class="mod-why muted">{esc(why)}{srcs}{(" Last updated on its download page: " + esc(m["last_updated"]) + ".") if m.get("last_updated") else ""}</p>
 </article>""")
     return "".join(out)
 
@@ -1406,6 +1421,8 @@ def history_faq(game: dict, data: dict, s: dict) -> list[dict]:
                    else "It is still ongoing.")
             a = (f"Since our verdict log started on {fmt_date(s['log_start'].isoformat())}, the longest unsafe stretch was "
                  f"{hstats.fmt_days(ls['days'])} after {ls['patch']} ({', '.join(ls['verdicts'])}). {end}")
+        elif s.get("withdrawn"):
+            a = s["withdrawn"]
         else:
             a = (f"Since our verdict log started on {fmt_date(s['log_start'].isoformat())}, the {short} verdict hasn't "
                  f"been unsafe (Breakage reported, Just patched, wait or Not ported yet).")
@@ -1521,7 +1538,7 @@ def install_order_html(game: dict, data: dict, mods: dict | None) -> str:
                    + (f' <span class="muted">needs {esc(", ".join(req))}</span>' if req else "") + "</li>")
     return (f'<div class="sec-head"><h2 id="order">Install order at a glance</h2><a href="/{slug}/mods/">Details →</a></div>'
             f'<section class="panel"><ol class="order-list">{"".join(lis)}</ol>'
-            f'<p class="muted">Frameworks first, then the mods that need them. Badges are our live status for '
+            f'<p class="muted">Frameworks first, then the mods that need them. Badges are our status for '
             f'{esc(data["game"]["latest_patch"]["label"])}.</p></section>')
 
 
@@ -1590,21 +1607,55 @@ def dependency_map_html(game: dict, data: dict, mods: dict) -> tuple[str, list[d
     return html_, faq
 
 
+CHECK_GROUPS = (("works", "Reported working", "Players have these running on {p}. That’s their word, not a promise: ModSafe hasn’t play-tested them."),
+                ("mixed", "Works for some, not for others", "Reports disagree, or players didn’t say which build they’re on. Try these one at a time."),
+                ("broken", "Reported broken", "Leave these out for now."))
+
+
+def checked_groups(data: dict, mods: dict) -> list[tuple[str, str, str, list[dict]]]:
+    """Mods grouped by hand-checked player reports, or [] unless every mod has a check for the current version."""
+    checks = {m["id"]: mods_mod.build_check(m, data) for m in mods["mods"]}
+    if not all(checks.values()):
+        return []
+    return [(k, h, t, ms) for k, h, t in CHECK_GROUPS if (ms := [m for m in mods["mods"] if checks[m["id"]]["status"] == k])]
+
+
+def checked_summary_html(data: dict, groups: list) -> str:
+    """The answer up front: which mods are in which group, before any cards."""
+    rows = "".join(f'<li>{badge(mods_mod.CHECK_STATUS[k])} <strong>{esc(h)}:</strong> {esc(", ".join(m["name"] for m in ms))}</li>'
+                   for k, h, _, ms in groups)
+    return (f'<section class="panel guide"><h2 class="panel-h">The short answer for {esc(data["game"]["latest_patch"]["label"])}</h2>'
+            f'<p>{esc(quick_answer({}, data))}</p><ul class="hub-list">{rows}</ul></section>')
+
+
 def build_mods_page(game: dict, data: dict, mods: dict) -> str:
     slug = game["slug"]
     mgr = mods["manager"]
     noun = mods.get("noun", "mods")
     deps, faq = dependency_map_html(game, data, mods)
+    groups = checked_groups(data, mods)
+    if groups:
+        label = data["game"]["latest_patch"]["label"]
+        faq.insert(0, {"q": f"Which {game['short']} {noun} work on {patch_names(data, game)[0]}?",
+                       "a": " ".join(f"{h}: {', '.join(m['name'] for m in ms)}." for _, h, _, ms in groups)
+                            + " This is based on player reports, checked " + short_date(mods["verified_at"]) + "."})
+        cards = checked_summary_html(data, groups) + "".join(
+            f'<div class="sec-head"><h2 id="{k}">{esc(h)}</h2></div><p class="muted">{esc(t.format(p=label))}</p>'
+            f'<section class="mod-grid">{mod_cards(game, data, mods, only={m["id"] for m in ms})}</section>' for k, h, t, ms in groups)
+        basis = f"Based on player reports for {label}, with sources on each card."
+    else:
+        cards = f'<section class="mod-grid">{mod_cards(game, data, mods)}</section>'
+        basis = f"Badges reflect our live framework status for {data['game']['latest_patch']['label']}."
     body = f"""
 {game_crumbs(game, "Essential " + noun)}
 <section class="page-hero"><h1>{esc(seo_text(game, "mods_h1", f"Essential {game['name']} {noun}"))}</h1>
 <p class="lede">{esc(mods['intro'])}</p>
-<p class="muted">Hand-picked by ModSafe, listed in install order. We link only to the official download pages and never host files. Badges reflect our live framework status for {esc(data['game']['latest_patch']['label'])}. List verified {esc(mods['verified_at'])}.</p>
+<p class="muted">Hand-picked by ModSafe, listed in install order. We link only to the official download pages and never host files. {esc(basis)} List verified {esc(mods['verified_at'])}.</p>
 <p class="cta-row">{f'<a class="btn" href="/{slug}/install/">📘 How to install {noun}</a> ' if mods_mod.load_guide(slug) else ''}<a class="btn ghost" href="{esc(mgr['url'])}" rel="noopener external">Recommended manager: {esc(mgr['name'])} ↗</a>
 {f'<a class="btn ghost" href="{esc(mods["compat_list"])}" rel="noopener external">Community compatibility list ↗</a>' if mods.get('compat_list') else ''}</p>
 </section>
 {hub_nav(game, data, "mods")}
-<section class="mod-grid">{mod_cards(game, data, mods)}</section>
+{cards}
 {deps}
 <div class="sec-head"><h2 id="faq-heading">{esc(game['short'])} {esc(noun)} FAQ</h2></div>
 <section class="faq-list">{"".join(faq_article(i) for i in faq)}</section>
@@ -1621,7 +1672,7 @@ def build_mods_page(game: dict, data: dict, mods: dict) -> str:
     desc = seo_text(game, "mods_desc",
                     f"{n} essential {game['name']} {noun}, what each needs, and live {data['game']['latest_patch']['label']} status. Install order: {top}…",
                     n=n, patch_full=pfull, top=top)
-    title = seo_text(game, "mods_title", fit_title(f"Essential {game['name']} {noun} ({n}) & install order — ModSafe",
+    title = seo_text(game, "mods_title_checked" if groups and (game.get("seo") or {}).get("mods_title_checked") else "mods_title", fit_title(f"Essential {game['name']} {noun} ({n}) & install order — ModSafe",
                                                    f"Essential {game['name']} {noun} ({n}) & install order",
                                                    f"Essential {game['short']} {noun} ({n}) & install order",
                                                    f"Essential {game['short']} {noun} & install order"), patch=pshort, n=n)

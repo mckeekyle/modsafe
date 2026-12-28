@@ -40,6 +40,7 @@ from status_logic import (  # noqa: E402
     version_series,
     workshop_mod_verdict,
     apply_hand_checks,
+    apply_unlisted_reports,
     determine_with_lineage,
     game_verdict,
     history_label,
@@ -699,6 +700,8 @@ def build_manual_game(game: dict) -> dict:
             shv = man["script_hook_v"]
             v = manual_hook_verdict(supported=shv["supported_builds"], current=dict(lp["builds"]),
                                     patch_age=age, verified_age=verified_age, build_ages=build_ages)
+            v = apply_unlisted_reports(v, supported=shv["supported_builds"], current=dict(lp["builds"]),
+                                       reports=shv.get("runs_unlisted"))
             v = apply_build_drift(v, drift)
             tag, rel_at = shv["version"], shv["released"]
             if ed:  # this edition's newest Script Hook V build, e.g. v1158.13, not the combined "v3889.0 / 1158.13"

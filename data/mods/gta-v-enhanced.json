@@ -1,22 +1,42 @@
 {
   "game": "gta-v-enhanced",
-  "verified_at": "2026-10-29",
+  "verified_at": "2026-12-28",
   "manager": {
     "name": "OpenRPF (mods folder) + manual ASI/script install",
     "url": "https://www.gta5-mods.com/tools/openrpf-openiv-asi-for-gta-v-enhanced"
   },
-  "intro": "Popular Story Mode mods for GTA V Enhanced (GTA5_Enhanced.exe). Legacy mods don't automatically work here: use builds marked Enhanced. Script Hook V comes first, and every mod that needs it waits for a Script Hook V update after each patch. Story Mode only: never launch GTA Online with mods installed.",
+  "intro": "Story Mode mods for GTA V Enhanced (GTA5_Enhanced.exe), checked against what players report on the current build. Legacy mods don't automatically work here: use builds marked Enhanced. Story Mode only: never launch GTA Online with mods installed.",
   "mods": [
     {
       "id": "scripthookv",
       "name": "Script Hook V + Native Trainer",
       "category": "Framework",
-      "summary": "Alexander Blade's script loader. Nearly every script and trainer needs it, and each game patch breaks it until it's updated.",
+      "summary": "Alexander Blade's script loader. Nearly every script and trainer needs it, and a game patch can break it until it's updated.",
       "source": "gta5-mods",
       "url": "https://www.gta5-mods.com/tools/script-hook-v",
       "requires": [],
       "framework_id": "scripthookv",
-      "note": "Copy ScriptHookV.dll and the bundled ASI loader (dinput8.dll) next to GTA5_Enhanced.exe. It closes the game if you go into GTA Online."
+      "note": "Copy ScriptHookV.dll and the bundled ASI loader for Enhanced (xinput1_4.dll) next to GTA5_Enhanced.exe. It closes the game if you go into GTA Online.",
+      "build_check": {
+        "build": "1.0.1158.16",
+        "status": "works",
+        "checked": "2026-12-28",
+        "text": "Several players run the July 15 release on this build. Its author hasn’t listed the build yet.",
+        "sources": [
+          {
+            "name": "GTA VI-Inspired HUD install guide",
+            "url": "https://github.com/Geckomacabre/GTA-VI-Inspired-HUD/blob/main/INSTALL-ENHANCED.md"
+          },
+          {
+            "name": "Sell Vehicles #1",
+            "url": "https://github.com/Nochala/Sell_Vehicles_at_LSC/issues/1"
+          },
+          {
+            "name": "SHVDN #1844",
+            "url": "https://github.com/scripthookvdotnet/scripthookvdotnet/issues/1844"
+          }
+        ]
+      }
     },
     {
       "id": "directstoragefix",
@@ -25,7 +45,22 @@
       "summary": "Lets scripts write their own config, log and save files on Enhanced again when DirectStorage is on.",
       "source": "gta5-mods",
       "url": "https://www.gta5-mods.com/scripts/directstoragefix",
-      "requires": []
+      "requires": [],
+      "build_check": {
+        "build": "1.0.1158.16",
+        "status": "works",
+        "checked": "2026-12-28",
+        "text": "A player on this build confirmed it fixed settings that wouldn’t save (Nov 5).",
+        "sources": [
+          {
+            "name": "Menyoo #664",
+            "url": "https://github.com/itsjustcurtis/MenyooSP/issues/664"
+          }
+        ]
+      },
+      "also_requires": [
+        "an ASI loader (Script Hook V includes one)"
+      ]
     },
     {
       "id": "openrpf",
@@ -35,28 +70,26 @@
       "source": "gta5-mods",
       "url": "https://www.gta5-mods.com/tools/openrpf-openiv-asi-for-gta-v-enhanced",
       "requires": [],
-      "note": "OpenIV itself doesn't support Enhanced. Keep edits in the mods folder so a Steam verify restores the originals."
-    },
-    {
-      "id": "shvdn-enhanced",
-      "name": "Script Hook V .NET Enhanced",
-      "category": "Framework",
-      "summary": "Runs .NET (C#) scripts on Enhanced as well as Legacy. Most C# mods ported to Enhanced need it.",
-      "source": "gta5-mods",
-      "url": "https://www.gta5-mods.com/tools/script-hook-v-net-enhanced",
-      "requires": [
-        "scripthookv"
-      ],
-      "note": "Install Microsoft .NET Framework 4.8 first. It also runs on Legacy, so scripts can target both editions."
-    },
-    {
-      "id": "simple-mods-loader",
-      "name": "Simple Mods Loader",
-      "category": "Tools",
-      "summary": "Loads custom files from a mods folder as loose files or RPFs, and adjusts heap and packfile limits for you.",
-      "source": "gta5-mods",
-      "url": "https://www.gta5-mods.com/tools/simple-mods-loader-enhanced",
-      "requires": []
+      "note": "OpenIV.asi doesn't support Enhanced. If you already have xinput1_4.dll from Script Hook V, leave out OpenRPF's dsound.dll: two ASI loaders at once can crash the game.",
+      "build_check": {
+        "build": "1.0.1158.16",
+        "status": "works",
+        "checked": "2026-12-28",
+        "text": "Version 0.3 is part of setups that players got running on this build in November.",
+        "sources": [
+          {
+            "name": "GTA VI-Inspired HUD #32",
+            "url": "https://github.com/Geckomacabre/GTA-VI-Inspired-HUD/issues/32"
+          },
+          {
+            "name": "SHVDN #1844",
+            "url": "https://github.com/scripthookvdotnet/scripthookvdotnet/issues/1844"
+          }
+        ]
+      },
+      "also_requires": [
+        "an ASI loader (Script Hook V includes one)"
+      ]
     },
     {
       "id": "simple-trainer",
@@ -68,7 +101,27 @@
       "requires": [
         "scripthookv"
       ],
-      "note": "Enhanced keeps its settings in %APPDATA%\\trainerv\\enhanced, separate from Legacy."
+      "note": "Enhanced keeps its settings in %APPDATA%\\trainerv\\enhanced, separate from Legacy.",
+      "build_check": {
+        "build": "1.0.1158.16",
+        "status": "works",
+        "checked": "2026-12-28",
+        "text": "Players list it in setups running on this build.",
+        "sources": [
+          {
+            "name": "Sell Vehicles #1",
+            "url": "https://github.com/Nochala/Sell_Vehicles_at_LSC/issues/1"
+          },
+          {
+            "name": "SHVDN #1844",
+            "url": "https://github.com/scripthookvdotnet/scripthookvdotnet/issues/1844"
+          },
+          {
+            "name": "Packfile Limit Adjuster comments",
+            "url": "https://www.gta5-mods.com/scripts/packfile-limit-adjuster-enhanced#comments_tab"
+          }
+        ]
+      }
     },
     {
       "id": "menyoo",
@@ -82,7 +135,83 @@
         "directstoragefix",
         "openrpf"
       ],
-      "note": "Its page lists OpenRPF's ASI loader and, on Windows 11, DirectStorageFix as requirements."
+      "note": "It needs one ASI loader (xinput1_4.dll from Script Hook V will do) and, on Windows 11, DirectStorageFix.",
+      "build_check": {
+        "build": "1.0.1158.16",
+        "status": "works",
+        "checked": "2026-12-28",
+        "text": "Version 2.4.4 runs on this build. Install DirectStorageFix too, or its settings won’t save.",
+        "sources": [
+          {
+            "name": "Menyoo #664",
+            "url": "https://github.com/itsjustcurtis/MenyooSP/issues/664"
+          },
+          {
+            "name": "Sell Vehicles #1",
+            "url": "https://github.com/Nochala/Sell_Vehicles_at_LSC/issues/1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "modkit-la",
+      "name": "Modkit Limit Adjuster Enhanced",
+      "category": "Fixes",
+      "summary": "Raises the vehicle modkit limit (2048 by default) so tuning parts on add-on cars work.",
+      "source": "gta5-mods",
+      "url": "https://www.gta5-mods.com/scripts/modkit-limit-adjuster-enhanced",
+      "requires": [],
+      "build_check": {
+        "build": "1.0.1158.16",
+        "status": "works",
+        "checked": "2026-12-28",
+        "text": "A player listed it in a setup running on this build, and players still recommended it in December.",
+        "sources": [
+          {
+            "name": "Packfile Limit Adjuster comments",
+            "url": "https://www.gta5-mods.com/scripts/packfile-limit-adjuster-enhanced#comments_tab"
+          },
+          {
+            "name": "Modkit Limit Adjuster comments",
+            "url": "https://www.gta5-mods.com/scripts/modkit-limit-adjuster-enhanced#comments_tab"
+          }
+        ]
+      },
+      "also_requires": [
+        "an ASI loader (Script Hook V includes one)"
+      ]
+    },
+    {
+      "id": "shvdn-enhanced",
+      "name": "Script Hook V .NET Enhanced",
+      "category": "Framework",
+      "summary": "Runs .NET (C#) scripts on Enhanced as well as Legacy. Most C# mods ported to Enhanced need it.",
+      "source": "gta5-mods",
+      "url": "https://www.gta5-mods.com/tools/script-hook-v-net-enhanced",
+      "requires": [
+        "scripthookv"
+      ],
+      "note": "Install Microsoft .NET Framework 4.8 first. It also runs on Legacy, so scripts can target both editions.",
+      "build_check": {
+        "build": "1.0.1158.16",
+        "status": "mixed",
+        "checked": "2026-12-28",
+        "text": "Its author said in September that it works on the latest version, but two open reports describe freezes and a startup crash on this build.",
+        "sources": [
+          {
+            "name": "Script Hook V .NET Enhanced comments",
+            "url": "https://www.gta5-mods.com/tools/script-hook-v-net-enhanced#comments_tab"
+          },
+          {
+            "name": "SHVDNE #22",
+            "url": "https://github.com/Chiheb-Bacha/ScriptHookVDotNetEnhanced/issues/22"
+          },
+          {
+            "name": "SHVDNE #23",
+            "url": "https://github.com/Chiheb-Bacha/ScriptHookVDotNetEnhanced/issues/23"
+          }
+        ]
+      }
     },
     {
       "id": "rampage",
@@ -94,7 +223,19 @@
       "requires": [
         "scripthookv"
       ],
-      "note": "On Enhanced, install DirectStorageFix if its settings don't save."
+      "note": "On Enhanced, install DirectStorageFix if its settings don't save.",
+      "build_check": {
+        "build": "1.0.1158.16",
+        "status": "mixed",
+        "checked": "2026-12-28",
+        "text": "Players use it, but two reported Story Mode crashes in late November without naming their build.",
+        "sources": [
+          {
+            "name": "Rampage comments",
+            "url": "https://www.gta5-mods.com/scripts/rampage-trainer#comments_tab"
+          }
+        ]
+      }
     },
     {
       "id": "packfile-la",
@@ -103,34 +244,43 @@
       "summary": "Packfile Limit Adjuster rebuilt for Enhanced: fixes crashes from installing a large number of RPF archives.",
       "source": "gta5-mods",
       "url": "https://www.gta5-mods.com/scripts/packfile-limit-adjuster-enhanced",
-      "requires": []
+      "requires": [],
+      "build_check": {
+        "build": "1.0.1158.16",
+        "status": "mixed",
+        "checked": "2026-12-28",
+        "text": "Its author says version 1.2 works on the latest build. One player on this build gets a “Pattern not found” error with it.",
+        "sources": [
+          {
+            "name": "Packfile Limit Adjuster comments",
+            "url": "https://www.gta5-mods.com/scripts/packfile-limit-adjuster-enhanced#comments_tab"
+          }
+        ]
+      },
+      "also_requires": [
+        "an ASI loader (Script Hook V includes one)"
+      ]
     },
     {
-      "id": "modkit-la",
-      "name": "Modkit Limit Adjuster Enhanced",
-      "category": "Fixes",
-      "summary": "Raises the vehicle modkit limit (2048 by default) so tuning parts on add-on cars work.",
+      "id": "simple-mods-loader",
+      "name": "Simple Mods Loader",
+      "category": "Tools",
+      "summary": "Loads custom files from a mods folder as loose files or RPFs, and adjusts heap and packfile limits for you.",
       "source": "gta5-mods",
-      "url": "https://www.gta5-mods.com/scripts/modkit-limit-adjuster-enhanced",
-      "requires": []
-    },
-    {
-      "id": "fwbox-decals",
-      "name": "fwBoxStreamer + DecalsPatch Enhanced",
-      "category": "Fixes",
-      "summary": "Raises Enhanced's decal limit (bullet holes, blood, tire marks) so heavy action runs smoother and crashes less.",
-      "source": "gta5-mods",
-      "url": "https://www.gta5-mods.com/scripts/tanuki-s-fwbox-streamer-decals-patch-enhanced",
-      "requires": []
-    },
-    {
-      "id": "story-mode",
-      "name": "Straight To Story Mode",
-      "category": "Quality of life",
-      "summary": "Skips the legal and splash screens and Enhanced's landing page, loading straight into Story Mode.",
-      "source": "gta5-mods",
-      "url": "https://www.gta5-mods.com/scripts/straight-to-story-mode",
-      "requires": []
+      "url": "https://www.gta5-mods.com/tools/simple-mods-loader-enhanced",
+      "requires": [],
+      "build_check": {
+        "build": "1.0.1158.16",
+        "status": "mixed",
+        "checked": "2026-12-28",
+        "text": "Two players said it doesn’t work, one of them in November, and neither named a build. Test it with one mod first.",
+        "sources": [
+          {
+            "name": "Simple Mods Loader comments",
+            "url": "https://www.gta5-mods.com/tools/simple-mods-loader-enhanced#comments_tab"
+          }
+        ]
+      }
     },
     {
       "id": "all-interiors",
@@ -140,8 +290,73 @@
       "source": "gta5-mods",
       "url": "https://www.gta5-mods.com/scripts/enable-all-interiors-wip",
       "requires": [
-        "scripthookv"
+        "scripthookv",
+        "shvdn-enhanced"
+      ],
+      "build_check": {
+        "build": "1.0.1158.16",
+        "status": "mixed",
+        "checked": "2026-12-28",
+        "text": "Updated Nov 13, after this build came out. It needs Script Hook V .NET, and one player on this build couldn’t run it because of the crash there.",
+        "sources": [
+          {
+            "name": "Enable All Interiors comments",
+            "url": "https://www.gta5-mods.com/scripts/enable-all-interiors-wip#comments_tab"
+          },
+          {
+            "name": "SHVDNE #23",
+            "url": "https://github.com/Chiheb-Bacha/ScriptHookVDotNetEnhanced/issues/23"
+          }
+        ]
+      },
+      "also_requires": [
+        "LemonUI (SHVDN3 version)"
       ]
+    },
+    {
+      "id": "story-mode",
+      "name": "Straight To Story Mode",
+      "category": "Quality of life",
+      "summary": "Skips the legal and splash screens and Enhanced's landing page, loading straight into Story Mode.",
+      "source": "gta5-mods",
+      "url": "https://www.gta5-mods.com/scripts/straight-to-story-mode",
+      "requires": [],
+      "build_check": {
+        "build": "1.0.1158.16",
+        "status": "broken",
+        "checked": "2026-12-28",
+        "text": "Players have reported a “Pattern not found, fatal error” message since Sep 15, the day this build came out. Nobody has posted a fix.",
+        "sources": [
+          {
+            "name": "Straight To Story Mode comments",
+            "url": "https://www.gta5-mods.com/scripts/straight-to-story-mode#comments_tab"
+          }
+        ]
+      },
+      "also_requires": [
+        "an ASI loader (Script Hook V includes one)"
+      ]
+    },
+    {
+      "id": "fwbox-decals",
+      "name": "fwBoxStreamer + DecalsPatch Enhanced",
+      "category": "Fixes",
+      "summary": "Raises Enhanced's decal limit (bullet holes, blood, tire marks) so heavy action runs smoother and crashes less.",
+      "source": "gta5-mods",
+      "url": "https://www.gta5-mods.com/scripts/tanuki-s-fwbox-streamer-decals-patch-enhanced",
+      "requires": [],
+      "build_check": {
+        "build": "1.0.1158.16",
+        "status": "broken",
+        "checked": "2026-12-28",
+        "text": "Not updated since September 2025. A player found it patches the wrong place in the current game, and another advises removing it.",
+        "sources": [
+          {
+            "name": "fwBoxStreamer comments",
+            "url": "https://www.gta5-mods.com/scripts/tanuki-s-fwbox-streamer-decals-patch-enhanced#comments_tab"
+          }
+        ]
+      }
     }
   ]
 }
