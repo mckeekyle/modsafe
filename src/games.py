@@ -38,7 +38,7 @@ def gta_seo(ed: str) -> dict:
         "status_h1": f"Is it safe to update GTA V {ed}? Mod status after the latest patch",
         "status_desc": f"GTA 5 {ed} {{patch_full}}: {{verdict}}. Does Script Hook V work after the latest GTA V update? "
                        "{checked}.",
-        "mods_title": f"GTA V {ed} mods that work after {{patch}}: {{n}} essentials",
+        "mods_title": f"GTA V {ed} mods after {{patch}}: which ones work?",
         "mods_h1": f"GTA V {ed} mods: what works after the latest update",
         "mods_desc": f"{{n}} essential GTA 5 {ed} mods, what each needs, and whether they work after {{patch_full}}. "
                      "Install order: {top}…",
@@ -58,7 +58,7 @@ CYBERPUNK_SEO = {
     "status_h1": "Is it safe to update Cyberpunk 2077? Mod status after the latest patch",
     "status_desc": "Cyberpunk 2077 {patch_full}: {verdict}. Do CET, RED4ext, ArchiveXL and TweakXL work after the latest update? "
                    "{checked}.",
-    "mods_title": "Cyberpunk 2077 mods that work after {patch}: {n} essentials",
+    "mods_title": "Cyberpunk 2077 mods after {patch}: which ones work?",
     "mods_h1": "Cyberpunk 2077 mods: what works after the latest update",
     "mods_desc": "{n} essential Cyberpunk 2077 mods, what each needs, and whether they work after {patch_full}. Install order: {top}…",
     "guide_title": "How to install Cyberpunk 2077 mods after {patch}",
@@ -90,7 +90,7 @@ SKYRIM_SEO = {
     "status_h1": "Is it safe to update Skyrim? Mod status after the latest patch",
     "status_desc": "Skyrim SE/AE {patch_full}: {verdict}. Do SKSE, Engine Fixes and Address Library work after the latest "
                    "update? {checked}.",
-    "mods_title": "Skyrim SE/AE mods that work after {patch}: {n} essentials",
+    "mods_title": "Skyrim SE/AE mods after {patch}: which ones work?",
     "mods_h1": "Skyrim mods: what works after the latest update",
     "mods_desc": "{n} essential Skyrim SE/AE mods, what each needs, and whether they work after {patch_full}. Install order: {top}…",
     "guide_title": "How to install Skyrim SE/AE mods after {patch}",

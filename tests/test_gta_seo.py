@@ -53,7 +53,7 @@ class TestSeoText(unittest.TestCase):
         g = GAMES_BY_SLUG["gta-v-legacy"]
         self.assertEqual(build.seo_text(g, "status_title", "x", patch="Title Update 1.73"),
                          "Is it safe to update GTA V Legacy? Mod status after Title Update 1.73")
-        self.assertIn("13 essentials", build.seo_text(g, "mods_title", "x", patch="Title Update 1.73", n=13))
+        self.assertEqual(build.seo_text(g, "mods_title", "x", patch="Title Update 1.73", n=13), "GTA V Legacy mods after Title Update 1.73: which ones work?")
         for key in ("status_desc", "mods_desc", "guide_desc"):
             out = build.seo_text(g, key, "x", patch_full="p", verdict="Safe", n=1, checked="Last checked Dec 13, 2026", top="A", fw="F", steps=8, errors=4)
             self.assertNotIn("{", out, key)
