@@ -58,6 +58,10 @@ class TestBreakageTitles(unittest.TestCase):
         # RED4ext #171 (Cyberpunk 2.51): "fails to initialize" is a load failure; also a common misspelling.
         self.assertTrue(is_breakage_title("RED4ext 1.31.1 fails to initialize after Cyberpunk 2077 Patch 2.51 – Detour error code 6", "2.51"))
         self.assertTrue(is_breakage_title("Mod incompatable with latest update"))
+        t = "MoreUpgrades 1.7.3 compatibility issues with R.E.P.O. v0.5.0 (InputManager.KeyUp, UpgradeStandPatch)"
+        self.assertTrue(is_breakage_title(t, "0.5.4"))
+        self.assertFalse(is_breakage_title(t, "0.6.1"))
+        self.assertFalse(is_breakage_title("Compatibility issue with OtherMod 1.2.3", "0.5.4"))
         self.assertFalse(is_breakage_title("Issues with Dying and exiting to menu."))
 
 

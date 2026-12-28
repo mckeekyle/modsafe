@@ -1,6 +1,6 @@
 {
   "game": "repo",
-  "verified_at": "2026-11-08",
+  "verified_at": "2026-12-28",
   "manager": {
     "name": "r2modman",
     "url": "https://thunderstore.io/c/repo/p/ebkr/r2modman/",
@@ -82,7 +82,8 @@
       "also_requires": [
         "KeybindLib",
         "TextUpgradesUIScale"
-      ]
+      ],
+      "note": "Parts of it are broken on v0.5.x. Players have published unofficial compatibility fixes on Thunderstore; ModSafe hasn't tested them."
     },
     {
       "id": "moreshopitems",
@@ -112,7 +113,19 @@
         "repolib"
       ],
       "thunderstore_package": "AriIcedT/MinecraftStrongholdLevel",
-      "last_updated": "2026-05-15"
+      "last_updated": "2026-05-15",
+      "build_check": {
+        "build": "0.5.4",
+        "status": "broken",
+        "checked": "2026-12-28",
+        "text": "Its last release (May 2026) predates v0.5.0. An unofficial fix by another author lists what broke: crashes while loading for hosts and clients, and a broken extraction point. ModSafe hasn't tested that fix.",
+        "sources": [
+          {
+            "name": "Minecraft Stronghold Level Fix",
+            "url": "https://thunderstore.io/c/repo/p/nezzy/MinecraftStrongholdLevelFix/"
+          }
+        ]
+      }
     },
     {
       "id": "wesleys_enemies",
@@ -140,7 +153,19 @@
         "repolib"
       ],
       "thunderstore_package": "Cronchy/DeathHeadHopper",
-      "last_updated": "2025-08-20"
+      "last_updated": "2025-08-20",
+      "build_check": {
+        "build": "0.5.4",
+        "status": "mixed",
+        "checked": "2026-12-28",
+        "text": "Not updated since August 2025. We found no official word on v0.5.x, and another author publishes a separate compatibility fix that everyone in the lobby has to install.",
+        "sources": [
+          {
+            "name": "DeathHeadHopperFix",
+            "url": "https://thunderstore.io/c/repo/p/AdrenSnyder/DeathHeadHopperFix/"
+          }
+        ]
+      }
     },
     {
       "id": "extraction_confirm",

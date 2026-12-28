@@ -1,6 +1,6 @@
 {
   "game": "starfield",
-  "verified_at": "2026-10-15",
+  "verified_at": "2026-12-28",
   "manager": {
     "name": "Mod Organizer 2",
     "url": "https://github.com/ModOrganizer2/modorganizer",
@@ -15,7 +15,7 @@
       "id": "sfse",
       "name": "Starfield Script Extender (SFSE)",
       "category": "Framework",
-      "summary": "Lets DLL plugins hook the game; needed by most mods here.",
+      "summary": "Lets DLL plugins hook the game. Address Library, Engine Fixes and other plugins here need it.",
       "source": "nexus",
       "nexus_domain": "starfield",
       "nexus_id": 106,

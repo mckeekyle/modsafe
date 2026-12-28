@@ -17,7 +17,7 @@ ALLOWED_HOSTS = ("www.nexusmods.com", "nexusmods.com", "github.com", "thundersto
                  "smapi.io", "skse.silverlock.org", "fsuipc.com", "www.fsuipc.com", "navigraph.com", "www.navigraph.com",
                  "flybywiresim.com", "docs.flybywiresim.com", "www.flightsimulator.com", "flightsimulator.com", "volanta.app", "fslivetrafficliveries.com",
                  "vpilot.rosscarlson.dev", "headwindsim.net", "www.mobiflight.com", "mod.io", "prismlauncher.org", "www.overwolf.com",
-                 "ficsit.app", "steamcommunity.com", "pwmodding.wiki", "www.gta5-mods.com")
+                 "ficsit.app", "steamcommunity.com", "pwmodding.wiki", "www.gta5-mods.com", "openiv.com")
 # Severity order for the "worst required framework" compat badge.
 RANK = ["Breakage reported", "Not ported yet", "Just patched, wait", "No data", "Check manually", "Likely safe", "Safe",
         "Not affected by patches"]
@@ -96,10 +96,26 @@ def build_check(mod: dict, game_data: dict) -> dict | None:
     return c if c and version and c.get("build") == version and c.get("status") in CHECK_STATUS else None
 
 
-def compat(mod: dict, game_data: dict) -> tuple[str, str]:
+# What a published build for the exact game version says about a mod (Minecraft; update.py looks each one up on Modrinth).
+BUILD_STATUS = {"release": ("Safe", "Has a release build for {v} on Modrinth."),
+                "beta": ("Likely safe", "Only a beta or alpha build for {v} is on Modrinth."),
+                "none": ("Not ported yet", "No build for {v} on Modrinth yet.")}
+
+
+def _and(names: list[str]) -> str:
+    return names[0] if len(names) == 1 else ", ".join(names[:-1]) + " and " + names[-1]
+
+
+def _rank(status: str) -> int:
+    return RANK.index(status) if status in RANK else 0
+
+
+def compat(mod: dict, game_data: dict, mods: dict | None = None) -> tuple[str, str]:
     """(status, explanation) from our framework data: the mod's own status if it is a tracked framework,
     else the worst status among the frameworks it requires (untracked ones count as 'Check manually'),
-    else 'Check manually'."""
+    else 'Check manually'. A framework that supports the patch doesn't prove that a mod built on it works, so an
+    inherited status is never better than 'Likely safe'. With `mods` (the whole list), a hand-check on a mod this one
+    requires counts too."""
     c = build_check(mod, game_data)
     if c:
         return CHECK_STATUS[c["status"]], c["text"]
@@ -114,7 +130,22 @@ def compat(mod: dict, game_data: dict) -> tuple[str, str]:
     # verified as its least-verified dependency, so it can't be "Safe" while one of them is unchecked.
     req = [fws[r] if fws[r].get("tracked", True) else {**fws[r], "status": "Check manually"}
            for r in mod.get("requires", []) if r in fws and fws[r]["status"] != "Not affected by patches"]
+    for r in (mods or {}).get("mods", []):
+        rc = build_check(r, game_data) if r["id"] in mod.get("requires", []) and r["id"] not in fws else None
+        if rc:
+            req.append({"short": r["name"], "status": CHECK_STATUS[rc["status"]]})
+    own = (game_data.get("mod_builds") or {}).get(mod.get("id"))
+    if own in BUILD_STATUS:
+        st, why = BUILD_STATUS[own]
+        why = why.format(v=game_data["game"]["latest_patch"]["label"])
+        worst = min(req, key=lambda f: _rank(f["status"]), default=None)
+        if worst and _rank(worst["status"]) < _rank(st):
+            return worst["status"], f"{why} But it needs {worst['short']} ({worst['status']})."
+        return st, why
     if not req:
         return "Check manually", "Doesn't depend on a tracked framework; check its page after big patches."
-    worst = min(req, key=lambda f: RANK.index(f["status"]) if f["status"] in RANK else 0)
+    worst = min(req, key=lambda f: _rank(f["status"]))
+    if worst["status"] == "Safe":
+        return "Likely safe", (f"{_and([f['short'] for f in req])} {'supports' if len(req) == 1 else 'support'} the latest patch. "
+                               "That doesn't prove this mod works on it too, so check its page.")
     return worst["status"], "Needs " + ", ".join(f["short"] for f in req) + f"; weakest link: {worst['short']} ({worst['status']})."

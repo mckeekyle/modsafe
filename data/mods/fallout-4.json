@@ -1,6 +1,6 @@
 {
   "game": "fallout-4",
-  "verified_at": "2026-10-15",
+  "verified_at": "2026-12-28",
   "manager": {
     "name": "Mod Organizer 2",
     "url": "https://github.com/ModOrganizer2/modorganizer",
@@ -41,21 +41,20 @@
       "last_updated": "2026-08-21"
     },
     {
-      "id": "buffout4",
-      "name": "Buffout 4 NG",
       "category": "Fixes",
-      "summary": "Crash fixes plus readable crash logs that point to the mod at fault.",
       "source": "nexus",
       "nexus_domain": "fallout4",
-      "nexus_id": 64880,
-      "url": "https://www.nexusmods.com/fallout4/mods/64880",
+      "id": "addictol",
+      "name": "Addictol",
+      "nexus_id": 84214,
+      "url": "https://www.nexusmods.com/fallout4/mods/84214",
       "requires": [
-        "f4se",
-        "address-library-f4"
+        "f4se"
       ],
-      "framework_id": "buffout4",
-      "last_updated": "2026-10-28",
-      "note": "Check the supported game versions on its page against your build (Next-Gen/Anniversary vs Old-Gen)."
+      "framework_id": "addictol",
+      "last_updated": "2026-12-14",
+      "summary": "Engine fixes in one plugin: combines Buffout, X-Cell and Mentats to stop common crashes.",
+      "note": "Its page lists support for old-gen, next-gen and Anniversary Edition. Don't run it alongside Buffout 4, which its author says doesn't support Anniversary Edition. Also needs the Visual C++ 2022 redistributable."
     },
     {
       "id": "ufo4p",
@@ -122,10 +121,9 @@
       "nexus_domain": "fallout4",
       "nexus_id": 20309,
       "url": "https://www.nexusmods.com/fallout4/mods/20309",
-      "requires": [
-        "f4se"
-      ],
-      "last_updated": "2026-09-04"
+      "requires": [],
+      "last_updated": "2026-09-04",
+      "note": "Works without F4SE; its author says it benefits from having it."
     },
     {
       "id": "def-ui",

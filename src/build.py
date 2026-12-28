@@ -1213,7 +1213,7 @@ def mod_cards(game: dict, data: dict, mods: dict, limit: int | None = None, only
     for n, m in enumerate(mods["mods"][:limit] if limit else mods["mods"], 1):
         if only is not None and m["id"] not in only:
             continue
-        st, why = mods_mod.compat(m, data)
+        st, why = mods_mod.compat(m, data, mods)
         chk = mods_mod.build_check(m, data)
         srcs = (" Source: " + ", ".join(f'<a href="{esc(x["url"])}" rel="noopener external">{esc(x["name"])}</a>' for x in chk["sources"]) + ".") if chk else ""
         req = ", ".join(esc(names.get(r, r)) for r in m.get("requires", []))
@@ -1533,7 +1533,7 @@ def install_order_html(game: dict, data: dict, mods: dict | None) -> str:
     lis = []
     for m in mods["mods"]:
         req = [names.get(r, r) for r in m.get("requires", [])]
-        st, _ = mods_mod.compat(m, data)
+        st, _ = mods_mod.compat(m, data, mods)
         lis.append(f'<li><a href="/{slug}/mods/#mod-{esc(m["id"])}">{esc(m["name"])}</a> {badge(st)}'
                    + (f' <span class="muted">needs {esc(", ".join(req))}</span>' if req else "") + "</li>")
     return (f'<div class="sec-head"><h2 id="order">Install order at a glance</h2><a href="/{slug}/mods/">Details →</a></div>'
@@ -1960,7 +1960,7 @@ GENERAL_FAQ = [
           "Full guide with Steam Deck steps, rollbacks and backups: modsafe.app/guides/stop-steam-auto-updates/"},
     {"q": "What do the status labels mean?", "a": STATUS_EXPLAINER},
     {"q": "Why are some frameworks marked “Check manually”?",
-     "a": "Some core mods (for example Address Library and Buffout 4) are only distributed on Nexus Mods, and some tools (like Navigraph) have no public release feed. ModSafe doesn't scrape Nexus Mods, so these are linked for you to check instead of guessed at, and they're left out of the verdict."},
+     "a": "Some core mods (for example Address Library and Addictol) are only distributed on Nexus Mods, and some tools (like Navigraph) have no public release feed. ModSafe doesn't scrape Nexus Mods, so these are linked for you to check instead of guessed at, and they're left out of the verdict."},
     {"q": "Where does the data come from?",
      "a": "Steam Web API news (official announcements), Mojang's version manifest, GitHub releases/tags and issues, the Thunderstore package API, Fabric meta, Forge promotions, NeoForge Maven, the Modrinth API, the Decky plugin store API, the official silverlock.org script extender pages, fsuipc.com, Steam public-build info (api.steamcmd.net) and the Atlan patcher's build list. GTA V, console mods and hotfixes announced only off Steam use hand-checked records with cited sources (dates shown on each page). Refreshed automatically every 6 hours."},
     {"q": "Which games are covered?", "a": ", ".join(g["name"] for g in GAMES) + "."},

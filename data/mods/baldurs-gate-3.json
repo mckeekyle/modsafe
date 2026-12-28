@@ -1,6 +1,6 @@
 {
   "game": "baldurs-gate-3",
-  "verified_at": "2026-10-15",
+  "verified_at": "2026-12-28",
   "manager": {
     "name": "BG3 Mod Manager",
     "url": "https://github.com/LaughingLeader/BG3ModManager",
@@ -87,7 +87,20 @@
       "requires": [
         "bg3se"
       ],
-      "last_updated": "2026-03-28"
+      "last_updated": "2026-03-28",
+      "note": "Comes with and without Script Extender. The multiplayer patch changes the game's .exe, so apply it again after every game update.",
+      "build_check": {
+        "build": "4.1.1.7631656",
+        "status": "mixed",
+        "checked": "2026-12-28",
+        "text": "Its newest version (3.5, March 2026) names support only up to Hotfix 37, older than the current update. Player reports from December are mixed: an 8-player group says it works, others got version-mismatch errors, and for one of them re-applying the multiplayer patch fixed it.",
+        "sources": [
+          {
+            "name": "Party Limit Begone posts",
+            "url": "https://www.nexusmods.com/baldursgate3/mods/327?tab=posts"
+          }
+        ]
+      }
     },
     {
       "id": "tutorial-chest",
@@ -98,10 +111,9 @@
       "nexus_domain": "baldursgate3",
       "nexus_id": 457,
       "url": "https://www.nexusmods.com/baldursgate3/mods/457",
-      "requires": [
-        "bg3se"
-      ],
-      "last_updated": "2026-09-04"
+      "requires": [],
+      "last_updated": "2026-09-04",
+      "note": "Script Extender is recommended by its author, not required."
     },
     {
       "id": "5e-spells",
@@ -116,7 +128,8 @@
         "bg3se",
         "bg3-mcm"
       ],
-      "last_updated": "2026-05-24"
+      "last_updated": "2026-05-24",
+      "note": "Only some of its spells need Script Extender."
     },
     {
       "id": "unlock-level-curve",

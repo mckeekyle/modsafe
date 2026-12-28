@@ -1,11 +1,11 @@
 {
   "game": "monster-hunter-wilds",
-  "verified_at": "2026-10-26",
+  "verified_at": "2026-12-28",
   "manager": {
     "name": "Fluffy Mod Manager",
     "url": "https://www.nexusmods.com/site/mods/818"
   },
-  "intro": "Popular Monster Hunter Wilds mods updated after Ver.1.042 (August 2026). Most are on Nexus Mods and need REFramework; install it first, then use Fluffy Mod Manager for the rest. Capcom doesn't support mods, so uninstall them before each title update.",
+  "intro": "Popular Monster Hunter Wilds mods, all checked at their download pages in December 2026. Most are on Nexus Mods and need REFramework; install it first, then use Fluffy Mod Manager for the rest. Capcom doesn't support mods, so uninstall them before each title update.",
   "mods": [
     {
       "id": "reframework",
@@ -106,17 +106,16 @@
       "id": "wilds-rehydrated",
       "name": "Wilds Rehydrated",
       "category": "Visuals",
-      "summary": "Color and lighting preset with deeper colors and shadows that removes the yellow tint, for SDR and HDR.",
+      "summary": "Color and lighting preset with deeper colors and shadows that removes the yellow tint, for SDR.",
       "source": "nexus",
       "nexus_domain": "monsterhunterwilds",
       "nexus_id": 50,
       "url": "https://www.nexusmods.com/monsterhunterwilds/mods/50",
       "requires": [
         "reframework",
-        "disable-post-processing",
-        "renodx"
+        "disable-post-processing"
       ],
-      "note": "Also needs ReShade with add-on support.",
+      "note": "Also needs ReShade with add-on support. Its author says the HDR version no longer works with current RenoDX.",
       "last_updated": "2026-12-24"
     },
     {
@@ -191,7 +190,7 @@
       "nexus_id": 1651,
       "url": "https://www.nexusmods.com/monsterhunterwilds/mods/1651",
       "requires": [],
-      "note": "Needs the .NET 8 Desktop Runtime. It's a best guess, so test the mods it flags.",
+      "note": "Needs the .NET 8 Desktop Runtime. It was made for Ver.1.042 and is a best guess, so test the mods it flags.",
       "last_updated": "2026-08-04"
     }
   ]

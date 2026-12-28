@@ -82,6 +82,22 @@
           "https://steamcommunity.com/sharedfiles/filedetails/comments/2859968660"
         ]
       }
+    ],
+    "repo": [
+      {
+        "framework": "moreupgrades",
+        "patch_label": "v0.5.4",
+        "status": "Breakage reported",
+        "release_at_check": "2026-05-18T18:34:22Z",
+        "checked": "2026-12-28",
+        "summary": "Parts of the MoreUpgrades mod don't work on v0.5.x. The other tools we track look fine, so hold off only if you use it.",
+        "text": "MoreUpgrades 1.7.3 dates from May and hasn't been updated for v0.5.x. Two open reports say the map trackers and Extra Life stopped working and that loading a second save can crash or hang (#17, #18). Unofficial compatibility fixes are on Thunderstore; ModSafe hasn't tested them. Mods that don't use MoreUpgrades aren't affected.",
+        "sources": [
+          "https://github.com/BULL3TB0T/REPO-MoreUpgrades/issues/17",
+          "https://github.com/BULL3TB0T/REPO-MoreUpgrades/issues/18",
+          "https://thunderstore.io/c/repo/p/DarkPit59/MoreUpgradesCompatFix/"
+        ]
+      }
     ]
   }
 }

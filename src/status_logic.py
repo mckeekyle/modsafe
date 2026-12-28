@@ -633,7 +633,7 @@ FRESH_PATCH_DAYS = 7
 
 BREAK_WORD_RE = re.compile(
     r"(?i)\b(crash\w*|broken|breaks?|not working|doesn'?t work|does not work|won'?t (?:load|launch|start)|"
-    r"fails? to (?:load|launch|start|initiali[sz]e)|incompat[ai]b\w*|not compatible|stopped working)\b"
+    r"fails? to (?:load|launch|start|initiali[sz]e)|compat[ai]bility (?:issue|problem|error)s?|incompat[ai]b\w*|not compatible|stopped working)\b"
 )
 PATCH_WORD_RE = re.compile(r"(?i)\b(patch|update[ds]?|hotfix|new version|game version|latest version|runtime)\b")
 
@@ -646,7 +646,9 @@ def is_breakage_title(title: str, patch_version: Optional[str] = None) -> bool:
         return True
     if patch_version and re.search(rf"(?<![\w.]){re.escape(patch_version)}(?![\w])", title, re.I):
         return True
-    return False
+    # "compatibility issues with R.E.P.O. v0.5.0" while the game is on 0.5.4: same series, so the same break.
+    series = re.match(r"(\d+\.\d+)\.\d+$", patch_version or "")
+    return bool(series and re.search(rf"\b(?:with|on|in)\s+[A-Za-z][^,;()]{{0,30}}?\bv?{re.escape(series.group(1))}(?:\.\d+)?(?![\w.])", title, re.I))
 
 
 def patch_age_days(patch_published_at: str, now: Optional[datetime] = None) -> float:

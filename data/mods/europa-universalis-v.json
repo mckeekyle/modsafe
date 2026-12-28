@@ -1,6 +1,6 @@
 {
   "game": "europa-universalis-v",
-  "verified_at": "2026-10-30",
+  "verified_at": "2026-12-28",
   "manager": {
     "name": "Steam Workshop + EU5's in-game mod manager (playsets)",
     "url": "https://steamcommunity.com/app/3450310/workshop/"
@@ -96,7 +96,7 @@
       "id": "national-destinies",
       "name": "National Destinies - Formables Content",
       "category": "Content",
-      "summary": "Events, advances, missions and units for 149 formable countries, including 39 new formables.",
+      "summary": "Events, advances, missions and units for over 180 formable countries, including more than 50 new ones.",
       "source": "workshop",
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3668193813",
       "requires": [],

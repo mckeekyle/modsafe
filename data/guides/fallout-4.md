@@ -7,7 +7,7 @@ Fallout 4 mods are safest with **Mod Organizer 2** (a virtual folder you can swi
 1. **Launch once from Steam.** Let the game create its settings files, then quit.
 2. **Install a mod manager.** Download Mod Organizer 2 or Vortex and point it at your Fallout 4 install.
 3. **Install F4SE.** Get the build for your game version from the official F4SE site or its Nexus page. Put the loader and DLLs in the game folder next to Fallout4.exe. From now on, start the game with f4se_loader.exe (both managers add a button for it).
-4. **Add the foundation.** Address Library, Buffout 4 NG and the Unofficial Fallout 4 Patch, in the order shown in our Essential mods list.
+4. **Add the foundation.** Address Library, Addictol (engine and crash fixes) and the Unofficial Fallout 4 Patch, in the order shown in our Essential mods list. Older guides name Buffout 4 NG, but it doesn't support Anniversary Edition: use one or the other, not both.
 5. **Add crash and performance fixes.** Weapon Debris Crash Fix and High FPS Physics Fix.
 6. **Add interface mods.** Mod Configuration Menu, HUDFramework, DEF_UI and Extended Dialogue Interface.
 7. **Test, then add more.** Load a save for a few minutes. Add gameplay and settlement mods a few at a time. Let LOOT (built into both managers) sort plugins.
@@ -31,5 +31,5 @@ Fallout 4 mods are safest with **Mod Organizer 2** (a virtual folder you can swi
 
 - In MO2, untick the mod or switch to a backup profile. In Vortex, disable it and deploy.
 - If a game update broke F4SE, wait for F4SE and Address Library to update (ModSafe shows when). Don't uninstall everything.
-- Buffout 4's crash logs (Documents/My Games/Fallout4/F4SE) name the likely culprit.
+- To find out which mod is crashing the game, add the separate Addictol Crash Logger file from [Addictol's page](https://www.nexusmods.com/fallout4/mods/84214?tab=files).
 - Back up Documents/My Games/Fallout4/Saves before big changes. To avoid surprise updates, set Steam to update only when you launch the game.

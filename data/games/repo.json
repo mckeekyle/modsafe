@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T15:55:17Z",
+  "generated_at": "2026-12-28T17:34:55Z",
   "game": {
     "slug": "repo",
     "name": "R.E.P.O.",
@@ -14,7 +14,7 @@
       "steam_build": "26893562"
     }
   },
-  "verdict": "Likely safe",
+  "verdict": "Breakage reported",
   "disclaimer": "Statuses are inferred from public release data (Steam news, GitHub, Thunderstore, Mojang/Fabric/Forge/NeoForge/Modrinth APIs). They are not guarantees \u2014 verify on each project's page before updating.",
   "frameworks": [
     {
@@ -92,10 +92,19 @@
       "repo": "BULLETBOT/MoreUpgrades",
       "tracked": true,
       "sensitive": true,
-      "status": "Likely safe",
+      "status": "Breakage reported",
       "base_status": "Unknown / check",
-      "reason": "Latest release predates patch v0.5.4; compatibility is unverified \u2014 check the project page. No open breakage reports 33 days after the patch.",
-      "breakage_reports": [],
+      "reason": "Latest release predates patch v0.5.4; compatibility is unverified \u2014 check the project page. One unconfirmed user report of breakage is open ('MoreUpgrades 1.7.3 compatibility issues with R.E.P.O. v0.5.0 (InputManager.KeyUp, UpgradeStandPatch, PhotonView 876842 duplicate)'); not yet confirmed by the maintainers or other users, so it isn't counted as breakage. Hand-checked 2026-12-28: MoreUpgrades 1.7.3 dates from May and hasn't been updated for v0.5.x. Two open reports say the map trackers and Extra Life stopped working and that loading a second save can crash or hang (#17, #18). Unofficial compatibility fixes are on Thunderstore; ModSafe hasn't tested them. Mods that don't use MoreUpgrades aren't affected.",
+      "breakage_reports": [
+        {
+          "title": "MoreUpgrades 1.7.3 compatibility issues with R.E.P.O. v0.5.0 (InputManager.KeyUp, UpgradeStandPatch, PhotonView 876842 duplicate)",
+          "url": "https://github.com/BULL3TB0T/REPO-MoreUpgrades/issues/18",
+          "created_at": "2026-11-30T17:28:45Z",
+          "labels": [],
+          "comments": 0,
+          "thumbs_up": 0
+        }
+      ],
       "official": null,
       "release_tag": "1.7.3",
       "release_name": "BULLETBOT-MoreUpgrades 1.7.3",
@@ -103,7 +112,18 @@
       "release_url": "https://thunderstore.io/c/repo/p/BULLETBOT/MoreUpgrades/",
       "mentions_patch": false,
       "newer_than_patch": false,
-      "mention_releases": []
+      "mention_releases": [],
+      "hand_check": {
+        "status": "Breakage reported",
+        "checked": "2026-12-28",
+        "text": "MoreUpgrades 1.7.3 dates from May and hasn't been updated for v0.5.x. Two open reports say the map trackers and Extra Life stopped working and that loading a second save can crash or hang (#17, #18). Unofficial compatibility fixes are on Thunderstore; ModSafe hasn't tested them. Mods that don't use MoreUpgrades aren't affected.",
+        "sources": [
+          "https://github.com/BULL3TB0T/REPO-MoreUpgrades/issues/17",
+          "https://github.com/BULL3TB0T/REPO-MoreUpgrades/issues/18",
+          "https://thunderstore.io/c/repo/p/DarkPit59/MoreUpgradesCompatFix/"
+        ],
+        "summary": "Parts of the MoreUpgrades mod don't work on v0.5.x. The other tools we track look fine, so hold off only if you use it."
+      }
     }
   ],
   "history": [
@@ -1164,6 +1184,31 @@
         {
           "short": "MoreUpgrades",
           "status": "Likely safe",
+          "release_tag": "1.7.3"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-28T17:33:48Z",
+      "patch": "v0.5.4",
+      "patch_key": "0.5.4",
+      "patch_published_at": "2026-11-25T10:26:33Z",
+      "patch_url": "https://store.steampowered.com/news/app/3241660/view/1850460852980616",
+      "verdict": "Breakage reported",
+      "frameworks": [
+        {
+          "short": "REPOLib",
+          "status": "Likely safe",
+          "release_tag": "v4.5.3"
+        },
+        {
+          "short": "MoreHead",
+          "status": "Likely safe",
+          "release_tag": "1.4.6"
+        },
+        {
+          "short": "MoreUpgrades",
+          "status": "Breakage reported",
           "release_tag": "1.7.3"
         }
       ]

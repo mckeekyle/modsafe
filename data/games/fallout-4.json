@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T15:54:42Z",
+  "generated_at": "2026-12-28T17:33:35Z",
   "game": {
     "slug": "fallout-4",
     "name": "Fallout 4",
@@ -61,18 +61,18 @@
       "release_url": "https://www.nexusmods.com/fallout4/mods/47327"
     },
     {
-      "id": "buffout4",
-      "name": "Buffout 4 / Buffout 4 NG",
-      "short": "Buffout 4",
-      "url": "https://www.nexusmods.com/fallout4/mods/64880",
+      "id": "addictol",
+      "name": "Addictol (replaces Buffout 4)",
+      "short": "Addictol",
+      "url": "https://www.nexusmods.com/fallout4/mods/84214",
       "source": "manual",
       "tracked": false,
       "sensitive": true,
       "status": "Check manually",
-      "reason": "Original Buffout 4 is unmaintained; the NG fork is distributed on Nexus Mods only. Check the mod page.",
+      "reason": "Distributed on Nexus Mods. Buffout 4 NG's author says it doesn't support Anniversary Edition and points to Addictol instead.",
       "release_tag": null,
       "release_published_at": null,
-      "release_url": "https://www.nexusmods.com/fallout4/mods/64880"
+      "release_url": "https://www.nexusmods.com/fallout4/mods/84214"
     }
   ],
   "history": [

@@ -44,9 +44,26 @@ class TestCompat(unittest.TestCase):
 
     def test_worst_required(self):
         self.assertEqual(mods.compat({"requires": ["a", "b"]}, self.data)[0], "Just patched, wait")
-        self.assertEqual(mods.compat({"requires": ["a"]}, self.data)[0], "Safe")
+        st, why = mods.compat({"requires": ["a"]}, self.data)  # a supported framework doesn't vouch for the mod itself
+        self.assertEqual(st, "Likely safe"); self.assertIn("A supports the latest patch", why)
+        self.assertEqual(mods.compat({"framework_id": "a", "requires": []}, self.data)[0], "Safe")
         self.assertEqual(mods.compat({"framework_id": "b", "requires": []}, self.data)[0], "Just patched, wait")
         self.assertEqual(mods.compat({"requires": []}, self.data)[0], "Check manually")
+
+    def test_required_mod_hand_check_counts(self):
+        d = {**self.data, "game": {"latest_patch": {"version": "1", "label": "1"}}}
+        lib = {"id": "lib", "name": "Lib", "requires": ["a"], "build_check": {"build": "1", "status": "mixed", "text": "t", "sources": []}}
+        m = {"id": "m", "requires": ["a", "lib"]}
+        self.assertEqual(mods.compat(m, d, {"mods": [lib, m]})[0], "Check manually")
+        d["game"]["latest_patch"]["version"] = "2"  # the check expires with the next patch
+        self.assertEqual(mods.compat(m, d, {"mods": [lib, m]})[0], "Likely safe")
+
+    def test_minecraft_uses_each_mods_own_build(self):
+        d = {**self.data, "game": {"latest_patch": {"version": "26.4.1", "label": "26.4.1"}},
+             "mod_builds": {"r": "release", "b": "beta", "n": "none", "w": "release"}}
+        for i, want in (("r", "Safe"), ("b", "Likely safe"), ("n", "Not ported yet"), ("unknown", "Likely safe")):
+            self.assertEqual(mods.compat({"id": i, "requires": ["a"]}, d)[0], want, i)
+        self.assertEqual(mods.compat({"id": "w", "requires": ["b"]}, d)[0], "Just patched, wait")  # its loader isn't ready
 
     def test_markdown(self):
         h = mods.md_to_html("## Steps\n\n1. **Go.** now <b>\n2. two\n\n- x [l](https://e.com)")

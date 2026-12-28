@@ -61,11 +61,18 @@ class TestEnhancedModsPage(unittest.TestCase):
         self.assertNotIn("mods that work on", html.split("</title>")[0])
         self.assertIsNone(mods_mod.build_check(self.mods["mods"][0], d))
 
-    def test_other_games_unchanged(self):
+    def test_partly_checked_lists_are_not_grouped(self):
+        games = {g["slug"]: d for g, d in build.load_games()}
         for g in GAMES:
             m = mods_mod.load_mods(g["slug"])
-            if m and g["slug"] != "gta-v-enhanced":
-                self.assertFalse(any("build_check" in x for x in m["mods"]), g["slug"])
+            if not m:
+                continue
+            for x in m["mods"]:
+                c = x.get("build_check")
+                if c:
+                    self.assertTrue(c["sources"] and c["text"] and c["checked"] and c["status"] in mods_mod.CHECK_STATUS, x["id"])
+            if g["slug"] != "gta-v-enhanced":
+                self.assertFalse(build.checked_groups(games[g["slug"]], m), g["slug"])
 
     def test_withdrawn_verdict_is_not_unsafe_time(self):
         import history_stats

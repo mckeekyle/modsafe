@@ -1,6 +1,6 @@
 {
   "game": "cyberpunk-2077",
-  "verified_at": "2026-10-15",
+  "verified_at": "2026-12-28",
   "manager": {
     "name": "Vortex",
     "url": "https://github.com/Nexus-Mods/Vortex",
@@ -212,10 +212,9 @@
       "nexus_domain": "cyberpunk2077",
       "nexus_id": 533,
       "url": "https://www.nexusmods.com/cyberpunk2077/mods/533",
-      "requires": [
-        "redscript"
-      ],
-      "last_updated": "2025-10-14"
+      "requires": [],
+      "last_updated": "2025-10-14",
+      "note": "Only one of its optional files needs redscript."
     }
   ]
 }

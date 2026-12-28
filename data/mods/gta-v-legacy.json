@@ -1,9 +1,9 @@
 {
   "game": "gta-v-legacy",
-  "verified_at": "2026-10-29",
+  "verified_at": "2026-12-28",
   "manager": {
     "name": "OpenIV (mods folder) + manual ASI/script install",
-    "url": "https://www.gta5-mods.com/tools/openiv"
+    "url": "https://openiv.com/"
   },
   "intro": "Popular Story Mode mods for GTA V Legacy (GTA5.exe), mostly from GTA5-Mods.com. Script Hook V comes first, and every mod that needs it stops working after a game patch until Script Hook V is updated. Story Mode only: never launch GTA Online with mods installed.",
   "mods": [
@@ -23,8 +23,8 @@
       "name": "OpenIV",
       "category": "Tools",
       "summary": "Archive editor and mod installer for Legacy. Its OpenIV.asi lets replacement mods load from a separate mods folder.",
-      "source": "gta5-mods",
-      "url": "https://www.gta5-mods.com/tools/openiv",
+      "source": "official",
+      "url": "https://openiv.com/",
       "requires": [],
       "note": "Use Tools › ASI Manager to install OpenIV.ASI, and only edit files inside the mods folder, never the originals."
     },
@@ -33,12 +33,28 @@
       "name": "Community Script Hook V .NET",
       "category": "Framework",
       "summary": "Runs .NET (C#) scripts from the scripts folder. Most Legacy C# mods target it.",
-      "source": "gta5-mods",
-      "url": "https://www.gta5-mods.com/tools/scripthookv-net",
+      "source": "github",
+      "url": "https://github.com/scripthookvdotnet/scripthookvdotnet-nightly/releases",
       "requires": [
         "scripthookv"
       ],
-      "note": "Install Microsoft .NET Framework 4.8 and the Visual C++ redistributable first, as its page explains."
+      "note": "Use a nightly build: its authors say the older stable release, 3.6.0, crashes current game builds. Install Microsoft .NET Framework 4.8 and the Visual C++ redistributable first.",
+      "build_check": {
+        "build": "1.0.3889.0",
+        "status": "mixed",
+        "checked": "2026-12-28",
+        "text": "Works for many, but several players crash as Story Mode loads, with an empty ScriptHookVDotNet.log. In December a contributor traced it to GTA5.exe running in Windows 7 or 8 compatibility mode: turn that off in the file's Properties, then restart your launcher. One player says it didn't help them.",
+        "sources": [
+          {
+            "name": "Issue #1805",
+            "url": "https://github.com/scripthookvdotnet/scripthookvdotnet/issues/1805"
+          },
+          {
+            "name": "PR #1810",
+            "url": "https://github.com/scripthookvdotnet/scripthookvdotnet/pull/1810"
+          }
+        ]
+      }
     },
     {
       "id": "lemonui",
@@ -110,7 +126,19 @@
       "summary": "Raises the weapons.meta and weapon-component limits so add-on weapon packs don't crash while loading.",
       "source": "gta5-mods",
       "url": "https://www.gta5-mods.com/tools/cweaponinfoblob-limit-adjuster",
-      "requires": []
+      "requires": [],
+      "build_check": {
+        "build": "1.0.3889.0",
+        "status": "mixed",
+        "checked": "2026-12-28",
+        "text": "Not updated since December 2022, and a player commented in November 2026 that it doesn't work, without naming their build.",
+        "sources": [
+          {
+            "name": "Weapon Limits Adjuster comments",
+            "url": "https://www.gta5-mods.com/tools/cweaponinfoblob-limit-adjuster"
+          }
+        ]
+      }
     },
     {
       "id": "fwbox-variable",
@@ -140,7 +168,9 @@
       "source": "gta5-mods",
       "url": "https://www.gta5-mods.com/scripts/enable-all-interiors-wip",
       "requires": [
-        "scripthookv"
+        "scripthookv",
+        "shvdn",
+        "lemonui"
       ]
     }
   ]

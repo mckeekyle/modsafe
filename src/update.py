@@ -26,6 +26,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from games import ALL_GAMES as GAMES  # noqa: E402  (editions + compat records)
 import feeds  # noqa: E402
+import mods as mods_mod  # noqa: E402
 from status_logic import (  # noqa: E402
     ficsit_compat_adjust,
     confirmed_breakage,
@@ -577,6 +578,24 @@ def build_steam_game(game: dict) -> dict:
             "sources": {"steam_news": STEAM_NEWS.format(appid=game["steam_appid"]).split("&maxlength")[0]}}
 
 
+def modrinth_mod_builds(slug: str, mc: str) -> dict[str, str]:
+    """{mod id: "release" | "beta" | "none"} for the Modrinth mods in this game's list that aren't tracked frameworks:
+    does each one have a Fabric build for exactly this Minecraft version? A failed lookup leaves the mod out, so its
+    badge falls back to what its loader says instead of claiming there is no build."""
+    out = {}
+    for m in (mods_mod.load_mods(slug) or {}).get("mods", []):
+        if m.get("source") != "modrinth" or m.get("framework_id"):
+            continue
+        q = urllib.parse.urlencode({"game_versions": json.dumps([mc]), "loaders": '["fabric"]', "include_changelog": "false"})
+        try:
+            vs = http_get_json(f"https://api.modrinth.com/v2/project/{m['modrinth_slug']}/version?{q}")
+        except Exception as e:  # noqa: BLE001
+            print(f"  Modrinth lookup failed for {m['id']}: {e}", file=sys.stderr)
+            continue
+        out[m["id"]] = "release" if any(v.get("version_type") == "release" for v in vs) else "beta" if vs else "none"
+    return out
+
+
 def build_minecraft(game: dict) -> dict:
     man = http_get_json(MC_MANIFEST)
     releases = [v for v in man["versions"] if v["type"] == "release"]
@@ -642,7 +661,7 @@ def build_minecraft(game: dict) -> dict:
     news_out = [{"title": f"Minecraft Java Edition {v['id']} released", "is_patch": True,
                  "url": patch_of(v)["url"], "published_at": patch_of(v)["published_at"]} for v in releases[:5]]
     return {"latest_patch": latest, "frameworks": fws, "history": history, "news": news_out,
-            "latest_snapshot": man["latest"].get("snapshot"),
+            "latest_snapshot": man["latest"].get("snapshot"), "mod_builds": modrinth_mod_builds(game["slug"], latest["version"]),
             "sources": {"mojang_manifest": MC_MANIFEST, "fabric_meta": FABRIC_GAME, "forge_promotions": FORGE_PROMOS,
                         "neoforge_maven": NEOFORGE_VERSIONS, "modrinth": "https://api.modrinth.com/v2"}}
 

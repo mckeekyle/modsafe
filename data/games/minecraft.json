@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T15:55:53Z",
+  "generated_at": "2026-12-28T17:33:41Z",
   "game": {
     "slug": "minecraft",
     "name": "Minecraft: Java Edition",
@@ -732,6 +732,17 @@
     }
   ],
   "latest_snapshot": "26.4.1",
+  "mod_builds": {
+    "ferrite-core": "release",
+    "entityculling": "release",
+    "dynamic-fps": "release",
+    "modmenu": "beta",
+    "cloth-config": "release",
+    "xaeros-minimap": "release",
+    "xaeros-world-map": "release",
+    "appleskin": "release",
+    "jade": "release"
+  },
   "sources": {
     "mojang_manifest": "https://piston-meta.mojang.com/mc/game/version_manifest_v2.json",
     "fabric_meta": "https://meta.fabricmc.net/v2/versions/game",
