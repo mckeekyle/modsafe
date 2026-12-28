@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T05:28:34Z",
+  "generated_at": "2026-12-28T07:30:39Z",
   "sources": [
     {
       "name": "PC Gamer",
@@ -177,8 +177,8 @@
       "highlight": false
     },
     {
-      "title": "Insect brains playing Doom, binocular overlap and dancing Amazon speakers were just some of our hardware highlights of 2026",
-      "url": "https://www.pcgamer.com/hardware/insect-brains-playing-doom-binocular-overlap-and-dancing-amazon-speakers-were-just-some-of-our-hardware-highlights-of-2026/",
+      "title": "Thief: The Tarnished Mirror is the best official addition to Thief in 26 years, but we owe it all to the fan missions",
+      "url": "https://www.pcgamer.com/games/sim/thief-the-tarnished-mirror-is-the-best-official-addition-to-thief-in-26-years-but-we-owe-it-all-to-the-fan-missions/",
       "source": "PC Gamer",
       "published_at": "2026-12-26T18:00:00Z",
       "games": [],
@@ -186,8 +186,8 @@
       "highlight": false
     },
     {
-      "title": "Thief: The Tarnished Mirror is the best official addition to Thief in 26 years, but we owe it all to the fan missions",
-      "url": "https://www.pcgamer.com/games/sim/thief-the-tarnished-mirror-is-the-best-official-addition-to-thief-in-26-years-but-we-owe-it-all-to-the-fan-missions/",
+      "title": "Insect brains playing Doom, binocular overlap and dancing Amazon speakers were just some of our hardware highlights of 2026",
+      "url": "https://www.pcgamer.com/hardware/insect-brains-playing-doom-binocular-overlap-and-dancing-amazon-speakers-were-just-some-of-our-hardware-highlights-of-2026/",
       "source": "PC Gamer",
       "published_at": "2026-12-26T18:00:00Z",
       "games": [],
@@ -204,15 +204,6 @@
       "highlight": false
     },
     {
-      "title": "The Razer Wolverine V4 Pro is the best thing I've tested in 2026, improving on the old model while adding a hefty sprinkle of customisation to the pot",
-      "url": "https://www.pcgamer.com/hardware/controllers/the-razer-wolverine-v4-pro-is-the-best-thing-ive-tested-in-2026-improving-on-the-old-model-while-adding-a-hefty-sprinkle-of-customisation-to-the-pot/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-26T16:00:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
       "title": "Stardew Valley is still king of cozy gaming and that's healthy, actually",
       "url": "https://www.pcgamer.com/games/life-sim/stardew-valley-is-still-king-of-cozy-gaming-and-thats-healthy-actually/",
       "source": "PC Gamer",
@@ -220,6 +211,15 @@
       "games": [
         "stardew-valley"
       ],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "The Razer Wolverine V4 Pro is the best thing I've tested in 2026, improving on the old model while adding a hefty sprinkle of customisation to the pot",
+      "url": "https://www.pcgamer.com/hardware/controllers/the-razer-wolverine-v4-pro-is-the-best-thing-ive-tested-in-2026-improving-on-the-old-model-while-adding-a-hefty-sprinkle-of-customisation-to-the-pot/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-26T16:00:00Z",
+      "games": [],
       "kind": "news",
       "highlight": false
     },
@@ -368,8 +368,8 @@
       "highlight": false
     },
     {
-      "title": "I've learned it's never too late to get weirdly into a NAS and spend your evenings and weekends installing Docker containers",
-      "url": "https://www.pcgamer.com/hardware/storage/ive-learned-its-never-too-late-to-get-weirdly-into-a-nas-and-spend-your-evenings-and-weekends-installing-docker-containers/",
+      "title": "In 2026 AI reached its no ethical consumption under capitalism moment",
+      "url": "https://www.pcgamer.com/gaming-industry/in-2026-ai-reached-its-no-ethical-consumption-under-capitalism-moment/",
       "source": "PC Gamer",
       "published_at": "2026-12-25T16:00:00Z",
       "games": [],
@@ -377,8 +377,8 @@
       "highlight": false
     },
     {
-      "title": "In 2026 AI reached its no ethical consumption under capitalism moment",
-      "url": "https://www.pcgamer.com/gaming-industry/in-2026-ai-reached-its-no-ethical-consumption-under-capitalism-moment/",
+      "title": "I've learned it's never too late to get weirdly into a NAS and spend your evenings and weekends installing Docker containers",
+      "url": "https://www.pcgamer.com/hardware/storage/ive-learned-its-never-too-late-to-get-weirdly-into-a-nas-and-spend-your-evenings-and-weekends-installing-docker-containers/",
       "source": "PC Gamer",
       "published_at": "2026-12-25T16:00:00Z",
       "games": [],
