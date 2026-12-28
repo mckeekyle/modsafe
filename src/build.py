@@ -752,6 +752,13 @@ def breakage_summary(data: dict) -> str | None:
     return (bad[0].get("hand_check") or {}).get("summary") if len(bad) == 1 else None
 
 
+def unconfirmed_fix_note(data: dict) -> str | None:
+    """Set when a "Likely safe" page has a framework whose reported breakage may or may not be fixed by its new release."""
+    if data["verdict"] != "Likely safe":
+        return None
+    return " ".join(f["unconfirmed_fix"]["note"] for f in data["frameworks"] if f.get("unconfirmed_fix")) or None
+
+
 def quick_answer(game: dict, data: dict) -> str:
     """One plain sentence a player can act on, for the top of the status page (and search snippets)."""
     v = data["verdict"]
@@ -761,6 +768,8 @@ def quick_answer(game: dict, data: dict) -> str:
     one = sum(1 for f in fws if f["status"] == v) == 1
     if v == "Safe":
         return f"Every mod framework ModSafe tracks supports {p}, so it’s safe to update."
+    if unconfirmed_fix_note(data):
+        return unconfirmed_fix_note(data) + " If your mods work now, back up before you update."
     if v == "Likely safe":
         return f"No breakage reported after {p}. It’s probably safe to update; skim the patch notes first."
     uu = data["game"]["latest_patch"].get("unannounced_update")
@@ -787,6 +796,8 @@ def verdict_sentence(game: dict, data: dict) -> str:
     tail = f" Also check {and_join(manual)} manually (no public release feed, not counted)." if manual else ""
     if v == "Safe":
         msg = f"Every patch-sensitive framework has explicit support for {p}."
+    elif unconfirmed_fix_note(data):
+        msg = unconfirmed_fix_note(data) + " If your mods work now, back up before you update."
     elif v == "Likely safe":
         msg = (f"No sign of trouble with {p}. {and_join(worst)} {'hasn’t' if len(worst) == 1 else 'haven’t'} named this patch in a release, "
                "but there’s either a newer release or no breakage reports since. Probably fine — skim the notes before updating.")
@@ -1063,7 +1074,7 @@ def build_game_page(game: dict, data: dict) -> str:
 <section class="game-hero v-{vc}" style="--hero:url('{busted(game_img(slug, "hero"))}')">
 <div>
 <h1>{esc(seo_text(game, "status_h1", f"Is it safe to update {game['name']}?"))}</h1>
-<p>{vbadge(data['verdict'])}<span class="micro">{esc(MICROCOPY.get(data['verdict'], ''))}</span></p>
+<p>{vbadge(data['verdict'])}<span class="micro">{esc('Probably fine, with one open question.' if unconfirmed_fix_note(data) else MICROCOPY.get(data['verdict'], ''))}</span></p>
 <p class="answer"><strong>As of {esc(answer_date(data))}:</strong> {esc(quick_answer(game, data))}</p>
 <p class="lede">{esc(game['blurb'])}</p>
 {f'<p class="note" role="note"><strong>⚠ {esc(game["note"])}</strong></p>' if game.get("note") else ''}

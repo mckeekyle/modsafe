@@ -706,13 +706,27 @@ def user_verdict(
     return V_LIKELY
 
 
+def unconfirmed_fix(fw: dict[str, Any], check: dict[str, Any]) -> dict[str, Any]:
+    """A release newer than a hand-checked breakage report: at best Likely safe until someone re-checks it."""
+    fw = dict(fw)
+    if VERDICT_RANK[V_LIKELY] < VERDICT_RANK[fw["status"]]:
+        fw["status"] = V_LIKELY
+    tag = f" ({fw['release_tag']})" if fw.get("release_tag") else ""
+    note = (f"Players reported problems with {fw.get('name') or fw.get('id')} before its newest release{tag}. "
+            "ModSafe hasn’t confirmed yet whether that release fixes them.")
+    fw["reason"] = f"{fw.get('reason') or ''} {note}".strip()
+    fw["unconfirmed_fix"] = {"note": note, "checked": check.get("checked"), "sources": check.get("sources")}
+    return fw
+
+
 def apply_hand_checks(frameworks: list[dict[str, Any]], latest: dict[str, Any], checks: list[dict[str, Any]]) -> list[dict[str, Any]]:
     """Fold sourced, hand-checked findings into framework verdicts (data/manual/hand-checks.json).
 
     For evidence the automatic sources can't see: an author who never published a release for the current game
     version (Skyrim Engine Fixes on 1.7.104), or breakage reported only in Steam Workshop comments (EU5 CMF on 1.4).
     A check only ever lowers a verdict, and it expires by itself when the game's current patch label changes or the
-    framework publishes anything newer than `release_at_check` (so a fix is picked up without anyone editing it)."""
+    framework publishes anything newer than `release_at_check` (so a fix is picked up without anyone editing it).
+    A newer release doesn't prove reported breakage is fixed, so that case is capped at Likely safe and says so."""
     by_fw = {c["framework"]: c for c in checks or [] if c.get("framework")}
     out = []
     for fw in frameworks:
@@ -723,6 +737,8 @@ def apply_hand_checks(frameworks: list[dict[str, Any]], latest: dict[str, Any], 
         active = (same_patch and c.get("status") in VERDICT_RANK
                   and (rel is None or cap is None or rel <= cap) and fw.get("status") in VERDICT_RANK)
         if not active:
+            if (same_patch and c.get("status") == V_BROKEN and rel and cap and rel > cap and fw.get("status") in VERDICT_RANK):
+                fw = unconfirmed_fix(fw, c)
             out.append(fw)
             continue
         fw = dict(fw)

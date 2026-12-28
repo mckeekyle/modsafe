@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T15:54:21Z",
+  "generated_at": "2026-12-28T17:07:57Z",
   "game": {
     "slug": "cyberpunk-2077",
     "name": "Cyberpunk 2077",
@@ -26,9 +26,9 @@
       "repo": "maximegmd/CyberEngineTweaks",
       "tracked": true,
       "sensitive": true,
-      "status": "Safe",
+      "status": "Likely safe",
       "base_status": "Updated for latest patch",
-      "reason": "Latest release is on/after patch Patch 2.51; an earlier post-patch release (v1.39.2, v1.39.0) explicitly mentioned that version.",
+      "reason": "Latest release is on/after patch Patch 2.51; an earlier post-patch release (v1.39.2, v1.39.0) explicitly mentioned that version. Players reported problems with Cyber Engine Tweaks before its newest release (v1.40.0). ModSafe hasn\u2019t confirmed yet whether that release fixes them.",
       "breakage_reports": [],
       "official": null,
       "release_tag": "v1.40.0",
@@ -40,7 +40,18 @@
       "mention_releases": [
         "v1.39.2",
         "v1.39.0"
-      ]
+      ],
+      "unconfirmed_fix": {
+        "note": "Players reported problems with Cyber Engine Tweaks before its newest release (v1.40.0). ModSafe hasn\u2019t confirmed yet whether that release fixes them.",
+        "checked": "2026-12-27",
+        "sources": [
+          "https://github.com/maximegmd/CyberEngineTweaks/issues/1098",
+          "https://github.com/maximegmd/CyberEngineTweaks/pull/1116",
+          "https://github.com/maximegmd/CyberEngineTweaks/issues/1106",
+          "https://github.com/maximegmd/CyberEngineTweaks/issues/1108",
+          "https://github.com/maximegmd/CyberEngineTweaks/issues/1110"
+        ]
+      }
     },
     {
       "id": "red4ext",
@@ -1850,6 +1861,46 @@
         {
           "short": "CET",
           "status": "Safe",
+          "release_tag": "v1.40.0"
+        },
+        {
+          "short": "RED4ext",
+          "status": "Safe",
+          "release_tag": "v1.32.3"
+        },
+        {
+          "short": "redscript",
+          "status": "Likely safe",
+          "release_tag": "v1.0.6"
+        },
+        {
+          "short": "ArchiveXL",
+          "status": "Safe",
+          "release_tag": "v1.29.5"
+        },
+        {
+          "short": "TweakXL",
+          "status": "Safe",
+          "release_tag": "v1.13.2"
+        },
+        {
+          "short": "Codeware",
+          "status": "Safe",
+          "release_tag": "v1.23.1"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-28T17:07:57Z",
+      "patch": "Patch 2.51",
+      "patch_key": "2.51",
+      "patch_published_at": "2026-12-08T11:11:12Z",
+      "patch_url": "https://store.steampowered.com/news/app/1091500/view/1851095567590846",
+      "verdict": "Likely safe",
+      "frameworks": [
+        {
+          "short": "CET",
+          "status": "Likely safe",
           "release_tag": "v1.40.0"
         },
         {
