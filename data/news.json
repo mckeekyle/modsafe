@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T14:30:28Z",
+  "generated_at": "2026-12-29T14:47:26Z",
   "sources": [
     {
       "name": "PC Gamer",
@@ -22,10 +22,10 @@
   ],
   "items": [
     {
-      "title": "Having correctly predicted every beat of PC gaming in 2026* I am once more using my prophetic powers to manifest a banging 2027",
-      "url": "https://www.pcgamer.com/hardware/having-correctly-predicted-every-beat-of-pc-gaming-in-2026-i-am-once-more-using-my-prophetic-powers-to-manifest-a-banging-2027/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-29T14:00:00Z",
+      "title": "Konami wants \"second and third waves\" of Silent Hill games, with more Silent Hill 1 remake news to come",
+      "url": "https://www.eurogamer.net/silent-hill-second-third-wave-silent-hill-1-remake-okamoto",
+      "source": "Eurogamer",
+      "published_at": "2026-12-29T14:30:30Z",
       "games": [],
       "kind": "news",
       "highlight": false
@@ -33,6 +33,15 @@
     {
       "title": "PC Gamer Hardware Awards: The best VR headset of 2026 is... the Steam Frame",
       "url": "https://www.pcgamer.com/hardware/vr-hardware/pc-gamer-hardware-awards-the-best-vr-headset-of-2026-is-the-steam-frame/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-29T14:00:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Having correctly predicted every beat of PC gaming in 2026* I am once more using my prophetic powers to manifest a banging 2027",
+      "url": "https://www.pcgamer.com/hardware/having-correctly-predicted-every-beat-of-pc-gaming-in-2026-i-am-once-more-using-my-prophetic-powers-to-manifest-a-banging-2027/",
       "source": "PC Gamer",
       "published_at": "2026-12-29T14:00:00Z",
       "games": [],
@@ -256,8 +265,8 @@
       "highlight": false
     },
     {
-      "title": "Games are better when they don't worry whether you'll see everything",
-      "url": "https://www.pcgamer.com/games/games-are-better-when-they-dont-worry-whether-youll-see-everything/",
+      "title": "It may not be the most powerful gaming handheld I used this year, but the Asus ROG Ally X20 is the prettiest and the best feeling",
+      "url": "https://www.pcgamer.com/hardware/handheld-gaming-pcs/it-may-not-be-the-most-powerful-gaming-handheld-i-used-this-year-but-the-asus-rog-ally-x20-is-the-prettiest-and-the-best-feeling/",
       "source": "PC Gamer",
       "published_at": "2026-12-27T16:00:00Z",
       "games": [],
@@ -265,8 +274,8 @@
       "highlight": false
     },
     {
-      "title": "It may not be the most powerful gaming handheld I used this year, but the Asus ROG Ally X20 is the prettiest and the best feeling",
-      "url": "https://www.pcgamer.com/hardware/handheld-gaming-pcs/it-may-not-be-the-most-powerful-gaming-handheld-i-used-this-year-but-the-asus-rog-ally-x20-is-the-prettiest-and-the-best-feeling/",
+      "title": "Games are better when they don't worry whether you'll see everything",
+      "url": "https://www.pcgamer.com/games/games-are-better-when-they-dont-worry-whether-youll-see-everything/",
       "source": "PC Gamer",
       "published_at": "2026-12-27T16:00:00Z",
       "games": [],
@@ -431,8 +440,8 @@
       "highlight": false
     },
     {
-      "title": "PC Gamer Hardware Awards: The best gaming CPU of 2026 is\u2026 the Intel Core Ultra 7 270K Plus",
-      "url": "https://www.pcgamer.com/hardware/processors/pc-gamer-hardware-awards-the-best-gaming-cpu-of-2026-is-the-intel-core-ultra-7-270k-plus/",
+      "title": "I bloody love my Steam Machine no matter what the internet says, and I hope Valve sticks to its guns",
+      "url": "https://www.pcgamer.com/hardware/steam-machines/i-bloody-love-my-steam-machine-no-matter-what-the-internet-says-and-i-hope-valve-sticks-to-its-guns/",
       "source": "PC Gamer",
       "published_at": "2026-12-26T14:00:00Z",
       "games": [],
@@ -440,8 +449,8 @@
       "highlight": false
     },
     {
-      "title": "I bloody love my Steam Machine no matter what the internet says, and I hope Valve sticks to its guns",
-      "url": "https://www.pcgamer.com/hardware/steam-machines/i-bloody-love-my-steam-machine-no-matter-what-the-internet-says-and-i-hope-valve-sticks-to-its-guns/",
+      "title": "PC Gamer Hardware Awards: The best gaming CPU of 2026 is\u2026 the Intel Core Ultra 7 270K Plus",
+      "url": "https://www.pcgamer.com/hardware/processors/pc-gamer-hardware-awards-the-best-gaming-cpu-of-2026-is-the-intel-core-ultra-7-270k-plus/",
       "source": "PC Gamer",
       "published_at": "2026-12-26T14:00:00Z",
       "games": [],
@@ -552,15 +561,6 @@
       "url": "https://www.rockpapershotgun.com/james-most-anticipated-pc-games-for-2027",
       "source": "Rock Paper Shotgun",
       "published_at": "2026-12-25T17:00:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "I've learned it's never too late to get weirdly into a NAS and spend your evenings and weekends installing Docker containers",
-      "url": "https://www.pcgamer.com/hardware/storage/ive-learned-its-never-too-late-to-get-weirdly-into-a-nas-and-spend-your-evenings-and-weekends-installing-docker-containers/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-25T16:00:00Z",
       "games": [],
       "kind": "news",
       "highlight": false
