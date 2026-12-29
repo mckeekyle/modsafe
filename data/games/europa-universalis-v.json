@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T01:30:04Z",
+  "generated_at": "2026-12-29T01:39:41Z",
   "game": {
     "slug": "europa-universalis-v",
     "name": "Europa Universalis V",
@@ -211,7 +211,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 23924,
+      "subscriptions": 23925,
       "mentions_patch": false,
       "newer_than_patch": false
     },
