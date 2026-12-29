@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T14:47:26Z",
+  "generated_at": "2026-12-29T20:30:18Z",
   "sources": [
     {
       "name": "PC Gamer",
@@ -22,6 +22,87 @@
   ],
   "items": [
     {
+      "title": "Steam slop is a problem, but stricter Valve curation is a fraught solution",
+      "url": "https://www.pcgamer.com/games/over-35-000-games-released-on-steam-this-year-but-most-people-only-played-a-few-where-do-we-go-from-here/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-29T20:00:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Sony updates PlayStation privacy policy allowing it to 'develop and train AI' on users' data with no way to opt out",
+      "url": "https://www.pcgamer.com/software/ai/sony-updates-playstation-privacy-policy-allowing-it-to-develop-and-train-ai-on-users-data-with-no-way-to-opt-out/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-29T18:56:30Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "GTA 6 just made me love Crimson Desert even more",
+      "url": "https://www.pcgamer.com/games/rpg/gta-6-just-made-me-love-crimson-desert-even-more/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-29T18:00:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Edwin's most anticipated PC games for 2027",
+      "url": "https://www.rockpapershotgun.com/edwins-most-anticipated-pc-games-for-2027",
+      "source": "Rock Paper Shotgun",
+      "published_at": "2026-12-29T17:00:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "I've loved a few painfully expensive laptops this year, but the utterly endearing Framework 13 Pro still has hold of my heart",
+      "url": "https://www.pcgamer.com/hardware/gaming-laptops/ive-loved-a-few-painfully-expensive-laptops-this-year-but-the-utterly-endearing-framework-13-pro-still-has-hold-of-my-heart/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-29T16:00:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "The RPS Selection Box: James' bonus games of the year 2026",
+      "url": "https://www.rockpapershotgun.com/the-rps-selection-box-james-bonus-games-of-the-year-2026",
+      "source": "Rock Paper Shotgun",
+      "published_at": "2026-12-29T16:00:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "Marbles on Stream developer says it won't \"abandon\" AI tools after Twitch boycott and Steam review backlash",
+      "url": "https://www.eurogamer.net/marbles-on-stream-ai-backlash-ceo-responds",
+      "source": "Eurogamer",
+      "published_at": "2026-12-29T15:52:10Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "GTA 6's credited Boobie Ike hits back at lawsuit claiming the character was based on someone else",
+      "url": "https://www.eurogamer.net/gta-6-actor-lawsuit-rockstar-boobie-ike-likeness",
+      "source": "Eurogamer",
+      "published_at": "2026-12-29T15:14:20Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "2026 was an all-timer year for classic games, including some that seemed totally dead",
+      "url": "https://www.pcgamer.com/games/2026-was-an-all-timer-year-for-classic-games-including-some-that-seemed-totally-dead/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-29T15:00:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
       "title": "Konami wants \"second and third waves\" of Silent Hill games, with more Silent Hill 1 remake news to come",
       "url": "https://www.eurogamer.net/silent-hill-second-third-wave-silent-hill-1-remake-okamoto",
       "source": "Eurogamer",
@@ -31,8 +112,8 @@
       "highlight": false
     },
     {
-      "title": "PC Gamer Hardware Awards: The best VR headset of 2026 is... the Steam Frame",
-      "url": "https://www.pcgamer.com/hardware/vr-hardware/pc-gamer-hardware-awards-the-best-vr-headset-of-2026-is-the-steam-frame/",
+      "title": "Having correctly predicted every beat of PC gaming in 2026* I am once more using my prophetic powers to manifest a banging 2027",
+      "url": "https://www.pcgamer.com/hardware/having-correctly-predicted-every-beat-of-pc-gaming-in-2026-i-am-once-more-using-my-prophetic-powers-to-manifest-a-banging-2027/",
       "source": "PC Gamer",
       "published_at": "2026-12-29T14:00:00Z",
       "games": [],
@@ -40,8 +121,8 @@
       "highlight": false
     },
     {
-      "title": "Having correctly predicted every beat of PC gaming in 2026* I am once more using my prophetic powers to manifest a banging 2027",
-      "url": "https://www.pcgamer.com/hardware/having-correctly-predicted-every-beat-of-pc-gaming-in-2026-i-am-once-more-using-my-prophetic-powers-to-manifest-a-banging-2027/",
+      "title": "PC Gamer Hardware Awards: The best VR headset of 2026 is... the Steam Frame",
+      "url": "https://www.pcgamer.com/hardware/vr-hardware/pc-gamer-hardware-awards-the-best-vr-headset-of-2026-is-the-steam-frame/",
       "source": "PC Gamer",
       "published_at": "2026-12-29T14:00:00Z",
       "games": [],
@@ -265,8 +346,8 @@
       "highlight": false
     },
     {
-      "title": "It may not be the most powerful gaming handheld I used this year, but the Asus ROG Ally X20 is the prettiest and the best feeling",
-      "url": "https://www.pcgamer.com/hardware/handheld-gaming-pcs/it-may-not-be-the-most-powerful-gaming-handheld-i-used-this-year-but-the-asus-rog-ally-x20-is-the-prettiest-and-the-best-feeling/",
+      "title": "Games are better when they don't worry whether you'll see everything",
+      "url": "https://www.pcgamer.com/games/games-are-better-when-they-dont-worry-whether-youll-see-everything/",
       "source": "PC Gamer",
       "published_at": "2026-12-27T16:00:00Z",
       "games": [],
@@ -274,8 +355,8 @@
       "highlight": false
     },
     {
-      "title": "Games are better when they don't worry whether you'll see everything",
-      "url": "https://www.pcgamer.com/games/games-are-better-when-they-dont-worry-whether-youll-see-everything/",
+      "title": "It may not be the most powerful gaming handheld I used this year, but the Asus ROG Ally X20 is the prettiest and the best feeling",
+      "url": "https://www.pcgamer.com/hardware/handheld-gaming-pcs/it-may-not-be-the-most-powerful-gaming-handheld-i-used-this-year-but-the-asus-rog-ally-x20-is-the-prettiest-and-the-best-feeling/",
       "source": "PC Gamer",
       "published_at": "2026-12-27T16:00:00Z",
       "games": [],
@@ -440,8 +521,8 @@
       "highlight": false
     },
     {
-      "title": "I bloody love my Steam Machine no matter what the internet says, and I hope Valve sticks to its guns",
-      "url": "https://www.pcgamer.com/hardware/steam-machines/i-bloody-love-my-steam-machine-no-matter-what-the-internet-says-and-i-hope-valve-sticks-to-its-guns/",
+      "title": "PC Gamer Hardware Awards: The best gaming CPU of 2026 is\u2026 the Intel Core Ultra 7 270K Plus",
+      "url": "https://www.pcgamer.com/hardware/processors/pc-gamer-hardware-awards-the-best-gaming-cpu-of-2026-is-the-intel-core-ultra-7-270k-plus/",
       "source": "PC Gamer",
       "published_at": "2026-12-26T14:00:00Z",
       "games": [],
@@ -449,8 +530,8 @@
       "highlight": false
     },
     {
-      "title": "PC Gamer Hardware Awards: The best gaming CPU of 2026 is\u2026 the Intel Core Ultra 7 270K Plus",
-      "url": "https://www.pcgamer.com/hardware/processors/pc-gamer-hardware-awards-the-best-gaming-cpu-of-2026-is-the-intel-core-ultra-7-270k-plus/",
+      "title": "I bloody love my Steam Machine no matter what the internet says, and I hope Valve sticks to its guns",
+      "url": "https://www.pcgamer.com/hardware/steam-machines/i-bloody-love-my-steam-machine-no-matter-what-the-internet-says-and-i-hope-valve-sticks-to-its-guns/",
       "source": "PC Gamer",
       "published_at": "2026-12-26T14:00:00Z",
       "games": [],
@@ -480,87 +561,6 @@
       "url": "https://www.pcgamer.com/hardware/handheld-gaming-pcs/pc-gamer-hardware-awards-the-best-gaming-handheld-of-2026-is-the-acer-predator-atlas-8/",
       "source": "PC Gamer",
       "published_at": "2026-12-26T12:00:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "The RPS 100: Reader Edition (2026) - your favourite games of all time",
-      "url": "https://www.rockpapershotgun.com/the-rps-100-reader-edition-2025-your-favourite-games-of-all-time-1",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-12-26T12:00:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "The second RPS Christmas Cracker 2026",
-      "url": "https://www.rockpapershotgun.com/the-second-rps-christmas-cracker-2026",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-12-26T10:00:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Hearing The Legend of Zelda: Ocarina of Time's Saria's Song for the very first time made me want to live in Kokiri Forest",
-      "url": "https://www.eurogamer.net/the-legend-of-zelda-ocarina-of-time-best-of-2026",
-      "source": "Eurogamer",
-      "published_at": "2026-12-26T10:00:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "What are we all playing this weekend?",
-      "url": "https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-414",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-12-26T08:00:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Boxing Day PC gaming deals 2026",
-      "url": "https://www.pcgamer.com/hardware/boxing-day-pc-gaming-deals-2026-the-best-end-of-year-discounts-on-the-gaming-gear-we-love/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-25T20:00:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Genuine question: does anyone really care about DLSS 5 now?",
-      "url": "https://www.pcgamer.com/hardware/graphics-cards/genuine-question-does-anyone-really-care-about-dlss-5-now/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-25T18:00:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Paralives is the first life sim I've loved in a long time, and feels like a spark of hope for the genre",
-      "url": "https://www.pcgamer.com/games/life-sim/paralives-is-the-first-life-sim-ive-loved-in-a-long-time-and-feels-like-a-spark-of-hope-for-the-genre/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-25T18:00:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "My favourite co-op game of the year lacks replayability, but that's exactly why I love it so much",
-      "url": "https://www.pcgamer.com/games/puzzle/my-favourite-co-op-game-of-the-year-lacks-replayability-but-thats-exactly-why-i-love-it-so-much/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-25T17:00:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "James' most anticipated PC games for 2027",
-      "url": "https://www.rockpapershotgun.com/james-most-anticipated-pc-games-for-2027",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-12-25T17:00:00Z",
       "games": [],
       "kind": "news",
       "highlight": false
