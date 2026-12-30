@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T05:39:01Z",
+  "generated_at": "2026-12-30T08:59:48Z",
   "game": {
     "slug": "palworld",
     "name": "Palworld",
@@ -28,7 +28,7 @@
       "sensitive": true,
       "status": "Likely safe",
       "base_status": "Unknown / check",
-      "reason": "Latest release predates patch v1.1.1; compatibility is unverified \u2014 check the project page. No open breakage reports 8 days after the patch. (Searched the PalSchema tracker; this UE4SS fork has no issue tracker of its own.)",
+      "reason": "Latest release predates patch v1.1.1; compatibility is unverified \u2014 check the project page. No open breakage reports 9 days after the patch. (Searched the PalSchema tracker; this UE4SS fork has no issue tracker of its own.)",
       "breakage_reports": [],
       "official": null,
       "release_tag": "palworld-4.0.0",
@@ -50,7 +50,7 @@
       "sensitive": true,
       "status": "Likely safe",
       "base_status": "Unknown / check",
-      "reason": "Latest release predates patch v1.1.1; compatibility is unverified \u2014 check the project page. No open breakage reports 8 days after the patch.",
+      "reason": "Latest release predates patch v1.1.1; compatibility is unverified \u2014 check the project page. No open breakage reports 9 days after the patch.",
       "breakage_reports": [],
       "official": null,
       "release_tag": "0.6.73",
