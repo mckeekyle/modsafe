@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T13:55:10Z",
+  "generated_at": "2026-12-30T15:00:27Z",
   "sources": [
     {
       "name": "PC Gamer",
@@ -21,6 +21,24 @@
     }
   ],
   "items": [
+    {
+      "title": "PC Gamer Hardware Awards: The best PC case of 2026 is... the Corsair Air 5400",
+      "url": "https://www.pcgamer.com/hardware/pc-cases/pc-gamer-hardware-awards-the-best-pc-case-of-2026-is-the-corsair-air-5400/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-30T14:00:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "PC Gamer's most-read news stories of 2026: Fallout, layoffs, crime, and more Fallout",
+      "url": "https://www.pcgamer.com/games/pc-gamers-most-read-news-stories-of-2026-fallout-layoffs-crime-and-more-fallout/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-30T14:00:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
     {
       "title": "PC Gamer Hardware Awards: The best webcam of 2026 is... the Yololiv Yolocam S3",
       "url": "https://www.pcgamer.com/hardware/webcams/pc-gamer-hardware-awards-the-best-webcam-of-2026-is-the-yololiv-yolocam-s3/",
@@ -546,24 +564,6 @@
       "games": [
         "stardew-valley"
       ],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "The RPS Selection Box: Callum's bonus games of the year 2026",
-      "url": "https://www.rockpapershotgun.com/the-rps-selection-box-callum-bonus-games-of-the-year-2026",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-12-26T16:00:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Remember when copy protection was fun?",
-      "url": "https://www.pcgamer.com/gaming-industry/remember-when-copy-protection-was-fun/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-26T15:00:00Z",
-      "games": [],
       "kind": "news",
       "highlight": false
     }
