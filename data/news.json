@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T22:00:35Z",
+  "generated_at": "2026-12-31T23:19:41Z",
   "sources": [
     {
       "name": "PC Gamer",
@@ -21,6 +21,15 @@
     }
   ],
   "items": [
+    {
+      "title": "Warren Spector's cancelled stealth game goes open source as fate of studio remains unknown",
+      "url": "https://www.pcgamer.com/games/sim/warren-spectors-cancelled-stealth-game-goes-open-source-as-fate-of-studio-remains-unknown/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-31T22:00:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
     {
       "title": "Queen's Domain devs agreed on no sequels, but want to make a Resident Evil-style game next",
       "url": "https://www.pcgamer.com/games/rpg/queens-domain-devs-agreed-on-no-sequels-but-want-to-make-a-resident-evil-style-game-next/",
@@ -247,8 +256,8 @@
       "highlight": false
     },
     {
-      "title": "PC Gamer's most-read news stories of 2026: Fallout, layoffs, crime, and more Fallout",
-      "url": "https://www.pcgamer.com/games/pc-gamers-most-read-news-stories-of-2026-fallout-layoffs-crime-and-more-fallout/",
+      "title": "PC Gamer Hardware Awards: The best PC case of 2026 is... the Corsair Air 5400",
+      "url": "https://www.pcgamer.com/hardware/pc-cases/pc-gamer-hardware-awards-the-best-pc-case-of-2026-is-the-corsair-air-5400/",
       "source": "PC Gamer",
       "published_at": "2026-12-30T14:00:00Z",
       "games": [],
@@ -256,8 +265,8 @@
       "highlight": false
     },
     {
-      "title": "PC Gamer Hardware Awards: The best PC case of 2026 is... the Corsair Air 5400",
-      "url": "https://www.pcgamer.com/hardware/pc-cases/pc-gamer-hardware-awards-the-best-pc-case-of-2026-is-the-corsair-air-5400/",
+      "title": "PC Gamer's most-read news stories of 2026: Fallout, layoffs, crime, and more Fallout",
+      "url": "https://www.pcgamer.com/games/pc-gamers-most-read-news-stories-of-2026-fallout-layoffs-crime-and-more-fallout/",
       "source": "PC Gamer",
       "published_at": "2026-12-30T14:00:00Z",
       "games": [],
@@ -492,8 +501,8 @@
       "highlight": false
     },
     {
-      "title": "It might not be the best gaming mouse to launch in 2026, but my heart is with the Logitech G Pro X2 Superstrike and its revolutionary analog click tech",
-      "url": "https://www.pcgamer.com/hardware/gaming-mice/it-might-not-be-the-best-gaming-mouse-to-launch-in-2026-but-my-heart-is-with-the-logitech-g-pro-x2-superstrike-and-its-revolutionary-analog-click-tech/",
+      "title": "Deus Ex 'would have had to think about Marxism' if it was made in the age of AI, says one of its writers, but instead it came at 'the end of history'",
+      "url": "https://www.pcgamer.com/games/rpg/deus-ex-would-have-had-to-think-about-marxism-if-it-was-made-in-the-age-of-ai-says-one-of-its-writers-but-instead-it-came-at-the-end-of-history/",
       "source": "PC Gamer",
       "published_at": "2026-12-28T16:00:00Z",
       "games": [],
@@ -501,8 +510,8 @@
       "highlight": false
     },
     {
-      "title": "Deus Ex 'would have had to think about Marxism' if it was made in the age of AI, says one of its writers, but instead it came at 'the end of history'",
-      "url": "https://www.pcgamer.com/games/rpg/deus-ex-would-have-had-to-think-about-marxism-if-it-was-made-in-the-age-of-ai-says-one-of-its-writers-but-instead-it-came-at-the-end-of-history/",
+      "title": "It might not be the best gaming mouse to launch in 2026, but my heart is with the Logitech G Pro X2 Superstrike and its revolutionary analog click tech",
+      "url": "https://www.pcgamer.com/hardware/gaming-mice/it-might-not-be-the-best-gaming-mouse-to-launch-in-2026-but-my-heart-is-with-the-logitech-g-pro-x2-superstrike-and-its-revolutionary-analog-click-tech/",
       "source": "PC Gamer",
       "published_at": "2026-12-28T16:00:00Z",
       "games": [],
@@ -519,8 +528,8 @@
       "highlight": false
     },
     {
-      "title": "PC Gamer Hardware Awards: The best gaming monitor of 2026 is\u2026 the Alienware AW3426DW",
-      "url": "https://www.pcgamer.com/hardware/gaming-monitors/pc-gamer-hardware-awards-the-best-gaming-monitor-of-2026-is-the-alienware-aw3426dw/",
+      "title": "The future of Fallout and The Elder Scrolls: Everything Bethesda announced in 2026",
+      "url": "https://www.pcgamer.com/games/the-elder-scrolls/the-future-of-fallout-and-the-elder-scrolls-everything-bethesda-announced-in-2026/",
       "source": "PC Gamer",
       "published_at": "2026-12-28T14:00:00Z",
       "games": [],
@@ -528,8 +537,8 @@
       "highlight": false
     },
     {
-      "title": "The future of Fallout and The Elder Scrolls: Everything Bethesda announced in 2026",
-      "url": "https://www.pcgamer.com/games/the-elder-scrolls/the-future-of-fallout-and-the-elder-scrolls-everything-bethesda-announced-in-2026/",
+      "title": "PC Gamer Hardware Awards: The best gaming monitor of 2026 is\u2026 the Alienware AW3426DW",
+      "url": "https://www.pcgamer.com/hardware/gaming-monitors/pc-gamer-hardware-awards-the-best-gaming-monitor-of-2026-is-the-alienware-aw3426dw/",
       "source": "PC Gamer",
       "published_at": "2026-12-28T14:00:00Z",
       "games": [],
@@ -550,15 +559,6 @@
       "url": "https://www.eurogamer.net/pokemon-winds-waves-development-going-strong-gameplay-leak",
       "source": "Eurogamer",
       "published_at": "2026-12-28T12:20:10Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "PC Gamer Hardware Awards: The best GPU of 2026 is... the AMD Radeon RX 9070 GRE",
-      "url": "https://www.pcgamer.com/hardware/graphics-cards/pc-gamer-hardware-awards-the-best-gpu-of-2026-is-the-amd-radeon-rx-9070-gre/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-28T12:00:00Z",
       "games": [],
       "kind": "news",
       "highlight": false
