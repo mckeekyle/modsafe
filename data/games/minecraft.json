@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T03:28:56Z",
+  "generated_at": "2026-12-31T05:38:41Z",
   "game": {
     "slug": "minecraft",
     "name": "Minecraft: Java Edition",
@@ -736,7 +736,7 @@
     "ferrite-core": "release",
     "entityculling": "release",
     "dynamic-fps": "release",
-    "modmenu": "beta",
+    "modmenu": "release",
     "cloth-config": "release",
     "xaeros-minimap": "release",
     "xaeros-world-map": "release",
