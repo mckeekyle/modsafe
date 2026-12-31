@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T15:29:09Z",
+  "generated_at": "2026-12-31T21:58:59Z",
   "game": {
     "slug": "steam-deck",
     "name": "Steam Deck (SteamOS)",
@@ -27,7 +27,7 @@
       "sensitive": true,
       "status": "Breakage reported",
       "base_status": "Unknown / check",
-      "reason": "Latest release predates patch SteamOS 3.9.10; compatibility is unverified \u2014 check the project page. No open breakage reports 9 days after the patch. Hand-checked 2026-12-27: A Steam client update on Dec 16 changed the Steam interface that Decky hooks into. Decky 4.0.0 was released for it, but several people on stable SteamOS 3.9.8 report that the Decky icon still doesn't appear in the Quick Access Menu, two of them after a clean install with no plugins (#1024, labelled a bug and still open). SteamOS 3.9.10 (Dec 21) lists no change to the Steam interface, and we found no report either way from anyone on that version. It doesn't affect everyone: the Decky team says 4.0.0 works with the newest Steam client, and one person fixed it by unblocking Steam client updates. Some plugins also need their own update: SteamGridDB 1.9.0 (Dec 19) has a fix, while CSS Loader themes may not apply (CSS Loader #137). If Decky is missing, install 4.0.0 from desktop mode and update the Steam client.",
+      "reason": "Latest release predates patch SteamOS 3.9.10; compatibility is unverified \u2014 check the project page. No open breakage reports 10 days after the patch. Hand-checked 2026-12-27: A Steam client update on Dec 16 changed the Steam interface that Decky hooks into. Decky 4.0.0 was released for it, but several people on stable SteamOS 3.9.8 report that the Decky icon still doesn't appear in the Quick Access Menu, two of them after a clean install with no plugins (#1024, labelled a bug and still open). SteamOS 3.9.10 (Dec 21) lists no change to the Steam interface, and we found no report either way from anyone on that version. It doesn't affect everyone: the Decky team says 4.0.0 works with the newest Steam client, and one person fixed it by unblocking Steam client updates. Some plugins also need their own update: SteamGridDB 1.9.0 (Dec 19) has a fix, while CSS Loader themes may not apply (CSS Loader #137). If Decky is missing, install 4.0.0 from desktop mode and update the Steam client.",
       "breakage_reports": [],
       "official": null,
       "release_tag": "v4.0.0",
