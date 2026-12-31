@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T23:27:32Z",
+  "generated_at": "2026-12-31T03:30:38Z",
   "sources": [
     {
       "name": "PC Gamer",
@@ -21,6 +21,15 @@
     }
   ],
   "items": [
+    {
+      "title": "'This is a call to arms,' says Game UI Database creator after AI-generated copycat website crops up",
+      "url": "https://www.pcgamer.com/software/ai/this-is-a-call-to-arms-says-game-ui-database-creator-after-ai-generated-copycat-website-crops-up/",
+      "source": "PC Gamer",
+      "published_at": "2026-12-31T03:06:04Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
     {
       "title": "WoW: Forever Uber-style taxi mod caught giving advantages to real money supporters",
       "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-uber-style-taxi-mod-caught-giving-advantages-to-real-money-supporters/",
@@ -112,8 +121,8 @@
       "highlight": false
     },
     {
-      "title": "PC Gamer Hardware Awards: The best PC case of 2026 is... the Corsair Air 5400",
-      "url": "https://www.pcgamer.com/hardware/pc-cases/pc-gamer-hardware-awards-the-best-pc-case-of-2026-is-the-corsair-air-5400/",
+      "title": "PC Gamer's most-read news stories of 2026: Fallout, layoffs, crime, and more Fallout",
+      "url": "https://www.pcgamer.com/games/pc-gamers-most-read-news-stories-of-2026-fallout-layoffs-crime-and-more-fallout/",
       "source": "PC Gamer",
       "published_at": "2026-12-30T14:00:00Z",
       "games": [],
@@ -121,8 +130,8 @@
       "highlight": false
     },
     {
-      "title": "PC Gamer's most-read news stories of 2026: Fallout, layoffs, crime, and more Fallout",
-      "url": "https://www.pcgamer.com/games/pc-gamers-most-read-news-stories-of-2026-fallout-layoffs-crime-and-more-fallout/",
+      "title": "PC Gamer Hardware Awards: The best PC case of 2026 is... the Corsair Air 5400",
+      "url": "https://www.pcgamer.com/hardware/pc-cases/pc-gamer-hardware-awards-the-best-pc-case-of-2026-is-the-corsair-air-5400/",
       "source": "PC Gamer",
       "published_at": "2026-12-30T14:00:00Z",
       "games": [],
@@ -537,15 +546,6 @@
       "highlight": false
     },
     {
-      "title": "There were some positives about PC hardware in 2026",
-      "url": "https://www.pcgamer.com/hardware/there-were-some-positives-about-pc-hardware-in-2026/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-27T14:00:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
       "title": "PC Gamer Hardware Awards: The best gaming headset of 2026 is... the PowerA LucidSound LS500",
       "url": "https://www.pcgamer.com/hardware/gaming-headsets/pc-gamer-hardware-awards-the-best-gaming-headset-of-2026-is-the-powera-lucidsound-ls500/",
       "source": "PC Gamer",
@@ -555,10 +555,10 @@
       "highlight": false
     },
     {
-      "title": "PC Gamer Hardware Awards: The best gaming keyboard of 2026 is... the Wooting 60HE v2",
-      "url": "https://www.pcgamer.com/hardware/gaming-keyboards/pc-gamer-hardware-awards-the-best-gaming-keyboard-of-2026-is-the-wooting-60he-v2/",
+      "title": "There were some positives about PC hardware in 2026",
+      "url": "https://www.pcgamer.com/hardware/there-were-some-positives-about-pc-hardware-in-2026/",
       "source": "PC Gamer",
-      "published_at": "2026-12-27T12:00:00Z",
+      "published_at": "2026-12-27T14:00:00Z",
       "games": [],
       "kind": "news",
       "highlight": false
