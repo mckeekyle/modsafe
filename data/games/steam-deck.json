@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T16:28:54Z",
+  "generated_at": "2027-01-01T22:29:01Z",
   "game": {
     "slug": "steam-deck",
     "name": "Steam Deck (SteamOS)",
@@ -27,7 +27,7 @@
       "sensitive": true,
       "status": "Breakage reported",
       "base_status": "Unknown / check",
-      "reason": "Latest release predates patch SteamOS 3.9.10; compatibility is unverified \u2014 check the project page. No open breakage reports 10 days after the patch. Hand-checked 2026-12-27: A Steam client update on Dec 16 changed the Steam interface that Decky hooks into. Decky 4.0.0 was released for it, but several people on stable SteamOS 3.9.8 report that the Decky icon still doesn't appear in the Quick Access Menu, two of them after a clean install with no plugins (#1024, labelled a bug and still open). SteamOS 3.9.10 (Dec 21) lists no change to the Steam interface, and we found no report either way from anyone on that version. It doesn't affect everyone: the Decky team says 4.0.0 works with the newest Steam client, and one person fixed it by unblocking Steam client updates. Some plugins also need their own update: SteamGridDB 1.9.0 (Dec 19) has a fix, while CSS Loader themes may not apply (CSS Loader #137). If Decky is missing, install 4.0.0 from desktop mode and update the Steam client.",
+      "reason": "Latest release predates patch SteamOS 3.9.10; compatibility is unverified \u2014 check the project page. No open breakage reports 11 days after the patch. Hand-checked 2026-12-27: A Steam client update on Dec 16 changed the Steam interface that Decky hooks into. Decky 4.0.0 was released for it, but several people on stable SteamOS 3.9.8 report that the Decky icon still doesn't appear in the Quick Access Menu, two of them after a clean install with no plugins (#1024, labelled a bug and still open). SteamOS 3.9.10 (Dec 21) lists no change to the Steam interface, and we found no report either way from anyone on that version. It doesn't affect everyone: the Decky team says 4.0.0 works with the newest Steam client, and one person fixed it by unblocking Steam client updates. Some plugins also need their own update: SteamGridDB 1.9.0 (Dec 19) has a fix, while CSS Loader themes may not apply (CSS Loader #137). If Decky is missing, install 4.0.0 from desktop mode and update the Steam client.",
       "breakage_reports": [],
       "official": null,
       "release_tag": "v4.0.0",
@@ -159,7 +159,7 @@
           "mentions_patch": false,
           "first_release_tag": null,
           "first_release_at": null,
-          "data_from": "2025-08-20T19:49:02Z",
+          "data_from": "2025-09-07T03:58:12Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -239,7 +239,7 @@
           "mentions_patch": false,
           "first_release_tag": "v4.0.0",
           "first_release_at": "2026-12-16T23:48:52Z",
-          "data_from": "2025-08-20T19:49:02Z",
+          "data_from": "2025-09-07T03:58:12Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -319,7 +319,7 @@
           "mentions_patch": false,
           "first_release_tag": "v4.0.0",
           "first_release_at": "2026-12-16T23:48:52Z",
-          "data_from": "2025-08-20T19:49:02Z",
+          "data_from": "2025-09-07T03:58:12Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -399,7 +399,7 @@
           "mentions_patch": false,
           "first_release_tag": "v4.0.0",
           "first_release_at": "2026-12-16T23:48:52Z",
-          "data_from": "2025-08-20T19:49:02Z",
+          "data_from": "2025-09-07T03:58:12Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -479,7 +479,7 @@
           "mentions_patch": false,
           "first_release_tag": "v4.0.0",
           "first_release_at": "2026-12-16T23:48:52Z",
-          "data_from": "2025-08-20T19:49:02Z",
+          "data_from": "2025-09-07T03:58:12Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -559,7 +559,7 @@
           "mentions_patch": false,
           "first_release_tag": "v4.0.0",
           "first_release_at": "2026-12-16T23:48:52Z",
-          "data_from": "2025-08-20T19:49:02Z",
+          "data_from": "2025-09-07T03:58:12Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -639,7 +639,7 @@
           "mentions_patch": false,
           "first_release_tag": "v4.0.0",
           "first_release_at": "2026-12-16T23:48:52Z",
-          "data_from": "2025-08-20T19:49:02Z",
+          "data_from": "2025-09-07T03:58:12Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -719,7 +719,7 @@
           "mentions_patch": false,
           "first_release_tag": "v4.0.0",
           "first_release_at": "2026-12-16T23:48:52Z",
-          "data_from": "2025-08-20T19:49:02Z",
+          "data_from": "2025-09-07T03:58:12Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -799,7 +799,7 @@
           "mentions_patch": false,
           "first_release_tag": "v4.0.0",
           "first_release_at": "2026-12-16T23:48:52Z",
-          "data_from": "2025-08-20T19:49:02Z",
+          "data_from": "2025-09-07T03:58:12Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -879,7 +879,7 @@
           "mentions_patch": false,
           "first_release_tag": "v4.0.0",
           "first_release_at": "2026-12-16T23:48:52Z",
-          "data_from": "2025-08-20T19:49:02Z",
+          "data_from": "2025-09-07T03:58:12Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -959,7 +959,7 @@
           "mentions_patch": false,
           "first_release_tag": "v4.0.0",
           "first_release_at": "2026-12-16T23:48:52Z",
-          "data_from": "2025-08-20T19:49:02Z",
+          "data_from": "2025-09-07T03:58:12Z",
           "first_mention_tag": null,
           "first_mention_at": null
         },
@@ -1099,9 +1099,9 @@
     },
     {
       "name": "Decky pre-release",
-      "title": "v4.0.1-pre1",
-      "url": "https://github.com/SteamDeckHomebrew/decky-loader/releases/tag/v4.0.1-pre1",
-      "published_at": "2026-12-22T00:21:53Z"
+      "title": "v4.0.2-pre1",
+      "url": "https://github.com/SteamDeckHomebrew/decky-loader/releases/tag/v4.0.2-pre1",
+      "published_at": "2027-01-01T21:14:41Z"
     }
   ],
   "sources": {

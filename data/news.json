@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T16:30:17Z",
+  "generated_at": "2027-01-01T22:30:32Z",
   "sources": [
     {
       "name": "PC Gamer",
@@ -21,6 +21,24 @@
     }
   ],
   "items": [
+    {
+      "title": "What we expect to see at CES 2027 \u2013 from next-gen Intel and AMD CPUs to stunning new OLED gaming monitors, I'm off to Vegas to cover the lot",
+      "url": "https://www.pcgamer.com/hardware/what-we-expect-to-see-at-ces-2027-from-next-gen-intel-and-amd-cpus-to-stunning-new-oled-gaming-monitors-im-off-to-vegas-to-cover-the-lot/",
+      "source": "PC Gamer",
+      "published_at": "2027-01-01T18:00:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "It's happening! Skyblivion finally has a release date",
+      "url": "https://www.pcgamer.com/games/the-elder-scrolls/its-happening-skyblivion-finally-has-a-release-date/",
+      "source": "PC Gamer",
+      "published_at": "2027-01-01T17:50:25Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
     {
       "title": "PC Gamer crusty RPG obsessive Ted Litchfield's top 10 games of the year",
       "url": "https://www.pcgamer.com/games/pc-gamer-crusty-rpg-obsessive-ted-litchfields-top-10-games-of-the-year/",
@@ -465,8 +483,8 @@
       "highlight": false
     },
     {
-      "title": "Having correctly predicted every beat of PC gaming in 2026* I am once more using my prophetic powers to manifest a banging 2027",
-      "url": "https://www.pcgamer.com/hardware/having-correctly-predicted-every-beat-of-pc-gaming-in-2026-i-am-once-more-using-my-prophetic-powers-to-manifest-a-banging-2027/",
+      "title": "PC Gamer Hardware Awards: The best VR headset of 2026 is... the Steam Frame",
+      "url": "https://www.pcgamer.com/hardware/vr-hardware/pc-gamer-hardware-awards-the-best-vr-headset-of-2026-is-the-steam-frame/",
       "source": "PC Gamer",
       "published_at": "2026-12-29T14:00:00Z",
       "games": [],
@@ -474,8 +492,8 @@
       "highlight": false
     },
     {
-      "title": "PC Gamer Hardware Awards: The best VR headset of 2026 is... the Steam Frame",
-      "url": "https://www.pcgamer.com/hardware/vr-hardware/pc-gamer-hardware-awards-the-best-vr-headset-of-2026-is-the-steam-frame/",
+      "title": "Having correctly predicted every beat of PC gaming in 2026* I am once more using my prophetic powers to manifest a banging 2027",
+      "url": "https://www.pcgamer.com/hardware/having-correctly-predicted-every-beat-of-pc-gaming-in-2026-i-am-once-more-using-my-prophetic-powers-to-manifest-a-banging-2027/",
       "source": "PC Gamer",
       "published_at": "2026-12-29T14:00:00Z",
       "games": [],
@@ -541,24 +559,6 @@
       "url": "https://www.pcgamer.com/hardware/pc-gamers-hardware-reviews-of-2026-the-pc-gear-which-scored-the-highest-and-the-pariahs-which-scored-the-lowest/",
       "source": "PC Gamer",
       "published_at": "2026-12-28T17:00:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Callum's most anticipated PC games for 2027",
-      "url": "https://www.rockpapershotgun.com/callum-most-anticipated-pc-games-for-2027",
-      "source": "Rock Paper Shotgun",
-      "published_at": "2026-12-28T17:00:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "It might not be the best gaming mouse to launch in 2026, but my heart is with the Logitech G Pro X2 Superstrike and its revolutionary analog click tech",
-      "url": "https://www.pcgamer.com/hardware/gaming-mice/it-might-not-be-the-best-gaming-mouse-to-launch-in-2026-but-my-heart-is-with-the-logitech-g-pro-x2-superstrike-and-its-revolutionary-analog-click-tech/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-28T16:00:00Z",
       "games": [],
       "kind": "news",
       "highlight": false
