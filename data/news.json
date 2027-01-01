@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T14:49:15Z",
+  "generated_at": "2027-01-01T16:30:17Z",
   "sources": [
     {
       "name": "PC Gamer",
@@ -21,6 +21,24 @@
     }
   ],
   "items": [
+    {
+      "title": "PC Gamer crusty RPG obsessive Ted Litchfield's top 10 games of the year",
+      "url": "https://www.pcgamer.com/games/pc-gamer-crusty-rpg-obsessive-ted-litchfields-top-10-games-of-the-year/",
+      "source": "PC Gamer",
+      "published_at": "2027-01-01T15:57:33Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "The cozy game launches in January are bringing all the flavors of simulation from godly prophecies to animal villages",
+      "url": "https://www.pcgamer.com/games/new-cozy-games-january-2027/",
+      "source": "PC Gamer",
+      "published_at": "2027-01-01T15:00:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
     {
       "title": "EverQuest Legends and WoW: Forever won over this MMO hater by recalling the best parts of MUDs",
       "url": "https://www.pcgamer.com/games/mmo/everquest-legends-and-wow-forever-won-over-this-mmo-hater-by-recalling-the-best-parts-of-muds/",
@@ -292,8 +310,8 @@
       "highlight": false
     },
     {
-      "title": "PC Gamer's most-read news stories of 2026: Fallout, layoffs, crime, and more Fallout",
-      "url": "https://www.pcgamer.com/games/pc-gamers-most-read-news-stories-of-2026-fallout-layoffs-crime-and-more-fallout/",
+      "title": "PC Gamer Hardware Awards: The best PC case of 2026 is... the Corsair Air 5400",
+      "url": "https://www.pcgamer.com/hardware/pc-cases/pc-gamer-hardware-awards-the-best-pc-case-of-2026-is-the-corsair-air-5400/",
       "source": "PC Gamer",
       "published_at": "2026-12-30T14:00:00Z",
       "games": [],
@@ -301,8 +319,8 @@
       "highlight": false
     },
     {
-      "title": "PC Gamer Hardware Awards: The best PC case of 2026 is... the Corsair Air 5400",
-      "url": "https://www.pcgamer.com/hardware/pc-cases/pc-gamer-hardware-awards-the-best-pc-case-of-2026-is-the-corsair-air-5400/",
+      "title": "PC Gamer's most-read news stories of 2026: Fallout, layoffs, crime, and more Fallout",
+      "url": "https://www.pcgamer.com/games/pc-gamers-most-read-news-stories-of-2026-fallout-layoffs-crime-and-more-fallout/",
       "source": "PC Gamer",
       "published_at": "2026-12-30T14:00:00Z",
       "games": [],
@@ -541,24 +559,6 @@
       "url": "https://www.pcgamer.com/hardware/gaming-mice/it-might-not-be-the-best-gaming-mouse-to-launch-in-2026-but-my-heart-is-with-the-logitech-g-pro-x2-superstrike-and-its-revolutionary-analog-click-tech/",
       "source": "PC Gamer",
       "published_at": "2026-12-28T16:00:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Deus Ex 'would have had to think about Marxism' if it was made in the age of AI, says one of its writers, but instead it came at 'the end of history'",
-      "url": "https://www.pcgamer.com/games/rpg/deus-ex-would-have-had-to-think-about-marxism-if-it-was-made-in-the-age-of-ai-says-one-of-its-writers-but-instead-it-came-at-the-end-of-history/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-28T16:00:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "2026 was the year of Deadlock\u2014a high-quality live service antidote, lifted high by the power of fanart",
-      "url": "https://www.pcgamer.com/games/moba/2026-was-the-year-of-deadlock-a-high-quality-live-service-antidote-lifted-high-by-the-power-of-fanart/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-28T15:00:00Z",
       "games": [],
       "kind": "news",
       "highlight": false
