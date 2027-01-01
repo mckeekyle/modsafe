@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T16:28:19Z",
+  "generated_at": "2027-01-01T18:04:24Z",
   "game": {
     "slug": "gta-v-enhanced",
     "name": "Grand Theft Auto V Enhanced",
@@ -41,7 +41,7 @@
       "sensitive": true,
       "release_url": "https://www.dev-c.com/gtav/scripthookv/",
       "status": "Likely safe",
-      "reason": "Not on the author's supported list for Enhanced 1.0.1158.16, but several players report Script Hook V 1158.13 loading and running there. (Manually verified 2026-12-31.)",
+      "reason": "Not on the author's supported list for Enhanced 1.0.1158.16, but several players report Script Hook V 1158.13 loading and running there. (Manually verified 2027-01-01.)",
       "player_reports": {
         "note": "Script Hook V\u2019s July release runs on build 1.0.1158.16 for several players, though its author hasn\u2019t listed that build. C# script mods are less certain: Script Hook V .NET Enhanced has two open bug reports on it.",
         "checked": "2026-12-28",
@@ -397,7 +397,7 @@
       "published_at": "2026-07-16T09:36:41Z"
     }
   ],
-  "last_verified": "2026-12-31",
+  "last_verified": "2027-01-01",
   "sources": {
     "manual": "data/manual/gta-v.json",
     "patch_sources": [
