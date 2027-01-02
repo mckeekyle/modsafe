@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T10:29:58Z",
+  "generated_at": "2027-01-02T13:18:31Z",
   "game": {
     "slug": "total-war-warhammer-3",
     "name": "Total War: WARHAMMER III",
@@ -43,7 +43,7 @@
       "sensitive": true,
       "status": "Likely safe",
       "base_status": "Likely safe",
-      "reason": "Last Workshop update 2026-07-19, before 9.0.6 went live on 2026-12-08. It doesn't use Workshop version tags. 9.0.6 has been out 24 days with no update needed so far; no breakage signal available. Note: Steam's public build changed on 2026-12-23 (build 27628699) without an announcement; this status reflects the last announced patch, so recheck if you hit problems.",
+      "reason": "Last Workshop update 2026-07-19, before 9.0.6 went live on 2026-12-08. It doesn't use Workshop version tags. 9.0.6 has been out 25 days with no update needed so far; no breakage signal available. Note: Steam's public build changed on 2026-12-23 (build 27628699) without an announcement; this status reflects the last announced patch, so recheck if you hit problems.",
       "breakage_reports": [],
       "release_tag": null,
       "release_name": "Mod Configuration Tool - v0.9 Beta",
@@ -56,7 +56,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 830458,
+      "subscriptions": 830560,
       "mentions_patch": false,
       "newer_than_patch": false
     },
@@ -84,7 +84,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 811446,
+      "subscriptions": 811488,
       "mentions_patch": false,
       "newer_than_patch": true,
       "hand_check": {
@@ -120,7 +120,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 340740,
+      "subscriptions": 340754,
       "mentions_patch": false,
       "newer_than_patch": true
     },
@@ -148,7 +148,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 218042,
+      "subscriptions": 218048,
       "mentions_patch": false,
       "newer_than_patch": true
     },
@@ -163,7 +163,7 @@
       "sensitive": true,
       "status": "Likely safe",
       "base_status": "Likely safe",
-      "reason": "Last Workshop update 2026-12-03, before 9.0.6 went live on 2026-12-08. It doesn't use Workshop version tags. 9.0.6 has been out 24 days with no update needed so far; no breakage signal available. Note: Steam's public build changed on 2026-12-23 (build 27628699) without an announcement; this status reflects the last announced patch, so recheck if you hit problems.",
+      "reason": "Last Workshop update 2026-12-03, before 9.0.6 went live on 2026-12-08. It doesn't use Workshop version tags. 9.0.6 has been out 25 days with no update needed so far; no breakage signal available. Note: Steam's public build changed on 2026-12-23 (build 27628699) without an announcement; this status reflects the last announced patch, so recheck if you hit problems.",
       "breakage_reports": [],
       "release_tag": null,
       "release_name": "Immortal Empires Expanded",
@@ -176,7 +176,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 257042,
+      "subscriptions": 257079,
       "mentions_patch": false,
       "newer_than_patch": false
     },
@@ -204,7 +204,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 261128,
+      "subscriptions": 261143,
       "mentions_patch": false,
       "newer_than_patch": true
     },
@@ -232,7 +232,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 566258,
+      "subscriptions": 566276,
       "mentions_patch": false,
       "newer_than_patch": true
     },
@@ -247,7 +247,7 @@
       "sensitive": true,
       "status": "Likely safe",
       "base_status": "Likely safe",
-      "reason": "Last Workshop update 2026-09-24, before 9.0.6 went live on 2026-12-08. It doesn't use Workshop version tags. 9.0.6 has been out 24 days with no update needed so far; no breakage signal available. Note: Steam's public build changed on 2026-12-23 (build 27628699) without an announcement; this status reflects the last announced patch, so recheck if you hit problems.",
+      "reason": "Last Workshop update 2026-09-24, before 9.0.6 went live on 2026-12-08. It doesn't use Workshop version tags. 9.0.6 has been out 25 days with no update needed so far; no breakage signal available. Note: Steam's public build changed on 2026-12-23 (build 27628699) without an announcement; this status reflects the last announced patch, so recheck if you hit problems.",
       "breakage_reports": [],
       "release_tag": null,
       "release_name": "Better Camera Mod",
@@ -260,7 +260,7 @@
       ],
       "version_tags": [],
       "tagged_for_series": false,
-      "subscriptions": 612339,
+      "subscriptions": 612382,
       "mentions_patch": false,
       "newer_than_patch": false
     }

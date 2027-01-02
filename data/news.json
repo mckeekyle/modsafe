@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T10:30:18Z",
+  "generated_at": "2027-01-02T13:18:52Z",
   "sources": [
     {
       "name": "PC Gamer",
@@ -21,6 +21,24 @@
     }
   ],
   "items": [
+    {
+      "title": "Xbox CEO Asha Sharma believes gaming's \"bigger story\" in 2027 will be how it helps \"advance superintelligence\"",
+      "url": "https://www.eurogamer.net/xbox-asha-sharma-ai-superintelligence-new-year-2027",
+      "source": "Eurogamer",
+      "published_at": "2027-01-02T12:37:10Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "PlayStation Plus January 2027 games include Ghost of Y\u014dtei Legends and Kena: Bridge of Spirits",
+      "url": "https://www.eurogamer.net/playstation-plus-january-2027-ghost-of-yotei-legends-kena-party-animals",
+      "source": "Eurogamer",
+      "published_at": "2027-01-02T12:03:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
     {
       "title": "\"Smashing the forces of AI slop\" - developers tell us their favourite video games of 2026",
       "url": "https://www.eurogamer.net/developers-tell-us-their-favourite-games-2026",
@@ -76,8 +94,8 @@
       "highlight": false
     },
     {
-      "title": "Does gaming finally have its own D.B. Cooper? After 4 months and numerous brazen leaks, Cyberleek remains anonymous and at large",
-      "url": "https://www.pcgamer.com/games/grand-theft-auto/does-gaming-finally-have-its-own-d-b-cooper-after-4-months-and-numerous-brazen-leaks-cyberleek-remains-anonymous-and-at-large/",
+      "title": "EverQuest Legends and WoW: Forever won over this MMO hater by recalling the best parts of MUDs",
+      "url": "https://www.pcgamer.com/games/mmo/everquest-legends-and-wow-forever-won-over-this-mmo-hater-by-recalling-the-best-parts-of-muds/",
       "source": "PC Gamer",
       "published_at": "2027-01-01T14:00:00Z",
       "games": [],
@@ -85,8 +103,8 @@
       "highlight": false
     },
     {
-      "title": "EverQuest Legends and WoW: Forever won over this MMO hater by recalling the best parts of MUDs",
-      "url": "https://www.pcgamer.com/games/mmo/everquest-legends-and-wow-forever-won-over-this-mmo-hater-by-recalling-the-best-parts-of-muds/",
+      "title": "Does gaming finally have its own D.B. Cooper? After 4 months and numerous brazen leaks, Cyberleek remains anonymous and at large",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/does-gaming-finally-have-its-own-d-b-cooper-after-4-months-and-numerous-brazen-leaks-cyberleek-remains-anonymous-and-at-large/",
       "source": "PC Gamer",
       "published_at": "2027-01-01T14:00:00Z",
       "games": [],
@@ -541,24 +559,6 @@
       "url": "https://www.rockpapershotgun.com/the-fifth-rps-christmas-cracker-2026",
       "source": "Rock Paper Shotgun",
       "published_at": "2026-12-29T10:00:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "My favourite moment of the year was the worst part of GTA 6",
-      "url": "https://www.eurogamer.net/gta-6-best-of-2026",
-      "source": "Eurogamer",
-      "published_at": "2026-12-29T10:00:00Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "Tabletop Simulator dev uses 'AI-assisted programming' but denies use of AI-generated art following community suspicions",
-      "url": "https://www.pcgamer.com/gaming-industry/game-development/tabletop-simulator-dev-uses-ai-assisted-programming-but-denies-use-of-ai-generated-art-following-community-suspicions/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-28T22:42:48Z",
       "games": [],
       "kind": "news",
       "highlight": false
