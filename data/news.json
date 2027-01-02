@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T05:29:16Z",
+  "generated_at": "2027-01-02T10:30:18Z",
   "sources": [
     {
       "name": "PC Gamer",
@@ -21,6 +21,24 @@
     }
   ],
   "items": [
+    {
+      "title": "\"Smashing the forces of AI slop\" - developers tell us their favourite video games of 2026",
+      "url": "https://www.eurogamer.net/developers-tell-us-their-favourite-games-2026",
+      "source": "Eurogamer",
+      "published_at": "2027-01-02T10:05:20Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
+    {
+      "title": "What are we all playing this weekend?",
+      "url": "https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-415",
+      "source": "Rock Paper Shotgun",
+      "published_at": "2027-01-02T08:00:00Z",
+      "games": [],
+      "kind": "news",
+      "highlight": false
+    },
     {
       "title": "What we expect to see at CES 2027 \u2013 from next-gen Intel and AMD CPUs to stunning new OLED gaming monitors, I'm off to Vegas to cover the lot",
       "url": "https://www.pcgamer.com/hardware/what-we-expect-to-see-at-ces-2027-from-next-gen-intel-and-amd-cpus-to-stunning-new-oled-gaming-monitors-im-off-to-vegas-to-cover-the-lot/",
@@ -58,8 +76,8 @@
       "highlight": false
     },
     {
-      "title": "EverQuest Legends and WoW: Forever won over this MMO hater by recalling the best parts of MUDs",
-      "url": "https://www.pcgamer.com/games/mmo/everquest-legends-and-wow-forever-won-over-this-mmo-hater-by-recalling-the-best-parts-of-muds/",
+      "title": "Does gaming finally have its own D.B. Cooper? After 4 months and numerous brazen leaks, Cyberleek remains anonymous and at large",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/does-gaming-finally-have-its-own-d-b-cooper-after-4-months-and-numerous-brazen-leaks-cyberleek-remains-anonymous-and-at-large/",
       "source": "PC Gamer",
       "published_at": "2027-01-01T14:00:00Z",
       "games": [],
@@ -67,8 +85,8 @@
       "highlight": false
     },
     {
-      "title": "Does gaming finally have its own D.B. Cooper? After 4 months and numerous brazen leaks, Cyberleek remains anonymous and at large",
-      "url": "https://www.pcgamer.com/games/grand-theft-auto/does-gaming-finally-have-its-own-d-b-cooper-after-4-months-and-numerous-brazen-leaks-cyberleek-remains-anonymous-and-at-large/",
+      "title": "EverQuest Legends and WoW: Forever won over this MMO hater by recalling the best parts of MUDs",
+      "url": "https://www.pcgamer.com/games/mmo/everquest-legends-and-wow-forever-won-over-this-mmo-hater-by-recalling-the-best-parts-of-muds/",
       "source": "PC Gamer",
       "published_at": "2027-01-01T14:00:00Z",
       "games": [],
@@ -541,24 +559,6 @@
       "url": "https://www.pcgamer.com/gaming-industry/game-development/tabletop-simulator-dev-uses-ai-assisted-programming-but-denies-use-of-ai-generated-art-following-community-suspicions/",
       "source": "PC Gamer",
       "published_at": "2026-12-28T22:42:48Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "In a year of great 80+ hour games, Creature Kitchen is bite-sized but plenty fulfilling",
-      "url": "https://www.pcgamer.com/games/sim/in-a-year-of-great-80-hour-games-creature-kitchen-is-bite-sized-but-plenty-fulfilling/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-28T17:29:20Z",
-      "games": [],
-      "kind": "news",
-      "highlight": false
-    },
-    {
-      "title": "PC Gamer's hardware reviews of 2026: The PC gear which scored the highest... and the pariahs which scored the lowest",
-      "url": "https://www.pcgamer.com/hardware/pc-gamers-hardware-reviews-of-2026-the-pc-gear-which-scored-the-highest-and-the-pariahs-which-scored-the-lowest/",
-      "source": "PC Gamer",
-      "published_at": "2026-12-28T17:00:00Z",
       "games": [],
       "kind": "news",
       "highlight": false
